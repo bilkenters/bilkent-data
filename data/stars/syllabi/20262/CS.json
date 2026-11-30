@@ -1,0 +1,1949 @@
+{
+  "CS 101": {
+    "sections": {"1":"59e4fcc8cb","2":"59e4fcc8cb"},
+    "variants": {
+      "59e4fcc8cb": {
+        "coordinator": "Uğur Doğrusöz",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Homework","label":"Homeworks","count":1,"weight":5},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":10},
+          {"type":"Lab work","label":"Labs","count":1,"weight":15}
+        ],
+        "fzText": "Students will receive an FZ grade unless they have: 1) a minimum of 40% on the midterm AND 2) a minimum of 65% in the labs AND 3) a minimum of 51% for the homework assignments.",
+        "weekly": [
+          "Course Introduction, Algorithms & Computers",
+          "Java basics. Fundamental data types.",
+          "Input/output, assignment.",
+          "Decisions",
+          "Decisions and repetition.",
+          "Repetition",
+          "Repetition",
+          "Methods",
+          "ArrayLists",
+          "Arrays",
+          "Partially-filled arrays.",
+          "OOP: implementing and using classes.",
+          "OOP: implementing and using classes.",
+          "Basic Searching & Sorting"
+        ],
+        "textbooks": ["Recommended - Textbook: Big Java: Late Objects, Big Java Late Objects, Enhanced eText, 2nd Edition, 2016, Wiley"],
+        "outcomes": ["Make informed judgments in engineering situations that consider the impact of engineering solutions in global, economic, environmental, and societal contexts","Develop and conduct an experiment"],
+        "ectsWorkloadTotal": 194.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:33.186Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 102": {
+    "sections": {"1":"c6d8d4324f","2":"c6d8d4324f","3":"c6d8d4324f"},
+    "variants": {
+      "c6d8d4324f": {
+        "coordinator": "Uğur Güdükbay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Lab work","label":"Labs","count":1,"weight":15},
+          {"type":"Project","label":"Project","count":1,"weight":20},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":5}
+        ],
+        "fzText": "More than 35% on the midterm exam; More than 75% of programming assignments average; Reasonable contributions to each stage of the project.",
+        "weekly": [
+          "Introduction & review",
+          "Object-Oriented Design",
+          "Graphical User Interfaces",
+          "Graphical User Interfaces",
+          "Recursion",
+          "Recursion",
+          "Algorithm Analysis",
+          "Sorting and Searching",
+          "Sorting and Searching",
+          "Streams and exceptions",
+          "Data Structures",
+          "Data Structures",
+          "Data structures",
+          "Java Collections Framework"
+        ],
+        "textbooks": [
+          "Required - Textbook: Big Java (Late Objects) Enhanced eText 2nd edition., Cay S. Horstmann, 2016, Wiley",
+          "Recommended - Textbook: Java Software Solutions, John Lewis and William Loftus, 9th Edition, 2017, Pearson"
+        ],
+        "outcomes": [
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Apply engineering design process to produce solutions that meet specified needs",
+          "Develop and conduct an experiment"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "CS 101",
+        "fetchedAt": "2026-11-30T16:04:34.380Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "CS 115": {
+    "sections": {"1":"70e941a4c9","2":"70e941a4c9","3":"70e941a4c9","4":"70e941a4c9","5":"70e941a4c9","6":"70e941a4c9","7":"70e941a4c9"},
+    "variants": {
+      "70e941a4c9": {
+        "coordinator": "Aynur Dayanık",
+        "assessments": [
+          {"type":"Lab exam","label":"Labs","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "No minimum requirements to qualify for the final exam.",
+        "weekly": [
+          "Introduction to programming, Introduction to Python (Chapter 1, 2)",
+          "The Basic elements of Python, Branching, Strings, Input, Iteration (Chapter 2)",
+          "Simple numerical programs (Chapter 3)",
+          "Functions, Scoping, and Abstraction (Chapter 4)",
+          "Global Variables, Modules, Files (Chapter 4)",
+          "Structured Types, Mutability, and Higher-Order Functions (Chapter 5)",
+          "Arrays and Multi-Dimensional Arrays",
+          "Classes and Object-Oriented Programming (Chapter 8)",
+          "A simplistic Introduction to Algorithmic Complexity (Chapter 9)",
+          "Simple Algorithms and Data Structures. Search and Sort Algorithms (Chapter 10)",
+          "Plotting (Chapter 11)",
+          "Random Walks and Data Visualization (Chapter 14)",
+          "Understanding Experimental Data (Chapter 18)",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Computation and Programming Using Python, with Application to Understanding Data, John Guttag, Second Edition, MIT Press"],
+        "outcomes": [
+          "Design algorithms for engineering problems",
+          "Practice basic data manipulation using the computation tool",
+          "Use advanced tools for the simulation of the data",
+          "Design, implement and test computer programs using structured and object-oriented approaches",
+          "Use modern software systems and tools",
+          "Explain computing concept in general"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:36.386Z"
+      }
+    },
+    "fetched": ["1","2","4","6"]
+  },
+  "CS 154": {
+    "sections": {"1":"38d3e6bbf5"},
+    "variants": {
+      "38d3e6bbf5": {
+        "coordinator": "Serdar Bilici",
+        "assessments": [
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Lab work","label":"","count":1,"weight":35},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10}
+        ],
+        "fzText": "The total of your exercises & midterm exam should be at least 25/55 points AND attend at least 70% of all the lectures in order to qualify for the final exam.",
+        "weekly": [
+          "Introduction to the course. Understanding HTML, CSS, JavaScript and related Front-end frameworks.",
+          "HTML Basics. Structure of a HTML file: 'html' 'head' 'body'. Exercise 01",
+          "HTML Basics II. 'div' 'span' 'ol' 'ul' 'li' 'dl' 'dt' 'dd'. Exercise 02",
+          "HTML Basics III. 'table' 'tr' 'th' 'td' 'a'. Exercise 03",
+          "HTML Basics IV. 'a' 'img'. HTML Comments. W3C Markup Validation Service. Exercise 04",
+          "General Review. Q & A Session.",
+          "Midterm Project.",
+          "Spring Break.",
+          "Introduction to Cascading Style Sheets (CSS). Exercise 05",
+          "CSS Selectors and Box Model. Exercise 06",
+          "CSS Flexbox Layout.",
+          "Introduction to Bootstrap. Understanding Responsive Web Design and Front-end Frameworks.",
+          "Understanding Responsive Web Design and Front-end Frameworks II. Exercise 07",
+          "Final Project."
+        ],
+        "textbooks": ["Recommended - Software: Sublime Text, Jon Skinner & Sublime HQ, 3 (Build 3211), Sublime HQ"],
+        "outcomes": [
+          "Construct a website that conforms to the web standards of today",
+          "Demonstrate knowledge and the ability to apply design principles, techniques and technologies to the development of creative websites",
+          "Interpret and rewrite source code of an html file"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:35.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 155": {
+    "sections": {"1":"d8054eabe8"},
+    "variants": {
+      "d8054eabe8": {
+        "coordinator": "Andreas Treske",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"Lab Work","label":"","count":1,"weight":50},
+          {"type":"Midterm:Practical(skills)","label":"","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":20}
+        ],
+        "fzText": "The total of your exercises & midterm exam should be at least 35/65 points AND attend at least 70% of all the lectures in order to qualify for the final exam.",
+        "weekly": [
+          "Introduction to the course. Processing interface and basics.",
+          "Shapes and coordinate system. Colors and Transparency. Exercise #1",
+          "Functions, Variables, Arithmetic. Exercise #2",
+          "Conditionals and Boolean Operators. Exercise #3",
+          "For/While Loops. Repetition. Exercise #4",
+          "Input Methods and Basic Interactivity. Exercise #5",
+          "Text in Processing. Exercise #6",
+          "Midterm Project",
+          "Midterm Project REVIEW",
+          "2D Transformations. Exercise #7",
+          "Images and Arrays. Exercise #8",
+          "Classes & Objects. Exercise #9",
+          "Classes & Objects cont'd. GENERAL REVIEW. Exercise #10",
+          "Final Project"
+        ],
+        "textbooks": [
+          "Required - Software: Processing",
+          "Recommended - Textbook: Getting Started with Processing, Casey Reas and Ben Fry, 2010, O'Reilly Media",
+          "Recommended - Textbook: Processing: A Programming Handbook for Visual Designers , Casey Reas and Ben Fry, 2104/2nd, The MIT Press"
+        ],
+        "outcomes": [
+          "Students will be able to recognize and evaluate interaction among sub-disciplines of art and design",
+          "Students will be able to produce innovative works of visual design",
+          "Students will have a basic understanding and implementation of digital design concepts"
+        ],
+        "ectsWorkloadTotal": 153.5,
+        "prerequisiteText": "CS 154 or GRA 131",
+        "fetchedAt": "2026-11-30T16:04:35.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 211": {
+    "sections": {"1":"668df963fa","2":"668df963fa"},
+    "variants": {
+      "668df963fa": {
+        "coordinator": "Selim Aksoy",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":45},
+          {"type":"Final","label":"Final","count":1,"weight":45},
+          {"type":"Homework","label":"Homeworks","count":3,"weight":10}
+        ],
+        "fzText": "To take the final exam, a student must collect at least 30% of EACH of the first two homework grades AND collect at least 35% of the midterm grade.",
+        "weekly": [
+          "Introduction to C++",
+          "Pointers",
+          "Dynamic memory management",
+          "Linear data structures: Lists",
+          "Non-linear data structures: Trees",
+          "Tables",
+          "Priority queues, Heaps",
+          "Balanced trees (AVL trees)",
+          "Balanced trees (2-3 and 2-3-4 trees)",
+          "Balanced trees (red-black trees)",
+          "Hashing",
+          "Graphs (implementations, traversals)",
+          "Graphs (topological sort, spanning trees)",
+          "Graphs (shortest path algorithms)"
+        ],
+        "textbooks": ["Required - Reading: Data Abstraction and Problem Solving with C++, F. M. Carrano, any edition, Addison-Wesley"],
+        "outcomes": [
+          "Identify and formulate a complex engineering problem",
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Develop and conduct an experiment",
+          "Analyze and interpret data"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "CS 102 and (MATH 132 or MATH 210)",
+        "fetchedAt": "2026-11-30T16:04:36.778Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 223": {
+    "sections": {"1":"385a134052","2":"385a134052","3":"385a134052","4":"385a134052"},
+    "variants": {
+      "385a134052": {
+        "coordinator": "Sinem Sav",
+        "assessments": [
+          {"type":"Lab work","label":"Labs","count":4,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quizzes","count":3,"weight":15}
+        ],
+        "fzText": "1. Weighted average score of the midterm exam and quizzes (2 x midterm_score + avg_quiz_scores)/3: at least 40%. 2. Average score of the labs at least 50%. 3. Absent from no lab (only the tutorial lab can be missed).",
+        "weekly": [
+          "Introduction, digital values, number systems: decimal, binary and hexadecimal",
+          "Logic gates and physical characteristics, CMOS transistors, power consumption Boolean algebra Boolean equations, canonical forms,",
+          "Combinational logic, hardware reduction, X and Z logic values, introduction to Verilog",
+          "Karnaugh maps, MUXes and decoders, Combinational timing & non-ideal behavior, Verilog modelling",
+          "Latches & flip-flops, basic register, synchronous logic design",
+          "Finite state machines, encoding, Mealy vs. Moore",
+          "FSM examples, Verilog modelling",
+          "Timing, parallelism, Verilog modelling; MIDTERM EXAM",
+          "Arithmetic functions, adders, subtractors, comparators, shifters, ALU, Verilog models",
+          "Counters, shift registers, Timers,Verilog models",
+          "Counters, shift registers, Timers,Verilog models",
+          "High Level State Machines",
+          "High Level State Machines",
+          "Programmable Processors"
+        ],
+        "textbooks": [
+          "Required - Textbook: Digital Desgn and Computer Architecture, David M. Harris, Sarah L. Harris, 2013 Second Edition, Morgan Kaufmann",
+          "Recommended - Textbook: Digital Design, with RTL Design ,VHDL and Verilog, Farank Vahid, 2011 2nd Edition, John Wiley"
+        ],
+        "outcomes": [
+          "Apply engineering design process to produce solutions that meet specified needs",
+          "Take into consideration public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors in engineering design process"
+        ],
+        "ectsWorkloadTotal": 201,
+        "prerequisiteText": "CS 101",
+        "fetchedAt": "2026-11-30T16:04:37.981Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "CS 224": {
+    "sections": {"1":"52a27bac18","2":"52a27bac18","3":"52a27bac18","4":"52a27bac18","5":"52a27bac18","6":"52a27bac18"},
+    "variants": {
+      "52a27bac18": {
+        "coordinator": "Fazlı Can",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"Midterm","count":1,"weight":35},
+          {"type":"Lab work","label":"Lab1","count":1,"weight":3},
+          {"type":"Lab work","label":"Lab2","count":1,"weight":3},
+          {"type":"Lab work","label":"Lab3","count":1,"weight":3},
+          {"type":"Lab work","label":"Lab4","count":1,"weight":3},
+          {"type":"Lab work","label":"Lab5","count":1,"weight":3},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":10},
+          {"type":"Final:Open-book","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "Students who fail to meet all of the following requirements will receive a grade of FZ: --score at least 30 on the midterm exam --score at least 60% average lab grades -- attend at least 5 labs.",
+        "weekly": [
+          "Introduction to assembly language programming, computer architecture and organization.",
+          "Relocatability and linking separately assembled programs. MIPS assembly language, machine language, programming in MIPS",
+          "MIPS programs, addressing modes",
+          "Compiling, assembling, loading, linking, peudoinstructions, exceptions",
+          "Microarchitecture, performance analysis, single-cycle processor",
+          "Microarchitecture, performance analysis, single-cycle processor",
+          "Multi-cycle processor (skim), Pipelined processor, hazards, forwarding",
+          "Pipelined processor, hazards, forwarding",
+          "Performance comparison, adding new instructions, exceptions",
+          "Advanced microarchitectures",
+          "Memory systems: technologies, performance, caches",
+          "Caches (cont'd), virtual memory",
+          "Memory mapped I/O, parallel I/O, serial I/O",
+          "Memory mapped I/O, parallel I/O, serial I/O, Real world perspective"
+        ],
+        "textbooks": ["Required - Textbook: Digital Design and Computer Architecture , David Harris, Sarah Harris, 2012/2nd Edition, Morgan Kaufmann"],
+        "outcomes": ["Develop and conduct an experiment","Analyze and interpret data","Draw conclusions from experimental data using engineering judgment"],
+        "ectsWorkloadTotal": 189,
+        "prerequisiteText": "CS 223",
+        "fetchedAt": "2026-11-30T16:04:38.381Z"
+      }
+    },
+    "fetched": ["1","5"]
+  },
+  "CS 281": {
+    "sections": {"1":"6172be571e","2":"6172be571e"},
+    "variants": {
+      "6172be571e": {
+        "coordinator": "Uğur Güdükbay",
+        "assessments": [
+          {"type":"Homework","label":"Homeworks","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Project","label":"Project","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":5}
+        ],
+        "fzText": "In order to qualify for the Final Exam, the Midterm Exam grade must be at least 30 out of 100.",
+        "weekly": [
+          "Introduction to Database Design - Entity-Relationship (ER) Model",
+          "Relational Data Model",
+          "Relational Algebra",
+          "Relational Algebra",
+          "SQL Query Language",
+          "SQL Query Language",
+          "Database Application Development",
+          "Schema Refinement and Normal Forms",
+          "Schema Refinement and Normal Forms",
+          "Overview of Storage and Indexing",
+          "Tree-Structured Indexing",
+          "Hash-Based Indexing",
+          "Overview of Transaction Management",
+          "Concurrency Control"
+        ],
+        "textbooks": [
+          "Required - Textbook: Database Management Systems, R. Ramakrishnan, J. Gehrke, 2003/3rd, McGraw-Hill",
+          "Recommended - Textbook: Database System Concepts, A. Silberschatz, H. Korth, S. Sudarshan, 2011/6th, McGraw-Hill"
+        ],
+        "outcomes": ["Design and implement a software system to meet desired needs","Use modern software development tools and DBMSs"],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "CS 101 or CS 114 or CS 115",
+        "fetchedAt": "2026-11-30T16:04:38.781Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 299": {
+    "sections": {"1":"f38f4bf78a"},
+    "variants": {
+      "f38f4bf78a": {
+        "coordinator": "Salih Özgür Öğüz",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Report","count":1,"weight":100}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Communicate effectively in writing",
+          "Recognize ethical and professional responsibilities in engineering situations",
+          "Make informed judgments in engineering situations that consider the impact of engineering solutions in global, economic, environmental, and societal contexts",
+          "Acquire new knowledge using appropriate learning strategies",
+          "Apply new knowledge as needed"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "CS 202 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:39.180Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 311": {
+    "sections": {"1":"4dcdecca56"},
+    "variants": {
+      "4dcdecca56": {
+        "coordinator": "Doruk Öner",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":25},
+          {"type":"Quiz","label":"Mid-week exams","count":2,"weight":20},
+          {"type":"Project","label":"Projects","count":4,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Linear algebra review",
+          "Probability review, Calculus review",
+          "Estimation and decision",
+          "Estimation and decision",
+          "Regression",
+          "Optimization",
+          "Dimensionality, matrix/tensor decomposition",
+          "Matrix/tensor decomposition",
+          "Sampling",
+          "Graphical models",
+          "Graphical models",
+          "Variational inference",
+          "Variational inference",
+          "Performance evaluation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify and formulate a complex engineering problem",
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Apply engineering design process to produce solutions that meet specified needs"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "(CS 202 or CS 211) and MATH 132 and MATH 225 and MATH 230",
+        "fetchedAt": "2026-11-30T16:04:39.587Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 315": {
+    "sections": {"1":"2e12b26965"},
+    "variants": {
+      "2e12b26965": {
+        "coordinator": "Halil Altay Güvenir",
+        "assessments": [
+          {"type":"Quiz","label":"Quizzes","count":8,"weight":10},
+          {"type":"Project","label":"Project1","count":1,"weight":10},
+          {"type":"Project","label":"Project2","count":1,"weight":10},
+          {"type":"Homework","label":"Homeworks","count":2,"weight":10},
+          {"type":"Midterm:Open-Book","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Open-book","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "At least 20% on the midterm exam, AND 20% on the project, AND 20% on the average of homework assignments.",
+        "weekly": [
+          "Preliminaries, syntax, semantics",
+          "Describing Syntax (Regular Expressions & Context Free Grammars)",
+          "Lexical Analysis and Parsing",
+          "Parser generator tools (Lex & Yacc)",
+          "Names, Bindings, and Scopes",
+          "Names, Bindings, and Scopes",
+          "Data Types",
+          "Data Types",
+          "Expressions and Assignment Statement, Statement-Level Control Structures",
+          "Subprograms",
+          "Implementation of Subprograms",
+          "Concurrency, Exception Handling, and Event Handling; Functional programming",
+          "Functional programming",
+          "Logic programming"
+        ],
+        "textbooks": ["Required - Textbook: Concepts of Programming Languages, Robert W. Sebesta, 12th Edition, Pearson"],
+        "outcomes": [
+          "Apply engineering design process to produce solutions that meet specified needs",
+          "Contribute and function effectively on a team",
+          "Help creating a collaborative and inclusive team-work environment",
+          "Work with team mates to establish goals and plan tasks",
+          "Work with team mates to meet objectives set",
+          "Acquire new knowledge using appropriate learning strategies",
+          "Apply new knowledge as needed"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CS 201 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:39.986Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 319": {
+    "sections": {"1":"80db8af89e","2":"80db8af89e","3":"80db8af89e"},
+    "variants": {
+      "80db8af89e": {
+        "coordinator": "Eray Tüzün",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":33},
+          {"type":"Project","label":"Project","count":1,"weight":45},
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":2},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20}
+        ],
+        "fzText": "Those students who fail to get a minimum of 17 (out of 67) points from the weighted average of the total grades (attendance/quiz/assignment, project, midterm exam) before the final exam will get the grade FZ. Please refer to the current version of syllabus in Moodle for up to date information",
+        "weekly": [
+          "Getting Started: Introduction to Software Engineering",
+          "Modeling with UML",
+          "Requirements Elicitation",
+          "Analysis - Object Model",
+          "Cntd",
+          "Analysis - Dynamic Model",
+          "Cntd",
+          "System Design: Decomposing the System",
+          "System Design: Addressing Design Goals",
+          "Object Design: Reusing Pattern Solutions, Design Patterns",
+          "Object Design- Design Patterns (Cntd), Specifying Interfaces",
+          "Object Design - Object Constraint Language",
+          "Mapping Models to Code, Testing, Integration & System Testing",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Object-Oriented Software Engineering, Using UML, Patterns, and Java, Bernd Bruegge and Allen H. Dutoit, 2010/3rd, Pearson"],
+        "outcomes": [
+          "Identify and formulate a complex engineering problem",
+          "Apply engineering design process to produce solutions that meet specified needs",
+          "Prepare a user manual for non-technical users",
+          "Contribute and function effectively on a team",
+          "Work with team mates to establish goals and plan tasks",
+          "Work with team mates to meet objectives set"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "CS 201 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:40.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 342": {
+    "sections": {"1":"3b14ac1577","2":"3b14ac1577","3":"3b14ac1577"},
+    "variants": {
+      "3b14ac1577": {
+        "coordinator": "İbrahim Körpeoğlu",
+        "assessments": [
+          {"type":"Quiz","label":"Attendance/Quizzes","count":1,"weight":19.5},
+          {"type":"Homework","label":"Homeworks","count":1,"weight":3},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Project","label":"Projects","count":1,"weight":22.5}
+        ],
+        "fzText": "Written in the course web page. Course webpage address: http://www.cs.bilkent.edu.tr/~korpe/courses/cs342/",
+        "weekly": [
+          "Introduction, Overview",
+          "Processes",
+          "IPC, Sockets",
+          "Threads",
+          "Scheduling",
+          "Synchronization",
+          "Synchronization",
+          "Deadlocks",
+          "Memory Management",
+          "Virtual Memory",
+          "File Systems",
+          "File Systems",
+          "Mass Storage",
+          "Input/Output, Protection"
+        ],
+        "textbooks": [
+          "Required - Textbook: Operating System Concepts, Avi Silberschatz, Peter Baer Galvin, Greg Gagne, 2018 / 10th edition, Wiley",
+          "Supplementary - Textbook: The C Programming Languge, B. Kernighan and D. Ritchie, 1998, Prentice Hall"
+        ],
+        "outcomes": ["Develop and conduct an experiment","Analyze and interpret data","Draw conclusions from experimental data using engineering judgment"],
+        "ectsWorkloadTotal": 196.5,
+        "prerequisiteText": "(CS 202 or CS 211) and CS 224",
+        "fetchedAt": "2026-11-30T16:04:41.584Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "CS 353": {
+    "sections": {"1":"1c5fc1903e","2":"1c5fc1903e"},
+    "variants": {
+      "1c5fc1903e": {
+        "coordinator": "Özgür Ulusoy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Project","label":"Project","count":1,"weight":20},
+          {"type":"Homework","label":"Homeworks","count":1,"weight":10}
+        ],
+        "fzText": "In order to qualify for the Final Exam, the Midterm Exam grade must be at least 30 out of 100.",
+        "weekly": [
+          "Relational Data Model",
+          "Relational Algebra",
+          "Entity/Relationship Model",
+          "Structured Query Language, SQL",
+          "Structured Query Language, SQL",
+          "Structured Query Language, SQL",
+          "Normalization",
+          "Normalization",
+          "File Organization",
+          "Tree-Structured Indexing",
+          "Hash-Based Indexing",
+          "Query Processing",
+          "Query Optimization",
+          "Transaction Management & Concurrency Control"
+        ],
+        "textbooks": [
+          "Required - Textbook: Database System Concepts, A. Silberschatz; H. Korth; S. Sudarshan, 2019/7th, McGraw-Hill",
+          "Recommended - Textbook: Database Management Systems, R. Ramakrishnan, J. Gehrke, 2003/3rd, McGraw-Hill",
+          "Recommended - Textbook: Fundamentals of Database Systems, R. Elmasri, S. B. Navathe, 2011/6th, Addison- Wesley"
+        ],
+        "outcomes": [
+          "Identify and formulate a complex engineering problem",
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Apply engineering design process to produce solutions that meet specified needs"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "CS 202 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:41.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 390": {
+    "sections": {"1":"e384508376"},
+    "variants": {
+      "e384508376": {
+        "coordinator": "Selim Aksoy",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Progress Report","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Final Report / Paper","count":1,"weight":60},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Literature survey",
+          "Literature survey",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Interim Report",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Research Activity",
+          "Final Report Preparation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop research skills",
+          "Able to identify and formulate a complex engineering problem.",
+          "Solves complex engineering problems by applying principles of engineering, science, and mathematics.",
+          "Able to acquire new knowledge using appropriate learning strategies.",
+          "Able to apply new knowledge as needed.",
+          "Prepare reports with high standards in terms of content, organization, style and language",
+          "Able to make presentations with high standards in terms of grammar, vocabulary, body language, voice quality, understandability, organization, focus and use of visual tools."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CS 102 and MATH 132",
+        "fetchedAt": "2026-11-30T16:04:41.978Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 399": {
+    "sections": {"1":"e305375e23"},
+    "variants": {
+      "e305375e23": {
+        "coordinator": "Salih Özgür Öğüz",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Report","count":1,"weight":100}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company",
+          "Training in the company"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Communicate effectively in writing",
+          "Recognize ethical and professional responsibilities in engineering situations",
+          "Make informed judgments in engineering situations that consider the impact of engineering solutions in global, economic, environmental, and societal contexts",
+          "Acquire new knowledge using appropriate learning strategies",
+          "Apply new knowledge as needed"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "CS 299",
+        "fetchedAt": "2026-11-30T16:04:42.385Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 421": {
+    "sections": {"1":"632cca62a8"},
+    "variants": {
+      "632cca62a8": {
+        "coordinator": "Ezhan Karaşan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Quiz","label":"","count":7,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":29},
+          {"type":"Homework","label":"One computer assignment (3%), two programming assignments (6% each)","count":3,"weight":15},
+          {"type":"Homework","label":"","count":2,"weight":6}
+        ],
+        "fzText": "In order to be able to take the final exam, the weighted average of average quiz grade (QZG) and Midterm grade (MTG), where both grades are out of 100, should be at least 40, i.e., 0.5xQZG+0.5xMTG>=40; else one will receive FZ.",
+        "weekly": [
+          "Computer Networks and the Internet",
+          "Application Layer",
+          "Application Layer (cntd)",
+          "Application Layer (cntd)",
+          "Transport Layer",
+          "Transport Layer (cntd)",
+          "Transport Layer (cntd)",
+          "Network Layer",
+          "Network Layer (cntd)",
+          "Network Layer (cntd)",
+          "Network Layer (cntd)",
+          "Link Layer and Local Area Networks",
+          "Link Layer and Local Area Networks (cntd)",
+          "Link Layer and Local Area Networks (cntd)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Computer Networks, A.S. Tanenbaum, 2003, Prentice-Hall",
+          "Required - Textbook: Computer Networking, J.F. Kurose and K.W. Ross, 2010, Addison Wesley",
+          "Recommended - Textbook: Computer Networks, L.L. Peterson and B.S.Davie, 2007, Morgan Kaufman"
+        ],
+        "outcomes": [
+          "Apply knowledge of mathematics",
+          "Design and implement a software system to meet desired needs",
+          "Participate in a team work",
+          "Identify requirements of systems and applications",
+          "Formulate problems related to computer systems and applications",
+          "Solve engineering problems related to computer systems and applications",
+          "Use modern software systems and tools"
+        ],
+        "ectsWorkloadTotal": 148.5,
+        "prerequisiteText": "(CS 102 or CS 114 or CS 115) and ( MATH 230 or MATH 250 or MATH 255)",
+        "fetchedAt": "2026-11-30T16:04:42.788Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 437": {
+    "sections": {"1":"d9eeea94ca"},
+    "variants": {
+      "d9eeea94ca": {
+        "coordinator": "Anıl Koyuncu",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":1,"weight":5}
+        ],
+        "fzText": "There is no final exam for this course, however, any one of the following will directly result in an F grade: (1) not submitting a project or homework (including report), (2) being absent in the midterm, (3) being absent in the project presentation.",
+        "weekly": [
+          "Introduction to Software Design Patterns",
+          "Object Oriented Design Principles",
+          "Object Oriented Design Principles",
+          "Refactoring",
+          "Refactoring",
+          "Creational Design Patterns",
+          "Structural Design Patterns",
+          "Structural Design Patterns",
+          "Behavioral Design Patterns",
+          "Behavioral Design Patterns",
+          "Mining Design Patterns",
+          "Midterm",
+          "Case Studies and Research in Design Patterns",
+          "Final Project Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Design Patterns: Elements of Reusable Object-Oriented Software , Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides, Grady Booch, 1994",
+          "Recommended - Textbook: Head First Design Patterns, Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra, 2004",
+          "Recommended - Textbook: Refactoring: Improving the Design of Existing Code, Martin Fowler",
+          "Recommended - Textbook: Clean Code: A Handbook of Agile Software Craftsmanship, Robert C. Martin"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": "CS 319",
+        "fetchedAt": "2026-11-30T16:04:43.178Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 449": {
+    "sections": {"1":"78f04869ee"},
+    "variants": {
+      "78f04869ee": {
+        "coordinator": "Salih Özgür Öğüz",
+        "assessments": [
+          {"type":"Midterm","label":"Mt","count":1,"weight":30},
+          {"type":"Homework","label":"Hw","count":3,"weight":24},
+          {"type":"Term project","label":"Pr","count":1,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":16}
+        ],
+        "fzText": "There is no final exam for this course, however, any one of the following will directly result in an F grade: (1) not submitting a project or homework (including report), (2) being absent in the midterm, (3) being absent in a project presentation.",
+        "weekly": [
+          "Intelligent interaction: Passive vs. Active/Embodied AI",
+          "Robotics Fundamentals: Kinematics (FK, IK, Diff IK, Optimization)",
+          "Kinematics + Motion Planning",
+          "Motion Planning (Trajectory Optimization, Sampling-based Methods)",
+          "Perception: geometric vision, point clouds + integration with robotic tasks",
+          "Deep perception: representation learning for robotic manipulation",
+          "Vision-Language-Action (VLAs) Models",
+          "Vision-Language-Action (VLAs) Models",
+          "Vision-Language-Action (VLAs) Models",
+          "Deep Reinforcement Learning (DRL)",
+          "Deep Reinforcement Learning (DRL)",
+          "Sequential Robotic Manipulation, Task and Motion Planning (TAMP)",
+          "Learning for Task and Motion Planning (TAMP)",
+          "Final project presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Robotic Manipulation: Perception, Planning, and Control, Russ Tedrake, 2023",
+          "Recommended - Textbook: Deep Learning, Ian Goodfellow, Yoshua Bengio, Aaron Courville, 2016",
+          "Recommended - Textbook: Reinforcement Learning: An Introduction, Richard S. Sutton, Andrew G. Barto, 2018",
+          "Recommended - Textbook: Reinforcement Learning and Optimal Control, Dimitri P. Bertsekas, 2023"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "(CS 102 or CS 114 or CS 115) and (MATH 225 or MATH 220 or MATH 224 or MATH 241) and (MATH 230 or MATH 255 or MATH 260)",
+        "fetchedAt": "2026-11-30T16:04:43.583Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 458": {
+    "sections": {"1":"b2e5598c91","2":"b2e5598c91"},
+    "variants": {
+      "b2e5598c91": {
+        "coordinator": "Eray Tüzün",
+        "assessments": [
+          {"type":"Quizzes & In-class Participation","label":"","count":5,"weight":10},
+          {"type":"Midterm - Essay/Written/Open-Book","label":"","count":1,"weight":20},
+          {"type":"Final - Essay/Written/Open-book","label":"","count":1,"weight":30},
+          {"type":"Project (Team)","label":"","count":4,"weight":40}
+        ],
+        "fzText": "By the end of Last Week: Lecture attendance should not be less than 10 hours.",
+        "weekly": [
+          "Course Organization",
+          "Motivation for Software Verification and Validation; Chapter 1,2,3,4",
+          "Software Quality Models; Software Reliability; Chapter 1,2,3,4",
+          "Finite models, dependency and data flow models; Chapter 6,7; Quiz 1;",
+          "Software Testing Levels",
+          "Test Automation Framework (JUnit); Test Case Selection and Adequacy; Chapter 9",
+          "Functional Testing; Chapter 10",
+          "Combinatorial Testing; Chapter 11",
+          "Finite Models; Chapter 5, 6",
+          "No Lectures; Mid-term exam, Nov 12",
+          "Dependence and dataflow models; Structural Testing - Coverage Metrics; Chapter 12, 13, 14",
+          "Structural Testing - Dataflow Testing; Quiz 2",
+          "Process; Test-Driven Development; Chapter 20,21",
+          "Model Checking; Summary; Chapter 8,14"
+        ],
+        "textbooks": [
+          "Required - Textbook: Software Testing and Analysis: Process, Principles and Techniques, Wiley, ISBN 0471455938., Mauro Pezzè, Michal Young, 2008, Wiley",
+          "Recommended - Textbook: Foundations of Software Testing (2nd Edition),, Aditya P. Mathur, 2013, Pearson",
+          "Recommended - Textbook: Software Engineering And Testing: An Introduction (Computer Science), B.B. Agarwal, M. Gupta, S.P. Tayal, Jones & Bartlett",
+          "Recommended - Textbook: Software Engineering, “A practitioner’s Approach” 8th Edition, Roger S. Pressman, Bruce R. Maxim, 2015, McGraw Hill International Edition",
+          "Recommended - Textbook: Software Engineering, Ian Sommerville, 2011, Addison-Wesley"
+        ],
+        "outcomes": [
+          "Understand the concepts and theory related to software verification, validation, general concepts and theory related to software testing",
+          "Understand the concepts and theory related to model-based testing, model-checking and know how to apply these",
+          "Understand the concepts and theory related to run-time verification and know how to apply these",
+          "Select and apply appropriate software verification and validation techniques in development projects",
+          "Understand the possibilities and limitations of software verification and validation",
+          "Learn to use automated verification and validation tools"
+        ],
+        "ectsWorkloadTotal": 151.5,
+        "prerequisiteText": "CS 319",
+        "fetchedAt": "2026-11-30T16:04:43.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 464": {
+    "sections": {"1":"c757d750fd","2":"c757d750fd","3":"c757d750fd"},
+    "variants": {
+      "c757d750fd": {
+        "coordinator": "Ercüment Çiçek",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Final","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"","count":3,"weight":10},
+          {"type":"Project","label":"","count":1,"weight":15}
+        ],
+        "fzText": "Students must get at least 30/100 from the midterm to qualify for the final exam.",
+        "weekly": [
+          "Introduction to Machine Learning",
+          "Probability/Statistics Review and Estimation",
+          "Naive Bayes Classifier",
+          "Feature Selection",
+          "Feature Extraction and Performance Metrics",
+          "Google Colab Tutorial",
+          "Linear Regression",
+          "Logistic Regression",
+          "SVM",
+          "Neural Networks",
+          "Progress Presentations and PyTorch Tutorial",
+          "Decision Trees",
+          "Ensemble Learning",
+          "Clustering and Project Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Apply knowledge of mathematics",
+          "Design and conduct experiments on algorithm time complexity, analyze and interpret the results",
+          "Utilize and extend known algorithms, design paradigms and data structures for the solution of engineering problems",
+          "Use modern software systems and tools"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "(CS 102 or CS 114 or CS 115) and (MATH 225 or MATH 220 or MATH 224 or MATH 241) and (MATH 230 or MATH 255 or MATH 260)",
+        "fetchedAt": "2026-11-30T16:04:45.182Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CS 470": {
+    "sections": {"1":"1ed237c73a"},
+    "variants": {
+      "1ed237c73a": {
+        "coordinator": "Abdullah Talayhan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homework","count":3,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Cryptography and Historical Ciphers",
+          "Mathematical Foundations: Number Theory and Discrete Probability",
+          "Symmetric-Key Encryption",
+          "Hash Functions and Message Authentication Codes",
+          "Public-Key Cryptography I",
+          "Public-Key Cryptography II",
+          "Digital Signatures",
+          "Elliptic Curve Cryptography",
+          "Side Channel Attacks",
+          "Zero-Knowledge Proofs & Secure Multiparty Computation",
+          "Post-Quantum Cryptography I",
+          "Post-Quantum Cryptography II",
+          "Authenticated Key Exchange",
+          "Applications in Blockchains"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Textbook of Applied Cryptography, Alfred Menezes, Paul van Oorschot, Bart Preneel, 2026, -",
+          "Recommended - Textbook: Introduction to Modern Cryptography, Jonathan Katz, Yehuda Lindell, 2020/3rd Edition, Chapman and Hall",
+          "Recommended - Textbook: A Graduate Course in Applied Cryptography, Dan Boneh, Victor Shoup, 2023"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "CS 202 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:44.780Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 472": {
+    "sections": {"1":"7906f7e6a1"},
+    "variants": {
+      "7906f7e6a1": {
+        "coordinator": "Nail Akar",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
+        "fetchedAt": "2026-11-30T16:04:45.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 473": {
+    "sections": {"1":"5895c91940","2":"5895c91940"},
+    "variants": {
+      "5895c91940": {
+        "coordinator": "Cevdet Aykanat",
+        "assessments": [
+          {"type":"Quiz","label":"Mid-week Exams.","count":4,"weight":48},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":2}
+        ],
+        "fzText": "Obtain 20 points out of 70 points until final exam.",
+        "weekly": [
+          "Introduction: analysing algorithms, designing algorithms.",
+          "Asymptotic notation.",
+          "Divide and conquer: Strassen",
+          "Randomized quicksort: analysis.",
+          "Medians and order statistics.",
+          "Heaps: heapsort, priority queues.",
+          "Sorting in linear time.",
+          "Dynamic programming: matrix-chain multiplication, longest common subsequence.",
+          "Dynamic programming: subset sum, number partitioning, optimal binary search tree",
+          "Greedy algorithms: activity selection problem, Hufmann codes.",
+          "Greedy/ DP algorithms: fractional knapsack, 0/1 knpsack",
+          "Amortized Analysis: aggregate, accounting and potential methods.",
+          "Dynamic Tables.",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Algorithms, T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, 2009/3rd Ed, Mit Press and McGraw-Hill"],
+        "outcomes": [
+          "Identify and formulate a complex engineering problem",
+          "Solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "Apply engineering design process to produce solutions that meet specified needs"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "CS 202 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:46.784Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CS 474": {
+    "sections": {"1":"4557573fcf"},
+    "variants": {
+      "4557573fcf": {
+        "coordinator": "Cevdet Aykanat",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":40},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":30},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":3},
+          {"type":"Project","label":"Project","count":3,"weight":27}
+        ],
+        "fzText": "30 points out of 65.(Final not included)",
+        "weekly": [
+          "Augmenting Data Structures: augmenting red-black trees, dynamic order statistics, interval trees.",
+          "Advanced priority queue implementations: mergeable-heap operations, binomial heaps, fibonacci heaps, runtime analysis using potential method of analysis",
+          "Data structures for disjoint sets: linked list representation, analysis of weighted union heuristic",
+          "Data structures for disjoint sets: disjoint set forests, analysis of union-by-rank with path compression.",
+          "Graphs and trees: definition, representation and notation. Breadth-First search: correctness of BFS, Breadth first trees",
+          "Depth First search: timestamping vertices, parenthesis theorem, white-path theorem, edge classification.",
+          "Topological sort of dags: DFS-based algorithm, proof of correctness, Kahn's algorithm",
+          "Strongly connected components, use of DFS, proof of correctness, component graph",
+          "Minimum Spanning Tree (MST): generic MST, proof of correctness, two famous greedy algorithms: Kruskal’s and Prim. Fast implementations of Kruskal's and Prim algorithms.",
+          "Single-Source Shortest Paths (SSSP): shortest paths and relaxation, SSSP on dags, Dijkstra’s algorithm for positive edge weigths, Bellman Ford algorithm for general case. How to use Belmann Ford algorithm for a system of difference constraints for solving the feasibility problem on a system of difference constraints.",
+          "All-pairs shortest paths (APSP) - two DP formulations leading to matrix multiplication and Floyd-Warshall algorithms.",
+          "APSPs: transitive closure of a directed graph, Johnson’s algorithm for sparse graphs.",
+          "Maximum Flows: flow networks, Ford-Fulkerson method, residual networks, augmenting paths, max-flow mincut theorem, Edmonds-Karp algorithm",
+          "Maximum Flows: bipartite graph matching, integrality theorem, push-relabel algorithms"
+        ],
+        "textbooks": [
+          "Required - Textbook: Introduction to Algorithms, T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein,, 2009/3rd Ed, Mit Press and McGraw-Hill",
+          "Recommended - Textbook: Applied and Algorithmic Graph Theory, G. Chartrand and O. R. Oellermann, 1993, McGraw-Hill"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "CS 473",
+        "fetchedAt": "2026-11-30T16:04:46.380Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 475": {
+    "sections": {"1":"84378d1423"},
+    "variants": {
+      "84378d1423": {
+        "coordinator": "Sinem Sav",
+        "assessments": [
+          {"type":"Final","label":"Final Exam","count":1,"weight":30},
+          {"type":"Quiz","label":"Module Recaps","count":5,"weight":10},
+          {"type":"Presentations","label":"Midterm Presentation","count":1,"weight":10},
+          {"type":"Presentations","label":"Project Final Presentation","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"Project Final Report","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Privacy I",
+          "Introduction to Privacy II",
+          "Privacy-Enhancing Technologies (PETs) for data anonymization",
+          "Crypto-Based Solutions",
+          "Machine Learning Security and Privacy - I",
+          "Machine Learning Security and Privacy - II",
+          "Midterm Presentations",
+          "Privacy of Healthcare and Genomic Data",
+          "Privacy in E-cash, Blockchains",
+          "Privacy in E-cash, Blockchains",
+          "Privacy in E-voting",
+          "Location Privacy",
+          "Final Presentations",
+          "Final Presentations"
+        ],
+        "textbooks": ["Recommended - Lecture Notes: No text book is required. There will be slides about the modules and weekly reading material."],
+        "outcomes": [],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "CS 353",
+        "fetchedAt": "2026-11-30T16:04:47.180Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 476": {
+    "sections": {"1":"dd3504ffc0","2":"dd3504ffc0"},
+    "variants": {
+      "dd3504ffc0": {
+        "coordinator": "Hamdi Dibeklioğlu",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Quiz","label":"Classworks","count":1,"weight":30},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":10}
+        ],
+        "fzText": "(Classworks' Average x 0.3) + (Midterm x 0.25) should be at least 18 (out of 55).",
+        "weekly": [
+          "Finite automata",
+          "Cntd",
+          "Regular expressions and languages",
+          "Cntd",
+          "Context-free grammars and languages",
+          "Cntd",
+          "Pushdown automata",
+          "Midterm Exam",
+          "Turing machines",
+          "Cntd",
+          "Decidability",
+          "Cntd",
+          "Complexity theory and NP-completeness",
+          "Selected topics"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to the Theory of Computation, Michael Sipser , 2013 (3rd Edition), Cengage Learning"],
+        "outcomes": ["Solve complex engineering problems by applying principles of engineering, science, and mathematics"],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": "CS 201 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:48.382Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CS 478": {
+    "sections": {"1":"bb1ec0633d"},
+    "variants": {
+      "bb1ec0633d": {
+        "coordinator": "Uğur Güdükbay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Homework","label":"HW","count":4,"weight":20},
+          {"type":"Project","label":"Project","count":1,"weight":25},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: algorithmic background, data structures",
+          "Introduction: geometric preliminaries, models of computation",
+          "Geometric searching: point-location problems",
+          "Geometrc searching: range-searching problems",
+          "Convex hulls: problem statement and lower bounds, convex hull algorithms in the plane, Graham's scan, Jarvis's march",
+          "Convex Hull: Quickhull techniques, divide-and-conquer algorithms, dynamic convex hull, convex hull in 3D",
+          "Proximity: a collection of problems, a computational prototype: element uniqueness, lower bounds, the closest-pair problem: a divide-and-conquer approach",
+          "Proximity problems: the Voronoi diagram, proximity problems solved by the Voronoi diagram",
+          "Triangulation: planar triangulations",
+          "Triangulation: Delaunay triangulation",
+          "Intersections: application areas, planar applications: the intersection of convex polygons, the intersection of star-shaped polygons",
+          "Intersection problems: the intersection of line segments, 3D applications: the intersection of 3D convex polyhedra",
+          "Project presentations",
+          "Project presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Computational Geometry: An Introduction, F. P. Preparata and M.I. Shamos, 1985, Springer-Verlag",
+          "Recommended - Textbook: Computational Geometry: Algorithms and Applications, M. de Berg, M. van Kreveld, M. Overmars, O. Schwarzkopf, 2000/2, Springer-Verlag",
+          "Recommended - Textbook: Computational Geometry in C, Joseph O'Rourke, 2/1998, Cambridge University Press",
+          "Recommended - Software: Computational Geometry Pages, Jeff Erickson, 1999"
+        ],
+        "outcomes": ["Apply knowledge of mathematics","Utilize and extend known algorithms, design paradigms and data structures for the solution of engineering problems","Use modern software systems and tools"],
+        "ectsWorkloadTotal": 156.5,
+        "prerequisiteText": "CS 202 or CS 211",
+        "fetchedAt": "2026-11-30T16:04:47.979Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 481": {
+    "sections": {"1":"3eca1fa6f6"},
+    "variants": {
+      "3eca1fa6f6": {
+        "coordinator": "Can Alkan",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Homework","label":"Programming assignments","count":5,"weight":30},
+          {"type":"Quiz","label":"","count":5,"weight":10}
+        ],
+        "fzText": "At least 30% average on homeworks, and 30% on quizzes required.",
+        "weekly": [
+          "A brief introduction to computational complexity and algorithm design techniques",
+          "DNA mapping & motif search. Introduction to exact string search algorithms.",
+          "Exact string search algorithms.",
+          "Exact string search (cont’d) and indexing.",
+          "Elements of dynamic programming, Manhattan tourist problem, introduction to sequence alignment. Global alignment.",
+          "Local alignment, linear space alignment. Bit-vector alignment algorithm.",
+          "Four-Russians trick. Multiple sequence alignment. Partial order alignments.",
+          "Heuristic sequence search. Short introduction to BLAST. Hash table indexes, minimizers and chaining.",
+          "Maximal exact matches (MEMs), maximal unique matches (MUMs) to speed up search. Mapping tools such as BWA-MEM and minimap2. K-mer index structures (hash tables, minimizers, CQF). K-mer “containers” (Bloom filters, SBTs, BSTs).",
+          "Alignment-free k-mer composition analysis. Minimum perfect hashing, MinHash, Jaccard Index.",
+          "Phylogenic tree construction.",
+          "Graphs in genome analysis. OLC, de Bruijn, string graphs. Aligning reads to graphs.",
+          "Applications: short introduction to genome sequencing. Current platforms and data types. Standard file formats.",
+          "Applications: programming libraries, application-specific programming languages."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: An Introduction to Bioinformatics Algorithms, Neil Jones and Pavel Pevzner, 2004, MIT Press",
+          "Recommended - Textbook: Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology, Dan Gusfield, 1997, Cambridge University Press",
+          "Recommended - Textbook: Genome-Scale Algorithm Design, Veli Mäkinen, Djamal Belazzougui, Fabio Cunial, Alexandru I. Tomescu, 2015, Cambridge University Press"
+        ],
+        "outcomes": [
+          "Implement and extend known algorithms to solve questions that arise in the field of bioinformatics",
+          "Trace existing algorithms on problem sets",
+          "Design new algorithms and modify classical methods for biological data analysis"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:48.780Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 485": {
+    "sections": {"1":"10d0c065c4"},
+    "variants": {
+      "10d0c065c4": {
+        "coordinator": "Ayşegül Dündar Boral",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Homework","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":35},
+          {"type":"Final","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Deep Generative Networks",
+          "Convolutional Neural Network Architectures",
+          "Generative Adversarial Networks",
+          "Discovering Interpretable Latent Codes",
+          "Transformers, Attention Models",
+          "Image to Image Translation",
+          "Multi-modal Image to Image Translation",
+          "Presentations",
+          "Image Inpainting",
+          "Texture Synthesis",
+          "Unsupervised Feature Learning via Image Reconstruction",
+          "Self-supervised 3D Image Learning",
+          "Video Generation",
+          "Project Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": "CS 464",
+        "fetchedAt": "2026-11-30T16:04:49.203Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 489": {
+    "sections": {"1":"e3417c9d90"},
+    "variants": {
+      "e3417c9d90": {
+        "coordinator": "Selim Aksoy",
+        "assessments": [
+          {"type":"Project","label":"Learning Module","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and meeting with the target course instructor(s)",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Teaching project",
+          "Final report and presentation to instructors/committee"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate a better understanding of the curriculum",
+          "Develop an understanding of contemporary teaching techniques that promote learning",
+          "Develop assessment methods that measure critical knowledge and skills required by the curriculum",
+          "Improve technical writing and presentation skills."
+        ],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": "(CS 202 or CS 211) and CS 224 and CS 319 and MATH 225 and MATH 230",
+        "fetchedAt": "2026-11-30T16:04:49.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 490": {
+    "sections": {"1":"a2754749ba"},
+    "variants": {
+      "a2754749ba": {
+        "coordinator": "Selim Aksoy",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Interim Report","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Final Report","count":1,"weight":60},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":30}
+        ],
+        "fzText": "No final exam.",
+        "weekly": ["Literature survey","Research","Research","Research","Research","Research","Research","Research","Interim Report Preperation","Research","Research","Research","Research","Final Report Prepreation"],
+        "textbooks": [],
+        "outcomes": [
+          "Apply knowledge of mathematics",
+          "Use mathematical tools such as asymptotic notation, probabilistic analysis, and amortized analysis for computing the complexity of algorithms",
+          "Design and conduct experiments on algorithm time complexity, analyze and interpret the results",
+          "Demonstrates creativity in designing novel solutions",
+          "Design algorithms for engineering problems under given memory and space constraints.",
+          "Prepare reports with high standards in terms of content, organization, style and language",
+          "Find relevant sources (e.g., library, Internet, experts) and gathers information and follows technical publications, including web sites",
+          "Able to make presentations with high standards in terms of grammar, vocabulary, body language, voice quality, understandability, organization, focus and use of visual tools."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "(CS 202 or CS 211) and CS 224 and CS 319 and MATH 225 and MATH 230",
+        "fetchedAt": "2026-11-30T16:04:49.978Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 492": {
+    "sections": {"1":"cf0cce2669","2":"cf0cce2669"},
+    "variants": {
+      "cf0cce2669": {
+        "coordinator": "Selim Aksoy",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Reports","count":1,"weight":100}
+        ],
+        "fzText": "No final exam.",
+        "weekly": ["Submit Detail Design Report","Submit Final Report.","Oral presentation"],
+        "textbooks": [],
+        "outcomes": [
+          "Apply engineering design process to produce solutions that meet specified needs",
+          "Communicate effectively in writing",
+          "Perform effective oral communication",
+          "Prepare a user manual for non-technical users",
+          "Recognize ethical and professional responsibilities in engineering situations",
+          "Make informed judgments in engineering situations that consider the impact of engineering solutions in global, economic, environmental, and societal contexts",
+          "Contribute and function effectively on a team",
+          "Help creating a collaborative and inclusive team-work environment",
+          "Take lead role and shares leadership on a team",
+          "Work with team mates to establish goals and plan tasks",
+          "Acquire new knowledge using appropriate learning strategies",
+          "Apply new knowledge as needed"
+        ],
+        "ectsWorkloadTotal": 194,
+        "prerequisiteText": "CS 491",
+        "fetchedAt": "2026-11-30T16:04:50.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 502": {
+    "sections": {"1":"f9aa4081b5"},
+    "variants": {
+      "f9aa4081b5": {
+        "coordinator": "Cevdet Aykanat",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":2,"weight":40},
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"In-class attendance","label":"Attendance","count":42,"weight":3},
+          {"type":"Project","label":"Project","count":3,"weight":27}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Augmenting Data Structures: augmenting red-black trees, dynamic order statistics, interval trees.",
+          "Advanced priority queue implementations: mergeable-heap operations, binomial heaps, fibonacci heaps, runtime analysis using potential method of analysis",
+          "Data structures for disjoint sets: linked list representation, analysis of weighted union heuristic",
+          "Data structures for disjoint sets: disjoint set forests, analysis of union-by-rank with path compression.",
+          "Graphs and trees: definition, representation and notation. Breadth-First search: correctness of BFS, Breadth first trees",
+          "Depth First search: timestamping vertices, parenthesis theorem, white-path theorem, edge classification.",
+          "Topological sort of dags: DFS-based algorithm, proof of correctness, Kahn's algorithm",
+          "Strongly connected components, use of DFS, proof of correctness, component graph",
+          "Minimum Spanning Tree (MST): generic MST, proof of correctness, two famous greedy algorithms: Kruskal’s and Prim. Fast implementations of Kruskal's and Prim algorithms.",
+          "Single-Source Shortest Paths (SSSP): shortest paths and relaxation, SSSP on dags, Dijkstra’s algorithm for positive edge weigths, Bellman Ford algorithm for general case. How to use Belmann Ford algorithm for a system of difference constraints for solving the feasibility problem on a system of difference constraints.",
+          "All-pairs shortest paths (APSP) - two DP formulations leading to matrix multiplication and Floyd-Warshall algorithms.",
+          "APSPs: transitive closure of a directed graph, Johnson’s algorithm for sparse graphs.",
+          "Maximum Flows: flow networks, Ford-Fulkerson method, residual networks, augmenting paths, max-flow mincut theorem, Edmonds-Karp algorithm",
+          "Maximum Flows: bipartite graph matching, integrality theorem, push-relabel algorithms"
+        ],
+        "textbooks": [
+          "Required - Textbook: Introduction to Algorithms , T.H.Cormen, C.E.Leiserson and R.L. Rivest , 1994, MIT Press & McGraw-Hill",
+          "Recommended - Textbook: Applied and Algorithmic Graph Theory, G. Chartrand and O. R. Oellermann, 1993, McGraw-Hill"
+        ],
+        "outcomes": [
+          "Become fluent in analyzing algorithms and data structures in terms of correctness and required computational resources.",
+          "Comprehensively understand, use, and manipulate advanced and efficient data structures.",
+          "Develop a comprehensive and in-depth understanding of common algorithm design techniques.",
+          "Be able to design and analyze algorithms to solve new problems.",
+          "Understand how to formulate different problems in terms of each other.",
+          "Develop a comprehensive understanding of the theory of computational complexity."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:50.783Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 519": {
+    "sections": {"1":"29b7753ca4"},
+    "variants": {
+      "29b7753ca4": {
+        "coordinator": "Abdullah Talayhan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homework","count":3,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Cryptography and Historical Ciphers",
+          "Mathematical Foundations: Number Theory and Discrete Probability",
+          "Symmetric-Key Encryption",
+          "Hash Functions and Message Authentication Codes",
+          "Public-Key Cryptography I",
+          "Public-Key Cryptography II",
+          "Digital Signatures",
+          "Elliptic Curve Cryptography",
+          "Side Channel Attacks",
+          "Zero-Knowledge Proofs & Secure Multiparty Computation",
+          "Post-Quantum Cryptography I",
+          "Post-Quantum Cryptography II",
+          "Authenticated Key Exchange",
+          "Applications in Blockchains"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Textbook of Applied Cryptography, Alfred Menezes, Paul van Oorschot, Bart Preneel, 2026, -",
+          "Recommended - Textbook: Introduction to Modern Cryptography, Jonathan Katz, Yehuda Lindell, 2020/3rd Edition, Chapman and Hall",
+          "Recommended - Textbook: A Graduate Course in Applied Cryptography, Dan Boneh, Victor Shoup, 2023"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:51.179Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 537": {
+    "sections": {"1":"a6d55a7d31"},
+    "variants": {
+      "a6d55a7d31": {
+        "coordinator": "Anıl Koyuncu",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":1,"weight":5}
+        ],
+        "fzText": "There is no final exam for this course, however, any one of the following will directly result in an F grade: (1) not submitting a project or homework (including report), (2) being absent in the midterm, (3) being absent in the project presentation.",
+        "weekly": [
+          "Introduction to Software Design Patterns",
+          "Object Oriented Design Principles",
+          "Object Oriented Design Principles",
+          "Refactoring",
+          "Refactoring",
+          "Creational Design Patterns",
+          "Structural Design Patterns",
+          "Structural Design Patterns",
+          "Behavioral Design Patterns",
+          "Behavioral Design Patterns",
+          "Mining Design Patterns",
+          "Midterm",
+          "Case Studies and Research in Design Patterns",
+          "Final Project Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Design Patterns: Elements of Reusable Object-Oriented Software, Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides, Grady Booch",
+          "Recommended - Textbook: Head First Design Patterns, Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra",
+          "Recommended - Textbook: Refactoring: Improving the Design of Existing Code, Martin Fowler",
+          "Recommended - Textbook: Clean Code: A Handbook of Agile Software Craftsmanship, Robert C. Martin"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:51.577Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 549": {
+    "sections": {"1":"009b9bef5d"},
+    "variants": {
+      "009b9bef5d": {
+        "coordinator": "Salih Özgür Öğüz",
+        "assessments": [
+          {"type":"Midterm","label":"Mt","count":1,"weight":30},
+          {"type":"Homework","label":"Hw","count":3,"weight":24},
+          {"type":"Term project","label":"Pr","count":1,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":16}
+        ],
+        "fzText": "There is no final exam for this course, however, any one of the following will directly result in an F grade: (1) not submitting a project or homework (including report), (2) being absent in the midterm, (3) being absent in a project presentation.",
+        "weekly": [
+          "Intelligent interaction: Passive vs. Active/Embodied AI",
+          "Robotics Fundamentals: Kinematics (FK, IK, Diff IK, Optimization)",
+          "Kinematics + Motion Planning",
+          "Motion Planning (Trajectory Optimization, Sampling-based Methods)",
+          "Perception: geometric vision, point clouds + integration with robotic tasks",
+          "Deep perception: representation learning for robotic manipulation",
+          "Vision-Language-Action (VLAs) Models",
+          "Vision-Language-Action (VLAs) Models",
+          "Vision-Language-Action (VLAs) Models",
+          "Deep Reinforcement Learning (DRL)",
+          "Deep Reinforcement Learning (DRL)",
+          "Sequential Robotic Manipulation, Task and Motion Planning (TAMP)",
+          "Learning for Task and Motion Planning (TAMP)",
+          "Final project presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Robotic Manipulation: Perception, Planning, and Control, Russ Tedrake, 2023",
+          "Recommended - Textbook: Deep Learning, Ian Goodfellow, Yoshua Bengio, Aaron Courville, 2016",
+          "Recommended - Textbook: Reinforcement Learning: An Introduction, Richard S. Sutton, Andrew G. Barto, 2020",
+          "Recommended - Textbook: Reinforcement Learning and Optimal Control, Dimitri P. Bertsekas, 2023"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:51.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 564": {
+    "sections": {"1":"6144e86d02"},
+    "variants": {
+      "6144e86d02": {
+        "coordinator": "Uğur Güdükbay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":20},
+          {"type":"Final: Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Homework","label":"HW","count":4,"weight":20},
+          {"type":"Term project","label":"Project","count":1,"weight":25},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: algorithmic background, data structures",
+          "Introduction: geometric preliminaries, models of computation",
+          "Geometric searching: point-location problems",
+          "Geometrc searching: range-searching problems",
+          "Convex hulls: problem statement and lower bounds, convex hull algorithms in the plane, Graham's scan, Jarvis's march",
+          "Convex Hull: Quickhull techniques, divide-and-conquer algorithms, dynamic convex hull, convex hull in 3D",
+          "Proximity: a collection of problems, a computational prototype: element uniqueness, lower bounds, the closest-pair problem: a divide-and-conquer approach",
+          "Proximity problems: the Voronoi diagram, proximity problems solved by the Voronoi diagram",
+          "Triangulation: planar triangulations",
+          "Triangulation: Delaunay triangulation",
+          "Intersections: application areas, planar applications: the intersection of convex polygons, the intersection of star-shaped polygons",
+          "Intersection problems: the intersection of line segments, 3D applications: the intersection of 3D convex polyhedra",
+          "Project Presentations",
+          "Project Presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Computational Geometry: An Introduction, F. P. Preparata and M.I. Shamos, 1985, Springer-Verlag",
+          "Recommended - Textbook: Computational Geometry: Algorithms and Applications, M. de Berg, M. van Kreveld, M. Overmars, O. Schwarzkopf, 2/2000, Springer-Verlag",
+          "Recommended - Textbook: Computational Geometry in C, Joseph O'Rourke, 2/1998, Cambridge University Press",
+          "Recommended - Software: Computational Geometry Pages, Jeff Erickson, 1999"
+        ],
+        "outcomes": ["Apply knowledge of mathematics","Utilize and extend known algorithms, design paradigms and data structures for the solution of engineering problems","Use modern software systems and tools"],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:52.384Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 573": {
+    "sections": {"1":"e3c4c2165e","2":"e3c4c2165e"},
+    "variants": {
+      "e3c4c2165e": {
+        "coordinator": "Cevdet Aykanat",
+        "assessments": [
+          {"type":"Quiz","label":"4 mid-week exams.","count":4,"weight":48},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":2}
+        ],
+        "fzText": "Obtain 20 points out of 75 points until final exam.",
+        "weekly": [
+          "Introduction: analysing algorithms, designing algorithms.",
+          "Asymptotic notation.",
+          "Divide and conquer: Strassen",
+          "Randomized quicksort: analysis.",
+          "Medians and order statistics.",
+          "Heaps: heapsort, priority queues.",
+          "Sorting in linear time.",
+          "Dynamic programming: matrix-chain multiplication, longest common subsequence.",
+          "Dynamic programming: 0/1 Knapsack problem, resource allocation problem.",
+          "Greedy algorithms: activity selection problem, Hufmann codes.",
+          "Greedy algorithms: task scheduling problem.",
+          "Amortized analysis: aggregate, accounting and potential methods.",
+          "Dynamic tables",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Algorithms, T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, 2009/3rd Ed, Mit Press and McGraw-Hill"],
+        "outcomes": [
+          "Use mathematical tools such as asymptotic notation, probabilistic analysis, and amortized analysis for computing the complexity of algorithms",
+          "Design algorithms for engineering problems under given memory and space constraints",
+          "Solve engineering problems related to computer systems and applications",
+          "Utilize and extend known algorithms, design paradigms and data structures for the solution of engineering problems."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:53.579Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CS 577": {
+    "sections": {"1":"f0eb255862"},
+    "variants": {
+      "f0eb255862": {
+        "coordinator": "Sinem Sav",
+        "assessments": [
+          {"type":"Final","label":"Final Exam","count":1,"weight":30},
+          {"type":"Quiz","label":"Module Recaps","count":5,"weight":10},
+          {"type":"Presentations","label":"Project Midterm Presentation","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Project Final Report","count":1,"weight":25},
+          {"type":"Presentations","label":"Project Final Presentations","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Privacy I",
+          "Introduction to Privacy II",
+          "Privacy-Enhancing Technologies (PETs) for data anonymization",
+          "Crypto-Based Solutions",
+          "Machine Learning Security and Privacy - I",
+          "Machine Learning Security and Privacy - II",
+          "Midterm Presentations",
+          "Privacy of Healthcare and Genomic Data",
+          "Privacy in E-cash, Blockchains",
+          "Privacy in E-cash, Blockchains",
+          "Privacy in E-voting",
+          "Location Privacy",
+          "Final Presentations",
+          "Final Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Define a given problem clearly",
+          "Cite state-of-the-art propery",
+          "Write a technical, conference-paper quality report",
+          "Explain the privacy needs of a system",
+          "Review the literature on a given topic",
+          "Apply the learned cryptographic tools to a given problem",
+          "Demonstrate the understanding of privacy-enhancing technologies",
+          "Practice the application of cryptographic tools for a gven problem",
+          "Analyze the security and privacy properties of a given system",
+          "Design a privay-preserving system",
+          "Propose a privacy-preserving solution for an existing application",
+          "Assess the privacy of a database or a table",
+          "Compare the privacy levels of different systems",
+          "Implement the learned cryptographic techniques for privacy"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:53.188Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 583": {
+    "sections": {"1":"ba762c739e"},
+    "variants": {
+      "ba762c739e": {
+        "coordinator": "Can Alkan",
+        "assessments": [],
+        "fzText": "At least 30% average on homeworks, and 30% on quizzes required.",
+        "weekly": [
+          "A brief introduction to computational complexity and algorithm design techniques",
+          "DNA mapping & motif search. Exact sequence search algorithms",
+          "Exact string search algorithms.",
+          "Exact string search (cont’d) and indexing.",
+          "Elements of dynamic programming, Manhattan tourist problem, introduction to sequence alignment. Global alignment.",
+          "Local alignment, linear space alignment. Bit-vector alignment algorithm.",
+          "Four-Russians trick. Multiple sequence alignment. Partial order alignments.",
+          "Heuristic sequence search. Short introduction to BLAST. Hash table indexes, minimizers and chaining.",
+          "Maximal exact matches (MEMs), maximal unique matches (MUMs) to speed up search. Mapping tools such as BWA-MEM and minimap2. K-mer index structures (hash tables, minimizers, CQF). K-mer “containers” (Bloom filters, SBTs, BSTs).",
+          "Alignment-free k-mer composition analysis. Minimum perfect hashing, MinHash, Jaccard Index.",
+          "Phylogenic tree construction.",
+          "Graphs in genome analysis. OLC, de Bruijn, string graphs. Aligning reads to graphs.",
+          "Applications: short introduction to genome sequencing. Current platforms and data types. Standard file formats.",
+          "Applications: programming libraries, application-specific programming languages."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: An Introduction to Bioinformatics Algorithms, Neil Jones and Pavel Pevzner, 2004, MIT Press",
+          "Recommended - Textbook: Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology, Dan Gusfield, 1997, Cambridge University Press",
+          "Recommended - Textbook: Genome-Scale Algorithm Design, Veli Mäkinen, Djamal Belazzougui, Fabio Cunial, Alexandru I. Tomescu, 2015, Cambridge University Press"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 150.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:53.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 585": {
+    "sections": {"1":"67b037733d"},
+    "variants": {
+      "67b037733d": {
+        "coordinator": "Ayşegül Dündar Boral",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Homework","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":35},
+          {"type":"Final","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Deep Generative Networks",
+          "Convolutional Neural Network Architectures",
+          "Generative Adversarial Networks",
+          "Discovering Interpretable Latent Codes",
+          "Transformers, Attention Models",
+          "Image to Image Translation",
+          "Multi-modal Image to Image Translation",
+          "Presentations",
+          "Image Inpainting",
+          "Texture Synthesis",
+          "Unsupervised Feature Learning via Image Reconstruction",
+          "Self-supervised 3D Image Learning",
+          "Video Generation",
+          "Project Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:54.379Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 590": {
+    "sections": {"1":"914994321a"},
+    "variants": {
+      "914994321a": {
+        "coordinator": "Özgür Ulusoy",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":80}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have the awareness of new and emerging technologies in the branch of engineering profession, study and learn these when needed.",
+          "Present the progress and the results of the investigations clearly and systematically in national or international contexts orally.",
+          "Communicate effectively with specialist audience and discuss in oral form in English."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:54.783Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 599": {
+    "sections": {"1":"7ac7fc9402"},
+    "variants": {
+      "7ac7fc9402": {
+        "coordinator": "Özgür Ulusoy",
+        "assessments": [
+          {"type":"Thesis","label":"MS Thesis","count":1,"weight":80},
+          {"type":"Oral Exam","label":"MS Thesis Defense","count":1,"weight":20}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have utmost knowledge on basic sciences, mathematics, and engineering sciences; and apply this knowledge.",
+          "Have a critical and comprehensive knowledge of contemporary engineering techniques and methods of application.",
+          "By using unfamiliar, ambiguous, or incompletely defined data, complete and utilize the required knowledge by scientific methods; be able to fuse and make use of knowledge from different disciplines.",
+          "Have the awareness of new and emerging technologies in the branch of engineering profession, study and learn these when needed.",
+          "Define and formulate problems in the branch of engineering, develop methods of solution, and apply innovative methods of solution.",
+          "Devise new and/or original ideas and methods; design complex systems and process and propose innovative/alternative solutions for their design.",
+          "Have the ability to design and conduct theoretical, experimental, and model-based investigations; be able to use judgment to solve complex problems that may be faced in this process.",
+          "Function effectively as a member or as a leader in teams that may be interdisciplinary, devise approaches of solving complex situations, work independently and assume responsibility.",
+          "Have the oral and written communication skills in English.",
+          "Present the progress and the results of the investigations clearly and systematically in national or international contexts both orally and in writing.",
+          "Know social, environmental, health, safety, and legal dimensions of engineering applications as well as project management and business practices; and be aware of the limitations and the responsibilities these impose on engineering practices.",
+          "Commit to social, scientific, and professional ethics during data acquisition, interpretation, and publication as well as in all professional activities"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:55.185Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 690": {
+    "sections": {"1":"d1e2f2ab54"},
+    "variants": {
+      "d1e2f2ab54": {
+        "coordinator": "Özgür Ulusoy",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":80}
+        ],
+        "fzText": null,
+        "weekly": [
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course.",
+          "A seminar by the students taking the course."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have extensive knowledge in the field, including recent developments.",
+          "Communicate effectively with specialist audience as well as with larger scientific and social communities.",
+          "Communicate and discuss in oral and written form in English."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:55.585Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CS 699": {
+    "sections": {"1":"93e69988a4"},
+    "variants": {
+      "93e69988a4": {
+        "coordinator": "Özgür Ulusoy",
+        "assessments": [
+          {"type":"Thesis","label":"PhD Dissertation","count":1,"weight":80},
+          {"type":"Oral Exam","label":"PhD Dissertation Defense","count":1,"weight":10},
+          {"type":"Meeting","label":"Thesis Monitoring Committee","count":1,"weight":5},
+          {"type":"Exam","label":"PhD Qualification Exam","count":1,"weight":5}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have utmost knowledge on basic sciences, mathematics, and engineering sciences; and apply this knowledge.",
+          "Have extensive knowledge in the field, including recent developments.",
+          "Attain the most recent information in the field; have advanced methods and skills required to conduct research, using this information.",
+          "Conduct a comprehensive study that either develops a new scientific method or technological product/process, or applies a known method in another field, bringing innovation to science or technology.",
+          "Define and apply basic sciences, mathematics, and engineering sciences at the utmost level.",
+          "Devise new and/or original ideas and methods; design complex systems and processes and proposes innovative/alternative solutions for their design.",
+          "Contribute to national and international literature of science and technology, publishing the outcomes of academic research in prestigious academic journals.",
+          "Evaluate scientific, technological, social and cultural developments and impart such knowledge to the society, in consideration of scientific impartiality and ethical responsibility.",
+          "Make critical analysis, synthesis and evaluation of ideas and developments in the related field.",
+          "Communicate effectively with specialist audience as well as with larger scientific and social communities; and communicate and discuss in oral and written form in English."
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:55.983Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

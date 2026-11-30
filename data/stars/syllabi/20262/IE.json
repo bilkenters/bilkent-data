@@ -1,0 +1,1510 @@
+{
+  "IE 102": {
+    "sections": {"1":"0d734b664a","2":"0d734b664a"},
+    "variants": {
+      "0d734b664a": {
+        "coordinator": "Ayşe Selin Kocaman",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":30},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": "20% of the announced grades.",
+        "weekly": [
+          "Introduction",
+          "Process examples",
+          "Charts and diagrams",
+          "Networks & Traveling Salesman Problem and Assignment Problem",
+          "More Process Examples; Manufacturing Systems and Assignment Problem Performance Measures",
+          "Decision Making with Multiple Criteria",
+          "EXAM I",
+          "Critical Thinking: Definition; activities of critical thinking; issues in information gathering; examples",
+          "Engineering Economic Analysis",
+          "Probability",
+          "Probability, Examples",
+          "Decision Analysis",
+          "Linear Programming, Examples of LP",
+          "Wrap-up"
+        ],
+        "textbooks": [
+          "Partly Required - Textbook: Does this line ever move ?: Everyday applications of operations research, Chelst, K. , Edwards, T. , 2005, Emeryville, CA : Key Curriculum Press",
+          "Periodical Reading - Reading: Analytics – A Publication of INFORMS: http://analytics-magazine.org/issues/",
+          "Periodical Reading - Reading: Industrial Engineer – A Publication of IIE (IIE Solutions was the previous name)",
+          "Required/Optional - Textbook: X and the City: Modeling Aspects of Urban Life, John A. A. , 2012, Princeton University Press",
+          "Required/Optional - Reading: Systems and decision making : a management science approach, Daellenbach, H. , 1994, J. Wiley & Sons",
+          "Required/Optional - Textbook: Handbook of industrial engineering., Salvendy,G., 1992, Institute of Industrial Engineers",
+          "Periodical Reading - Reading: OR/MS Today – A Publication of INFORMS"
+        ],
+        "outcomes": ["Notion of process, performance evaluation, improvement","Build appreciation for mathematical representation of problems via examples"],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:07.992Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 202": {
+    "sections": {"1":"66e0063d36","2":"66e0063d36","3":"66e0063d36"},
+    "variants": {
+      "66e0063d36": {
+        "coordinator": "Oya Karaşan",
+        "assessments": [
+          {"type":"Lab work","label":"Mini quizzes","count":6,"weight":10},
+          {"type":"In-class participation","label":"Group Assignment","count":6,"weight":10},
+          {"type":"Quiz","label":"quiz","count":5,"weight":40},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Project","label":"Software Lab Work","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Operations Research",
+          "Linear Programming Models",
+          "Linear Programming Models",
+          "Geometry of Linear Programming",
+          "Simplex method",
+          "Simplex method",
+          "Duality in Linear Programming",
+          "Duality in Linear Programming",
+          "Sensitivity Analysis",
+          "Sensitivity Analysis",
+          "Network Flow Models",
+          "Network Flow Models",
+          "Network Simplex",
+          "Integer Programming Models"
+        ],
+        "textbooks": ["Recommended - Textbook: Operations Research: Algorithms and Applications, W. L. Winston, 4th edition, 2004 , Brooks/Cole"],
+        "outcomes": [
+          "Construct linear and integer models of common processes in engineering and management",
+          "Solve linear programs using the simplex method",
+          "Do sensitivity analysis",
+          "Use linear programming software such as Excel and Xpress",
+          "Do effective teamwork"
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "(MATH 220 or MATH 223 or MATH 225 or MATH 241) and ( MATH 132 or MATH 210)",
+        "fetchedAt": "2026-11-30T16:05:09.191Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "IE 272": {
+    "sections": {"1":"8477a67b0b","2":"8477a67b0b"},
+    "variants": {
+      "8477a67b0b": {
+        "coordinator": "Yiğit Karpat",
+        "assessments": [
+          {"type":"Lab work","label":"SW Labs","count":5,"weight":15},
+          {"type":"Essay","label":"Video Essays","count":5,"weight":10},
+          {"type":"Project","label":"Term Project","count":1,"weight":15},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and Short History of Manufacturing",
+          "Manufacturing Processes-1",
+          "Manufacturing Processes-2",
+          "Engineering Materials",
+          "Manufacturing Systems",
+          "Lean Production Principles",
+          "Charts and Diagrams",
+          "Time Study",
+          "Assembly Line Balancing",
+          "Material Handling Systems",
+          "Plant Layout Design",
+          "Cellular Layout Design",
+          "Machining Economics",
+          "Digital Transformation in Manufacturing"
+        ],
+        "textbooks": ["Required - Textbook: Work Systems , M. P. Groover, Pearson"],
+        "outcomes": [
+          "Develop a thought process about industrial engineers’ impact on society",
+          "Recognize the scientific problem solving methodology",
+          "Examine the benefits of analytical and methodological tools in the design and improvement of the production systems",
+          "Apply motion and time study",
+          "Design basic layouts and material handling systems",
+          "Illustrate the applications of what industrial engineers and operations research analysts do in practice",
+          "Have hands-on experience through real life problems on traditional industrial engineering applications",
+          "Develop an understanding for manufacturing processes, process parameters, and process input-out relationships",
+          "Learn about importance of manufacturing automation, its benefits and challenges they present",
+          "Develop an appreciation for the benefit of analytical and methodological tools in the design and improvement of production systems",
+          "Get familiar with additive manufacturing processes and understand their capabilities and their limitations",
+          "Create the technical drawing of a part using a computer-aided drawing software"
+        ],
+        "ectsWorkloadTotal": 199,
+        "prerequisiteText": "IE 102",
+        "fetchedAt": "2026-11-30T16:05:08.794Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 299": {
+    "sections": {"1":"effeaa8122"},
+    "variants": {
+      "effeaa8122": {
+        "coordinator": "Nil Şahin",
+        "assessments": [
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": "The student should get at least 6 points from the Company Evaluation Form.",
+        "weekly": ["(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)","(null)"],
+        "textbooks": [],
+        "outcomes": [
+          "Recognize IE problems in a manufacturing company",
+          "Describe the production system from an IE perspective",
+          "Describe and classify the manufacturing system from an IE perspective",
+          "Prepare a sketch of the layout",
+          "Prepare a process or a flow chart for a product or subassembly and assess the productivity",
+          "Analyze an activity with support of data in a real life working environment",
+          "Do effective teamwork",
+          "Establish relationships with the professional world"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "IE 271 or IE 272",
+        "fetchedAt": "2026-11-30T16:05:09.583Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 303": {
+    "sections": {"1":"d159033753"},
+    "variants": {
+      "d159033753": {
+        "coordinator": "Oya Karaşan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":4,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Project","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to integer optimization",
+          "Formulations and modeling tricks",
+          "Easily solved special cases: Network optimization revisited",
+          "Shortest path and maximum flow problems, Algorithms",
+          "Optimal trees, matchings and coverings",
+          "Models requiring exponential number of constraints: TSP",
+          "Branch and Bound Algorithms",
+          "Branch and Bound continued",
+          "Cutting Plane Algorithms",
+          "Heuristics",
+          "Dynamic Programming Shortest paths revisited and other examples",
+          "Dynamic Programming continued, Project planning and scheduling with CPM and PERT",
+          "Project Scheduling",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Operations Research: Applications and Algorithms, W. Winston, 2004, Duxbury Press"],
+        "outcomes": [
+          "Recognize network structure in optimization problems and use/modify/develop algorithms to solve network flow problems",
+          "Construct good models for discrete optimization problems",
+          "Solve discrete optimization problems using exact algorithms such as branch-and-bound, cutting planes, branch-and-cut algorithms and dynamic programming",
+          "Develop heuristic algorithms for discrete optimization problems",
+          "Use a general purpose mixed integer programming solver",
+          "Design an experiment to compare models, report outcomes"
+        ],
+        "ectsWorkloadTotal": 155.5,
+        "prerequisiteText": "IE 202",
+        "fetchedAt": "2026-11-30T16:05:09.987Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 324": {
+    "sections": {"1":"85868e6e8e","2":"85868e6e8e"},
+    "variants": {
+      "85868e6e8e": {
+        "coordinator": "Emre Uzun",
+        "assessments": [
+          {"type":"Term project","label":"Arena Project","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":35},
+          {"type":"Lab exam","label":"Arena Quiz","count":1,"weight":15},
+          {"type":"Homework","label":"Homework Assignments","count":4,"weight":10}
+        ],
+        "fzText": "No minimum requirements",
+        "weekly": [
+          "Introduction to Simulation, Static (Monte Carlo) Simulations, Simulation Exercises",
+          "Introduction to Discrete-Event Dynamic Simulation Event Scheduling/Time Advance Algorithm, Simulation by Hand",
+          "Input Modeling",
+          "Input Modeling, Random Number Generation",
+          "Random Number Generation, Random Variate Generation",
+          "Random Variate Generation, Introduction to Arena",
+          "Arena Basic Modeling",
+          "Arena Detailed Modeling",
+          "Arena Detailed Modeling",
+          "Modeling Detailed Operations",
+          "Output Analysis of Terminating Simulations",
+          "Output Analysis of Steady State Simulations, Validation and Verification, Arena Quiz",
+          "Comparing Alternative Scenarios, Process Analyzer",
+          "Optimization via Simulation, OptQuest, Variance Reduction Techniques"
+        ],
+        "textbooks": [
+          "Required - Textbook: Simulation with Arena, Kelton, W. D., Sadowski, R. P., and Zupick, N. B.,, 2014, Mc Graw Hill",
+          "Required - Textbook: Discrete-Event System Simulation, Banks, J., Carson, J. S., Nelson, B. L., and Nicol, D. M., 2013, Pearson"
+        ],
+        "outcomes": [
+          "Conclude when simulation is preferable to other modeling techniques",
+          "Apply the main principles of discrete event simulation",
+          "Interpret simulation output data with statistical analysis",
+          "Develop a simulation model to analyze a dynamic system in a representative real world application",
+          "Use discrete-event simulation software ARENA",
+          "Do effective teamwork"
+        ],
+        "ectsWorkloadTotal": 199,
+        "prerequisiteText": "MATH 260 and (CS 115 OR CS 102 OR CS 114)",
+        "fetchedAt": "2026-11-30T16:05:10.387Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 325": {
+    "sections": {"1":"70023fc5db"},
+    "variants": {
+      "70023fc5db": {
+        "coordinator": "Firdevs Ulus",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":4,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Total score out of 60 (excluding the final) should be at least 20.",
+        "weekly": [
+          "Sample space, probability, random variables, indicator r.v.'s, expectations, discrete distributions",
+          "Conditional distributions and expectations, random sums",
+          "Markov chains, Markov property, n-step transition probabilities",
+          "Markov chains: modelling examples",
+          "First step analysis with examples",
+          "Classification of the sates, long-run behavior of Markov chains, limiting probabilities",
+          "Long-run behavior of Markov chains (cont'd)",
+          "Poisson processes and related distributions",
+          "Superposition and decomposition theorems",
+          "Examples with Poisson processes, non-homogeneous Poisson processes",
+          "Continuous-time Markov chains, transition rates and probabilities, sojourn times",
+          "Continuous time Markov chains : Limiting probabilities",
+          "Birth and death processes, introduction to queueing models",
+          "Basic queueing models"
+        ],
+        "textbooks": ["Required - Textbook: An Introduction to Stochastic Modeling, Mark Pinsky and Samuel Karlin, 2010/4th Edition, Academic Press"],
+        "outcomes": [
+          "Understand randomness and the statistical relationships between random events",
+          "Understand value of information accumulated over time under uncertainty",
+          "Learn the properties of fundamental stochastic processes",
+          "Calculate probabilities and expectations related to stochastic processes",
+          "Model using stochastic processes and solve the inventory, reliability, maintenance, financial engineering problems under uncertainty."
+        ],
+        "ectsWorkloadTotal": 151.5,
+        "prerequisiteText": "MATH 250",
+        "fetchedAt": "2026-11-30T16:05:10.783Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 342": {
+    "sections": {"1":"a597da9e1d","2":"a597da9e1d","3":"a597da9e1d"},
+    "variants": {
+      "a597da9e1d": {
+        "coordinator": "Emre Uzun",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "No FZ Requirement",
+        "weekly": [
+          "Ch 1: Engineering Economic Decisions, Ch 3: Time Value of Money, Economic Equivalence",
+          "Ch 3: Single Cash Flows, Equal Payment Series, Gradient Series, Unconventional Equivalence Calculations",
+          "Ch 4: Nominal and Effective Interest Rates, Equivalence Analysis using Effective Interest Rates",
+          "Ch 4: Debt Management, Investing in Financial Assets: Stocks and Bonds",
+          "Ch 5: Payback Period, Discounted Cash Flow Analysis, Variations of Present Worth Analysis",
+          "Ch 5: Comparing Mutually Exclusive Alternatives Ch 6: Annual Equivalent Worth Criterion",
+          "Ch 6: Applying Equivalent Worth Analysis Ch 7: Rate of Return Analysis, Finding RoR",
+          "Ch 7: Internal Rate of Return Criterion, Incremental Analysis",
+          "Ch 9: Asset Depreciation, Book Depreciation Methods",
+          "Ch.9: Tax Depreciation Methods, Ch.9: Corporate Income Taxes",
+          "Ch 10: Developing Project Cash Flows, Ch 11: Meaning and Measure of Inflation",
+          "Ch 11: Equivalence Calculation under Inflation, Effects of Inflation Project Cash Flows",
+          "Ch 12: Decision Tree Analysis",
+          "Ch.14: Replacement Analysis Fundamentals, Replacement Decision Models, Ch.16: Benefit-Cost Ratio"
+        ],
+        "textbooks": ["Required - Textbook: Contemporary Engineering Economics, Park, C. S., 2016 / 6th edition, Prentice Hall"],
+        "outcomes": ["Understand the time value money and use interest formulas","Do analysis of equivalent cash flows","Do analysis of economics of investment alternatives"],
+        "ectsWorkloadTotal": 146.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:11.986Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IE 375": {
+    "sections": {"1":"fe03d3b449"},
+    "variants": {
+      "fe03d3b449": {
+        "coordinator": "Nesim Kohen Erkip",
+        "assessments": [
+          {"type":"Homework","label":"","count":5,"weight":10},
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": "Weighted sum of midterm scores (i.e., sum of midterm scores multiplied by 0.275) must be greater than 20.",
+        "weekly": [
+          "Introduction",
+          "Forecasting",
+          "Forecasting",
+          "Introduction to Inventory and Deterministic Inventory",
+          "Deterministic Inventory",
+          "Deterministic Inventory",
+          "Stochastic Inventory",
+          "Stochastic Inventory",
+          "Stochastic Inventory",
+          "Aggregate Production Planning",
+          "Aggregate Production Planning",
+          "Operations Scheduling",
+          "Operations Scheduling",
+          "Supply Chain Management"
+        ],
+        "textbooks": [
+          "Required - Textbook: Production and Operations Analysis , S. Nahmias and T. Olsen, 2015, 7th edit, Waveland Press, Inc.",
+          "Required - Textbook: Production and operations analytics , S. Nahmias and T. Olsen, 2021 8th Edition, Waveland Press, Inc."
+        ],
+        "outcomes": [
+          "Learn pull and push production systems and other planning and control concepts",
+          "Learn and apply techniques for demand forecasting",
+          "Construct aggregate production planning models",
+          "Formulate and solve inventory problems",
+          "Learn and apply operations scheduling algorithms",
+          "Understand and appreciate professional and ethical responsibilities"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IE 202",
+        "fetchedAt": "2026-11-30T16:05:11.591Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 376": {
+    "sections": {"1":"82dc598e2a","2":"82dc598e2a"},
+    "variants": {
+      "82dc598e2a": {
+        "coordinator": "M. Selim Aktürk",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":28},
+          {"type":"Case study","label":"","count":1,"weight":18},
+          {"type":"Project","label":"","count":1,"weight":12},
+          {"type":"Homework","label":"","count":3,"weight":6},
+          {"type":"In-class participation","label":"","count":1,"weight":6},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": "26% out of a total of 64% from Homework Assignments, Case study, Project, and Midterm",
+        "weekly": [
+          "Introduction",
+          "Material Requirements Planning – MRP",
+          "Lot sizing",
+          "Master Production Scheduling",
+          "Capacity Planning",
+          "Shop Floor Control and Scheduling",
+          "Shop Floor Control and Scheduling",
+          "Theory of Constraints (TOC) Systems",
+          "Enterprise Resource Planning – ERP",
+          "Supply Chain Management",
+          "Just in Time - JIT",
+          "Just in Time - JIT",
+          "Group Technology and Cellular Manufacturing",
+          "Kanban Systems"
+        ],
+        "textbooks": ["Required - Textbook: Manufacturing Planning and Control for Supply Chain Management, Jacobs, F.R., Berry, W.L., Whybark, D.C., Vollmann, T.E., 6th edition, 2011, McGraw-Hill, Inc."],
+        "outcomes": [
+          "Identify fundamental concepts of integrated production management systems",
+          "Assess the complexity of production planning and control problems and to introduce and emphasize the role of information systems in production planning and control",
+          "Apply systems approach by considering the interactions between different subsystems",
+          "Integrate different tools and techniques which are applicable to production management systems",
+          "Conduct capacity planning",
+          "Do effective teamwork"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "IE 375",
+        "fetchedAt": "2026-11-30T16:05:12.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 399": {
+    "sections": {"1":"c53e552759"},
+    "variants": {
+      "c53e552759": {
+        "coordinator": "Ayşe Selin Kocaman",
+        "assessments": [
+          {"type":"Company Evaluation Form","label":"","count":1,"weight":0},
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": "The student should get at least 6 points from the Company Evaluation Form.",
+        "weekly": [
+          "Evaluation process announced",
+          "Students finish their write up",
+          "Report Due",
+          "Reports assigned to faculty members and graduate assistants",
+          "Evaluation",
+          "Graders finalize their assesment",
+          "Students receive feedback on report - pass, fail, resubmit",
+          "Students who need to resubmit improve their write-up",
+          "Resubmission",
+          "Resubmitted reports assigned to graders for reeavaluation",
+          "Graders report their assesment",
+          "Students receive final assesment on report evaluation",
+          "Students ensure the receipt of the evaluation form sent by the company",
+          "Final assesment"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Production and Operations Analysis , S. Nahmias , 2000, McGraw Hill/Irwin",
+          "Recommended - Textbook: The Design of the Factory with a Future , Black, J. T. , 1991, McGraw Hill/Irwin",
+          "Recommended - Textbook: Fundamentals of Quality Control and Improvement , Amitava Mitra , 1998, Prentice Hall"
+        ],
+        "outcomes": [
+          "Recognize IE problems in a company in an original setting",
+          "Describe the production (manufacturing or service) system from an IE perspective",
+          "Define a legitimate industrial engineering and/or operations research problem",
+          "Analyze a problem with support of data in a real life working environment",
+          "Develop a model that can be used to solve the problem",
+          "Conduct a literature survey to search for alternative modeling and solution approaches",
+          "Do effective teamwork",
+          "Establish relationships with the professional world"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "IE 299",
+        "fetchedAt": "2026-11-30T16:05:12.779Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 400": {
+    "sections": {"1":"c0630a6b2c","2":"c0630a6b2c"},
+    "variants": {
+      "c0630a6b2c": {
+        "coordinator": "Amine Gizem Tiniç",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Quiz","label":"","count":4,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Operations Research & Brief History of OR",
+          "Linear Programming",
+          "Graphical Solution to 2-variable LP Problems",
+          "Simplex Method to Solve LP Problems",
+          "Simplex Method to Solve LP Problems",
+          "Simplex Method to Solve LP Problems",
+          "Integer Programming",
+          "Integer Programming",
+          "Network Models and Solution Techniques",
+          "Network Models and Solution Techniques",
+          "Project Management via CPM/PERT",
+          "Dynamic Programming",
+          "Dynamic Programming",
+          "Engineering Economy"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Operations Research: Applications and Algorithms, Wayne L. Winston, 2004/4th edition, Thomson Brooks/Cole",
+          "Recommended - Textbook: Contemporary Engineering Economics , C.S. Park , 2010/5th edition, Prentice Hall"
+        ],
+        "outcomes": [
+          "Construct linear and integer models of common processes in engineering and management",
+          "Solve linear programs using the simplex method and perform sensitivity analysis",
+          "Solve economical problems involving interest rates, cash flows, rate of returns",
+          "Solve a representative real world application",
+          "Use linear programming software such as Excel and Xpress",
+          "Do effective teamwork"
+        ],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": "MATH 220 or MATH 223 or MATH 225 or MATH 241",
+        "fetchedAt": "2026-11-30T16:05:13.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 411": {
+    "sections": {"1":"1ff1d787fa"},
+    "variants": {
+      "1ff1d787fa": {
+        "coordinator": "Firdevs Ulus",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Homework","label":"","count":5,"weight":0},
+          {"type":"Quiz","label":"","count":4,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and motivation: Examples of nonlinear programming problems",
+          "Mathematical preliminaries: Inner products and norms, eigenvalues and eigenvectors",
+          "Optimality conditions for unconstrained optimization: global and local optima",
+          "First and second order optimality conditions, quadratic functions",
+          "Convex sets, definition and examples, operations with convex sets",
+          "Convex functions, definition and examples, first order characterization",
+          "Second order characterization of convex functions, operations preserving convexity",
+          "Convex optimization: Definition and examples",
+          "Weak duality, strong duality in the convex case, examples",
+          "Optimality conditions: KKT conditions for linearly constrained problems",
+          "KKT conditions for the convex case",
+          "KKT conditions for inequality and equality constrained problems",
+          "Solving problems using KKT conditions: Examples",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Textbook: Introduction to Nonlinear Optimization: Theory, Algorithms and Applications with MATLAB, Amir Beck, 2014, Society fro Industrial and Applied Mathematics and the Mathematical Optimization Society"
+        ],
+        "outcomes": [
+          "To understand the optimality conditions for continuous optimization problems",
+          "To solve optimization problems using optimality conditions and existence results",
+          "To understand the duality theory for nonlinear optimization problems in particular for convex optimization problems"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IE 202",
+        "fetchedAt": "2026-11-30T16:05:13.586Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 418": {
+    "sections": {"1":"6003f32878"},
+    "variants": {
+      "6003f32878": {"coordinator":"Ayşenur Karagöz","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":"IE 303","fetchedAt":"2026-11-30T16:05:13.982Z"}
+    },
+    "fetched": ["1"]
+  },
+  "IE 424": {
+    "sections": {"1":"c0999de9a2"},
+    "variants": {
+      "c0999de9a2": {
+        "coordinator": "Mustafa Bora Dilik",
+        "assessments": [
+          {"type":"Case study","label":"Group Assignment 1","count":1,"weight":6},
+          {"type":"Case study","label":"Group Assignment 2","count":1,"weight":9},
+          {"type":"Project","label":"Group Assignment 3","count":1,"weight":12},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"In-class participation","label":"Class Participation","count":1,"weight":8}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Fundamentals of Innovation",
+          "Quantitative Models in Innovation",
+          "Business Plan & Strategy & Entrepreneurship",
+          "Funding Types",
+          "Environmental, Social & Governance (ESG), Fundamentals of Creative Thinking",
+          "Innovation Impact Modeling",
+          "Innovation Impact Modeling",
+          "Kondratiev Waves",
+          "New Trends & New KPIs",
+          "New Trends & New KPIs",
+          "Innovation Process, Business Process, Service and Product Design",
+          "Business Process, Service and Product Design, Change Management, Leadership and Failures",
+          "Check List for Innovators, Lecture Executive Summary",
+          "Group Presentations & Class Evaluation"
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "IE 342 and MATH 260",
+        "fetchedAt": "2026-11-30T16:05:14.382Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 428": {
+    "sections": {"1":"53e1932f04"},
+    "variants": {
+      "53e1932f04": {
+        "coordinator": "Başak Yazar",
+        "assessments": [],
+        "fzText": "To be able to take the final exam, students should collect a minimum of 20% from In-class participation. Those who cannot satisfy this condition will get grade FZ.",
+        "weekly": [
+          "Introduction and Terminology",
+          "Project Management Approaches",
+          "Project Management Principles",
+          "Project Performance Domains",
+          "Understanding Project Scope and Scope Management",
+          "Project Scheduling Process",
+          "Deterministic Unconstrained Project Scheduling Problem",
+          "Resource Constrained Project Scheduling Problem",
+          "Project Applications",
+          "Project Measurement and Project Cost Effect",
+          "Understanding Project Quality & Changes",
+          "Risk & Opportunity Effects and Impact Analysis",
+          "Project Team, Stakeholders, Communication Management",
+          "Project Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Project Scheduling A Research Handbook, Erik L. Demeulemeester, Willy S. Herroelen, , 2002, Kluwer Academic Publishers",
+          "Recommended - Textbook: Project Management , Case Studies, Harold Kerzner, 2006, John Wiley & Sons, Inc",
+          "Recommended - Textbook: The Standard for Project Management and A Guide to the Project Management Body of Knowledge PMBOK , 7th Edition, 2021, Project Management Institute",
+          "Recommended - Textbook: Scheduling Theory, Algorithms, and Systems, Michael L. Pinedo, 2016, Springer"
+        ],
+        "outcomes": [
+          "To understand various project management approaches",
+          "To develop project schedule with applicable analysis, resource limitation, customer needs, quality requirements",
+          "Be able to identify project stakeholders, uncertainty, and its effect on unconstrained / resource constrained project scheduling problems",
+          "Manage project schedule, scope, cost, risk and quality with applicable solutions and with its stakeholders",
+          "Have acquired advanced knowledge of the project management principles and performance domains",
+          "To understand modeling and solving project sheduling problems using optimality conditions and existence results"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "IE 202",
+        "fetchedAt": "2026-11-30T16:05:14.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 448": {
+    "sections": {"1":"608360eccd"},
+    "variants": {
+      "608360eccd": {
+        "coordinator": "Hasan Semih Ergür",
+        "assessments": [
+          {"type":"Written Exam","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"In-class attendance","label":"Class and Panel participation","count":1,"weight":10},
+          {"type":"Final-written","label":"Final Exam","count":1,"weight":35},
+          {"type":"Term project","label":"Project and presantation","count":1,"weight":30}
+        ],
+        "fzText": "To be able to take the final exam, students should collect a minimum of 20% from Midterm exam, Executive Summary and Class participation",
+        "weekly": [
+          "Introduction, review of basics of CF and definitions. Lecture notes, Brealey Chapters 1&2",
+          "Cost of capital, leverage, types of capital, Financial and FX markets, Lecture notes, Brealey Chapters 9&30",
+          "Financing methods and sources, types of loans (Working Capital, Share Holder, Bridge, Export Credit Agency Loans) Lecture notes",
+          "Balance Sheet Finance, Project Finance, Debt/Equity Ratios Lecture notes, Brealey Chapter 24",
+          "Negotiations with the financiers, Loan Agreements, Default, cross default, covenants, pledges, negative pledges. Lecture notes",
+          "Case Study (Energy Project), Students’ Project selection, Risks (Financial, FX, Market, Political/Country), Derivatives, Hedging Lecture notes, Brealey Chapter 26, Chisholm Chapters 1&3&6&9",
+          "Business Plans/Models, Cash Flows, IRR Lecture notes, Brealey Ch 5",
+          "Company valuations, Discounting of Cash Flow, EBITDA Multiplier Lecture notes, Koller Part 2 Pages 103-134 & 371-390",
+          "Public Offerings, Pre-Public Offerings, Privatization Lecture notes, Brealey Ch 4",
+          "Case Study (Privatization, PO), Mergers&Acquisitions (M&A), Due Dilligence Lecture notes, Brealey Ch 31, Koller Part 2 Pages 103-134 & 371-390",
+          "Corporate Governance, Corporate Structures, Case Study (M&A) Lecture notes, Brealey Ch.33",
+          "Private Equity Funds, Major International and local PEs, Venture Capital Case study (PE Transaction) Lecture notes, Fraser-Sampson Chapters 1&2",
+          "Project Presentation-Panel Discussion",
+          "Project Presentation-Panel Discussion"
+        ],
+        "textbooks": ["Recommended - Textbook: Principles of Corporate Finance,, Richard A.Brealey , Steward C.Myers, Franklin Allen , 11th edition, or newer, McGraw-Hill Irwin"],
+        "outcomes": [
+          "Understand the decision-making mechanism in a corporation for the investments",
+          "Understand the techniques for the financial analysis of the corporations",
+          "Identify the drivers in a corporation in managing the financial resources to optimize the risk and return",
+          "Understand the techniques to maximize the corporate value for the stake holders",
+          "Use quantitative methods to prepare business plan"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "IE 342",
+        "fetchedAt": "2026-11-30T16:05:15.182Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 449": {
+    "sections": {"1":"998c5d3308"},
+    "variants": {
+      "998c5d3308": {
+        "coordinator": "Mustafa Çelebi Pınar",
+        "assessments": [
+          {"type":"Quiz","label":"","count":4,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": "A minimum of 30 total (out of 60) from four quizzes and midterm is required for writing the final exam.",
+        "weekly": [
+          "The Science of Rule-Making",
+          "Mechanism Design Basics",
+          "Auctions",
+          "Myerson's Theorem",
+          "Myerson's Theorem from the Optimization Lens",
+          "Algorithmic Mechanism Design",
+          "Revenue Maximizing Auctions",
+          "Simple Near-Optimal Auctions + Midterm",
+          "Multi-Parameter Mechanism Design",
+          "The VCG Mechanism",
+          "Spectrum Auctions",
+          "Kidney Exchange and Stable Matching",
+          "Connections to Optimization Theory",
+          "Selfish Routing and the Price of Anarchy. Review"
+        ],
+        "textbooks": ["Required - Textbook: Twenty Lectures in Algorithmic Game Theory, T. Roughgarden, 2016, Cambridge University Press"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "IE 303",
+        "fetchedAt": "2026-11-30T16:05:15.587Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 451": {
+    "sections": {"1":"7716b17292"},
+    "variants": {
+      "7716b17292": {
+        "coordinator": "Savaş Dayanık",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Homework","label":"","count":4,"weight":10},
+          {"type":"Quiz","label":"","count":3,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":25},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":35}
+        ],
+        "fzText": "The weighted average of homework and quizzes should be at least 40%.",
+        "weekly": [
+          "Introduction to statistical learning and R, overview of regression and classification problems",
+          "Linear regression (Illustrations: effects of budgets allocated for TV, newspaper, radio advertisement on annual sales, prediction of credit card balance from income, limit, rating, age, number of cards, and education level)",
+          "Linear regression continued and k-nearest neighbour regression (Illustration: conjoint analysis from marketing science; how can you design a new product with a higher market penetration?)",
+          "Logistic regression (Illustration: loan default probability estimation from credit card balance, income, occupation)",
+          "Multinomial and Poisson regressions (Illustration: would it have been possible to predict the Challenger diasaster? https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster)",
+          "Linear discriminant analysis (Illustrations: revisit credit card default probability estimation and Challenger disaster)",
+          "Cross-validation, linear model selection, subset selection (Illustrations: what are the variables among income, limit, rating, age, number of cards, and education level that explain the credit card balance or default probability best? Is logistic regression or linear discriminant model best for predicting the loan default probability?)",
+          "Shrinkage methods, ridge regression and lasso (What if the number of predictors is large--comparable to number of examples? Illustration: prediction of salaries of baseball players from various measures of their performances in the past games)",
+          "Polynomial regression, regression splines, smoothing splines (Illustration: modeling the wage as a function of age, the amount pollutants in a residential area as a function of its distance from employment centers)",
+          "Local regression, generalized additive models for quantitative and categorical variables (Illustrations: revisit wage and pollutant examples)",
+          "Regression trees (Illustrations: predict the baseball player salaries, car-seat sales)",
+          "Classification trees (Illustrations: email spam filtering--when is an email message spam? Predict crime rate in a residential area)",
+          "Bagging, random forests, boosting (Illustrations: revisit baseball player salary email spam, crime-rate examples)",
+          "Principal component analysis, k-means and hierarchical clustering (Illustrations: handwritten digit recognition, clustering cancer cell according to micro-array data, market-basket data)"
+        ],
+        "textbooks": ["Required - Textbook: An Introduction to Statistical Learning, G. James, D. Witten, T. Hastie, R. Tibshirani, 2013, Springer"],
+        "outcomes": [
+          "Recognize the properties of fundamental statistical models",
+          "Explore features of a data sets through graphics and summary statistics",
+          "Fit a sensible statistical model to a given dataset",
+          "Take advantage of bias-variance trade-off and avoid over-fitting",
+          "Select the best model for a given dataset"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "MATH 260",
+        "fetchedAt": "2026-11-30T16:05:15.987Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 458": {
+    "sections": {"1":"400b409d9c"},
+    "variants": {
+      "400b409d9c": {
+        "coordinator": "Amine Gizem Tiniç",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Project","label":"Course Project","count":1,"weight":25},
+          {"type":"Homework","label":"Homework Assignment","count":3,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Classical optimization & quantum context",
+          "Quantum mechanics essentials",
+          "Models of quantum computation",
+          "Quantum circuits and Qiskit",
+          "Ising and QUBO models",
+          "Adiabatic computing - quantum annealing",
+          "Midterm Exam",
+          "Variational quantum algorithms - VQE",
+          "Variational quantum algorithms - QAOA",
+          "Grover search & amplitude amplification",
+          "Simple implementations with Qiskit, Ocean SDK and OpenJij",
+          "Defining quantum advantage - metrics for benchmarking",
+          "Current quantum hardware & limitations - annealing devices, NISQ devices",
+          "Efforts towards fault-tolerant quantum computation - quantum error correction, logical qubits"
+        ],
+        "textbooks": [
+          "Recommended - Lecture Notes: Quantum Algorithms for Optimizers, Giacomo Nannicini, 2025",
+          "Recommended - Lecture Notes: Quantum Integer Programming, David E. Bernal, Sridhar Tayur and Davide Venturelli, 2020",
+          "Recommended - Textbook: Quantum Computation and Quantum Information, Michael A. Nielsen and Isaac L. Chuang, 2010, Cambridge University Press",
+          "Recommended - Textbook: Quantum Computing: A Gentle Introduction, Eleanor Rieffel and Wolfgang Polak, 2011, The MIT Press"
+        ],
+        "outcomes": [
+          "Explain the fundamental principles of quantum computation effectively applied to solving optimization problems.",
+          "Transform classical combinatorial optimization problems into quantum-compatible formulations, such as Ising and QUBO models.",
+          "Demonstrate a strong understanding of leading NISQ-era algorithms, specifically Quantum Annealing and QAOA.",
+          "Construct and execute quantum algorithms using industry-standard Python toolkits like Qiskit, Ocean SDK, and OpenJij.",
+          "Critically evaluate quantum and quantum-inspired solutions against classical methods, considering the constraints of current quantum hardware."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "IE 303 or IE 400",
+        "fetchedAt": "2026-11-30T16:05:16.384Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 460": {
+    "sections": {"1":"7675e3a142"},
+    "variants": {
+      "7675e3a142": {
+        "coordinator": "Nesim Kohen Erkip",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm exam","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":30},
+          {"type":"Homework","label":"Mini projects, Homework","count":6,"weight":16},
+          {"type":"Case study","label":"Mini project, Case Study","count":1,"weight":4}
+        ],
+        "fzText": "To be announced every time course is offered",
+        "weekly": [
+          "Introduction",
+          "Inventory Management-Review",
+          "Inventory Management-Review",
+          "Cycle Inventories and Supply Chain",
+          "Cycle Inventories and Supply Chain",
+          "Supply Chain Coordination – Contracting",
+          "Supply Chain Coordination – Contracting",
+          "Supply Chain Coordination – Contracting",
+          "Transportation Issues in Supply Chain",
+          "Distribution Systems and Risk Pooling",
+          "Distribution Systems and Risk Pooling, Centralized Control",
+          "Centralized versus Decentralized Control",
+          "Bullwhip Effect and Other Supply Chain Issues",
+          "Sourcing Decisions in a Supply Chain"
+        ],
+        "textbooks": ["Required - Textbook: Supply Chain Management: Strategy, Planning and Operation , Chopra, S., Global edition"],
+        "outcomes": [
+          "Introduce basic notions of supply chains.",
+          "Teach concepts that play a key role in supply chains: risk pooling, centralization vs. decentralization, information distortion/bullwhip effect.",
+          "Introduce solution techniques that can be applied for supply chain planning.",
+          "Build an understanding on the complexity of supply chain problems based on case studies."
+        ],
+        "ectsWorkloadTotal": 150.5,
+        "prerequisiteText": "IE 375",
+        "fetchedAt": "2026-11-30T16:05:16.786Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 462": {
+    "sections": {"1":"7cca79dd71"},
+    "variants": {
+      "7cca79dd71": {
+        "coordinator": "Yiğit Karpat",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Quiz","label":"","count":3,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":20}
+        ],
+        "fzText": "At least 25% out of 70%",
+        "weekly": [
+          "Introduction",
+          "Review of Manufacturing Processes",
+          "Computer Aided Manufacturing",
+          "Design for Manufacturing",
+          "Geometric Tolerancing (GDT)",
+          "Advanced Manufacturing Processes",
+          "Surface Integrity",
+          "Surface Topography Analysis",
+          "Additive Manufacturing",
+          "Flexible Manufacturing",
+          "Industrial Robotics",
+          "Material handling systems",
+          "Manufacturing as a Service",
+          "Term Project Presentations"
+        ],
+        "textbooks": ["Required - Reading: Automation, Production Systems, and Computer-Integrated Manufacturing, Mikell P. Groover"],
+        "outcomes": [
+          "Study of the present impact of computers and automation on manufacturing",
+          "Overview of the different manufacturing techniques",
+          "Introduction to robotics technology, work cell design and applications"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IE 272 or ME 381",
+        "fetchedAt": "2026-11-30T16:05:17.184Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 463": {
+    "sections": {"1":"6dc7ffcb0b"},
+    "variants": {
+      "6dc7ffcb0b": {
+        "coordinator": "M. Selim Aktürk",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":26},
+          {"type":"Presentations","label":"","count":1,"weight":12},
+          {"type":"Project","label":"","count":1,"weight":12},
+          {"type":"Case study","label":"","count":1,"weight":0},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "To be eligible to take the final exam, one needs to collect at least 20% out of a total of 60%.",
+        "weekly": [
+          "Introduction",
+          "Scheduling examples",
+          "Single machine models",
+          "Heuristic approaches",
+          "Heuristic approaches",
+          "Project planning and scheduling",
+          "Project planning and scheduling",
+          "Job shop scheduling",
+          "Job shop scheduling",
+          "Local search algorithms",
+          "Interval Scheduling, Reservations, and Timetabling",
+          "Scheduling applications in production and service systems",
+          "Scheduling applications in production and service systems",
+          "Scheduling systems overview"
+        ],
+        "textbooks": ["Required - Textbook: Operations Scheduling with Applications in Manufacturing and Services, Michael Pinedo and Xiuli Chao,"],
+        "outcomes": ["Learn exact and approximate scheduling techniques","Overview of scheduling applications in production and service systems","Discuss the current trends and future directions"],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "IE 303 and IE 375",
+        "fetchedAt": "2026-11-30T16:05:17.585Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 468": {
+    "sections": {"1":"2cbdea223b"},
+    "variants": {
+      "2cbdea223b": {
+        "coordinator": "Alper Şen",
+        "assessments": [
+          {"type":"Case study","label":"4 cases with group","count":1,"weight":5},
+          {"type":"Case study","label":"","count":1,"weight":5},
+          {"type":"Case study","label":"","count":1,"weight":5},
+          {"type":"Case study","label":"","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":37.5},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":37.5},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "60% attendance",
+        "weekly": [
+          "Introduction",
+          "Basic Price Optimization",
+          "Basic Price Optimization",
+          "Basic Price Optimization",
+          "Price Differentiation",
+          "Pricing with Constrained Supply",
+          "Pricing with Constrained Supply",
+          "Markdown and Dynamic Pricing",
+          "Assortment Optimization",
+          "Revenue Management",
+          "Revenue Management",
+          "Revenue Management",
+          "Network Revenue Management",
+          "Network Revenue Management"
+        ],
+        "textbooks": ["Required - Textbook: Pricing and Revenue Optimization, Phillips, Robert, 2005, Stanford University Press"],
+        "outcomes": [
+          "Identify fundamental drivers of customer choice and a product’s demand",
+          "Identify important models for price-demand relationship",
+          "Use statistical tools to estimate the effect of price and segmentation decisions on demand",
+          "Use optimization models to determine profit maximizing prices under a variety of settings"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "IE 202 and MATH 260",
+        "fetchedAt": "2026-11-30T16:05:17.989Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 478": {
+    "sections": {"1":"e6ad0a4320","2":"e6ad0a4320","3":"e6ad0a4320"},
+    "variants": {
+      "e6ad0a4320": {
+        "coordinator": "Emre Uzun",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Second Progress Report","count":1,"weight":15},
+          {"type":"Presentations","label":"Progress Meeting and Presentation","count":1,"weight":10},
+          {"type":"Presentations","label":"Third Meeting with Course Coordinators","count":1,"weight":15},
+          {"type":"Papers(s)/Reports","label":"Final Report","count":1,"weight":15},
+          {"type":"Presentations","label":"Fourth Meeting with Course Coordinators","count":1,"weight":15},
+          {"type":"In-class participation","label":"Advisor and Coordinator Evaluation","count":1,"weight":10},
+          {"type":"In-class participation","label":"Peer Evaluation","count":1,"weight":10}
+        ],
+        "fzText": "For the FZ criteria, consult to the \"General Information\" document available on the course webpage and/or course coordinators.",
+        "weekly": [
+          "Introduction",
+          "Model Development",
+          "Model Development",
+          "Coding Decision Support Systems",
+          "Coding Decision Support Systems",
+          "Coding Decision Support Systems",
+          "Company Presentations",
+          "Company Presentations",
+          "Implementation",
+          "Implementation",
+          "Analysis of Results and Documentation",
+          "Analysis of Results and Documentation",
+          "Pre-qualifiers for Project Fair",
+          "Qualifiers for Project Fair"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze system data to identify problems",
+          "Know how to access information and do literature survey",
+          "Formulate problems and propose solution methodologies",
+          "Construct mathematical models of the system and validate based on actual data",
+          "Effectively use teamwork",
+          "Prepare reports and presentations to explain their ideas",
+          "Practice professional and ethical responsibility"
+        ],
+        "ectsWorkloadTotal": 191,
+        "prerequisiteText": "IE 477",
+        "fetchedAt": "2026-11-30T16:05:19.979Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "IE 482": {
+    "sections": {"1":"44a9ab84ea"},
+    "variants": {
+      "44a9ab84ea": {
+        "coordinator": "Bahar Yetiş",
+        "assessments": [],
+        "fzText": "All projects and cases must be handed in.",
+        "weekly": [
+          "World Overview",
+          "Humanitarian Concepts",
+          "NGOs Location Models",
+          "Hierarchical Location, Preventive Healthcare",
+          "Big Depot Project",
+          "Disasters",
+          "Organ Transplantation Logistics",
+          "The Broccoli Project",
+          "VRP Based Applications",
+          "Case Readings",
+          "Case Readings Blood Logistics",
+          "Earthquake Project",
+          "Malaria",
+          "Review and Project Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Create an awareness of worldwide problems",
+          "Apply the tools and techniques gained through IE curriculum in case studies and projects",
+          "Use quantitative operations models and techniques in humanitarian applications"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "IE 202 or IE 400",
+        "fetchedAt": "2026-11-30T16:05:18.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 496": {
+    "sections": {"1":"76fe2f8451"},
+    "variants": {
+      "76fe2f8451": {
+        "coordinator": "Bahar Yetiş",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":12,"weight":100}
+        ],
+        "fzText": "Attend all of the seminars",
+        "weekly": [
+          "Academic Life, January 28, Wednesday",
+          "A CEO's journey February 4 Wednesday",
+          "IE in Global Supply Chain Management, February 11, Wednesday",
+          "TBA, February 17, Monday",
+          "TBA , February 24 Monday",
+          "TBA, March 03, Monday",
+          "TBA , March 17, Monday,",
+          "TBA, March 24, Monday,",
+          "TBA, April 7, Monday",
+          "TBA, April 14, Monday",
+          "TBA April 21 , Monday",
+          "TBA, April 28 , Monday",
+          "TBA May 5, Monday",
+          "TBA, May 12, Monday"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have a knowledge of contemporary issues, and appraise different sectors in industry",
+          "Learn professional life, and understand the impact of engineering solutions in a global, economic, environmental, and societal context",
+          "Determine individual goals and career path"
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": "IE 299",
+        "fetchedAt": "2026-11-30T16:05:19.587Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 513": {
+    "sections": {"1":"97b36fa32d"},
+    "variants": {
+      "97b36fa32d": {
+        "coordinator": "Mustafa Çelebi Pınar",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":5,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and formulation examples of linear programming problems",
+          "More formulation examples",
+          "Piecewise linear functions, absolute values, minimax problems as linear programs",
+          "Geometrical concepts related to linear programming",
+          "Geometrical concepts continued",
+          "Theorems of the Alternative",
+          "Simplex Method",
+          "Revised simplex method",
+          "Simplex method for bounded variables",
+          "Duality theory",
+          "Sensitivity analysis",
+          "Conic Linear Programming",
+          "Interior point methods",
+          "Semidefinite programming"
+        ],
+        "textbooks": ["Recommended - Textbook: Introduction to Linear Optimization, Bertsimas and Tsitsiklis, 1997, Athena Scientific"],
+        "outcomes": [
+          "Formulate linear programs",
+          "Learn the theory behind the simplex method",
+          "Learn duality theory",
+          "Do sensitivity analysis",
+          "Learn decomposition techniques for large scale optimization",
+          "Model using a modeling language software like Gams, Ampl, Opl or Xpress"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:20.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 515": {
+    "sections": {"1":"0e542dfdb0"},
+    "variants": {
+      "0e542dfdb0": {
+        "coordinator": "Firdevs Ulus",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Quiz","label":"","count":4,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Convex functions on R",
+          "Affine sets, convex sets, cones and halfspaces in finite dimensional spaces",
+          "Separation results in finite dimensional spaces",
+          "Linear, affine and convex functions on finite dimensional spaces",
+          "Derivatives, directional derivatives and subgradients",
+          "Convex conjugates",
+          "Topological vector spaces",
+          "Continuous linear functionals and extension results",
+          "Separation results for topological vector spaces",
+          "Subdifferentials and subgradients",
+          "Dual pairs and convex conjugates",
+          "Convex optimization, perturbation and dual problem",
+          "Lagrangians and saddle points",
+          "KKT-type conditions"
+        ],
+        "textbooks": ["Recommended - Textbook: Convex Analysis: An Introductory Text, J. V. Tiel, 1984, John Wiley and Sons","Recommended - Textbook: Convex Analysis, T. R. Rockafellar, 1970, Princeton University Press"],
+        "outcomes": [
+          "To understand basic concepts of convex analysis (affine sets, convex sets, cones; linear, affine and convex functions)",
+          "To learn separation results and to be able to use them in proving further results of convex analysis",
+          "To learn subdifferentials and subgradients of functions and related optimality conditions",
+          "To learn the dual pairs, convex conjugates, the duality theory for convex optimization and KKT-type optimality conditions."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:20.786Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 518": {
+    "sections": {"1":"b1518465b7"},
+    "variants": {
+      "b1518465b7": {
+        "coordinator": "Ayşenur Karagöz",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Project","label":"Project","count":1,"weight":20}
+        ],
+        "fzText": "0",
+        "weekly": [
+          "Modeling Examples",
+          "Modeling Examples",
+          "Computing Upper and Lower Bounds",
+          "Computational Complexity",
+          "Branch and Bound",
+          "Branch and Bound",
+          "Polyhedral Theory",
+          "Polyhedral Theory",
+          "Cutting Planes - Branch and Cut",
+          "Column Generation",
+          "Branch and Price",
+          "Lagrangian Duality",
+          "Heuristics",
+          "Project Presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Understand what is a good model for a discrete optimization problem",
+          "Learn how to use exact methods to solve discrete optimization problems",
+          "Learn how to use heuristic algorithms for discrete optimization problems",
+          "Learn how to design an experiment to test a solution approach"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:21.186Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 521": {
+    "sections": {"1":"56fe2e8fee"},
+    "variants": {
+      "56fe2e8fee": {
+        "coordinator": "Ülkü Gürler",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":32},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":3}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Review of probability concepts",
+          "Transformations, intro to stochastic processes",
+          "Introduction to Poisson process interarrival, waiting times.",
+          "Counting process, Poisson process. Exponential distribution. Non-homogeneous and compound Poisson processes.",
+          "Intro to renewal processes. Some limit theorems Wald's equation,",
+          "Asymptotic behavior of the number of renewals. Regenerative process. Alternating process. Limiting probabilities. Applications.",
+          "Delayed Renewal Process, Equilibrium RP, Renewal Reward Processes(RRP).",
+          "Markov Chains(MC), Chapman Kolmogorov Equations",
+          "Ergodic MC, limits theorems.",
+          "Transition among classes. Introduction to Continuous-time Markov chains.",
+          "Embedded Markov chain. Kolmogorov's differential equations. Birth and Death Processes.",
+          "Limiting probabilities for Birth and Death processes. Long-run cost functionals.",
+          "Approximations and uniformization.",
+          "Some queueing models. Semi-Markov Processes."
+        ],
+        "textbooks": [
+          "Required - Textbook: Stochastic processes , Sheldon M. Ross , 1983, John Wiley & Sons",
+          "Required - Textbook: Introduction to Probability Models, 5th edition , Sheldon M. Ross , 1993, John Wiley & Sons",
+          "Recommended - Textbook: A First Course in Stochastic Processes , Samuel Karlin , 1969, Academic Press",
+          "Recommended - Textbook: Introduction to Stochastic processes , Cinlar Erhan , 1975, Prentice Hall"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:21.592Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 549": {
+    "sections": {"1":"d542cd4391"},
+    "variants": {
+      "d542cd4391": {
+        "coordinator": "Mustafa Çelebi Pınar",
+        "assessments": [
+          {"type":"Quiz","label":"","count":4,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "The Science of Rule-Making",
+          "Mechanism Design Basics",
+          "Auctions",
+          "Myerson's Theorem",
+          "Myerson's Theorem from the Optimization Lens",
+          "Algorithmic Mechanism Design",
+          "Revenue Maximizing Auctions",
+          "Simple Near-Optimal Auctions + Midterm",
+          "Multi-Parameter Mechanism Design",
+          "The VCG Mechanism",
+          "Spectrum Auctions",
+          "Kidney Exchange and Stable Matching",
+          "Connections to Optimization Theory",
+          "Selfish Routing and the Price of Anarchy. Review"
+        ],
+        "textbooks": ["Required - Textbook: Twenty Lectures in Algorithmic Game Theory, T. Roughgarden, 2016, Cambridge University Press"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:21.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 558": {
+    "sections": {"1":"53be8bfb7a"},
+    "variants": {
+      "53be8bfb7a": {
+        "coordinator": "Amine Gizem Tiniç",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Project","label":"Course Project","count":1,"weight":25},
+          {"type":"Homework","label":"Homework Assignment","count":3,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Classical optimization & quantum context",
+          "Quantum mechanics essentials",
+          "Models of quantum computation",
+          "Quantum circuits and Qiskit",
+          "Ising and QUBO models",
+          "Adiabatic computing - quantum annealing",
+          "Midterm Exam",
+          "Variational quantum algorithms - VQE",
+          "Variational quantum algorithms - QAOA",
+          "Grover search & amplitude amplification",
+          "Simple implementations with Qiskit, Ocean SDK and OpenJij",
+          "Defining quantum advantage - metrics for benchmarking",
+          "Current quantum hardware & limitations - annealing devices, NISQ devices",
+          "Efforts towards fault-tolerant quantum computation - quantum error correction, logical qubits"
+        ],
+        "textbooks": [
+          "Recommended - Lecture Notes: Quantum Algorithms for Optimizers, Giacomo Nannicini, 2025",
+          "Recommended - Lecture Notes: Quantum Integer Programming, David E. Bernal, Sridhar Tayur and Davide Venturelli, 2020",
+          "Recommended - Textbook: Quantum Computation and Quantum Information, Michael A. Nielsen and Isaac L. Chuang, 2010, Cambridge University Press",
+          "Recommended - Textbook: Quantum Computing: A Gentle Introduction, Eleanor Rieffel and Wolfgang Polak, 2011, The MIT Press"
+        ],
+        "outcomes": [
+          "Explain the fundamental principles of quantum computation effectively applied to solving optimization problems.",
+          "Transform classical combinatorial optimization problems into quantum-compatible formulations, such as Ising and QUBO models.",
+          "Demonstrate a strong understanding of leading NISQ-era algorithms, specifically Quantum Annealing and QAOA.",
+          "Construct and execute quantum algorithms using industry-standard Python toolkits like Qiskit, Ocean SDK, and OpenJij.",
+          "Critically evaluate quantum and quantum-inspired solutions against classical methods, considering the constraints of current quantum hardware."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:22.379Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 590": {
+    "sections": {"1":"dc2c9a0a70"},
+    "variants": {
+      "dc2c9a0a70": {
+        "coordinator": "Emre Nadar",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar"],
+        "textbooks": [],
+        "outcomes": [
+          "have extensive knowledge on recent and developing methods and applications in engineering and their limitations",
+          "have the ability to communicate in oral form effectively",
+          "have awareness of social and environmental consequences of engineering applications"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:22.783Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 599": {
+    "sections": {"1":"6cf8d8f9d8"},
+    "variants": {
+      "6cf8d8f9d8": {
+        "coordinator": "Yiğit Karpat",
+        "assessments": [
+          {"type":"Thesis","label":"MS Thesis","count":1,"weight":80},
+          {"type":"Oral Exam","label":"MS Thesis Defense","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic",
+          "Independent research on the MS thesis topic"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "have extensive knowledge on recent and developing methods and applications in engineering and their limitations",
+          "learn how to complement deficient data using scientific methods, if necessary, from different disciplines",
+          "have the ability to acquire and create knowledge through scientific research; evaluate, interpret and apply the outcomes",
+          "define engineering problems; develop innovative ideas and methods for their solutions",
+          "design and conduct analytical and experimental research; address emerging problems during this process",
+          "have the ability to work effectively in a team, to lead the team when necessary, to take responsibility and resolve conflicts",
+          "have the ability to communicate in oral and written form effectively",
+          "have awareness of social and environmental consequences of engineering applications",
+          "have an understanding of ethical responsibility in all professional activities"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:23.191Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 690": {
+    "sections": {"1":"e794fbca87"},
+    "variants": {
+      "e794fbca87": {
+        "coordinator": "Emre Nadar",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar"],
+        "textbooks": [],
+        "outcomes": [
+          "have advanced knowledge on mathematics, engineering sciences and their recent developments",
+          "have awareness of social impact of scientific research and development",
+          "criticially evaluate, analyze, and synthesize ideas and developments in the field",
+          "communicate effectively in oral form"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:23.580Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 699": {
+    "sections": {"1":"3a6bb58a30"},
+    "variants": {
+      "3a6bb58a30": {
+        "coordinator": "Yiğit Karpat",
+        "assessments": [
+          {"type":"Thesis","label":"PhD Dissertation","count":1,"weight":80},
+          {"type":"Oral Exam","label":"PhD Dissertation Defense","count":1,"weight":10},
+          {"type":"Meeting","label":"Thesis Monitoring Committees","count":1,"weight":5},
+          {"type":"Exam","label":"PhD Qualification Exam","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic",
+          "Independent research on the PhD thesis topic"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "have advanced knowledge on mathematics, engineering sciences and their recent developments, and ability to apply this knowledge",
+          "define research problems; have advanced knowledge and skills to conduct a comprehensive study to develop a scientific solution to those research problems",
+          "conduct research independently",
+          "contribute to scientific literature by disseminating research outcomes in prestigious national and international academic journals and conferences",
+          "have awareness of social impact of scientific research and development, and use expertise responsibly and ethically for the well being of the society",
+          "critically evaluate, analyze, and synthesize ideas and developments in the field",
+          "communicate effectively in oral and written forms"
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:23.980Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

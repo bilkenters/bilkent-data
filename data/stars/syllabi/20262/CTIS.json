@@ -1,0 +1,132 @@
+{
+  "CTIS 186": {
+    "sections": {"1":"815b6fc655"},
+    "variants": {
+      "815b6fc655": {
+        "coordinator": "Jamel Ben Chafra",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"Lab exam","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Assignments","label":"Assignment","count":10,"weight":25},
+          {"type":"Final:Practical(skills)","label":"Final Exam","count":1,"weight":35}
+        ],
+        "fzText": "- Totaling at least 35.75 / 65 (before Final Exam). - Missing no more than 9 Hours in the whole semester.",
+        "weekly": [
+          "PowerPoint (Part I): Open and view a PowerPoint presentation, Type a Speaker Note, Save as a PowerPoint Slide Show, Plan and Prepare a Presentation, Add a Presentation Content, Review the Presentation, Add a Table, Insert Media Objects, Apply Transitions and Animations, Insert a Header or Footer, Navigate a Slide Show, Print in PowerPoint.",
+          "PowerPoint (Part II): Create a Presentation using a Template, Modify a Presentation based on a Template, Create a Presentation in Outline View, Modify an Outline Structure, Print an Outline, Import an Outline, Reuse Slides from an Existing Presentation, Use Sections, Examine Slide Show Design Principles, Modify a Theme, Modify the Slide Master.",
+          "PowerPoint (Part III): Create Shapes, Apply Quick Styles and Customize Shapes, Create SmartArt, Modify SmartArt, Create WordArt and Modify WordArt, Modify Objects, Arrange Objects, Insert a Picture, Transform a Picture, Add a Video, Use Video Tools, Add Audio, Change Audio Settings.",
+          "Word (Part I): Begin and Edit a Document, Customize Word, Use Features that improve Readability, View a Document in Different ways, Modify Document Properties, Prepare a Document for Distribution.",
+          "Word (Part II): Apply Font Attributes, Format a Paragraph, Format a Document, Apply Styles, Insert and Format Objects.",
+          "Word (Part III): Insert a Table, Format a Table, Manage Table Data, Enhance Table Data.",
+          "Review",
+          "Midterm Exam",
+          "Mid-Semester Evaluation",
+          "Excel (Part I): Explore the Excel Window, Enter and Edit Cell Data, Create Formulas, Display Cell Formulas, Manage Columns and Rows, Select, Move, Copy, and Paste Date, Apply Cell Styles, Alignment, and Font Options, Apply Number Formats, Manage Worksheets, Select page Setup Options, Preview and Print a Worksheet.",
+          "Excel (Part II): Use Relative, Absolute and Mixed Cell References in Formulas, Insert a Function, Insert Basic Math and Statistics Functions, Use Date Functions, Determine Results with the IF Function, Use LOOKUP Functions, Calculate Payments with the PMT Function.",
+          "Excel (Part III): Select the Data Source, Choose a Chart Type, Move, Size and Print a Chart, Add, Edit and Format Chart Elements, Apply a Chart Style and Colors, Modify the Data Source, Create and Customize Sparklines.",
+          "Excel (Part IV): Freeze Rows and Columns, Print Large Datasets, Understand the Benefits of Data Tables, Design and Create Tables, Apply a Table Style, Create Structured References in Formulas, Sort Data, Filter Data, Add a Total Row, Apply Conditional Formatting, Create a New Rule.",
+          "Overall Revision"
+        ],
+        "textbooks": ["Recommended - Textbook: https://www.learnfree.org/explore/microsoft-office-tutorials"],
+        "outcomes": [
+          "Students will understand computer software and their functions.",
+          "Students will be able to use Microsoft tools (i.e. PowerPoint, Word, Excel) to achieve educational and personal goals.",
+          "Students will be able to use Microsoft tools to access, analyze / present information and solve problems."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:56.381Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 285": {
+    "sections": {"1":"46aa883062"},
+    "variants": {
+      "46aa883062": {
+        "coordinator": "Güneş Karamullaoğlu",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Midterm Exam 1","count":1,"weight":25},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm:Practical (skills)","label":"Midterm Exam 2","count":1,"weight":25},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"Homework: Bilkent Hotel shadowing","count":1,"weight":10}
+        ],
+        "fzText": "- If you fail to attend 10 classes from the beginning of the semester, even for late registered students, then you will get FZ. Any reports (including medical) are not valid for attendance, - If you fail to collect 20 points before the Final Exam, then you will get FZ.",
+        "weekly": [
+          "Introduction to the Course: Rooms Division Operations, Guest Cycle",
+          "Introduction to Hospitality Industry Property Management Systems, Brief information about OPERA as a PMS. Parameters: Department Codes, Cashiers, User Groups, Users, RESERVATIONS: (except: Blocks, Confirmation, Registration Forms, Calendar). PROFILES: Creating & Editing & Merging INDIVIDUAL PROFILES, More Fields, Statistics & Info PROFILES: Creating & Editing TRAVEL AGENCY & COMPANY PROFILES, More Fields, Statistics & Info PROFILE OPTIONS: (except Membership). F1, F8",
+          "PROFILES, creating a new profile, editing and merging",
+          "RESERVATION -OPTIONS: Deposit, Routing, Fixed Charges, Accompanying, Add On, Alerts, Cancel, Changes, Credit Cards, Confirmation - Room Upgrade (except: Credit cards, Confirmation, IFC Account, Package Option)",
+          "RESERVATION: REVIEW EXERCISE FRONT DESK: ALL TABS are covered FRONT DESK - ARRIVALS, Room Assignment (F3), Walk- in, Check-in",
+          "FRONT DESK: IN HOUSE: Cancel Check -in, FRONT DESK - OPTIONS: Room Move, Billing, Messages, Privileges",
+          "Review Exercise MIDTERM 1",
+          "Messages, Traces, Accounts",
+          "CASHIERING: (except Quick Check out) Introduction to Money Related Transactions CASHIERING- BILLING: Posting, Posting Correction, Options, Screen View, Window Transfer, (except Folio) CASHIERING - BILLING: Payment, Payment Correction, Paid Out",
+          "CASHIERING- BILLING: Right click FRONT DESK In house ACCOUNTS",
+          "END of DAY Requirements before N/A (Menu / Check out and Check in must be 0) Perform N/A System changes after N/A (Room charge, Fixed charge, Date, etc.) CASHIERING: Billing: Posting Corrections, Payment, Interim Bill CASHIERING: PASSER - BY",
+          "REVIEW EXERCISE MIDTERM 2",
+          "CASHIERING: Billing: Check Out : Early Departure, Advance Bill, C/O corrections CASHIERING --> FAST POSTING, CASHIER FUNCTIONS, BATCH POSTING",
+          "QUICK KEYS, HOUSE STATUS"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify the key functions of the Front Office Operations and the relevant components surrounding it within the overall running of a tourism and hospitality enterprise.",
+          "Explore the role of information in operational and management decision making in the hotel industry.",
+          "Apply and gain skills and competencies necessary to seek employment in front office supervision and management.",
+          "Experience the use of an electronic PMS (property management system) and utilize how front desk/front office fits into this system.",
+          "Show effective use of a front office reservation system for doing daily operations – handling reservations, checking guests in and out, assigning rooms and managing room inventory, accommodating the needs of in-house guests, and handling accounting and billing",
+          "Interpret, analyze and communicate the guests' personal and financial data and guests’ requests for a service in need of reporting to management for operational and tactical level decisions"
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:56.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 286": {
+    "sections": {"1":"99dbdaa5d1"},
+    "variants": {
+      "99dbdaa5d1": {
+        "coordinator": "Esin Şenol",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz 1","count":1,"weight":15},
+          {"type":"Midterm:Practical (skills)","label":"Midterm","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz 2","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final","count":1,"weight":35}
+        ],
+        "fzText": "Totaling at least 35,75 / 65 before the final exam.",
+        "weekly": [
+          "Introduction of the course: Food and Beverage Computer Applications. Item Groups and Items, Units and Quantities, Stores(Inventory Locations), Orders and Invoices, Recipes, Reports",
+          "Introduction of the course: Food and Beverage Computer Applications :Continues",
+          "Invoices: Entering a new invoice, Adding and removing an Item",
+          "Invoices: Continues",
+          "Orders: Templates (Portfolio Preperation)",
+          "Recipes, Sub Recipes, Recipe Costing, Nutrition Information, Pricing, What If Costing, Portion Calculation (scaling)",
+          "Recipes: Continues",
+          "Inventory, Creating inventory locations, Placing Items in inventory locations, Creating shelves when needed",
+          "Inventory: Continues",
+          "Pars: (Min./Max. Ordering System), Entering Physical Inventory (Extensions)",
+          "Pars: Continues",
+          "Reports; Reports of invoices, prices, suppliers, items, etc.",
+          "Reports: Continues",
+          "Review and Trial Exercise"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate an understanding of Food & Beverage Operations in tourism and hospitality industry.",
+          "Relate and apply the theoretical Food & Beverage Operations’ knowledge to actual situations using items & item groups, stores, inventories, orders, invoices, recipes and reports menus of the software.",
+          "Perform effective use of Food & Beverage computer system for creating units & groups of the items, entering the invoices, preparing portfolios, costing & pricing the recipes, creating inventory locations.",
+          "Able to prepare and evaluate Food and Beverage Reconciliation Reports",
+          "Recognize the significance and role of Food & Beverage information (data, reports) for the managers of tourism and hospitality industry.",
+          "Upon completion of the course, be able to use Food & Beverage Operations’ software appropriately."
+        ],
+        "ectsWorkloadTotal": 155.5,
+        "prerequisiteText": "THM 245",
+        "fetchedAt": "2026-11-30T16:04:57.202Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

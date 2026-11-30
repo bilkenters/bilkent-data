@@ -1,0 +1,506 @@
+{
+  "PHYS 101": {
+    "sections": {"1":"64a387ef3b","2":"64a387ef3b","3":"64a387ef3b","4":"64a387ef3b","5":"64a387ef3b"},
+    "variants": {
+      "64a387ef3b": {
+        "coordinator": "Sevilay Sevinçli",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Quiz","label":"Quiz Total","count":1,"weight":10},
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"Lab work","label":"Lab Grade","count":1,"weight":20}
+        ],
+        "fzText": "Weighted average of the two midterm grade must be at least 30, Laboratory Grade must be at least 60, Class attendance must be at least 70%.",
+        "weekly": [
+          "Introduction, Measurement, Estimating",
+          "Describing Motion: Kinematics in one Dimension",
+          "Kinematics in Two or Three Dimensions; Vectors",
+          "Dynamics: Newton’s Laws of Motion",
+          "Using Newton’s Laws: Friction, Circular Motion, Drag Forces",
+          "Catch up and Review",
+          "Gravitation and Newton’s Synthesis",
+          "Work and Energy",
+          "Conservation of Energy",
+          "Linear Momentum",
+          "Catch up and Review",
+          "Rotational Motion",
+          "Angular Momentum; General Rotation",
+          "Oscillations"
+        ],
+        "textbooks": ["Required - Textbook: D. Giancoli, Physics for Scientists and Engineers with Modern Physics, (5th Ed.), Pearson"],
+        "outcomes": [
+          "Recognize the underlying physical laws leading to various phenomena in basic mechanical systems.",
+          "Analyze problems in basic mechanics by applying universal physical laws using algebra and calculus based mathematics.",
+          "Design and implement lab projects on basic mechanics.",
+          "Communicate the results of a performed experiment effectively by means of a written report and/or a poster."
+        ],
+        "ectsWorkloadTotal": 189,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:46.385Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 102": {
+    "sections": {
+      "1": "84b3feb17f",
+      "2": "84b3feb17f",
+      "3": "84b3feb17f",
+      "4": "84b3feb17f",
+      "5": "84b3feb17f",
+      "6": "84b3feb17f",
+      "7": "84b3feb17f",
+      "8": "84b3feb17f",
+      "9": "84b3feb17f",
+      "10": "84b3feb17f",
+      "11": "84b3feb17f",
+      "12": "84b3feb17f"
+    },
+    "variants": {
+      "84b3feb17f": {
+        "coordinator": "Sevilay Sevinçli",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Quiz","label":"Quiz Total","count":1,"weight":10},
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"Lab work","label":"Lab","count":1,"weight":20}
+        ],
+        "fzText": "Weighted average of the two midterm grade must be at least 30, Laboratory Grade must be at least 60, Class attendance must be at least 70%.",
+        "weekly": [
+          "Electric Charge and Electric Field",
+          "Electric Charge and Electric Field",
+          "Gauss`s law",
+          "Electric Potential",
+          "Capacitance, Dielectrics, Electric Energy Storage",
+          "Catch up and Review",
+          "Electric Current and Resistance",
+          "Direct-Current Circuits",
+          "Magnetism",
+          "Sources of Magnetic Field",
+          "Catch up and Review",
+          "Electromagnetic Induction and Faraday’s Law",
+          "Inductance, Electromagnetic Oscillations, and AC Circuits",
+          "Maxwell’s Equations and Electromagnetic Waves"
+        ],
+        "textbooks": [
+          "Required - Textbook: D. Giancoli, Physics for Scientists and Engineers with Modern Physics, (5th Ed.), Pearson",
+          "Recommended - Textbook: Fundamentals of Physics, Halliday / Resnic / Walker, 6th Edition, Wiley"
+        ],
+        "outcomes": [
+          "Recognize the underlying physical laws leading to various phenomena in basic electricity and magnetism.",
+          "Analyze problems in basic electricity and magnetism by applying universal physical laws using algebra and calculus based mathematics.",
+          "Design and implement lab projects on basic electricity and magnetism.",
+          "Communicate the results of a performed experiment effectively by means of a written report and/or a poster."
+        ],
+        "ectsWorkloadTotal": 189,
+        "prerequisiteText": "MATH 101 or MATH 111 or MATH 113 or PHYS 101 or PHYS 111",
+        "fetchedAt": "2026-11-30T16:05:46.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 124": {
+    "sections": {"1":"dcd336fe31"},
+    "variants": {
+      "dcd336fe31": {
+        "coordinator": "Cemal Yalabık",
+        "assessments": [
+          {"type":"Homework","label":"Total Homework","count":1,"weight":40},
+          {"type":"Term project","label":"Total Project","count":1,"weight":40},
+          {"type":"Presentations","label":"Final Presentation","count":1,"weight":20}
+        ],
+        "fzText": "There is no final exam for this course.",
+        "weekly": [
+          "Introduction, description of work to be carried out. Note that this program will change in relation to the Curriculum schedule. Follow the course web page!",
+          "Literature search",
+          "Planning a project: Hypothesis, analysis/experiment, evaluation",
+          "Introduction to LaTex",
+          "Data visualization",
+          "Numerical modeling",
+          "Data analysis",
+          "Research Ethics",
+          "Scientific writing",
+          "Order of magnitude Physics",
+          "Presentation software",
+          "More advanced project opportunities in the department",
+          "Making effective oral presentations",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Web Link: Please see the detailed syllabus for Spring 2025: www.fen.bilkent.edu.tr/~yalabik/ders/phys_124_25/"],
+        "outcomes": [
+          "Perform a bibliographic search",
+          "Design and conduct a simple experimental or theoretical project",
+          "Perform effective time management for the project.",
+          "Prepare a scientific presentation and a scientific report"
+        ],
+        "ectsWorkloadTotal": 104,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:47.181Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 212": {
+    "sections": {"1":"549f3af199"},
+    "variants": {
+      "549f3af199": {
+        "coordinator": "Onur Tokel",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":25},
+          {"type":"Term project","label":"Term Project","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":5,"weight":10},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":10}
+        ],
+        "fzText": "1 - Must have attended and signed the roster for the weekly meetings with the assistants. If more than two weekly meetings are missed (note that there are no meetings in the first week), this amounts to receiving an FZ grade. 2 - Must have completed the project and presented it on the Demo Day. Non-attendance to the Demo Day without a valid excuse will result in failure from the course. However, since the Demo Day will be during the finals, it will not be possible to assign an FZ grade.",
+        "weekly": [
+          "Introduction",
+          "Relativity",
+          "Waves and Particles I",
+          "Waves and Particles II",
+          "Review and Midterm I",
+          "Bound States: Simple Cases",
+          "Unbound States: Obstacles, Tunneling and Particle-Wave Propagation",
+          "Quantum Mechanics in Three Dimensions and The Hydrogen Atom",
+          "Spin and Atomic Physics",
+          "Statistical Mechanics",
+          "Bonding: Molecules and Solids",
+          "Review and Midterm II",
+          "Particle and Nuclear Physics and Cosmology",
+          "Review"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Modern Physics, Harris, 2nd, Pearson",
+          "Recommended - Textbook: Quantum Physics of Atoms, Molecules, Solids, Nuclei, and Particles, Robert Eisberg and Robert Resnick, 2nd edition, John Wiley & Sons",
+          "Reading - Textbook: University Physics, Bauer, Westfall, 2011, McGraw-Hill",
+          "Reading - Textbook: Modern Physics, Serway, Moses, Moyer, 3rd, Thomson",
+          "Reading - Textbook: The Feynman Lectures in Physics, Richard Feynman, Any"
+        ],
+        "outcomes": [
+          "Interpret and analyse implications of special relativity, including relativity of simultaneity.",
+          "Identify the key experiments that violate laws of classical physics requiring the development of quantum physics.",
+          "Solve the Schrödinger equation in selected simple cases in one dimension.",
+          "Recognize the role of basic principles of quantum physics in development of atomic physics, nuclear physics and condensed matter physics.",
+          "Explain the technological and societal implications of development of quantum physics in the 20th century."
+        ],
+        "ectsWorkloadTotal": 188,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:47.584Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 218": {
+    "sections": {"1":"4e34b02b5f"},
+    "variants": {
+      "4e34b02b5f": {
+        "coordinator": "Haldun Sevinçli",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm II","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Homework","label":"Homework","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": ["Required - Textbook: Classical Dynamics of Particles and Systems, International Edition 5e, Stephen T. Thornton and Jerry B. Marion, 2008/5e, Cengage Learning"],
+        "outcomes": [
+          "Apply Newton's laws to analyze complicated mechanical systems, including plenatary orbits and rigid body rotations.",
+          "State the principle of least action, use it through calculus of variations to obtain Newton's second law.",
+          "Recognize the conservation laws for energy, momentum and angular momentum and link them to symmetries.",
+          "Describe mechanical systems with few degrees of freedom using the Lagrangian formulation.",
+          "Construct the Hamiltonian for simple mechanical systems, contrast the Hamiltonian description with the Lagrangian."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MATH 241",
+        "fetchedAt": "2026-11-30T16:05:48.002Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 242": {
+    "sections": {"1":"677917d8c6"},
+    "variants": {
+      "677917d8c6": {
+        "coordinator": "Aydın Cem Keser",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm-I","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm-II","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz or take home assignments","count":1,"weight":15}
+        ],
+        "fzText": "ATTENDANCE RATE ABOVE 70%.",
+        "weekly": [
+          "Review of linear algebra for physics: inner products, norms, orthogonality, and projections. Eigenvalues and eigenvectors as tools for decoupling physical systems. Arfken: Chapters 2, 5, and 6",
+          "Linear operators and eigenvalue problems. Diagonalization and normal modes. Degeneracy and simultaneous diagonalizability of commuting operators. Defective operators and Jordan canonical form. Physical consequences of non-diagonalizability. Self-adjoint operators and reality of spectra. Arfken: Chapters 5 and 6",
+          "Coordinate systems and transformations. Jacobians and metric factors. Orthogonal curvilinear coordinates and physical interpretation. Arfken: Chapter 3",
+          "Vector calculus in curvilinear coordinates. Gradient, divergence, curl, and Laplacian operators. Integral theorems and physical meaning. Arfken: Chapter 3",
+          "Classification of partial differential equations. Boundary and initial conditions. Physical examples from diffusion, waves, and electrostatics. Arfken: Chapter 9",
+          "Separation of variables as an eigenvalue problem. Orthogonality and completeness of modes. Fourier series in bounded domains. Arfken: Chapters 8, 9, and 19",
+          "Fourier transforms and integral transforms. Convolution theorem and Parseval’s identity. Physical applications to wave and diffusion equations. Arfken: Chapter 20",
+          "Sturm–Liouville theory. Weight functions, eigenfunction expansions, and physical boundary-value problems. Arfken: Chapter 8",
+          "Green’s functions for ordinary and partial differential equations. Operator inversion and physical response functions. Linear response theory*. Conformal mapping methods for two-dimensional Laplace problems*. Arfken: Chapter 10",
+          "Bessel functions*. Radial equations arising from separation of variables in cylindrical geometries. Zeros and orthogonality. Applications to waveguides and circular membranes. Arfken: Chapter 14",
+          "Legendre polynomials and associated Legendre functions*. Spherical harmonics and angular eigenvalue problems. Arfken: Chapter 15",
+          "Hermite polynomials and Hermite functions*. Harmonic oscillator and Gaussian weight functions. Arfken: Chapter 18",
+          "Laguerre and associated Laguerre polynomials*. Radial problems and applications to quantum systems. Arfken: Chapter 18",
+          "Common operator-based and spectral formulation of boundary-value problems in classical and quantum physics. Synthesis of Arfken Chapters 6–10 and 14–20"
+        ],
+        "textbooks": [
+          "Required - Textbook: Mathematical Methods for Physicists, G. B. Arfken, H. J. Weber, and F. E. Harris, 7th edition, Academic Press",
+          "Recommended - Textbook: Mathematical Methods in the Physical Sciences, M. L. Boas, Wiley",
+          "Recommended - Textbook: Mathematical Physics: A Modern Introduction to Its Foundations, S. Hassani, Springer",
+          "Recommended - Textbook: Mathematical Methods for Physics and Engineering, K. F. Riley, M. P. Hobson, and S. J. Bence, Cambridge University Press",
+          "Recommended - Textbook: Mathematical Methods for Physicists : A concise introduction, Tai L. Chow, Cambridge University Press"
+        ],
+        "outcomes": [
+          "Solve advanced problems in single variable calculus regarding series, derivatives and integrals.",
+          "Use cartesian, cylindrical and spherical coordinate systems to describe three dimensional space with vector calculus.",
+          "Solve first and second order linear ordinary differential equations, contrast homogeneous and particular solutions.",
+          "Calculate Fourier series representations of periodic functions.",
+          "Generalize calculus to complex numbers, identify the properties of analytic functions.",
+          "Use Cauchy's residue theorem to evaluate integrals.",
+          "Use special functions and orthogonal polynomials to solve physics problems."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "MATH 241",
+        "fetchedAt": "2026-11-30T16:05:48.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 316": {
+    "sections": {"1":"272912a398"},
+    "variants": {
+      "272912a398": {
+        "coordinator": "Cemal Yalabık",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"1.exam","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"2.exam","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"final exam","count":1,"weight":35},
+          {"type":"Homework","label":"Total Homework","count":1,"weight":15}
+        ],
+        "fzText": "An average of 34 or higher from the two midterm exams, 6 or less hours of missed classes",
+        "weekly": [
+          "Brief survey of Magnetostatics, Maxwell's Equations and Conservation Laws",
+          "EM Waves -- in Vacuum",
+          "EM Waves -- in Vacuum (Cont'd)",
+          "EM Waves -- Reflection & Refraction",
+          "EM Waves -- Waveguides",
+          "EM Cavities & MT-1",
+          "EM Waves -- Material Absorption & Dispersion",
+          "Potentials & Radiation",
+          "Radiation",
+          "Radiation (Cont'd)",
+          "Special Theory of Relativity -- Postulates & MT-2",
+          "Holiday & STR -- Space-time",
+          "STR -- Relativistic Kinematics & Dynamics & Holiday",
+          "STR -- Relativistic Electrodynamics"
+        ],
+        "textbooks": ["Required - Web Link: Detailed course syllabus for Spring 2025: www.fen.bilkent.edu.tr/~yalabik/ders/phys_316_25/","Required - Textbook: Introduction to Electrodynamics, Griffiths"],
+        "outcomes": [
+          "Recognize Maxwell's equations as the basis of all electromagnetic phenomena.",
+          "Use vector calculus tools to describe Electric and Magnetic fields in time dependent situations.",
+          "Derive the electromagnetic wave equation from Maxwell’s equations.",
+          "Identify different regions in the electromagnetic spectrum from Gamma rays to Radio waves.",
+          "Connect material properties of susceptibility and permeability to wave propagation and speed of light in materials.",
+          "Recognize the electromagnetic wave equation as the basis of optical phenomena including reflection, refraction and polarization.",
+          "Analyze Maxwell’s equations for a single source to derive Lorentz transformations of special relativity.",
+          "Use the concept of retarded potentials to express electromagnetic fields in the far field.",
+          "Qualitatively describe the properties of radiation from a classical emitter, such as an antenna."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "PHYS 315",
+        "fetchedAt": "2026-11-30T16:05:48.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 326": {
+    "sections": {"1":"db144d0df8"},
+    "variants": {
+      "db144d0df8": {
+        "coordinator": "Cemal Yalabık",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midertm I","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm II","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Performance","label":"Homework+Quiz+Performance","count":1,"weight":5}
+        ],
+        "fzText": "At least 35% from the first and second exams. No more than 6 hours of lectures may be missed.",
+        "weekly": [
+          "General theory of angular momentum. Spin states.",
+          "General theory of angular momentum. Spin states.",
+          "Direct-product spaces for composite systems. Entangled states. Coupling of angular momenta.",
+          "Permutational symmetry for systems of identical particles.",
+          "Introduction to quantum statistical mechanics. Fermi-Dirac and Bose-Einstein distributions.",
+          "Time independent Perturbation Theory - The non-degenerate case",
+          "Time independent Perturbation Theory - The non-degenerate case",
+          "Time independent Perturbation Theory - The degenerate case",
+          "Applications of perturbation theory",
+          "Variational method",
+          "Applications of variational method: Helium atom, Hartree-Fock equations.",
+          "Scattering Theory.",
+          "Scattering theory.",
+          "Time-dependent perturbation theory and applications"
+        ],
+        "textbooks": [
+          "Required - Textbook: Introduction to Quantum Mechanics, Griffiths , Latest edition",
+          "Recommended - Textbook: Introduction to Quantum Mechanics, Griffiths and Schroeter",
+          "Required - Web Link: See detailed syllabus for Spring 2025: www.fen.bilkent.edu.tr/~yalabik/ders/phys_326_26/"
+        ],
+        "outcomes": [
+          "Recognize the Hamiltonian evolution and projective measurements as the basis of quantum phenomena.",
+          "Develop methodologies to attack these cases",
+          "Perform required operations related to methodologies",
+          "Produce and interpret results related to these problems",
+          "Discuss how outcomes may be related present and future technologies"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "PHYS 325",
+        "fetchedAt": "2026-11-30T16:05:49.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 334": {
+    "sections": {"1":"761527f7e5"},
+    "variants": {
+      "761527f7e5": {
+        "coordinator": "Bilal Tanatar",
+        "assessments": [
+          {"type":"Midterm","label":"First Exam","count":1,"weight":15},
+          {"type":"Midterm","label":"Second Exam","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":30},
+          {"type":"Quiz","label":"Total Quiz","count":1,"weight":30},
+          {"type":"Homework","label":"","count":1,"weight":5}
+        ],
+        "fzText": "1) 75% attendance in lectures, 2) a weighted average of at least 30% in midterms, 3) not miss more than two homework assignments, 4) an average of at least 30% in quizzes, and 5) not miss more than 2 quizzes.",
+        "weekly": [
+          "Nature and scope of thermodynamics, extensive and intensive properties, equilibrium states, quasi-static processes, modes of energy transfer, first law of thermodynamics.",
+          "Exact differentials, thermodynamic derivatives and response coefficients, entropy and second law of thermodynamics. Postulates of Gibbsian Thermodynamics.Fundamental equation.",
+          "Maximum entropy principle. Legendre transforms, free energies, minimum principles. Stability conditions.",
+          "Basic notions of probability, statistical entropy, entropy maximum principle. Combinatorics.",
+          "Postulates of Statistical Mechanics: Ergodic hypothesis, principle of a priori equal probabilities. Ensembles. Microcanonical ensemble.",
+          "Einstein model of crystals, simple model of paramagnetism, negative absolute temperature. Density of states. Classical phase-space calculation of density of states.",
+          "Canonical ensemble.",
+          "Quantum-mechanical and classical calculation of canonical partition function for simple models.",
+          "Grandcanonical ensemble. Simple models of adsorption.",
+          "General ensemble theory. Fluctuations and thermodynamic equivalence of ensembles.",
+          "Systems of identical particles. Permutational symmetry. Symmetric and anti-symmetric states.",
+          "Classical ideal gases: vibrational and rotational partition functions for diatomic and polyatomic gases. Nuclear-spin statistics.",
+          "Quantum statistics. Fermi-Dirac and Bose-Einstein distributions. Classical limit of quantum statistics.",
+          "Quantum ideal gases"
+        ],
+        "textbooks": [
+          "Required - Textbook: Thermal Physics, Ralph Baierlein, 2001, Cambridge University Press",
+          "Recommended - Textbook: An Introduction to Thermal Physics, Daniel V. Schroeder, 2000, Addison Wesley Longman",
+          "Recommended - Textbook: Concepts in Thermal Physics, S. J. Blundell and K. M. Blundell, 2006, Oxford University Press"
+        ],
+        "outcomes": [
+          "Recognize that the microscopic basis of thermodynamics can be formulated in terms of the laws of classical or quantum mechanics",
+          "Explain the connection between statistical descriptions and macroscopic observables using microcanonical, canonical and grand canonical ensembles.",
+          "Use numerical calculations to obtain macroscopic variables for simple model systems in statistical physics",
+          "State the meaning of Boltzmann factors for microscopic states and relate them to the partition function.",
+          "Generalize statistical description of classical gas to quantum ideal gases.",
+          "Use the concept of entropy to classify reversible and irreversible changes.",
+          "Interpret a given phase diagram, identifying critical points and first and second degree phase transitions."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MATH 242 and PHYS 212 and PHYS 242",
+        "fetchedAt": "2026-11-30T16:05:49.587Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 374": {
+    "sections": {"1":"9d57659915"},
+    "variants": {
+      "9d57659915": {
+        "coordinator": "Onur Tokel",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Lab work","label":"Total lab grade","count":1,"weight":90}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Lab Safety, term projects, introduction to Labview",
+          "Data reduction: uncertainties in measurement",
+          "Probability distributions, error analysis, least squares fit to a straight line, correlation",
+          "Central limit theorem and probability",
+          "Thermal radiation and thermometry",
+          "Interference and diffraction",
+          "Electron diffraction from crystals",
+          "Quantum eraser",
+          "Light sources, detectors",
+          "Optical spectroscopies",
+          "Mechanical oscillations",
+          "Franck-Hertz experiment",
+          "Photoelectric effect",
+          "Electron spin resonances"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Exp. Physics, R.A.Dunlap",
+          "Recommended - Textbook: Introduction to Optics, Frank Pedrotti",
+          "Recommended - Textbook: Data Reduction and Error Analysis for the Physical Sciences, P.R. Bevington, D. K. Robinson"
+        ],
+        "outcomes": [
+          "Set up an appropriate laboratory investigation addressing the principles and applications of an area of physics.",
+          "Employ experimental apparatuses, make accurate physical measurements, and charaterize experimental uncertainty.",
+          "Incorporate the use of computer-based technology in analysis and interpretation of data.",
+          "Design basic electronic circuits for measurements of physical quantities.",
+          "Conduct and/or design and implement lab projects on modern physics.",
+          "Communicate the results of a performed experiment effectively by means of a written report."
+        ],
+        "ectsWorkloadTotal": 193,
+        "prerequisiteText": "PHYS 212",
+        "fetchedAt": "2026-11-30T16:05:49.984Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 453": {
+    "sections": {"1":"a0638591b2"},
+    "variants": {
+      "a0638591b2": {
+        "coordinator": "Ali Ulvi Yılmazer",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"1.Midterm","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"2.Midterm","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Final Exam","count":1,"weight":15},
+          {"type":"Homework","label":"10 Homeworks","count":1,"weight":50}
+        ],
+        "fzText": "This is an elective course , therefore the students are expected to attend all the lectures . To avoid FZ you must attend at least 80% of the lectures . Moreover , your 1.Midterm+2.Midterm average must be above 30 , and your homework average must be above 50.",
+        "weekly": [
+          "Historical introduction",
+          "Nuclear Phenomenology",
+          "Elementary Particle Dynamics",
+          "Elementary Particle Dynamics",
+          "Overview of Relativity",
+          "Symmetry",
+          "Symmetry",
+          "Bound States",
+          "Bound States/Feynman Calculus",
+          "Feynman Calculus",
+          "Models and Theories of Nuclear Physics .",
+          "April 27-May 01 Applications of Nuclear Physics",
+          "Quantum Electrodynamics",
+          "Quantum Electrodynamics."
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Elementary Particles, D. Griffiths, 2.Ed., Wiley","Required - Textbook: B. R. Martin, Nuclear and Particle Physics (some chapters), 2019 3rd Edition, Wiley"],
+        "outcomes": [
+          "Interpret the fundamental physical laws in the fields of nuclear physics and elementary particles",
+          "Gain ability to analyse and solve problems in the physics of nuclear and elementary particles fields .",
+          "* Analyze and comment on the results of the assigned problems and projects ."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "PHYS 325",
+        "fetchedAt": "2026-11-30T16:05:50.383Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

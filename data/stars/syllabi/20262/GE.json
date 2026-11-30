@@ -1,0 +1,66 @@
+{
+  "GE 301": {
+    "sections": {
+      "1": "8c5e999ad6",
+      "2": "8c5e999ad6",
+      "3": "8c5e999ad6",
+      "4": "8c5e999ad6",
+      "5": "8c5e999ad6",
+      "6": "8c5e999ad6",
+      "7": "8c5e999ad6",
+      "8": "8c5e999ad6",
+      "9": "8c5e999ad6",
+      "10": "8c5e999ad6",
+      "11": "8c5e999ad6",
+      "12": "8c5e999ad6",
+      "13": "8c5e999ad6",
+      "14": "8c5e999ad6",
+      "15": "8c5e999ad6",
+      "16": "8c5e999ad6",
+      "17": "8c5e999ad6"
+    },
+    "variants": {
+      "8c5e999ad6": {
+        "coordinator": "Emine Öncüler Yayalar",
+        "assessments": [
+          {"type":"Final","label":"","count":1,"weight":35},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":20}
+        ],
+        "fzText": "In order to be admitted to the final and not get an FZ, you must achieve at least 9 out of 25 marks from the Midterm Exam.",
+        "weekly": [
+          "Introduction to Science, Technology, and Society",
+          "Critical Approaches to Technology and Science",
+          "Science, Technology, and Society: Social Perspectives",
+          "History of Technology and Science (Technological Momentum)",
+          "Philosophical Perspectives on Technology (Actor Network Theory)",
+          "Politics of Technology",
+          "Ethics and Responsibility in Technology and Science",
+          "Conceptual Map Exercise (Revision)",
+          "Algorithms and AI (I)",
+          "Algorithms and AI (II)",
+          "Surveillance and Society in the Digital Age",
+          "Special Topics I",
+          "Special Topics II",
+          "Politics of Technological Design"
+        ],
+        "textbooks": ["Required - Reading: Various titles","Recommended - Reading: Various titles","Required - Lecture Notes:"],
+        "outcomes": [
+          "Apply ethical codes to technological scenarios",
+          "Use case studies to examine technological trajectories and outcomes",
+          "Assess the role that different stakeholders play in shaping technology",
+          "Describe how Science, Technology and Society (STS) approaches and multiple disciplinary efforts can lead to alternative technical outcomes",
+          "Recognize how historical insights may be used in engineering practice and design skills",
+          "Produce a term project",
+          "Research appropriate academic and web sources for the term project",
+          "Work on a group project"
+        ],
+        "ectsWorkloadTotal": 107,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:06.381Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "COMD 102": {
+    "sections": {"1":"e11299fc25","2":"e11299fc25","3":"e11299fc25","4":"e11299fc25"},
+    "variants": {
+      "e11299fc25": {
+        "coordinator": "Jülide Akşiyote Görür",
+        "assessments": [
+          {"type":"Project","label":"","count":1,"weight":60},
+          {"type":"Portfolio","label":"Revised Projects","count":1,"weight":20},
+          {"type":"Weekly Reports","label":"Artistic Research / Written Assignments","count":1,"weight":10},
+          {"type":"Final","label":"Jury","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to course material",
+          "Introduction to Color Wheel / Color Combinations / Analysis of Color and Form",
+          "Layout Design in Color Photography - Still Life, Flat Lay exercises / Opacity vs Transparency in Color",
+          "Deconstructed Image / Dada Poem",
+          "Dada Collage / Decoding the graphic design of the Avant-Garde Art Movements",
+          "Avant-Garde Art Movement Poster Design",
+          "Decoding the Contemporary Poster Design / Introduction to Modernist Photography",
+          "Ramadan Holiday - No class",
+          "Modernist Photography: Focus on form, composition, and experimentation / Exhibition Poster Design",
+          "Expression of self through Letter Design, Self Portrait / Introduction to Page Design",
+          "Storytelling - Studying the film genres and styles / Toy Story / Movie Poster Design",
+          "Expressive graphic design styles / Poster Design / Social Awareness Project",
+          "Revisions of the Projects / Exhibition Display",
+          "Making of the Final Portfolio"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Apply knowledge, realize ideas and produce work to be critiqued in class. Able to produce innovative works of visual design. Works independently; and in harmony and productively with other when working in a group.",
+          "Possesses knowledge about research methods. Possesses knowledge about interdisciplinary interaction for the related field of art.",
+          "Recognize and evaluate interaction among sub-disciplines of art and design, able to produce innovative works of visual design. Ability to effectively present work to target audiences",
+          "Produce work in a limited time, test problem solving skills and previously learned information"
+        ],
+        "ectsWorkloadTotal": 252,
+        "prerequisiteText": "COMD 101",
+        "fetchedAt": "2026-11-30T16:04:17.987Z"
+      }
+    },
+    "fetched": ["1","3","4"]
+  },
+  "COMD 203": {
+    "sections": {"1":"497173bcfb","2":"497173bcfb"},
+    "variants": {
+      "497173bcfb": {
+        "coordinator": "Burak Özçetin",
+        "assessments": [
+          {"type":"Preparation/participation","label":"In-class participation","count":1,"weight":15},
+          {"type":"Homework","label":"Assignment (Group Project)","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Greater than 70% overall attendance by the final day of classes GRADES: The performances will be graded with help of the grading scale defined on https://comd.bilkent.edu.tr/comd-grading-scales/",
+        "weekly": [
+          "Course Introduction / Syllabus / Overview of basics around studying media",
+          "Research Methods & Skills in Media Studies: Jane Stokes, \"Analysing Media and Cultural Texts\", How To Do Media & Cultural Studies",
+          "Semiotics-1: Daniel Chandler, SEMIOTICS FOR BEGINNERS, \"Introduction\"",
+          "Semiotics-2: Daniel Chandler, SEMIOTICS FOR BEGINNERS, “Signs” & “Denotation, Connotation and Myth”",
+          "Narratives-1: Gill Branston & Roy Stafford, \"Narratives,\" The Media Student’s Book, 5th ed.",
+          "Narratives-2: “Transmedia Storytelling 101” & C. A. Scolari, \"Transmedia Storytelling: Consumers, Narrative Worlds, and Branding in Contemporary Media Production”",
+          "Genre-1: Gill Branston & Roy Stafford, “Genres and Other Classifications”, The Media Student’s Book, 5th ed., Thomas Schatz, “Film Genre and the Genre Film”, Richard Dyer, “Entertainment and Utopia”",
+          "Genre-2: Screening TBD & midterm review / midterm",
+          "Stardom, Celebrity & Authorship: Christine Geraghty, “Re-examining Stardom”, Frame By Frame: Auteur Theory (online), Frame By Frame: Auteur Theory, ONLINE: https://www.youtube.com/watch?v=mWzPIuXUwpI",
+          "Discourse, Ideology & Hegemony-1: Gill Branston & Roy Stafford, “Ideologies and Discourses”, The Media Student’s Book, 5th ed.",
+          "Discourse, Ideology & Hegemony-2: Stuart Hall, \"Encoding/Decoding\" & Judith Williamson, \"Meaning and Ideology\" & Screening TBD",
+          "Representation-1: Paul Long and Tim Wall, “Media Representations”, Media Studies: Texts, Production, Context, 2nd ed. & Stuart Hall, Representation and the Media ONLINE: https://vimeo.com/191647636",
+          "Representation-2: Gender Inequality Report (films 2007-2014) & Group Workshop – Content analysis & close reading group project meetings",
+          "POSTER and ORAL PRESENTATION SESSIONS – conference style, during class hours"
+        ],
+        "textbooks": ["Required - Reading: Consult the course Moodle page for a complete required bibliography."],
+        "outcomes": [
+          "Define key terms, theories, and practices related to media production and media studies",
+          "Design and complete a research project using close reading or content analysis",
+          "Strengthen oral and written communication skills"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:17.583Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "COMD 204": {
+    "sections": {"1":"1f2d5d620a","2":"1f2d5d620a"},
+    "variants": {
+      "1f2d5d620a": {
+        "coordinator": "Burak Özçetin",
+        "assessments": [
+          {"type":"Preparation & Participation","label":"Preparation & Participation","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Term project","label":"Two components to be submitted throughout the term","count":2,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Course agenda, goals and procedures",
+          "Media technology",
+          "Media effect",
+          "Media effect v2",
+          "Media influence/influencers",
+          "Communication as practice, action, and interaction",
+          "Media audiences",
+          "Media as business",
+          "Media as business V2",
+          "Media and surveillance",
+          "Media as spectacle",
+          "research project presentations",
+          "research project presentations",
+          "research project presentations"
+        ],
+        "textbooks": ["Required - Textbook: Communication Theory for Humans, O'Boyle, N., 2022","Required - Textbook: The Media Student's Book, Gill Branston and Roy Stafford, 2016, Routledge"],
+        "outcomes": [
+          "Defining the basic concepts and fundamental debates in the communication theory.",
+          "Understand and explain the importance of ownership structure and government regulation in the media industry",
+          "Developing a critical understanding of new media technologies and be able to identify their limitations and strengths."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "COMD 203",
+        "fetchedAt": "2026-11-30T16:04:18.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 210": {
+    "sections": {"1":"4cb2416e67","2":"4cb2416e67","3":"4cb2416e67","4":"4cb2416e67","5":"4cb2416e67"},
+    "variants": {
+      "4cb2416e67": {
+        "coordinator": "Fulten Larlar",
+        "assessments": [
+          {"type":"Homework","label":"Writing Exercises","count":1,"weight":15},
+          {"type":"Verbal Presentation","label":"Pitches and Story Outlines","count":1,"weight":10},
+          {"type":"1st Draft Script","label":"","count":1,"weight":10},
+          {"type":"2nd Draft Script","label":"","count":1,"weight":10},
+          {"type":"3rd Draft Script","label":"","count":1,"weight":20},
+          {"type":"Final Juried Pitch","label":"","count":1,"weight":25},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Screenwriting",
+          "Idea Generation / Premise",
+          "Creating a Character / Writing Character Descriptions",
+          "Classical Narrative Structure / Conflict",
+          "Engaging Openings / Setting the Scene",
+          "Theme / Genre / Pitching Technique",
+          "Story Presentations and Class Feedback",
+          "Script Formatting / Story Ideas Progress Session",
+          "Dialogue: How People Really Speak / Subtext",
+          "First Draft Screenplays Assesment",
+          "Second Draft Presentations and Feedback",
+          "A/V Script Formatting",
+          "Script Progress Meetings",
+          "Practice Pitch Meetings"
+        ],
+        "textbooks": ["Recommended - Textbook: See list posted on Moodle"],
+        "outcomes": [
+          "Design a visual and written presentation and prepare a pitch proposal for a completed screenplay",
+          "Demonstrate knowledge and experience in various forms of creative writing",
+          "Produce an original classical narrative short screenplay. Demonstrate knowledge of and apply various storytelling techniques."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:19.589Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "COMD 282": {
+    "sections": {"1":"cf82ef61a0","2":"cf82ef61a0","3":"cf82ef61a0","4":"cf82ef61a0"},
+    "variants": {
+      "cf82ef61a0": {
+        "coordinator": "Boran Aksoy",
+        "assessments": [
+          {"type":"Term project","label":"Final Project","count":1,"weight":40},
+          {"type":"Midterm:Practical (skills)","label":"Midterm","count":1,"weight":15},
+          {"type":"Studio work","label":"Exercises","count":1,"weight":35},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10}
+        ],
+        "fzText": "If you miss more than 30% (15 hours in total) of the classes this term without official excuse documentation, you will automatically fail the class. The total of your Exercises, Projects & Midterm should be at least 25/60 points in order to qualify for the Final Project.",
+        "weekly": [
+          "Introduction to the Course",
+          "Pre-Production & Development Phase I: Getting started. The production office. The story.",
+          "Pre-Production Phase II: Pre-production Tasks, Crewing, Location",
+          "Pre-Production Phase III: Casting. The script.",
+          "Rehearsals, Tests, and Settings",
+          "Mini Project Midterm",
+          "Production Phase I",
+          "Production Phase II",
+          "Production Phase III",
+          "Post-Production Phase: Rough Cut",
+          "Post-Production Phase II: Fine Cut, FX, Sound Design, Titles, Promotion Design",
+          "Post-Production Phase III: Final Mix, Promotion",
+          "Finishing and Delivery",
+          "Wrap Up and GALA screening"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to produce effective and innovative works of visual design using various media",
+          "Students will participate in critical discourse through multimedia collaborative projects",
+          "Students will experience curatorial skills with media-based project exhibition"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "COMD 205 or COMD 281",
+        "fetchedAt": "2026-11-30T16:04:19.984Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "COMD 290": {
+    "sections": {"1":"ccd1b4ec24"},
+    "variants": {
+      "ccd1b4ec24": {
+        "coordinator": "Ufuk Önen",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Reports on Internship","count":1,"weight":50},
+          {"type":"Report on Field Work","label":"Diary","count":1,"weight":10},
+          {"type":"Report on Field Work","label":"Summer practice report","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Internship",
+          "Internship",
+          "Internship",
+          "Preliminary report",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Report on internship",
+          "Report on field work",
+          "Report on fieldwork",
+          "Evaluation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Gain hands on experience in a real work setting",
+          "Learn about communication practices",
+          "Develop work discipline and stamina",
+          "Experience how the work environemnet and the industry practices are in reality",
+          "Link theoretical knowledge with practice",
+          "Apply concepts, skills you learned in class to real communication projects and in real life communication settings"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": "COMD 204",
+        "fetchedAt": "2026-11-30T16:04:20.400Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 302": {
+    "sections": {"1":"e42304d366"},
+    "variants": {
+      "e42304d366": {
+        "coordinator": "Özen Baş",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Research paper and in-class presentation","label":"","count":1,"weight":25}
+        ],
+        "fzText": "Greater than 70% overall attendance AND a grade average above 50% by the final day of classes.",
+        "weekly": [
+          "Course Introduction, Foundations, and Expectations",
+          "Political Communication, Democracy, and Media",
+          "Studying Political Communication",
+          "Media and Political Knowledge",
+          "Agenda-Setting and Issue Visibility",
+          "Framing and Meaning in Political Communication",
+          "Biases, the Beholder, and Partisan Psychology",
+          "Midterm Review and Midterm Exam",
+          "Political Leaders, Rhetoric, and Digital Communication",
+          "Political News Bias, Trust, and Interpretation",
+          "Gender, Representation, and Inequality in Political Communication",
+          "Campaigns, Political Advertising, and Participation",
+          "In-Class Conference-Style Oral Presentations",
+          "Poster Presentations, Final Exam Review, and Course Synthesis"
+        ],
+        "textbooks": ["Required - Textbook: The Dynamics of Political Communication: Media and Politics in a Digital Age (3rd ed.). , Perloff, R.M, 2021, Routledge"],
+        "outcomes": [
+          "Gaining comprehensive knowledge on key terms, theories and being able to discuss recent examples related to media, politics and society",
+          "Being proficient in conducting a research project using academic literature review and being able to critical engage with theories through applying real world examples",
+          "Strengthening oral and written communication skills about political communication"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:20.782Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 308": {
+    "sections": {"1":"d54bc49817"},
+    "variants": {
+      "d54bc49817": {
+        "coordinator": "Melih Aydınat",
+        "assessments": [
+          {"type":"Case study","label":"Multi-Camera Case Study","count":1,"weight":10},
+          {"type":"Quiz","label":"Multi-Camera Quiz","count":2,"weight":10},
+          {"type":"Studio work","label":"Concert Live Recording - Camera Skills & Live Mix","count":1,"weight":20},
+          {"type":"Studio work","label":"Multi Camera Production & Directing - Live Orchestra","count":1,"weight":20},
+          {"type":"Final:Practical(skills)","label":"The Main Multi-Camera Production Event","count":6,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to COMD 308, theme and workflow, scheduling and pre-planning",
+          "Technology Basics & Case Study I: Classic Music Concert",
+          "The Multi-camera Shoot Day Basic Skills & Operations, Review of technology basics",
+          "Pre-Production Picture Making and Composition & Rehearsals/Recordings",
+          "Working in a Team & Operational Skills II Production Classic Music Concert I - Orchestra Live Recording and Mix",
+          "Production Analysis, Camera Placing, setups, Orchestra Live Recording and Mix",
+          "Rehearsals & Reviews / Location Practice / Exercises",
+          "Production Classic Music Concert II",
+          "Editorial Works – Multi-Camera Live Recording for Editing",
+          "The Main Event: Production Scenarios, types and genres, strategies",
+          "The Main Event II – Multi – Camera Post Production",
+          "Multicamera Production Studio Setup",
+          "Final Concert",
+          "Wrap Up and Final Edit"
+        ],
+        "textbooks": [
+          "Required - Textbook: Mastering MultiCamera Techniques from Preproduction to Editing and Deliverables, Mitch Jacobson, 2010, Focal Press",
+          "Required - Textbook: Studio and Outside broadcast camerawork, 2001, Focal Press"
+        ],
+        "outcomes": [
+          "Learn writing skills - Students will learn to write concept documents, camera scripts and running orders.",
+          "Learn technical skills - Operation of video production and live-production equipment.",
+          "Understand and appreciate television production - The television industry, programs, movers and shakers, trends.",
+          "Understand and apply good composition principles and design - Camera setups, shootings and production graphics.",
+          "Understand and apply the production process and its relationship with different program formats - Through research, planning, rehearsals, production and post-production.",
+          "Learn to take different tasks in teamwork and exhibit professional communication."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:21.186Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 321": {
+    "sections": {"1":"5c6097ac6b"},
+    "variants": {
+      "5c6097ac6b": {
+        "coordinator": "Colleen Bevin Kennedy-Karpat",
+        "assessments": [
+          {"type":"Homework","label":"Online","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Project","label":"Video Essay","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":30}
+        ],
+        "fzText": "MUST submit video essay assignment, complete the midterm exam, AND meet or exceed 60% overall class attendance.",
+        "weekly": [
+          "Introduction",
+          "Mise-en-scène",
+          "Cinematography",
+          "Editing",
+          "Sound",
+          "Narrative",
+          "MIDTERM EXAM",
+          "Videographic Criticism",
+          "Genre & Ideology",
+          "Documentary & Essay",
+          "WORKSHOP - VIDEO ESSAYS (In groups)",
+          "Social Contexts",
+          "Television: Turkish TV",
+          "COURSE REVIEW"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The Film Experience: An Introduction, Patricia White and Timothy Corrigan, 2012 (3rd Edition)",
+          "Recommended - Textbook: Film: A Critical Introduction, Maria Pramaggiore and Tom Wallis, 3rd Edition (2005), Laurence King",
+          "Recommended - Textbook: Film Art: An Introduction, David Bordwell & Kristin Thompson, 8th Edition, 2008, New York: McGraw- Hill",
+          "Recommended - Textbook: Introduction to Film Studies, Jill Nelmes, 5th Edition, 2011, London: Routledge"
+        ],
+        "outcomes": [
+          "Demonstrate proficiency in terminology related to film form and analysis",
+          "Analyze and interpret moving image texts; effectively present analysis to peers",
+          "Demonstrate knowledge of basic concepts regarding visual literacy and analytical skills"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:21.585Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 322": {
+    "sections": {"1":"b63654cd41"},
+    "variants": {
+      "b63654cd41": {
+        "coordinator": "Ruochen Bo",
+        "assessments": [
+          {"type":"Essay","label":"In-class quiz and analysis #1","count":1,"weight":15},
+          {"type":"Project","label":"Assignment #2","count":1,"weight":15},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":10}
+        ],
+        "fzText": "No more than 8 hours of absences, plus completion of all assignments, in-class quizzes, and the midterm exam before the next-to-last day of classes.",
+        "weekly": [
+          "Film as Art and Language: An Introduction",
+          "Munsterberg, Psychology, and Expressionism",
+          "The Face, the Emotive Images, and Impressionism",
+          "Soviet Montage: Image and Thought",
+          "Realism, Reality, and the Real",
+          "The Theater and the Spectator: the Apparatus Theory",
+          "The Gaze, Desire, and Cinematic Psychoanalysis",
+          "Auteur Politics",
+          "National and Transnational Cinema",
+          "The Limits and Possibilities of Genre",
+          "Modernism and Postmodernism",
+          "Posthumanism and Environmental Humanities",
+          "Posthumanism and Feminism",
+          "New Media and The Digital Turn"
+        ],
+        "textbooks": [
+          "Required - Reading: See course Moodle page for detailed reading schedule & bibliography information",
+          "Required - Textbook: Film Screenings, All required films will be screened outside of class to be viewed on your own"
+        ],
+        "outcomes": [
+          "Develop basic literacy in film theory",
+          "Apply critical and theoretical concepts to film texts",
+          "Analyze and interpret films using various theoretical approaches",
+          "Strengthen critical thinking, discussion, and writing skills"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:21.997Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 354": {
+    "sections": {"1":"b96ce62906"},
+    "variants": {
+      "b96ce62906": {
+        "coordinator": "Jülide Akşiyote Görür",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"Presentations","label":"Research and idea presentation of the final project","count":1,"weight":10},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":25},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"1st Report- \"MDA analysis of a game.\" 2nd Report-\"Report on the outcomes of the in-class workshop\"","count":2,"weight":20}
+        ],
+        "fzText": "The total grade points of Papers, Presentation and Midterm exam should be at least 25 AND students need to attend at least 70% of all the lectures in order to qualify for the Final Project.",
+        "weekly": [
+          "Introduction to the course. Brief Description of Video Games and other media. Discussions. (For Next Week: A Short And Simple Definition Of What A Videogame Is - Nicolas Esposito | Optional: What Is Video Game Culture? Cultural Studies and Game Studies - Adrienne Shaw)",
+          "Definition of Video Games and introduction to gaming terminologies. (For Next Week: A History Of Digital Games - John Kirriemuir | Optional: The Video Game Theory Reader (Introduction) - Mark J.P. Wolf, Bernard Perron)",
+          "History of Video Games and Gaming (For Next Week: MDA - Robin Hunicke, Marc LeBlanc, Robert Zubek | Optional: Defining Game Mechanics - Miguel Sicart)",
+          "Discussing Game Mechanics / Game Dynamics with examples from different video game genres (For Next Week: Hamlet On The Holodeck, Chapter 5 - Janet Murray | Optional: On Games and Links: Extending the Vocabulary of Agency and Immersion in Interactive Narratives - Stacey Mason)",
+          "Experience: Agency and Immersion (For Next Week: From Game-Story to Cyberdrama - Janet Murray | Optional: Game Design as Narrative Architecture - Henry Jenkins)",
+          "Narrative in games. Linearity / Non-Linearity / Multi-Linearity in video games",
+          "Student Presentations",
+          "Spring Break",
+          "Midterm Exam (For Next Session: Introduction to game analysis (Chapter 1) - Clara Fernández-Vara & Game Analysis - Mia Consalvo & Nathan Dutton |Optional: Towards an Ontological Language for Game Analysis - Jose P. Zagal et al.)",
+          "Forward to Game Analysis (For Next Week: Fear of Failing? The Many Meanings of Difficulty in Video Games - Jesper Juul | Optional: Unit Operations: An Approach to Videogame Criticism (Ch.4-5) - Ian Bogost)",
+          "Critical Approach to Gameplay. (For Next Week: Play as Research: The Iterative Design Process - Eric Zimmerman |Optional: Games, Design and Play (Chapter 5) - Colleen Macklin & John Sharp & Game Feel (Chapter 4) - Steve Swink)",
+          "Fundamentals of Game Design",
+          "Final Project, Experience Design. First Iteration. Group Testing. GDD (Alpha)",
+          "Final Project, Second Iteration. Testing. GDD (Beta)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Participate in work with teammates from other disciplines",
+          "Demonstrate knowledge on the field and contemporary issues regarding games and gaming",
+          "Use appropriate media to communicate ideas throughout the design process"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:22.400Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 355": {
+    "sections": {"1":"6e1dd4031b","2":"6e1dd4031b"},
+    "variants": {
+      "6e1dd4031b": {
+        "coordinator": "Boran Aksoy",
+        "assessments": [
+          {"type":"In-class participation","label":"In-Class Participation","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Homework","label":"Case Studies and Homework","count":5,"weight":35},
+          {"type":"Presentations","label":"In-Class Presentation for the Final Project","count":1,"weight":10},
+          {"type":"Project","label":"Digital Marketing Communications Project","count":1,"weight":20}
+        ],
+        "fzText": "This course has midterm exam. Minimum requirements to attend final project is 35/70. Students will also be part of a group to for the final project.",
+        "weekly": [
+          "The Digital Marketing Landscape & Fundamentals",
+          "Consumer Behavior & Market Segmentation",
+          "Content Marketing, Storytelling & Brand Voice",
+          "SEO & Organic Growth Strategies, AI Search Optimization",
+          "Social Consumers/Digital Identity/Roger's Diffusion of Innovations/Wired World",
+          "Social Media Strategy & Performance Metrics",
+          "MIDTERM EXAM",
+          "Influencer Marketing & User-Generated Content (UGC)",
+          "Social Media Advertising (Meta, LinkedIn, TikTok, YouTube)",
+          "E-Commerce Growth & Conversion Optimization",
+          "Digital Strategy Development",
+          "Digital Strategy Development",
+          "Digital Strategy Development",
+          "Final Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Digital Marketing: Strategy, Implementation and Practice, Dave Chaffey, Fiona Ellis-Chadwick, 8th Edition, Pearson Education"],
+        "outcomes": [
+          "Understanding the fundamental principles of digital marketing and its evolution",
+          "Knowing effective strategies using owned, earned, and paid media",
+          "Analyzing key performance indicators (KPIs) and optimize digital campaigns",
+          "Applying SEO, content marketing, and AI-driven search optimization",
+          "Designing social media and influencer marketing strategies",
+          "Implementing e-commerce growth and conversion optimization techniques",
+          "Creating a data-driven digital strategy for a real-world brand"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "COMD 203",
+        "fetchedAt": "2026-11-30T16:04:23.586Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "COMD 356": {
+    "sections": {"1":"3d0c88a0ec","2":"3d0c88a0ec"},
+    "variants": {
+      "3d0c88a0ec": {
+        "coordinator": "Andreas Treske",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"Homework","label":"Assignment","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Practical(skills)","label":"Final Presentations","count":1,"weight":35}
+        ],
+        "fzText": "Minimum 34 points in SAPS before final. 70% attendance.",
+        "weekly": [
+          "Introduction",
+          "Mediated Worlds",
+          "The Network Society",
+          "Platform Architecture and Digital Power",
+          "Digital Identity and Performance Culture",
+          "Platform Capitalism and Digital Economy",
+          "Algorithmic Culture and Power",
+          "Structure and Agency",
+          "Digital Identity and Virtual Communities",
+          "Visual Cultures",
+          "Recommendation Systems",
+          "Chatbots and Ai-Language Models",
+          "Digital and Social Transformations",
+          "Future of Digital Culture"
+        ],
+        "textbooks": [
+          "Required - Textbook: Understanding Digital Culture, Vincent Miller, 2020, Sage",
+          "Required - Textbook: Digital Media and Society : Theories, Topics and Tools, Simon Lindgren, 2022, Sage",
+          "Required - Textbook: The Data Revolution: A Critical Analysis of Big Data, Open Data & Data Infrastructures, Rob Kitchin, 2022, Sage"
+        ],
+        "outcomes": [
+          "Demonstrate knowledge of the key concepts and theoretical debates in the study of digital media.",
+          "Demonstrate critical understanding of the role of digital media in shaping and reshaping identity, culture, and society.",
+          "Analyze, criticize and evaluate everyday practices of digital media."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:23.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 357": {
+    "sections": {"1":"2eff9e6cd5","2":"2eff9e6cd5"},
+    "variants": {
+      "2eff9e6cd5": {
+        "coordinator": "Müge Mengü Hale",
+        "assessments": [
+          {"type":"Presentations","label":"Presentation on topic on Digital Journalism","count":1,"weight":10},
+          {"type":"Homework","label":"Online Reading Assignments and Responses","count":15,"weight":15},
+          {"type":"Portfolio","label":"Multımedia Projects: Blog Design&Text + Listicle + Photo Essay + Free Posts + Social Media Project","count":6,"weight":45},
+          {"type":"Final","label":"Multimedia Final Project","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Web and Multimedia Journalism. Trends in Online News. Shift of Newspapers from paper to Net - Blogs & Social Media & Multimedia in News Outlets.",
+          "Shift in Journalistic Reporting Styles Writing Techniques: Tumbled Pyramid as Opposed to Reverse Pyramid writing",
+          "Visual literacy: Planning and Designing a Beat Blog",
+          "Reporting Skills: Research, Sources, Interview",
+          "Visual Storytelling for the Web: Photography & Photo Journalism",
+          "Visual Storytelling for the Web: Creating Photo-Essays",
+          "Audio Storytelling for the Web: Audio and Podcasting",
+          "Audio Storytelling for the Web: Audio Slideshows",
+          "Video Journalism for the Web: Documentary Journalism vs. Broadcast News",
+          "Video Journalism for the Web: Shooting and Editing Video",
+          "Social Media Journalism: Micro-blogging. Live Reporting",
+          "Social Media Journalism: User-generated Content. Content- Curation",
+          "Data Journalism & Interactive Story-telling",
+          "Presentation of Class Blogs"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Online Journalism Handbook: How to Survive and Thrive in the Digital Age., Bradshaw, Paul and Liisa Rohumaa. , 2011, London: Routledge",
+          "Required - Textbook: Journalism Next: A Practical Guide to Digital Reporting and Publishing, Briggs, Mark, 2012, 2nd Ed., New York: CQ Press",
+          "Recommended - Textbook: Multimedia Journalism: A Practical Guide, Bull, Andy, 2010, London: Routledge"
+        ],
+        "outcomes": [
+          "Discuss current issues in digital journalism.",
+          "Create and manage an internet blog publication that demonstrates working knowledge of journalistic research and practice.",
+          "Complete medium-specific journalistic assignments such as photo-essays, audio-slides and video news pieces using a variety of multimedia and social media tools.",
+          "Use a selection of current online user-friendly editing and story-telling software platforms."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:23.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 358": {
+    "sections": {
+      "1": "894debb3c4",
+      "2": "894debb3c4",
+      "3": "894debb3c4",
+      "4": "894debb3c4",
+      "5": "894debb3c4",
+      "6": "894debb3c4",
+      "7": "894debb3c4",
+      "8": "894debb3c4",
+      "9": "894debb3c4",
+      "10": "894debb3c4",
+      "11": "894debb3c4",
+      "12": "894debb3c4",
+      "13": "894debb3c4"
+    },
+    "variants": {
+      "894debb3c4": {
+        "coordinator": "Deniz Erbil",
+        "assessments": [
+          {"type":"Homework","label":"Homeworks","count":3,"weight":20},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Project","label":"Professional Communication Project Pre-Work - Concept Paper","count":1,"weight":10},
+          {"type":"Project","label":"Professional Communication Project - Pitch Presentation","count":1,"weight":10},
+          {"type":"Final","label":"Professional Communication Project Presentation","count":1,"weight":10},
+          {"type":"Final","label":"Final Project Report","count":1,"weight":15},
+          {"type":"In-class participation","label":"In-Class Participation","count":1,"weight":5}
+        ],
+        "fzText": "FZ = Attendance below 70% -OR- a grade average below 30 before the final paper is due.",
+        "weekly": [
+          "Lecture: Introduction to the Course | Introduction to Communication and Professionalism | Importance of Communication",
+          "Lecture: Types of Communication and Barriers | Media Richness Theory",
+          "Lecture: Key Processes at Communication | Being Aware and Know Yourself | Perception | Jungian Preferences | Cultural Differences l Organizational Culture l Ethics In Communication and Workplace",
+          "Lecture: Communication Crisis l Rhetoric – Ethos Pathos Logos l Usage Of Verbal and Non-verbals l Networking l Elevator Pitch l HW1: Elevator Pitch",
+          "Lecture: Preparing Professionally for Your Future Career l HW2: Resume, Cover Letter",
+          "Lecture: Interview Questions l Listening, Understanding and Responding",
+          "Lecture: Contemporary Issues in Communication: Disinformation and Misinformation l Prioritizing Your Time l Effective Time Management",
+          "Midterm week l * Final Project Topics l * Forming Teams for Final Projects",
+          "Lecture: Effective Teamwork l Team Ground Rules, Team Missions, SMART Goal l Managing Meetings l In-class assignment HW3: Team mission, Central Idea and SMART Goals",
+          "Lecture and Mentoring: Delivering Excellent Presentation l Analyzing Audience l Generating Your Main Idea l Organizing and Outlining Your Presentation l Tips for Building Confidence l Responding To Questions l How to Handle Difficult Conversations l How to pitch Team Meetings l *Discussion of the Final Project Topics l HW4: Concept Paper",
+          "Mentoring: Team Meetings: Team Meetings + Preparing for pitching l *Discussion of the Final Project Topics l *Discussion on Concept Paper l *Final Project Report",
+          "Mentoring: Team Meetings: Team Meetings + Pitch Talk l *Feedback on Pitch Talk",
+          "Mentoring: Team Meetings Team: Team Meetings + Preparing Final Presentations l *Discussion on Final Project Report",
+          "In-Class Final Presentations in front of jury members l Submission of the Final Project Report"
+        ],
+        "textbooks": ["Required - Textbook: Business and professional communication: Principles and skills for leadership , Beebe, S. A., & Mottet, T. P. , 2013, 2nd ed., Boston, MA: Pearson."],
+        "outcomes": [
+          "Apply core communication theories to analyze communication situations and select effective strategies across academic, professional, and interpersonal contexts.",
+          "Demonstrate ethical and self‑aware communication by recognizing the impact of their choices and adhering to professional standards.",
+          "Use rhetorical, verbal, and nonverbal strategies (ethos, pathos, logos) to construct clear and persuasive messages.",
+          "Create and adapt professional documents—including resumes, cover letters, emails, and reports—tailored to specific audiences and purposes.",
+          "Demonstrate effective interview performance by responding confidently and persuasively to common interview questions.",
+          "Develop and deliver compelling elevator pitches that communicate value clearly and concisely.",
+          "Apply active listening skills to accurately understand, process, and summarize information in professional settings.",
+          "Generate and communicate innovative ideas by synthesizing information, developing solutions, and presenting them persuasively to target audiences.",
+          "Write and defend a concept paper that articulates a clear central idea supported by logical reasoning.",
+          "Collaborate effectively in teams by contributing respectfully, communicating clearly, and supporting shared goals.",
+          "Design and lead productive meetings that follow a clear structure, achieve objectives, and produce actionable outcomes.",
+          "Use time‑management strategies to plan, prioritize, and complete communication tasks efficiently."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:25.187Z"
+      }
+    },
+    "fetched": ["1","4"]
+  },
+  "COMD 361": {
+    "sections": {"1":"d04898d267"},
+    "variants": {
+      "d04898d267": {
+        "coordinator": "Ufuk Önen",
+        "assessments": [
+          {"type":"Project","label":"Dialog and Field Recording","count":1,"weight":20},
+          {"type":"Project","label":"Sound Recording, Editing and Mixing For Visual Media","count":1,"weight":30},
+          {"type":"Project","label":"Sound Design For Film","count":1,"weight":30},
+          {"type":"Quiz","label":"Basics of Audio","count":1,"weight":10},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introducing the course",
+          "Sound and Image Part 1",
+          "Sound and Image Part 2",
+          "Fundamentals of Audio Production and Post-Production Part 1",
+          "Fundamentals of Audio Production and Post-Production Part 2",
+          "Project #1 In Progress",
+          "Project #1 Evaluation",
+          "Project #2 In Progress",
+          "Project #2 In Progress",
+          "Project #2 Evaluation",
+          "Project #3 In Progress",
+          "Project #3 In Progress",
+          "Project #3 Evaluation",
+          "Review of the Term"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will develop and further recording, editing and mixing audio for audio-visual program skills",
+          "Students will demonstrate basic technical audio knowledge",
+          "Students will demonstrate knowledge of image and sound relationship"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:24.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 364": {
+    "sections": {"1":"3624e2827f"},
+    "variants": {
+      "3624e2827f": {
+        "coordinator": "Melih Aydınat",
+        "assessments": [
+          {"type":"Studio work","label":"","count":1,"weight":15},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course and video production workflow",
+          "Introduction to Video Technology",
+          "Lenses, Camera Angles and Framing",
+          "In class activity: Shooting exercises",
+          "Continuity in shooting, practice on camera usage",
+          "Continuity in Shooting",
+          "Continuation in class works and tutorials",
+          "Getting started with video editing",
+          "Editing in Practice",
+          "Editing audio and sound design",
+          "Lighting for video",
+          "Critiques",
+          "Final project, pre production session",
+          "Film submissions and screenings."
+        ],
+        "textbooks": ["Required - Hardware: Personal lap top with an editing software"],
+        "outcomes": [
+          "Students will have a profound and consistent overview of the process of media production - concepts, principles and methods.",
+          "Students will have a broad overview over the technological issues of video production",
+          "Students will be able to develop skills in appropriately implementing techniques of scenario-based design",
+          "Students will be able to develop skills for finding, selecting and adapting the appropriate methods and techniques",
+          "Students will develop and foster skills of interdisciplinary cooperation as well as dialogue culture.",
+          "Students will demonstrate an understanding of professional and ethical responsibility",
+          "Students will undertake complete responsibility of a project from idea development to finishing and presentation."
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:25.584Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 365": {
+    "sections": {"1":"d19d753c1e"},
+    "variants": {
+      "d19d753c1e": {
+        "coordinator": "Jülide Akşiyote Görür",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Studio work","label":"In-class Exercises","count":1,"weight":30},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":20},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the Course -Expectations from the students and the instructor",
+          "Discussing and defining some terms; -What is the narrative? What is visual narrative? What is sequential art? What is animation? A quick history -Visual narrative in history, specifically history of animation",
+          "How to make an animated movie? -Pre-production: idea, plot, synopsis, script, storyboard, character design, environment design, color script Production: animation, sound, vfx Post-Production: compositing, editing Common animation production techniques -Traditional, cut-out, motion graphics, stop-motion, 3d, mixed, ai practice: create a narration (any narration) using 3-5 sequential image.",
+          "12 principles of animation -Bouncing ball practice: giving a character to your ball: a very heavy, or a light ball, or a ball that doesn’t know where to go…",
+          "Adding a tail to the bouncing ball(straight forward animation), walk cycle. -practice: animate a falling leaf from a tree and maybe add a very little story to it. (Friends breaking apart…) -Using reference -CHALLENGE! turn your bouncing ball into something",
+          "Introduction to MOHO/After Effects -Making a bouncing ball in Moho",
+          "MIDTERM assignment: create a 3 second loop",
+          "Announcement of the Final project Discussing about Pre-production and previsualization; narrative types Advanced MOHO -Final project discussion; idea generation, writing a synopsis",
+          "Talking about the storyboards and animatics of the final project -Final project critics",
+          "Composition, Framing, Visual Balance Color and light Setting up a scene in MOHO -Final project critics",
+          "Character and Environment Design -Final project critics",
+          "Character modelling, rigging and animation in MOHO Final project critics",
+          "Final project critics",
+          "Submission of the final projects"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Create a professional portfolio that reflects problem solving ability and innovative ideas",
+          "Demonstrate advanced computer and communication technology skills",
+          "Integrate theory with practice through multifaceted communication and design projects"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "COMD 210 or FA 223 or GRA 202",
+        "fetchedAt": "2026-11-30T16:04:25.985Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 382": {
+    "sections": {"1":"e0923f0f35","2":"e0923f0f35","3":"e0923f0f35","4":"e0923f0f35"},
+    "variants": {
+      "e0923f0f35": {
+        "coordinator": "Andreas Treske",
+        "assessments": [
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"1-Minute Competition","count":1,"weight":10},
+          {"type":"Project","label":"Living Video","count":1,"weight":40},
+          {"type":"Project","label":"The Simulation Project","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, syllabus review, assignments, and projects. Paradigm Shift - timeline thinking vs. systems thinking - Phase I: The Generative Loop",
+          "The Deconstruction: Break a linear story into reusable loops, Literature Reviews",
+          "The Asset Lab: Create video texture assets, Case Studies",
+          "The Network (Logic): Build the switching system",
+          "The Conductor (Audio Reactivity), Audio Analysis, make it react to music",
+          "Aesthetics & Optimization, Add style (feedback loops, glitch effects), Critical Reflection",
+          "Documentation and portfolio case study",
+          "Phase II: The Future Simulation, Sound design and concept development - Deep Listening",
+          "The Canvas (Mapping), Literature Review",
+          "Content Design / Production & The Seam, Case Study",
+          "Spatial Audio (sound that moves)",
+          "Integration (Studio Takeover), Project tests with real projectors and speakers",
+          "Automation & Scripting, Make it loop seamlessly forever",
+          "Final Exhibition, Documentation, and portfolio case study, Critical Reflection"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Has a profound and consistent overview of cinematography - concepts, principles and methods",
+          "The Student engages in group discussion and individual reflection, as well as reflection in pairs and small groups; develops and fosters skills of interdisciplinary cooperation as well as dialogue culture.",
+          "Developed teamwork skills and learned the professional production process including pre-production, principal photography, and post-production,",
+          "Has an deepend overview of various creative production processes",
+          "Developed skills in appropriately implementing techniques of scenario-based design."
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "COMD 305 or COMD 381",
+        "fetchedAt": "2026-11-30T16:04:27.186Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "COMD 390": {
+    "sections": {"1":"272fe7b5a6"},
+    "variants": {
+      "272fe7b5a6": {
+        "coordinator": "Ufuk Önen",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Evaluation of the company","count":1,"weight":40},
+          {"type":"Report on Field Work","label":"Poster","count":1,"weight":20},
+          {"type":"Report on Field Work","label":"Summer practice report","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Preliminary report",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Internship",
+          "Evaluation of company",
+          "Poster",
+          "Summer practice report",
+          "Evaluation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Gain hands on experience in a real work setting",
+          "Learn about communication practices",
+          "Develop work discipline and stamina",
+          "Experience how the work environemnet and the industry practices are in reality",
+          "Link theoretical knowledge with practice",
+          "Apply concepts, skills you learned in class to real communication projects and in real life communication settings"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": "COMD 306 or COMD 382",
+        "fetchedAt": "2026-11-30T16:04:26.782Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 422": {
+    "sections": {"1":"4efe361cc1","2":"4efe361cc1"},
+    "variants": {
+      "4efe361cc1": {
+        "coordinator": "Özen Baş",
+        "assessments": [
+          {"type":"In-class participation","label":"Attendance & Participation","count":1,"weight":15},
+          {"type":"Homework","label":"Assignments","count":2,"weight":20},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Term project","label":"Final Project","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction & Course Overview",
+          "Thinking about the field of communication research",
+          "Studying contemporary media problems",
+          "Basics of communication research methods 1",
+          "Basics of communication research methods 2",
+          "Concepts, methods, and digital media",
+          "Algorithms, platforms, and research challenges",
+          "Midterm exam",
+          "Digital populism, authoritarianism, and self-censorship",
+          "Project development",
+          "Activism on TikTok",
+          "Voicing grievances, affects, and the problem of silence",
+          "Final project proposal pitches",
+          "Final project proposal pitches"
+        ],
+        "textbooks": [],
+        "outcomes": ["Understanding the political and economic forces driving media institutions, messages and technologies","Critically analyzing media content","Cultivating awareness of media environments"],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "COMD 203",
+        "fetchedAt": "2026-11-30T16:04:27.584Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 437": {
+    "sections": {"1":"8922e1b00a"},
+    "variants": {
+      "8922e1b00a": {
+        "coordinator": "Melih Aydınat",
+        "assessments": [
+          {"type":"Homework","label":"Editing Analysis/Written Tasks","count":4,"weight":10},
+          {"type":"Final:Practical(skills)","label":"Final Project Film","count":1,"weight":40},
+          {"type":"Project","label":"Editing Project","count":2,"weight":20},
+          {"type":"Midterm","label":"Midterm Project","count":1,"weight":20},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course and Syllabus Introduction: What is Post-Production?",
+          "Retrospective on Traditional Filmmaking - Digital Film, Video and Cinema - Project 1: Editing Analysis",
+          "Best Practices for Production - DIT and Data Management",
+          "Editing and Post-Production I",
+          "Editing and Post-Production II",
+          "Multi-cam Editing",
+          "Sound and Integration",
+          "Fundamentals of Color Science",
+          "Color Correction/Grading & Styles",
+          "HDR and Advanced Color Management",
+          "Advanced Techniques and Final Project",
+          "Best Practices Troubleshooting- Final Project 1st Feedback",
+          "Work-In-Progress: Discussion of project drafts / Rough Cut",
+          "Work-In-Progress: Discussion of project drafts / Fine Cut"
+        ],
+        "textbooks": [
+          "Required - Textbook: Modern Post - Workflow and Techniques for Digital Filmmakers, Scott Arundale, 2014, Focal Press",
+          "Required - Textbook: In the Blink of an Eye: A Perspective on Film Editing, Walter Murch, 2001, Silman-James Press"
+        ],
+        "outcomes": [
+          "Integrate theory with practice through multifaceted communication and design projects",
+          "Design a composition to demonstrate new post-production skills Assignment",
+          "Show how post-production techniques work in practice. Final Project"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:27.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 442": {
+    "sections": {"1":"9dd5fb5a8c"},
+    "variants": {
+      "9dd5fb5a8c": {
+        "coordinator": "Fulten Larlar",
+        "assessments": [
+          {"type":"Studio work","label":"Monologues","count":1,"weight":20},
+          {"type":"Midterm:Practical (skills)","label":"Midterm Project","count":1,"weight":20},
+          {"type":"Final:Practical(skills)","label":"Final Project","count":1,"weight":30},
+          {"type":"Learning Portfolio","label":"Director's Notebook","count":1,"weight":20},
+          {"type":"In-class participation","label":"Attendance / Participation / Professionalism","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to course / Opening Discussion / Outline of Course",
+          "Acting Exercises / Lecture / Monologues",
+          "Acting Exercises / Lecture / Rehearsals and Design for Monologues",
+          "The Shoot for Monologues",
+          "Screening for Monologues / Script Analysis for Midterm Project",
+          "Auditions and Rehearsals for Midterm Project",
+          "The Shoot for Midterm Project",
+          "Finalizing Post for Midterm Project",
+          "Screening for Midterm Project",
+          "Script Analysis for Final Project",
+          "Auditions and Rehearsals for Final Project",
+          "The Shoot for Final Project",
+          "Finalizing Post for Final Project",
+          "Final Screening"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students who are intending to work in the film and TV sectors will prepare a portfolio to submit during their job applications.",
+          "Students who are intending to work in the film and TV sectors will acquire the fundamental skills of directing actors for the camera.",
+          "Students will advance their project development and production skills.",
+          "Students will undertake complete responsibility of a project from idea development to finishing and presentation.",
+          "Students will further their skills in artistic practice, making creative contributions in cinema, TV, digital media and arts as well in relation to creative industries.",
+          "Students will learn to collaborate with actors on set as directors and principal crew members.",
+          "Students will demonstrate an understanding of professional and ethical responsibility."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "COMD 305 or COMD 381",
+        "fetchedAt": "2026-11-30T16:04:28.378Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 461": {
+    "sections": {"1":"973c23b721"},
+    "variants": {
+      "973c23b721": {
+        "coordinator": "Emel Özdora",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Project","label":"Group Communication Campaign - Final Report","count":1,"weight":35},
+          {"type":"Presentations","label":"Group Communication Campaign - Final Presentation","count":1,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":7},
+          {"type":"In-class participation","label":"","count":1,"weight":8}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Class introduction and requirements",
+          "Discussion of the current PR scene",
+          "History of Public Relations – Its role in Communication History and Research",
+          "History of Public Relations – Its role in Communication History and Research Group work – Product or Client selection for the Communication Campaign assignment and send draft proposal",
+          "ROPES Process Introduced & Discussed An example case study evaluation Reading: Introduction Chapter",
+          "Public Relations Research: Understanding the Situation, the Organization and Publics Reading: Steps 1,2, &3",
+          "Research – Qualitative & Quantitative Research Methods Goals & Objectives: Setting Effective Goals and Objectives Group work – Product or Client selection for the Communication Campaign assignment and send draft proposal",
+          "Research – Qualitative & Quantitative Research Methods Goals & Objectives: Setting Effective Goals and Objectives * Application to your communication campaigns Reading: Step 4",
+          "Goals & Objectives: Using PR Strategies Strategically – Action and Response Strategies Reading: Steps 5 & 6",
+          "MIDTERM EXAM",
+          "Using Effective Communication and Implementing Public Relations Strategies and Tactics Reading: Steps 7 & 8",
+          "Using Effective Communication and Implementing Public Relations Strategies and Tactics Reading: Steps 7 & 8",
+          "Evaluation of Public Relations Strategies & Stewardship Reading: Step 9",
+          "Team Campaign Presentations Final week"
+        ],
+        "textbooks": ["Required - Textbook: Strategic Planning for Public Relations (2nd Ed.), Smith, R. D."],
+        "outcomes": [
+          "Provide an overview of the purpose of public relations and the process through which public relations is practiced strategically.",
+          "Help students analyze situations for their public relations challenges and opportunities.",
+          "Practice developing and applying strategy and tactics based on a sound understanding of public relations concepts and strategies.",
+          "Enhance students' skills in communicating effectively and getting some hands-on experience in preparing a communication campaign."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:28.781Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 482": {
+    "sections": {"1":"6d3a62247a","2":"6d3a62247a","3":"6d3a62247a","4":"6d3a62247a"},
+    "variants": {
+      "6d3a62247a": {
+        "coordinator": "Emel Özdora",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Project Documentation // Milestones","count":2,"weight":30},
+          {"type":"Midterm","label":"Midterm Jury","count":1,"weight":20},
+          {"type":"Term project","label":"Final Jury","count":1,"weight":35},
+          {"type":"Studio work","label":"In-class Participation","count":1,"weight":5},
+          {"type":"Essay","label":"Self-reflective Essay","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, Syllabus Review",
+          "Project Development, Testing, and Evaluation // Start of the production phase",
+          "Project Development, Testing, and Evaluation // Continuing the production phase // Milestone 1: Project Progress Report",
+          "Project Development, Testing, and Evaluation // Continuing the production phase //",
+          "Project Development, Testing, and Evaluation // Continuing the production phase",
+          "Project Development, Testing, and Evaluation // Continuing the production phase",
+          "Project Development, Testing, and Evaluation // Concluding the production phase // Milestone 2: Project Progress Report",
+          "Midterm Presentations and Pitches // In-house Pre-Jury",
+          "Project Development, Testing, and Evaluation // Starting the post-production phase",
+          "Project Development, Testing, and Evaluation // Continuing the post-production phase //",
+          "Project Development, Testing, and Evaluation // Continuing the post-production phase // Midterm Presentations and Pitches (FB 309 / all sections)",
+          "Project Development, Testing, and Evaluation // Continuing the post-production phase //",
+          "Project Development, Testing, and Evaluation // Continuing the post-production phase",
+          "Project Development, Testing, and Evaluation // Finalizing the post-production phase // Final Jury and Self-Reflective Essay Submissions _____FINALS WEEK (TBA) Final Jury // Presentations and Projects Pitches with faculty, COMD Alumni, and professionals"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students who are intending to work in the film and digital media sectors will prepare a portfolio to submit during their job applications.",
+          "Students who are planning for an academic career will consolidate their research interests through their written work.",
+          "Students will clarify their minds about the future career work they will engage in after graduation.",
+          "Students will advance their project production and presentation skills.",
+          "Students will undertake complete responsibility of a project from idea development to finishing and presentation.",
+          "Students will demonstrate an understanding of professional and ethical responsibility",
+          "Students will further their skills in artistic practice, making innovative and creative contributions in cinema, digital media and arts as well in relation to creative industries.",
+          "Students will be able to produce effective and innovative works of visual design"
+        ],
+        "ectsWorkloadTotal": 191,
+        "prerequisiteText": "COMD 481",
+        "fetchedAt": "2026-11-30T16:04:31.587Z"
+      }
+    },
+    "fetched": ["1","2","3","4"]
+  },
+  "COMD 511": {
+    "sections": {"1":"12307d56cf"},
+    "variants": {
+      "12307d56cf": {
+        "coordinator": "Emel Özdora",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"Homework","label":"Research Question and Concept Explication","count":1,"weight":10},
+          {"type":"Homework","label":"Textual Analysis Critique","count":1,"weight":10},
+          {"type":"Homework","label":"Audience Analysis Critique","count":1,"weight":10},
+          {"type":"Homework","label":"Annotated Bibliography","count":1,"weight":15},
+          {"type":"Presentations","label":"Proposal Pitch","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Media & Communication Theories",
+          "Foundations of Research I",
+          "Foundations of Research II",
+          "Semiotic Analysis",
+          "Content/Discourse Analysis",
+          "Ethnography & Participant Observation",
+          "Interviews & Focus Groups",
+          "Surveys",
+          "Individual Proposal Meetings",
+          "Experiments",
+          "Mixed Methods",
+          "Academic Writing Basics",
+          "Proposal Pitches"
+        ],
+        "textbooks": [
+          "Required - Reading: Visual Methodologies: An Introduction to the Interpretation of Visual Materials, Gillian Rose, 2012, Sage",
+          "Required - Textbook: Media and Cultural Studies: Keyworks, Meenakshi Gigi Durham and Douglas M. Kellner, editors. , Second Edition, 2012, Wiley-Blackwell"
+        ],
+        "outcomes": [
+          "Critically assess the methods pertinent to media and visual studies including narrative analysis, semiotics, discourse analysis, content analysis, ethnography, interviews, surveys and experiments.",
+          "Evaluate the knowledge acquired in the media and visual studies research with a critical approach by investigating the appropriateness and robustness of the methods used.",
+          "Formulate clear, theory-driven research questions and operationalize concerning key concepts in the field of media and visual studies.",
+          "Have the competence of designing and justifying a research project in media and visual studies independently."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:29.583Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 513": {
+    "sections": {"1":"5830a5a166"},
+    "variants": {
+      "5830a5a166": {
+        "coordinator": "Colleen Bevin Kennedy-Karpat",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Paper Proposal","label":"Abstract & annotated bibliography","count":1,"weight":20},
+          {"type":"Presentations","label":"In-class symposium","count":1,"weight":20},
+          {"type":"Term essay","label":"Final Paper","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course Introduction: Foundations in genre studies",
+          "Structures",
+          "Genre & affect",
+          "Framing genres: Paratexts",
+          "Genre Aesthetics",
+          "ACADEMIC WRITING WORKSHOP",
+          "CASE STUDY #1",
+          "CASE STUDY #2",
+          "CASE STUDY #3",
+          "Authorship & genre",
+          "Women and genre filmmaking",
+          "Genre stardom",
+          "Genre performance",
+          "CLASS SYMPOSIUM: Contemporary Genre Studies"
+        ],
+        "textbooks": ["Required - Reading: Required readings available through library e-reserve"],
+        "outcomes": [
+          "Apply key critical and theoretical approaches to media texts",
+          "Plan, research, and write an article-length academic paper for potential publication",
+          "Strengthen academic writing, critical thinking, and discussion skills"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:30.382Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 520": {
+    "sections": {"1":"496eb7fdc6"},
+    "variants": {
+      "496eb7fdc6": {
+        "coordinator": "Ruochen Bo",
+        "assessments": [
+          {"type":"Essay","label":"Term paper","count":1,"weight":35},
+          {"type":"Homework","label":"","count":3,"weight":30},
+          {"type":"Oral presentation","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":20}
+        ],
+        "fzText": "No final exam in this course.",
+        "weekly": [
+          "Introduction // Ideology, Hegemony, and Media",
+          "Ideology and Cinema",
+          "Ideologies of the Nation & Theories of Nationalism",
+          "Cinema and Nation",
+          "Cinema and Fascism",
+          "Collective Memory and Remembering",
+          "Colonial Fantasies: Orientalism and Cinema",
+          "Colonial Struggle and Emerging Nationalisms",
+          "Women and Nation in Cinema",
+          "Masculinities of Nationhood",
+          "Migrating Identities",
+          "Exile and Diaspora",
+          "National Past: Between History and Nostalgia",
+          "Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: World Cinemas, Transnational Perspectives , Durovicova, Natasa and Kathleen Newman, eds. , 2010, Routledge",
+          "Required - Reading: Required readings to be distributed through library e-reserve"
+        ],
+        "outcomes": [
+          "Express how national and transnational concerns impact upon film production and film language.",
+          "Critically assess the relationship between cinema, emergent technology and culture.",
+          "Articulate complex relationships between national identity and transnational production.",
+          "Analyse world cinema as a theoretical concept and commercial label."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:31.184Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 534": {
+    "sections": {"1":"cf19a43572"},
+    "variants": {
+      "cf19a43572": {
+        "coordinator": "Ruochen Bo",
+        "assessments": [
+          {"type":"In-class participation","label":"Attendance and Participation","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Reading Analysis","count":2,"weight":20},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":15},
+          {"type":"Papers(s)/Reports","label":"Research Paper","count":1,"weight":20},
+          {"type":"Presentations","label":"Research Paper Presentation","count":1,"weight":10}
+        ],
+        "fzText": "Greater than 80% overall attendance AND a grade average above 50% by the final day of classes.",
+        "weekly": [
+          "Course Introduction and A Theory of Regret",
+          "What is an Emotion? And Regret Continued",
+          "Case Study of Anger I – Seneca",
+          "Case Study of Anger II – Faulkner, Murakami, and Lee Chang-dong",
+          "Jealousy of Medea – Pasolini",
+          "Jealousy of Medea – Lars von Trier",
+          "Shame – an in-depth Study",
+          "Midterm Exam",
+          "Shame Continued: Bergman’s Faro Island Trilogy",
+          "Hitchcock’s Vertigo – Fear",
+          "Fear Continued: Lucretia Martel and Sartre’s Magical Emotion",
+          "Love’s Knowledge: Fassbinder and Nussbaum; Film and Literature",
+          "Love and Genre",
+          "Lack of Emotion as a Method"
+        ],
+        "textbooks": [
+          "Required - Reading: The Philosophical Hitchcock: Vertigo and the Anxieties of Unknowingness., Robert Pippin, 2017, Chicago and London, The University of Chicago Press, 2017",
+          "Required - Reading: A Theory of Regret, Brian Price, 2017, Duke University Press",
+          "Required - Reading: Shame and Necessity., Bernard Williams, 1994, Berkeley: University of California Press",
+          "Required - Reading: Sketch for a Theory of the Emotions, Jean-Paul Sartre, 2013/1939, Routledge Great Minds Series",
+          "Required - Reading: Jealousy: A Forbidden Passion, Malden, Giulia Sissa, 2017, MA: Polity",
+          "Recommended - Textbook: Explaining Emotions, ed. Amélie Oksenberg Rorty, 1980, The University of California Press",
+          "Recommended - Textbook: The Affect Theory Reader, ed. Melissa Gregg, Gregory J. Seigworth, 2010, Duke University Press",
+          "Required - Reading: What is and Emotion?, William James, 1884, Oxford University Press on behalf of the Mind Journal"
+        ],
+        "outcomes": [
+          "Gaining comprehensive knowledge on key terms, theories, and being able to discuss cinematic examples and their specificity related to aesthetics, ethics, and emotions",
+          "Being proficient in conducting a research project using relevant theoretical and philosophical texts and being able to critically engage with theories through in-depth analysis of significant audio-visual texts",
+          "Strengthening oral and written communication skills about screen studies"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:31.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 590": {
+    "sections": {"1":"185bc0ae80"},
+    "variants": {
+      "185bc0ae80": {
+        "coordinator": "Ayşenur Dal Tokdemir",
+        "assessments": [
+          {"type":"Presentations","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": ["Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar","Seminar"],
+        "textbooks": [],
+        "outcomes": [
+          "Ability to comprehensively review the literature to decide their thesis topic.",
+          "Competence of designing an independent research project.",
+          "Ability to orally present a thesis topic to peers and faculty."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:32.382Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "COMD 599": {
+    "sections": {"1":"5684d58c5b"},
+    "variants": {
+      "5684d58c5b": {
+        "coordinator": "Özen Baş",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defense - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": ["Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision","Supervision"],
+        "textbooks": [],
+        "outcomes": [
+          "Competence of writing a literature review that synthesizes relevant scholarship and clearly articulates the research gap the thesis addresses.",
+          "Competence of designing and conducting an independent research project with a justified methodology.",
+          "Ability to orally communicate and defend conducted research."
+        ],
+        "ectsWorkloadTotal": 1980,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:32.798Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

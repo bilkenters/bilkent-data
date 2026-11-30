@@ -1,0 +1,932 @@
+{
+  "CHEM 101": {
+    "sections": {"1":"216d0e9efe"},
+    "variants": {
+      "216d0e9efe": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":40},
+          {"type":"Lab work","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Attendance to all labs Total of the Midterm 1 Score (out of 100 Points) + Midterm 2 Score (Out for 100 Points) > 100 Points (i.e., average of midterm scores > 100 Points) Repeating students with a lab grade of >= 70%: most recent lab grade will be automatically transferred to the current semester and students will not attend the lab unless requested explicitly by the student. Such students can take other courses at the scheduled lab time by filling an 'add course form\" via STARS.",
+        "weekly": [
+          "Matter: Its Properties and Measurement, Atomic Theory, Chapters 1 and 2",
+          "Electrons in Atoms, Chapter 8",
+          "Electrons in Atoms, Chapter 8",
+          "Electrons in Atoms, Chapter 8",
+          "The Periodic Table and Some Atomic Properties, Chapter 9",
+          "The Periodic Table and Some Atomic Properties, Chemical Bonding I, Chapters 9 and 10.",
+          "Chemical Bonding I, Chapter 10",
+          "Chemical Bonding I, Chapter 10",
+          "Chemical Bonding II, Chapter 11",
+          "Chemical Bonding II, Chapter 11",
+          "Chemical Bonding II, Chapter 11",
+          "Chemical Compounds, Chemical Reactions, Chapters 3 and 4",
+          "Chemistry in Aqueous Solution, Chapter 5",
+          "Chemistry in Aqueous Solution, Chapter 5"
+        ],
+        "textbooks": ["Required - Textbook: General Chemistry, R.H.Petrucci,F.G.Herring,J.D.Madura,C.Bissonette, 2023/12th, Pearson"],
+        "outcomes": [
+          "Able to compare classical and quantum mechanical description of atoms.",
+          "Able to apply the Bohr model, Planck's equation, the de Broglie relation, Lewis structure theory, and the VSEPR model.",
+          "Demonstrate knowledge in thermodynamic principles to chemical questions.",
+          "Competent to perform general chemistry lab experiemnts.",
+          "Able to perform general chemistry lab experiemnts."
+        ],
+        "ectsWorkloadTotal": 188,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:05.586Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 102": {
+    "sections": {"1":"2a0b633917","2":"2a0b633917"},
+    "variants": {
+      "2a0b633917": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [
+          {"type":"Quiz","label":"Q-1","count":1,"weight":5},
+          {"type":"Midterm","label":"MT-1","count":1,"weight":20},
+          {"type":"Quiz","label":"Q-2","count":1,"weight":5},
+          {"type":"Midterm","label":"MT-2","count":1,"weight":20},
+          {"type":"Quiz","label":"Q-3","count":1,"weight":5},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25},
+          {"type":"Lab work","label":"6 Labs","count":1,"weight":20}
+        ],
+        "fzText": "1) Attendance to all labs 2) The average of the overall lab grade should be greater than or equal to 70%.",
+        "weekly": [
+          "Chapter 6 Gases",
+          "Chapter 7 Thermochemistry",
+          "Chapter 7 Thermochemistry",
+          "Chapter 13 Spontaneous Change: Entropy and Gibbs Energy",
+          "Chapter 13 Spontaneous Change: Entropy and Gibbs Energy",
+          "Chapter 12 Intermolecular Forces: Liquids and Solids",
+          "Chapter 14 Solutions and Their Physical Properties",
+          "Chapter 16 Chemical Equilibrium",
+          "Chapter 16 Chemical Equilibrium",
+          "Chapter 17 Acids and Bases",
+          "Chapter 17 Acids & Bases",
+          "Chapter 18 Additional Aspects of Acids-Base Equilibria",
+          "Chapter 19 Solubility and Complex-Ion Equilibria",
+          "Chapter 15 Chemical Kinetics"
+        ],
+        "textbooks": ["Required - Textbook: General Chemistry , R.H.Petrucci,F.G.Herring,J.D.Madura,C.Bissonette , 12nd Ed, Pearson"],
+        "outcomes": [
+          "Able to apply knowledge of fundamental principles in chemistry",
+          "Able to design and conduct experiments, as well as to analyze and interpret data",
+          "Able to contribute experimental team work",
+          "Able to describe, compare and identify concepts of : intramolecular interactions, physical and chemical properties of mixtures and condensed phases at the atomic level, chemical kinetics and various types of chemical equilibria."
+        ],
+        "ectsWorkloadTotal": 188,
+        "prerequisiteText": "CHEM 101",
+        "fetchedAt": "2026-11-30T16:04:06.789Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CHEM 111": {
+    "sections": {"1":"76e9a819a7","2":"76e9a819a7","3":"76e9a819a7","4":"76e9a819a7"},
+    "variants": {
+      "76e9a819a7": {
+        "coordinator": "Todd James Cowen",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":2,"weight":50},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz","count":10,"weight":10}
+        ],
+        "fzText": "Arithmetic average percentile of Midterm 1 and Midterm 2 grades should be greater than 40% (i.e., (Midterm1 % + Midterm2 %)/2 > 40%) .",
+        "weekly": [
+          "Chapter 1. Portable Electronics: The Periodic Table in the Palm of Your Hand",
+          "Chapter 1. Portable Electronics: The Periodic Table in the Palm of Your Hand",
+          "Chapter 2. The Air We Breathe",
+          "Chapter 2. The Air We Breathe",
+          "Midterm 1 revision",
+          "Chapter 3. Radiation from the Sun",
+          "Chapter 3. Radiation from the Sun",
+          "Chapter 4. Climate Change",
+          "Chapter 4. Climate Change",
+          "Midterm 2 revision",
+          "Chapter 5. Energy From Combustion",
+          "Chapter 5. Energy From Combustion",
+          "Chapter 6. Energy From Alternative Sources",
+          "Final revision"
+        ],
+        "textbooks": [
+          "Required - Textbook: Chemistry in Context: Applying Chemistry to Society, Bradley Fahlman (Editor), Kathleen Purvis-Roberts, John Kirk, Resa Kelly, Patrick Daubenmire, 2020 / 10th Edition, McGraw-Hill Education"
+        ],
+        "outcomes": [
+          "Demonstrate a fundamental understanding of concepts of chemistry to be conversant about global issues related to energy, health, electronics and water.",
+          "Discuss the implications of limited water and energy resources of the world and how chemistry can help",
+          "Discuss the issues of climate change, its reasons and implications"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:07.982Z"
+      }
+    },
+    "fetched": ["1","3","4"]
+  },
+  "CHEM 120": {
+    "sections": {"1":"f66a0ae8c9"},
+    "variants": {
+      "f66a0ae8c9": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Introduction and general scope of Chem 120",
+          "Nanotechnology at work: Catalytic Converters",
+          "H2 economy: Recent advances and challanges",
+          "Mechanochemistry",
+          "Solar energy and light harvesting",
+          "Liquid crystals and porous materials",
+          "Nanostructured organic materials for biomedical applications",
+          "Surface Science and Chemistry",
+          "Quantum Mechanics and Chemistry",
+          "The past, present and future of heterogeneous catalysis",
+          "Photodynamic therapy of cancer",
+          "Overview of Theoretical Chemical Physics"
+        ],
+        "textbooks": [],
+        "outcomes": ["To get acquainted with the research interests of the Faculty Members in the Department of Chemistry","To acquire a general awarenesss of the frontiers areas of chemical research"],
+        "ectsWorkloadTotal": 56,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:07.594Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 201": {
+    "sections": {"1":"dc4af2f9d0","2":"dc4af2f9d0"},
+    "variants": {
+      "dc4af2f9d0": {
+        "coordinator": "Bilge Baytekin",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":4,"weight":15}
+        ],
+        "fzText": "Total of midterm 1 and 2 > 30.",
+        "weekly": [
+          "Introduction, Definition and Classification of Materials, Atomic structure, periodic table, molecular structure, bonding",
+          "Introduction, Definition and Classification of Materials, Atomic structure, periodic table, molecular structure, bonding",
+          "Structure of Crystalline Solids",
+          "Structure of Crystalline Solids (II)",
+          "Structure of Polymers",
+          "Imperfections in Solids",
+          "Diffusion in Solids",
+          "Mechanical Properties of Metals I (Test methods; Stress-strain curves)",
+          "Mechanical Properties of Metals II (Strength, ductility, toughness, resilience)",
+          "Mechanical Properties of Ceramics and Polymers",
+          "Dislocations and Strengthening Mechanisms",
+          "Phase Diagrams I (basics)",
+          "Phase Diagrams II (Iron-carbon)",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Textbook: Materials Science and Engineering, W. D. Callister, Jr. and D. G. Rethwisch, 10th, Wiley",
+          "Recommended - Textbook: Textbook: General Chemistry , R.H.Petrucci,F.G.Herring,J.D.Madura,C.Bissonette , 11th Ed, Pearson",
+          "Recommended - Textbook: Polymer Chemistry, Timothy P. Lodge (Author), Paul C. Hiemenz (Author), International Student Edition 3rd Edition, CRC"
+        ],
+        "outcomes": [
+          "By the end of this course, students are expected to be able to describe, compare and identify concepts of atomic structure, chemical bonding theories, and electronic structure of atoms.",
+          "By the end of this course, students are expected to be able to successfully name main classes of materials, compare and contrast their properties",
+          "By the end of this course, students are expected to be able to analyze the structure of materials, when a set of materials are given, predict and estimate their mechanical properties",
+          "By the end of this course, students are expected to be able to extend their basic knowledge on materials to unknown, unusual examples and solve out-of the box problems on materials",
+          "By the end of this course, students are expected to be able to recognize defects in materials, calculate diffusion in solids when the parameters are given and prepare phase diagrams from a given set of chemical information."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:09.185Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "CHEM 212": {
+    "sections": {"1":"ebd53f8a8d"},
+    "variants": {
+      "ebd53f8a8d": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":50},
+          {"type":"Homework","label":"","count":5,"weight":10}
+        ],
+        "fzText": "80% attendance to lectures. 60% grade on the Homeworks",
+        "weekly": [
+          "Ch.18 Introduction to Electrochemistry",
+          "Ch.19 Applications of Standard Electrode Potentials",
+          "Ch.20 Applications of Oxidation/Reduction Titrations",
+          "Ch.21 Potentiometry / Chapter 22 Bulk Electrolysis: Gravimetry and Coulometry",
+          "Ch.23 Voltammetry",
+          "Ch.24 Introduction to Spectrochemical Methods",
+          "Ch.25 Instruments for Optical Spectrometry",
+          "Ch.26 Molecular Absorption Spectrometry",
+          "Ch.26 Molecular Absorption Spectrometry",
+          "Ch.27 Molecular Fluorescence Spectroscopy",
+          "Ch.28 Atomic Spectroscopy",
+          "Ch.30 Introduction to Analytical Separations",
+          "Ch.31 Gas Chromatography",
+          "Ch.32 High Performance Liquid Chromatography"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Analytical Chemistry, Skoog, West, Holler and Crouch, 8th Ed., Brooks/Cole, Cengage Learning"],
+        "outcomes": [
+          "Able to apply knowledge of fundamental principles of chemistry to instrumental methods of chemical analysis",
+          "Able to describe and identify the applications of potentiometric methods",
+          "Able to describe, compare and classify different spectrochemical methods such as molecular absorption and fluorescence spectrometry, and atomic spectroscopy",
+          "Able to describe, compare and classify analytical separation methods including gas chromatography, high performance liquid chromatography and thin layer chromatography"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "CHEM 102 and CHEM 211",
+        "fetchedAt": "2026-11-30T16:04:08.780Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 213": {
+    "sections": {"1":"30617cd1d2"},
+    "variants": {
+      "30617cd1d2": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"","count":9,"weight":54},
+          {"type":"Quiz","label":"","count":9,"weight":27},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":19}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction - First Laboratory Meeting",
+          "Calibration of a Pipette",
+          "Gravimetry",
+          "Neutralization Titrations",
+          "Analysis of Carbonate Mixtures",
+          "Precipitation Titrations",
+          "Titrations Based on Complex Formation",
+          "Oxidation-Reduction Titrations",
+          "Iodometry",
+          "Potentiometric Titrations"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Analytical Chemistry, Skoog, West, Holler and Crouch, 8th Ed., Brooks/Cole, Cengage Learning"],
+        "outcomes": [
+          "Able to apply knowledge of fundamental principles of analytical chemistry in the laboratory",
+          "Able to design and conduct experiments, as well as to analyze and interpret data",
+          "Able to contribute to experimental team work",
+          "Able to develop experimental and technical skills with a special emphasis on titrimetric methods of analysis"
+        ],
+        "ectsWorkloadTotal": 109.8,
+        "prerequisiteText": "CHEM 102",
+        "fetchedAt": "2026-11-30T16:04:09.594Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 232": {
+    "sections": {"1":"3249c39e5f"},
+    "variants": {
+      "3249c39e5f": {
+        "coordinator": "Bilge Baytekin",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "35% of the total marks of Midterm 1, Midterm 2, homework and in-class participation",
+        "weekly": [
+          "Nuclear Magnetic Resonance and Mass Spectrometry: Tools for Structure Determination-I",
+          "Nuclear Magnetic Resonance and Mass Spectrometry: Tools for Structure Determination-II",
+          "Radical Reactions-I",
+          "Radical Reactions-II",
+          "Alcohols and Ethers-I",
+          "Alcohols and Ethers-II",
+          "Alcohols from Carbonyl Compounds-I",
+          "Alcohols from Carbonyl Compounds-II",
+          "Conjugated Unsaturated Systems-I",
+          "Conjugated Unsaturated Systems-II",
+          "Aromatic Compounds-I",
+          "Aromatic Compounds-II",
+          "Reactions of Aromatic Compounds-I",
+          "Reactions of Aromatic Compounds-II"
+        ],
+        "textbooks": ["Required - Textbook: Organic Chemistry, Solomons, Fryhle and Snyder , 12th Edition, Wiley"],
+        "outcomes": [
+          "Able to apply knowledge of fundamental principles in organic chemistry to complex problems.",
+          "Able to apply NMR spectroscopy to organic chemistry problems.",
+          "Able to propose and draw reaction mechanisms for complex organic reactions.",
+          "Able to describe, compare and identify concepts in organic synthesis and functional group interconversion."
+        ],
+        "ectsWorkloadTotal": 150.5,
+        "prerequisiteText": "CHEM 102 and CHEM 231",
+        "fetchedAt": "2026-11-30T16:04:09.984Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 236": {
+    "sections": {"1":"5fd50f57a9"},
+    "variants": {
+      "5fd50f57a9": {
+        "coordinator": "Bilge Baytekin",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":23},
+          {"type":"Papers(s)/Reports","label":"","count":9,"weight":54},
+          {"type":"Quiz","label":"","count":9,"weight":18},
+          {"type":"In-Lab Participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "30/100",
+        "weekly": [
+          "Introduction",
+          "Synthesis of Cyclohexene from Cyclohexanol",
+          "Identification of Unknown Compounds by 1H-NMR Spectroscopy",
+          "Structural Analysis by 1D- and 2D-NMR Spectroscopy",
+          "Reduction of p-Tolualdehyde - Part I",
+          "Reduction of p-Tolualdehyde - Part II",
+          "Grignard Synthesis of Triphenylmethanol",
+          "Aldehydes and Ketones",
+          "Synthesis of Acetylsalicylic Acid (Aspirin)",
+          "Dyes",
+          "Make-up Experiments",
+          "Final exam"
+        ],
+        "textbooks": ["Required - Textbook: Macroscale and Microscale Organic Experiments, K. L. Williamson, K. M. Masters, 6th edition, Brooks/Cole Cengage Learning"],
+        "outcomes": [
+          "Able to apply independent and analytical thinking skills.",
+          "Able to exhibit good work ethic and teamwork skills.",
+          "Able to apply fundamental principles of NMR spectroscopy to organic experiments.",
+          "Able to communicate effectively to describe the scientific concepts and to produce legible lab reports.",
+          "Able to develop skills in the basic organic chemistry experimental techniques."
+        ],
+        "ectsWorkloadTotal": 111,
+        "prerequisiteText": "CHEM 231 and CHEM 235",
+        "fetchedAt": "2026-11-30T16:04:10.386Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 324": {
+    "sections": {"1":"e730e580c8"},
+    "variants": {
+      "e730e580c8": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15},
+          {"type":"Quiz&HW","label":"","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Lab work","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Average of all midterms should be greater than or equal to 30%.",
+        "weekly": [
+          "Chapter 20 Molecules in Motion",
+          "Chapter 20 Molecules in Motion",
+          "Chapter 20 Molecules in Motion",
+          "Chapter 20 Molecules in Motion",
+          "Chapter 21 Rates of Chemical Reactions",
+          "Chapter 21 Rates of Chemical Reactions",
+          "Chapter 21 Rates of Chemical Reactions",
+          "Chapter 21 Rates of Chemical Reactions",
+          "Chapter 21 Rates of Chemical Reactions",
+          "Chapter 22 Reaction Dynamics",
+          "Chapter 22 Reaction Dynamics",
+          "Chapter 22 Reaction Dynamics",
+          "Chapter 23: Catalysis",
+          "Chapter 23: Catalysis"
+        ],
+        "textbooks": ["Required - Textbook: Physical Chemistry , Peter Atkins, J. Paula, 9th Ed, Oxford University Press"],
+        "outcomes": [
+          "Able to apply knowledge of physical chemistry principles",
+          "Able to design and conduct physical chemistry experiments as well as to analyze data associated with physical chemistry",
+          "Able to contribute to experimental work",
+          "Able to describe, compare and identify concepts of transport, molecular motion, kinetics and reaction dynamics"
+        ],
+        "ectsWorkloadTotal": 151.5,
+        "prerequisiteText": "CHEM 323",
+        "fetchedAt": "2026-11-30T16:04:10.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 327": {
+    "sections": {"1":"27c0b16e15"},
+    "variants": {
+      "27c0b16e15": {
+        "coordinator": "Fahri Alkan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"M1","count":1,"weight":20},
+          {"type":"Midterm","label":"M2","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"F","count":1,"weight":30},
+          {"type":"Homework","label":"HW","count":5,"weight":15},
+          {"type":"Quiz","label":"Q","count":5,"weight":15}
+        ],
+        "fzText": ".",
+        "weekly": [
+          "Motivation for quantum chemistry, mathematical review for key concepts",
+          "Wavefunctions, time dependent Schrodinger equation, stationary states, probability interpretation",
+          "1D Potentials: Particle in an infinite box",
+          "1D Potentials: Harmonic Oscillator",
+          "1D Potentials: Particle in a finite box",
+          "Postulates and general principles of quantum mechanics",
+          "Interpretation of quantum mechanics and quantum entanglement",
+          "3D Potentials: Particle in a 3D box and degeneracy",
+          "The Schrodinger Equation in spherical coordinates, Angular momentum",
+          "The Schrodinger Equation in spherical coordinates, Hydrogen atom",
+          "The Schrodinger Equation in spherical coordinates, Hydrogen atom (cont.)",
+          "Intrinsic angular momentum(spin). Spin-1/2 particles. Zeeman effect",
+          "Identical particles and two-particle systems",
+          "The Schrodinger Equation for Helium Atom"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Title: Quantum Chemistry, D. McQuarrie , 2008/ 2nd ed, University Science Books",
+          "Recommended - Textbook: Introduction to Quantum Mechanics, David J. Griffiths, 2nd, Pearson Prentice Hall",
+          "Recommended - Textbook: Quantum Chemistry, Ira N. Levine, 2014, 7th ed, Pearson"
+        ],
+        "outcomes": [
+          "be able to write down the time dependent and time independent Schrodinger equations for atomic and molecular systems",
+          "be able to use quantum concepts such as probability interpretation of wavefunctions, uncertainty principle, eigenvalues and eigenfunctions of observables, probabilities for the outcomes of measurements and averages for observables.",
+          "to understand the basic differences between classical and quantum descriptions of motion",
+          "be able to solve simple bound-state problems and scattering/tunneling phenomena in one dimension with model interaction potentials",
+          "be able to use the results of the theory of angular momentum and harmonic oscillator in the context of atomic and molecular structure",
+          "be able to interpret and use the quantum mechanical solutions of Hydrogen atom",
+          "be able to use numerical and variational methods to solve bound-states of two-particle systems."
+        ],
+        "ectsWorkloadTotal": 146.25,
+        "prerequisiteText": "(MATH 220 and MATH 240 and PHYS 102) or (MATH 225 and PHYS 102)",
+        "fetchedAt": "2026-11-30T16:04:11.190Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 340": {
+    "sections": {"1":"ac42bd0733"},
+    "variants": {
+      "ac42bd0733": {
+        "coordinator": "Ömer Dağ",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"","count":8,"weight":40},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":8,"weight":10},
+          {"type":"Lab work","label":"","count":1,"weight":10},
+          {"type":"Presentations","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Isopolyvanadates: Synthesis and Characterization",
+          "2. Spectrophotometric Determination of the Formula of a Thiocyano Complex of Fe(III) and its Formation Constant",
+          "3. Acid-Base Chemistry. Determination of the Nature of Bonding in DMSO Complex of Copper(II)",
+          "4. Preparation and Characterization of the Geometric Isomers of Coordination Complex: cis- and trans-bis(Glycinato)copper(II) Monohydrates.",
+          "5. Determination of Lewis Acidity Using 31P NMR",
+          "6. Midterm Exam",
+          "7. Synthesis and Characterization of Linkage Isomers: Nitro and Nitrito Complexes of Aqua Pentaamine Cobalt(III)",
+          "8. Spectrochemical Series of Co(III) Complexes and Determination of Slitting Energy of Co(III) Complexes.",
+          "9. Microscale Determination of Magnetic Susceptibility with Evans Balance",
+          "Self Study (Project)",
+          "Self Study (Project)",
+          "Self Study (Presentation)",
+          "Self Study",
+          "Self Study"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Be able to perform experiments under acidic and basic conditions",
+          "Be able to experimentally determine electronic and chemical structures and magnetic properties of Inorganic complexes",
+          "Be able to effectively report the experimental results",
+          "Be able to design experiental set ups for independent laboratory project"
+        ],
+        "ectsWorkloadTotal": 153.3,
+        "prerequisiteText": "CHEM 102",
+        "fetchedAt": "2026-11-30T16:04:11.585Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 342": {
+    "sections": {"1":"e06e07bb26"},
+    "variants": {
+      "e06e07bb26": {
+        "coordinator": "Ömer Dağ",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Homework","label":"","count":4,"weight":10},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Collect 15 out of 60",
+        "weekly": [
+          "Structures and Energetics of Metallic and Ionic Solids",
+          "Structures and Energetics of Metallic and Ionic Solids",
+          "Structures and Energetics of Metallic and Ionic Solids",
+          "Acid Base Chemistry",
+          "Acid Base Chemistry",
+          "d-block Metal Chemistry: General Considerations",
+          "d-block Metal Chemistry: General Considerations",
+          "d-block Metal Chemistry: Coordination Complexes",
+          "d-block Metal Chemistry: Coordination Complexes",
+          "d-block Metal Chemistry: Coordination Complexes",
+          "d-block Metal Chemistry: Coordination Complexes",
+          "d-block Metal Chemistry: the first row metals",
+          "d-block Metal Chemistry: the first row metals",
+          "d-block Metal Chemistry: the heavier metals"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Inorganic Chemistry, J. E. Huheey, E. A. Keiter and R. L. Keiter, 4th, Harper Collions College",
+          "Required - Textbook: Inorganic Chemistry , C. E. Housecroft and A. G. Sharpe, 5th, Pearson"
+        ],
+        "outcomes": [
+          "Demostrate competence on fundementals of Solid State Chemistry",
+          "Demonstrate competence on relations between energy and acid-base concepts",
+          "Demonstrate basic knowledge on structural and bonding concepts of coordination compounds",
+          "Able to evaluate the electronic and magnetic properties of coordination compounds"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "CHEM 341",
+        "fetchedAt": "2026-11-30T16:04:11.984Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 422": {
+    "sections": {"1":"855ed990cf"},
+    "variants": {
+      "855ed990cf": {
+        "coordinator": "Fahri Alkan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"M1","count":1,"weight":25},
+          {"type":"Midterm","label":"M2","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"F","count":1,"weight":30},
+          {"type":"Homework","label":"HW+Attendance","count":5,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Review of Classical Thermodynamics:Fundamental relation, maximum entropy principle, Legendre transform, thermodynamic potentials",
+          "Review of Classical Thermodynamics: Extremum principles for equilibrium, Maxwell relations, response functions, stability of thermodynamic systems",
+          "Basic results of combinatorics and elementary notions of probability, information-theoretic entropy",
+          "Postulates of Statistical Mechanics: Ergodic hypothesis, principle of a priori equal probabilities. Ensembles. Microcanonical ensemble",
+          "Applications: Einstein model of crystals, simple model of paramagnetism, negative absolute temperature.",
+          "Canonical ensemble. Calculation of canonical partition function for simple models.",
+          "Grandcanonical ensemble. General ensemble theory.",
+          "Fluctuations. Equivalence of ensembles",
+          "Classical statistical mechanics.",
+          "Systems composed of identical particles. Quantum statistics. Classical limit of quantum statistics.",
+          "Classical ideal gases: mono-atomic and diatomic molecules. Nuclear-spin and statistics; ortho-para hydrogen.",
+          "Vibrational and rotational partition functions for polyatomic molecules. Symmetry number.",
+          "Introduction to lattice statistics: Simple models of adsorption, polymer chains.",
+          "Chemical equilibrium in ideal gas mixtures"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Statistical Mechanics, McQuarrie, 2000, University Science Books",
+          "Recommended - Textbook: H. Callen, Thermodynamics and an Introduction to Thermostatistics, 1985/2nd, Wiley",
+          "Recommended - Textbook: An Introduction to Statistical Thermodynamics, T.L.Hill, 1986, Dover"
+        ],
+        "outcomes": [
+          "be able to articulate the basic postulates of statistical thermodynamics and basic concepts such as Boltzmann equation, microcanonical/canonical/grandcanonical probability distributions, and fluctuations",
+          "be able to apply the methods of statistical thermodyanamics to monoatomic, diatomic and polyatomic gases",
+          "be able to apply Fermi-Dirac and Bose-Einstein distributions to quantum ideal gases",
+          "be able to apply the statistical thermodynamic methods to chemical equilibrium, and to models of elasticity and adsorption."
+        ],
+        "ectsWorkloadTotal": 145.9,
+        "prerequisiteText": "CHEM 323",
+        "fetchedAt": "2026-11-30T16:04:12.382Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 492": {
+    "sections": {"1":"4e20995efb"},
+    "variants": {
+      "4e20995efb": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":40},
+          {"type":"Papers(s)/Reports","label":"","count":2,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Begin second round of research.",
+          "Further research.",
+          "Additional research.",
+          "Additional research.",
+          "Summing up and presenting the overall achievements.",
+          "Discussions with group members and adviser.",
+          "Additional research.",
+          "Interim Report.",
+          "Additional research.",
+          "Discussions with other members of the department.",
+          "Additional research.",
+          "Additional research.",
+          "Summing up and presenting the overall achievements.",
+          "Final report preparation and presentation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "to gain hands-on experience on instrumental and experimental techniques used in chemistry and science.",
+          "to use the techniques, skills, and modern scientific tools necessary for scientific practice.",
+          "to analyze and evaluate research outputs and interpret data.",
+          "to compare and contrast scientific methodology."
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:12.782Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 507": {
+    "sections": {"1":"3847257521"},
+    "variants": {
+      "3847257521": {
+        "coordinator": "Fahri Alkan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"M1","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"M2","count":2,"weight":20},
+          {"type":"Final:Essay/written","label":"F","count":1,"weight":40},
+          {"type":"Homework","label":"HW","count":1,"weight":5},
+          {"type":"Quiz","label":"Q1,Q2","count":2,"weight":15}
+        ],
+        "fzText": "1) 75% attendance in classes 2) Collecting at least 15 points out of the total 60 points assigned to midterms, quizzes and homeworks",
+        "weekly": [
+          "Review of Classical Thermodynamics:Fundamental relation, maximum entropy principle, Legendre transform, thermodynamic potentials",
+          "Review of Classical Thermodynamics: Extremum principles for equilibrium, Maxwell relations, response functions, stability of thermodynamic systems",
+          "Basic results of combinatorics and elementary notions of probability, information-theoretic entropy",
+          "Postulates of Statistical Mechanics: Ergodic hypothesis, principle of a priori equal probabilities. Ensembles. Microcanonical ensemble",
+          "Applications: Einstein model of crystals, simple model of paramagnetism, negative absolute temperature.",
+          "Canonical ensemble. Calculation of canonical partition function for simple models.",
+          "Grandcanonical ensemble. General ensemble theory.",
+          "Fluctuations. Equivalence of ensembles",
+          "Classical statistical mechanics.",
+          "Systems composed of identical particles. Quantum statistics. Classical limit of quantum statistics.",
+          "Classical ideal gases: mono-atomic and diatomic molecules. Nuclear-spin and statistics; ortho-para hydrogen",
+          "Vibrational and rotational partition functions for polyatomic molecules. Symmetry number.",
+          "Chemical equilibrium in ideal gas mixtures",
+          "Introduction to lattice statistics: Simple models of adsorption, polymer chains."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Statistical Mechanics, McQuarrie, 2000, University Science Books",
+          "Recommended - Textbook: Thermodynamics an an introduction to Thermostatistics, H. Callen, 1985/2nd, Wiley",
+          "Recommended - Textbook: Introduction to Statistical Thermodynamics, T. L. Hill, 1986, Dover"
+        ],
+        "outcomes": [
+          "be able to articulate the basic formal structure of thermodynamics and concepts such as fundamental relation, maximum entropy principle, thermodynamic potentials and extremum principles for the determination of equilibrium states",
+          "be able to apply the methods of statistical thermodyanamics to monoatomic, diatomic and polyatomic gases",
+          "be able to apply Fermi-Dirac and Bose-Einstein distributions to quantum ideal gases",
+          "be able to apply the statistical thermodynamic methods to chemical equilibrium, and to models of elasticity and adsorption."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:13.184Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 515": {
+    "sections": {"1":"b547c27e38"},
+    "variants": {
+      "b547c27e38": {
+        "coordinator": "Şefik Süzer",
+        "assessments": [
+          {"type":"Homework","label":"HW-1","count":1,"weight":5},
+          {"type":"Quiz","label":"Q-1","count":1,"weight":5},
+          {"type":"Midterm:Open-Book","label":"MT-1","count":1,"weight":10},
+          {"type":"Presentation","label":"P-1","count":1,"weight":10},
+          {"type":"Homework","label":"HW-2","count":1,"weight":5},
+          {"type":"Quiz","label":"Q-2","count":1,"weight":5},
+          {"type":"Midterm:Open-Book","label":"MT-2","count":1,"weight":10},
+          {"type":"Presentation","label":"P-2","count":1,"weight":10},
+          {"type":"Final:Open-book","label":"Final","count":1,"weight":20},
+          {"type":"Presentation","label":"P-3","count":1,"weight":20}
+        ],
+        "fzText": "80% Attendance to Lectures and 100% to Quizes, Midrerms and Presentations",
+        "weekly": [
+          "Entropy and Energy Levels of Atoms and Molecules",
+          "Translational, Rotational and Vibrational Energy Levels",
+          "Rotational Spectra of Diatomic Molecules",
+          "Virational Spectra of Diatomic Molecules",
+          "Vibrational Spectra of Triatomic Molecules",
+          "Vibrational Spectra of Polyatomic Molecules",
+          "Group Theory and Spectroscopy",
+          "Vibrational Spectroscopy of Liquids and Solids",
+          "Electronic Spectroscopy of Atoms",
+          "Electronic Spectroscopy of Diatomic Molecules",
+          "Photoelectron Spectroscopy of Atoms",
+          "Photoelectron Spectroscopy of Molecules",
+          "Photoelectron Spectroscopy of Liquids and Solids",
+          "Other X-Ray Spectroscopic Techqniques"
+        ],
+        "textbooks": ["Required - Textbook: Physical Chemistry, Peter Atkins and Julio De Paula, 7th, 8th or 9th Edition, Oxford","Recommended - Textbook: Modern Spectroscopy, J. Michael Hollas, 3rd Edition, Wiley"],
+        "outcomes": [
+          "Able to apply knowledge to detailed understanding of Vibrational-Rotational Spectroscopy of small molecules, isotope shifts",
+          "Able to apply knowledge to detailed understanding of electronic states of atoms, molecules, Franck-Condon Factors",
+          "Able to apply knowledge to detailed understanding of electronic states of liquids and solids"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:13.587Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 521": {
+    "sections": {"1":"7670a1c0e5"},
+    "variants": {
+      "7670a1c0e5": {
+        "coordinator": "Şefik Süzer",
+        "assessments": [
+          {"type":"Homework","label":"HW","count":3,"weight":15},
+          {"type":"Quiz","label":"Q","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"Fin","count":1,"weight":20},
+          {"type":"Project","label":"Prj","count":2,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Structure of Surfaces and Interfaces",
+          "Intermolecular Forces",
+          "Surfaces Tension and Capillarity",
+          "Surfaces Tension Measurements",
+          "Polymer Surfaces",
+          "Modification of Surfaces",
+          "1st Presentations",
+          "Spectroscopic Characterization of Surfaces I: FTIR-Raman",
+          "Spectroscopic Characterization of Surfaces II: EELS",
+          "Spectroscopic Characterization of Surfaces III: XPS",
+          "Spectroscopic Characterization of Surfaces IV: AES, XAS",
+          "Microscopic Characterization of Surfaces I:",
+          "Microscopic Characterization of Surfaces II:",
+          "2nd Presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Intermolecular and Surface Forces, J. N. Israelachvilli, 3rd Edition, Academic Press",
+          "Recommended - Textbook: Physics and Chemistry of Interfaces, Hans-Jürgen Butt, Karlheinz Graf, Michael Kuppl, 2003, Wiley-VCH",
+          "Recommended - Textbook: Physical Chemistry of Surfaces, A. W. Adomson, 5th Edition, Wiley"
+        ],
+        "outcomes": [
+          "Able to apply the fundamental knowledge of surface chemistry",
+          "Able to comprehend fundamental principles of the experimental and theoretical research techniques and instrumentation utilized in the analysis of surfaces at the atomic level",
+          "Able to describe, identify assess and interpret concepts associated with the chemical reactivity, electronic structure and morphology of surfaces at the atomic level",
+          "Able to utilize advanced research literature in the field of surface science.",
+          "Able to design"
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:13.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 571": {
+    "sections": {"1":"f2877030d1"},
+    "variants": {
+      "f2877030d1": {
+        "coordinator": "Engin Umut Akkaya",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Oral presentation","label":"","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Basic concepts in pharmaceutical chemistry",
+          "Basic concepts in pharmaceutical chemistry",
+          "Basic concepts in pharmaceutical chemistry",
+          "Light absorption, emission, Jablonski diagram revisited",
+          "Photosensitization, Resonance energy transfer",
+          "Photoinduced electron transfer, photoinduced charge transfer, luminescent probes",
+          "Molecular Logic gates, Classes of common photosensitizer dyes",
+          "Activatable photosensitizers",
+          "Molecular logic and PDT",
+          "Towards Autonomous therapeutic agents",
+          "Controlling singlet oxygen",
+          "Endoperoxides as chemical sources of singlet oxygen",
+          "Selected examples of the potential of targeted singlet oxygen",
+          "Selected examples of the potential of targeted singlet oxygen-II"
+        ],
+        "textbooks": [
+          "Required - Textbook: Pharmaceutical Chemistry Vol 1 Drug Design and Action 2nd Ed, JMC Rosa , 2024, de Gruyter",
+          "Required - Textbook: LIFE SAVING DRUGS The Elusive Magic Bullet, JOHN MANN, 2004, RSC"
+        ],
+        "outcomes": [
+          "Able to apply independent and analytical thinking skills",
+          "Able to communicate effectively to describe the scientific concepts",
+          "Able to recognise the current trends in organic synthesis",
+          "Able to plan and evaluate multi-step organic reaction sequences using basic retrosynthetic analysis",
+          "Able to apply knowledge in organic chemistry on pharmaceutical chemistry, biochemistry, polymer chemistry."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:14.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 591": {
+    "sections": {"1":"377e3322a5"},
+    "variants": {
+      "377e3322a5": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Review"
+        ],
+        "textbooks": [],
+        "outcomes": ["To get acquainted with the recent reseach and advances in various areas of chemistry","To gain experience in the presentation of scientific research"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:14.781Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 599": {
+    "sections": {"1":"b51b0881a8"},
+    "variants": {
+      "b51b0881a8": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [
+          {"type":"Thesis","label":"Thesis","count":1,"weight":80},
+          {"type":"Presentations","label":"Thesis Defense","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": ["Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research"],
+        "textbooks": [],
+        "outcomes": ["be able to carry out research on a chemical problem of current interest"],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:15.179Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 691": {
+    "sections": {"1":"bcd80bc57e"},
+    "variants": {
+      "bcd80bc57e": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Paper Presentations",
+          "Review",
+          "Review",
+          "Review"
+        ],
+        "textbooks": [],
+        "outcomes": ["To get acquainted with recent research and advances in Chemical Sciences","to acquire experience in giving scientific presentations"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:15.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CHEM 699": {
+    "sections": {"1":"e46d634bb3"},
+    "variants": {
+      "e46d634bb3": {
+        "coordinator": "Burak Ülgüt",
+        "assessments": [
+          {"type":"Thesis","label":"Dissertation","count":1,"weight":80},
+          {"type":"Final","label":"PhD Qualifying Exam","count":1,"weight":5},
+          {"type":"Quiz","label":"Thesis Monitoring Committees","count":1,"weight":5},
+          {"type":"Presentations","label":"Defense Presesntation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": ["Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research","Research"],
+        "textbooks": [],
+        "outcomes": ["be able to carry out independent research on a topic of current interest in the frontiers areas of Chemistry"],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:15.983Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

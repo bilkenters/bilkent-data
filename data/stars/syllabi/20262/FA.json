@@ -1,0 +1,774 @@
+{
+  "FA 103": {
+    "sections": {"1":"6a24d37d9f"},
+    "variants": {
+      "6a24d37d9f": {
+        "coordinator": "Birsu Semra Çeltek",
+        "assessments": [
+          {"type":"Lab work","label":"Weekly Exercises and Sketchbook","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation, Attendance and Progress","count":1,"weight":10},
+          {"type":"Project","label":"Project 1","count":1,"weight":10},
+          {"type":"Project","label":"Project 2","count":1,"weight":10},
+          {"type":"Project","label":"Project 3","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course. Methods, list of tools and materials and rules for studio.",
+          "Mark making exercises. Exploring Line",
+          "Drawing with the both sides of the brain: Drawing the Line, Seeing the Line and Taking the Line for a Walk",
+          "Contour drawing exercises: pure contour, blind contour and modified contour drawing.",
+          "Perceiving shapes and spaces – exploring negative space",
+          "Adding dimension – value: light and shading",
+          "Adding accuracy and dimension to drawings",
+          "Developing the line: Learning from the masters",
+          "Expanding techniques: Pencil and Charcoal",
+          "Expanding techniques: Pen and Brush",
+          "Sketching -Tips and techniques & Composition - Types of composition",
+          "Doodling, Sketching and Expressive Drawing and New Tools",
+          "Introduction to Figure and Gesture Drawing",
+          "Introduction to Still Life Drawing & Portfolio Review"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Drawing on the Right Side of the Brain, Betty Edwards, 2012/4th edition, TarcherPerigee",
+          "Recommended - Textbook: Keys to Drawing, Bert Dodson, 1990, North Light Books",
+          "Recommended - Textbook: Drawing for the Absolute Beginner: A Clear & Easy Guide to Successful Drawing, Mark Willenbrink, 2006, North Light Books",
+          "Recommended - Textbook: Pen And Pencil Drawing Techniques, Harry Borgman, 1989, Watson-Guptill Publications"
+        ],
+        "outcomes": [
+          "1. Construct the basic drawing ability.",
+          "2. Develop practical skills on use of pencil, charcoal and ink drawing.",
+          "3. Develop analytical and creative drawing techniques.",
+          "4. Construct drawing skills based on observation."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:57.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 104": {
+    "sections": {"1":"9673ae5343","2":"9673ae5343"},
+    "variants": {
+      "9673ae5343": {
+        "coordinator": "Birsu Semra Çeltek",
+        "assessments": [
+          {"type":"portfolio","label":"","count":1,"weight":60},
+          {"type":"homework","label":"","count":1,"weight":20},
+          {"type":"term projects x 2","label":"","count":2,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Sketching: Tips and Techniques",
+          "2. Sketching Exercises/ 30 Pages of Sketch Drawing, Homework",
+          "3. Color Theory",
+          "4. Exercises with Color, Homework",
+          "5. Figure Drawing & Field Trip",
+          "6. Color Pencils and Pastels, Homework",
+          "7. Color Inks and Brushwork - Project 1",
+          "8. Experimental Drawing and Painting Techniques",
+          "9. Mixed Media Drawing and Painting Techniques, Homework",
+          "10. Close-up Drawing",
+          "11. Landscape Drawing, Project 2",
+          "12. Sketching and Drawing in the City/Campus, Homework",
+          "13. Field Trip to Ankara Castle - 1st week of May",
+          "15. Evaluation of the Works and Preparation for the End of the Year Exhibition"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Drawing on the Right Side of the Brain, Betty Edwards, 2012, 4th edition, TarcherPerigee",
+          "Recommended - Textbook: Keys to Drawing, Bert Dodson, 1990, North Light Books",
+          "Recommended - Textbook: Drawing for the Absolute Beginner: A Clear & Easy Guide to Successful Drawing, Mark Willenbrink, 2006, North Light Books",
+          "Recommended - Textbook: Drawing on the Artist Within, Betty Edwards, 1986, A Fireside Book",
+          "Recommended - Textbook: The Colored Pencil Manual, Veronica Winters, 2018, Dover Publications",
+          "Recommended - Textbook: Pastel Innovations, Dawn Emerson, 2017, North Light Books"
+        ],
+        "outcomes": [
+          "1. Learn and apply the principles of color theory to drawings through various exercises",
+          "2. Analyze the variations of different rendering techniques.",
+          "3. Know to use different and creative sketching and drawing techniques",
+          "4. Experiment with different tools and media"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "FA 103",
+        "fetchedAt": "2026-11-30T16:04:58.781Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "FA 106": {
+    "sections": {"1":"af9e8c0e30","2":"af9e8c0e30"},
+    "variants": {
+      "af9e8c0e30": {
+        "coordinator": "Can İzzet Birand",
+        "assessments": [
+          {"type":"Project","label":"Value","count":1,"weight":4},
+          {"type":"Project","label":"Subtractive Color Wheel","count":1,"weight":8},
+          {"type":"Project","label":"Monochromatic Composition","count":1,"weight":4},
+          {"type":"Project","label":"Building Color Palettes","count":1,"weight":4},
+          {"type":"Project","label":"Harmony via Complementary Contrast","count":1,"weight":8},
+          {"type":"Project","label":"Colour Transparency","count":1,"weight":4},
+          {"type":"Project","label":"Face Collage","count":1,"weight":15},
+          {"type":"Project","label":"Orthographic and Isometric Projection","count":1,"weight":8},
+          {"type":"Project","label":"Isometric Initials","count":1,"weight":8},
+          {"type":"Project","label":"Packaging","count":1,"weight":6},
+          {"type":"Final","label":"Final Project","count":1,"weight":25},
+          {"type":"Performance","label":"","count":1,"weight":6}
+        ],
+        "fzText": "Minimum %80 attendance is required in order to qualify for the final jury. Failing to submit more than 6 projects is also an indication of poor performance, therefore students who fail to submit more than 6 projects throughout the semester won't be able to attend the final jury.",
+        "weekly": [
+          "Monday: Project 1: Value Scales (intro, acrylic work). Thursday: Project 2: Optical mixing (intro) + value exploration with dot, line, plane and texture.",
+          "M: Project 3: Subtractive Color Wheel (intro, acrylic work), introduction to color mixing, understanding the mechanics of color pigments. TT: Designing a formal -subtractive- color wheel. Project 4: Progression with tints and shades (intro)",
+          "M: Project 5: Monochromatic composition (intro, in-class work). TT: Project 6: Building color palettes (intro)",
+          "M: Project 7: Calendar with complementaries TT: Calendar digital component (feedback day)",
+          "M: Calendar final critique + Project 8: Visual Rhythm (intro) TT: Visual rhythm, drafts evaluated (feedback day)",
+          "M: Visual rhythm, final critiques. Project 9: Illusion of color transparency (intro, acrylic work) TT: Illusion of color transparency finalised. Project 10: Face Collage (intro)",
+          "M: Spring break, no classes TT: In-class work on analog collage",
+          "M: Analog collage work-in-progress, digital components of the Project 10 are introduced. TT: First draft of Project 10",
+          "M: Project 10 final deadline, 3rd floor exhibition setup. Project 11: Ortographic & isometric projection (intro). TT: Digital object rendering (work-in-progress).",
+          "M: Digital object rendering, due. Project 12: Isometric Initials (intro, work-day) TT: Isometric Initials (digital work, in-progress).",
+          "M: Isometric Initials, due. Project 13: Structural Packaging (intro) TT: Structural Packaging work-in-progress.",
+          "M: Structural Packaging (work-in-progress) TT: National holiday - no classes.",
+          "M: Structural Packaging, due. 4D Final Project (intro) TT: Final Project (work-in-progress).",
+          "Final Project (work-in-progress)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Color: A workshop for artists and designers (A practical guide on color application), David Hornung",
+          "Recommended - Textbook: Folding Techniques for Designers: From Sheet to Form, Paul Jackson"
+        ],
+        "outcomes": [
+          "Acquiring a firm understanding of Gestalt principles through applications into various two, three and four dimensional design problems.",
+          "Participating in a series of hands–on experience with different analog and digital design tools, processes, techniques and methods.",
+          "Practicing the working mechanisms of color and becoming more observant and creative with the use of color in design. Developing confidence in selecting a rational color palette in any given design problem.",
+          "Experiencing intensive practice in abstract thinking and generating meaningful design ideas.",
+          "Developing sharp organizational skills such as sticking to tight deadlines as professional designers do and ability to work and produce finished pieces during class time. Presenting and discussing these design solutions using well–informed explanations and to orally communicate clearly."
+        ],
+        "ectsWorkloadTotal": 248,
+        "prerequisiteText": "FA 101 or FA 105",
+        "fetchedAt": "2026-11-30T16:04:58.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 171": {
+    "sections": {"1":"daca1d4d66","2":"daca1d4d66","3":"daca1d4d66","4":"daca1d4d66","5":"daca1d4d66","6":"daca1d4d66","7":"daca1d4d66","8":"daca1d4d66","9":"daca1d4d66"},
+    "variants": {
+      "daca1d4d66": {
+        "coordinator": "Yasemin Gümüş Ağca",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":1,"weight":5},
+          {"type":"Oral Presentation","label":"","count":1,"weight":15}
+        ],
+        "fzText": "In order to qualify for the Final Exam, the students need to have obtained a total of 25 points out of 55 points received from the Midterm, Assignments, and 1 Group Presentation and should have attended %70 of the course hours. Students who do not meet these requirements will receive an FZ grade. Students who do not attend the final exam will receive an FX grade.",
+        "weekly": [
+          "Introduction to Art, Design and Culture I",
+          "Images and Ideologies I",
+          "Images and Ideologies II",
+          "Power of the Image:Representation and Truth, Public Art and Monuments",
+          "The Intersection of Art, Design and Architecture: Bauhaus",
+          "Film Screening and Discussion",
+          "Visual Analysis on Avant-garde and Modern Art",
+          "Visual Analysis on Avant-garde and Modern Art continues",
+          "Expanding the Canon: Feminism and Art History",
+          "Spectatorship: The Gaze",
+          "Film Screening and Discussion",
+          "Art and Mass media I",
+          "Art and Mass media II",
+          "Group Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Ways of seeing., Berger, J., 1973, London: British Broadcasting","Required - Reading: Reader; chapters and excerpts from selected books"],
+        "outcomes": [
+          "Strong historical and critical sensibility about artistic and cultural production.",
+          "Correlate Art and Culture, the terminology and institutions that define the arts, a historical background of the arts, paintings, sculpture, architecture, design, and popular culture.",
+          "Fair knowledge of and a critical perspective on concepts, values and the relationship of art and culture."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:59.985Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "FA 172": {
+    "sections": {"1":"36451e1aff","2":"36451e1aff"},
+    "variants": {
+      "36451e1aff": {
+        "coordinator": "Egemen Kırkağaç",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"Research essay","label":"","count":1,"weight":5},
+          {"type":"Group Presentation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "In order to qualify for the Final Exam, students need to have obtained a total of 30 points out of 60 points received from the Midterm, 3 Assignments, 1 Group Presentation, and 1 Term Paper and should have attended %70 of the course hours. Students who do not meet these requirements will receive an FZ grade. Students who do not attend the final jury will receive an FX grade.",
+        "weekly": [
+          "Introduction to Art and Culture II",
+          "Social Function of Art",
+          "Modernism",
+          "Art and The Unconscious",
+          "Institutions and History",
+          "Pop Art and Mass Media",
+          "Postmodernism",
+          "Film Screening and Discussion",
+          "Photography",
+          "Film and Television",
+          "Film Screening and Discussion",
+          "Digital and Multimedia",
+          "Student Presentations",
+          "Student Presentations"
+        ],
+        "textbooks": ["Required - Reader: FA 172 Reader: chapters and excerpts from selected books and readings."],
+        "outcomes": [
+          "Have a historical and critical sensibility about artistic and cultural production.",
+          "Be sensitive on the social functions of art, develop an awareness on different art periods and various media such as photography, film, television, and digital media, and multimedia.",
+          "Have a keen awareness of their visual environment in a theoretical and practical way by applying the concepts given in the lectures and readings to their visual and symbolic environment."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:04:59.585Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 202": {
+    "sections": {"1":"d73b8ffe54"},
+    "variants": {
+      "d73b8ffe54": {
+        "coordinator": "Beata Zalewska Sladczyk",
+        "assessments": [
+          {"type":"Final art works exhibition, presentation","label":"Portfolio/Jury","count":1,"weight":60},
+          {"type":"Research/Report","label":"Paperwork","count":1,"weight":20},
+          {"type":"In-class participation","label":"Obligatory meeting at the monthly critics","count":1,"weight":20}
+        ],
+        "fzText": "Final Art Works Exhibition and Presentation of Portfolio",
+        "weekly": [
+          "Introduction to the course. In this course, students are expected to realize projects in different techniques such as sculpting, ceramics, mosaics and painting/printmaking.",
+          "Working on projects, drawings, sketches, maquettes and critics",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Evaluation of Paper Works and a Review",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Working on projects/Critiques",
+          "Final Jury"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. Aware of the art elements, arts techniques.",
+          "2. Able to focus on developing a personal point of view in art, explore a subject and use different means of expression.",
+          "3. Able to intelligently discuss and evaluate the formal elements, the techniques used and the conceptual ideas in their own paintings (or in other art techniques)."
+        ],
+        "ectsWorkloadTotal": 258,
+        "prerequisiteText": "FA 201",
+        "fetchedAt": "2026-11-30T16:05:00.380Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 208": {
+    "sections": {"1":"7203d829e2"},
+    "variants": {
+      "7203d829e2": {
+        "coordinator": "Yasemin Gümüş Ağca",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Studio work","label":"","count":1,"weight":30},
+          {"type":"Midterm:Drawing","label":"","count":1,"weight":15},
+          {"type":"Short essay","label":"","count":1,"weight":10},
+          {"type":"Portfolio","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction : Art of Anatomy",
+          "General aspects of Figure Drawing.",
+          "Renaissance Learning, Proportions.",
+          "G. Bernini and His Art. Studio Session I.",
+          "G. Bernini and His Art. Studio Session II.",
+          "Michelangelo and his Art. Studio Session III.",
+          "Michelangelo and His Art. Studio Session IV.",
+          "Raphael and His Art. Studio Session V.",
+          "Raphael and His Art. Studio Session VI.",
+          "A. Durer and His Art. Studio Session VII.",
+          "A. Durer and his Art. Studio Session VIII.",
+          "Sistine Chapel. Studio Sessions IX.",
+          "Sistine Chapel. Studio Session X.",
+          "Caravaggio. Studio Session XI."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1.Have vision(s) in one’s mind by how and where to look, what to see in order to gain the ability of “eye to hand coordination”.",
+          "2. By drawing, have a better appreciation of the world around us and discover new horizous and dexterity also enjoy the enchanting side of doing so as well as finding out the artistic beauty of human body by using simple instruments such as pencil and piece of paper."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:00.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 211": {
+    "sections": {"1":"1e82b0c050"},
+    "variants": {
+      "1e82b0c050": {
+        "coordinator": "Beata Zalewska Sladczyk",
+        "assessments": [
+          {"type":"Studio work","label":"","count":1,"weight":30},
+          {"type":"Portfolio","label":"","count":1,"weight":50},
+          {"type":"Efforts vs. abilities","label":"","count":1,"weight":10},
+          {"type":"Execution of works/exhibition","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Completed portfolio, Submission of qualified works as: - hard portfolio with all home and class-works - portfolio in A4 format with the cover including university details of the student (copy of the ID card) and all class and home-works photographed and printed - all digital images sent to my email (beata@bilkent.edu.tr) Maximum 3 lessons (9 class hours) missing.",
+        "weekly": [
+          "Introduction to painting, tools and techniques. Additional Information: Buying painting supply, papers and canvases.",
+          "* Beginners: introduction to the colour wheel, color theory, basics of history of painting. * Continuing students: reminding painting foundations, still life assignment.",
+          "* Beginners: priming papers, experiments with paints, different value and temperature of colours. Mixing colours, diversity of textures according to the changing tools and adding different mediums. * Continuing: still life - follow-up",
+          "* Beginners: different textures, lines, shades and shadows to be shown by using paints. Expressing contrasting emotions, using different techniques: glaze, textures, impasto, dry brush and knife, smooth blend/gradient of colors. * Continuing students: still life - follow-up",
+          "Introducing proportions. Analysing still life as 3D construction to be turn into 2D composition.",
+          "Follow-up",
+          "Follow-up: self-assesment",
+          "Set up a simple monochrome arrangement of a metal can or two on a neutral background. Use objects that do not have a lot of value contrast. Try to set things up so that edges of one object disappear against an object behind. Additional Information: follow-up",
+          "* Beginners and continuing students: analysing soft and hard edges, warm and cool colours, still and vibrating surface, low and high contrast - all to be transformed from a nature onto canvas.",
+          "Analysing soft and hard edges, warm and cool colours, still and vibrating surface, low and high contrast - all to be transformed from a nature onto canvas. Follow-up",
+          "Working with a model.",
+          "Working with a model - follow-up.",
+          "Working with a model - follow-up.",
+          "Completing the portfolio - critics. Self assesment,"
+        ],
+        "textbooks": [
+          "Required - Painting supply (acrilic):",
+          "Recommended - Art Book: An introduction to acrylics, Smith, Ray, 1998,c1993., New York. Dorling Kindersley in association with the Royal Academy of Arts.",
+          "Recommended - Art Book: An introduction to art techniques, Ray Smith, Michael Wright, James Horton., 1st pbk. ed, 1996., New York : Dorling Kindersley in association with the Royal Academy of Arts.",
+          "Recommended - Art Book: The Acrylic artist's bible: an essential reference for the practicing artist. , Scott, Marylin, 2016., London : Chartwell Books.",
+          "Recommended - Art Book: Interaction of color, Albers, Josef, 50th anniversary edition ; 4th edition."
+        ],
+        "outcomes": [
+          "1. Have personal understanding of the visual language, technical and observational skills.",
+          "2. Practice the foundations of acrilic painting techniques.",
+          "3. Have an improved sensibility and able to broaden their horizons what will be beneficial in any aspects of life - personal and professional."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:01.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 212": {
+    "sections": {"1":"18c37a6c68","2":"18c37a6c68"},
+    "variants": {
+      "18c37a6c68": {
+        "coordinator": "Beata Zalewska Sladczyk",
+        "assessments": [
+          {"type":"Studio work","label":"","count":1,"weight":35},
+          {"type":"Portfolio","label":"","count":1,"weight":35},
+          {"type":"Performance","label":"","count":1,"weight":20},
+          {"type":"Presentations","label":"","count":1,"weight":10}
+        ],
+        "fzText": "All assignments have to be completed (together with the homework). Works have to be presented on the review session. 3 photographs of chosen works have to be submited. 1 picture has to be framed to stay for the presentation at the University.",
+        "weekly": [
+          "Introduction to painting, tools and techniques. Dear Students We are reusing materials in this studio! 1. Palettes – please don’t buy/bring any new palettes. Use the wooden board available in the studio and paint the surface with the wall paint (find them in the buckets in the studio). 2. Water containers – buy/bring any plastic containers to use them for water. We have plenty of glass jars around the sink waiting for you. 3. Canvases – you can use old canvases 70x50 cm. You can get old canvases, remove uneven textures by sanding (zimpara) and prime using the wall paint. 4. Paper bins – there are paper bins in the class. Please remember about selecting the waste and put used papers to the paper bin, not to the other one.",
+          "Priming papers for the first introductory classes, introduction to the colour wheel",
+          "Different value and temperature of colours. Mixing colours. Different textures, lines, shades and shadows to be shown by using paints - First excercise of",
+          "Analysing still life in comparison to great examples from the Art History.",
+          "Introducing proportions. Analysing still life as 3D construction to be turn into 2D composition",
+          "follow-up",
+          "New still life introducing different textures, temperature of colors and expression.",
+          "Follow-up",
+          "Set up colour arrangement of objects with hard edges and very high contrasts - all to be transformed from a nature onto canvas",
+          "Analysing soft and hard edges, warm and cool colours, still and vibrating surface, low and high contrast - all to be transformed from a nature onto canvas",
+          "Set up a simple monochrome arrangement of a metal can or two on a neutral background. Use objects that do not have a lot of value contrast. Try to set things up so that edges of one object disappear against an object behind.",
+          "Analysis of chosen master painting.",
+          "Students will continue with their individual projects. During the course of remaining weeks, at least one new concept or technique will be presented each week with demos and exercises given as appropriate.",
+          "Students will continue with their individual projects. During the course of remaining weeks, at least one new concept or technique will be presented each week with demos and exercises given as appropriate."
+        ],
+        "textbooks": [],
+        "outcomes": ["1. Posess developed skills of acrilic painting technique.","2. Posess an improved sensibility and develop inspiration with a flourished imagination."],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:01.588Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 213": {
+    "sections": {"1":"3844e3626f"},
+    "variants": {
+      "3844e3626f": {
+        "coordinator": "Ardan Özmenoğlu",
+        "assessments": [
+          {"type":"Final Portfolio","label":"Portfolio","count":1,"weight":50},
+          {"type":"Effort/Abilities","label":"experimeting with materials/process and responding to suggestions","count":1,"weight":20},
+          {"type":"Critique","label":"Critiques are like tests: You must be present to get credit and you must partici","count":1,"weight":20},
+          {"type":"Shop Safety and Etiquette","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Attendance is a fundamental requirement of this course. Since printmaking techniques are taught through in class demonstrations and studio practice, students are expected to attend every session. Regular attendance and active participation are essential to qualify for the final portfolio. Students who fail to meet the attendance requirement may not be eligible to submit the final portfolio.",
+        "weekly": [
+          "Introduction to Serigraphy; Materials and shop safety. The course promotes environmental awareness through the reuse of everyday and discarded materials in printmaking practices. Students are encouraged to repurpose waste paper, newspapers, magazines, old T-shirts, cleaning cloths, and towels, reducing material waste while exploring sustainable approaches to printmaking",
+          "Stencil Printing",
+          "Drawing fluid and Emulsion",
+          "Work week: As part of this week’s activities, students will create original artworks using different techniques and possibilities of printmaking within the framework of the theme “LÖSEV: The Name of Miracles and Hope.” Students enrolled in the FA 467 Curatorial Studies course will select a group of works for exhibition, organize their placement and the overall exhibition design at FADA Gallery, and prepare the curatorial text for the exhibition. The exhibition will take place during the the first week of November at FADA Gallery. The project aims to bring together artistic production, curatorial practice, and social responsibility, encouraging students to engage with issues of social awareness and solidarity through their creative and curatorial work.",
+          "Critique and Intro to exposure unit",
+          "Drawing on transparency and rubylith",
+          "Work week",
+          "midterm critique",
+          "Half tone photo printing",
+          "Work week",
+          "Fabric printing - t-shirts and totebags",
+          "Work week",
+          "Final project assigned",
+          "Work week"
+        ],
+        "textbooks": ["Recommended - Textbook: The Complete Printmaker, John Ross, 1991, Free Press","Recommended - Textbook: Printmaking: History and Process, Sacilotto and Gilbert, 1978, Holt"],
+        "outcomes": [
+          "1. Be conversant with multiple introductory screen printing processes of paper stencil, hand-drawn films and photo emulsion.",
+          "2. Have a command of the technical aspects of all processes covered.",
+          "3. Attain the ability to mix and apply water based inks as well as photographic emulsion.",
+          "4. Possess an awareness of the historic traditions of the medium.",
+          "5. Have the discipline to develop initial preliminary ideas to create inventive, visually challenging works of art.",
+          "6. Think critically, communicate clearly and work creatively in intellectual pursuit.",
+          "7. Develop self-motivation, self-direction and a strong work ethic.",
+          "8. Have a completed portfolio of work that represents all assignments."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:01.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 214": {
+    "sections": {"1":"4efec9a294"},
+    "variants": {
+      "4efec9a294": {
+        "coordinator": "Semih Zeki",
+        "assessments": [
+          {"type":"Portfolio","label":"A PDF file combiling the works produced throughout the semester","count":1,"weight":50},
+          {"type":"Effort/Abilities","label":"experimeting with materials/process and responding to suggestions","count":1,"weight":20},
+          {"type":"In-class attendance","label":"\"You need to attend the class and actively participate in order to receive credit\"","count":1,"weight":20},
+          {"type":"Studio work","label":"Use of workshop materials, organization, cleanliness and safety","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Studio Practice, Materials and Workshop Procedures",
+          "Introduction to Monotype and Fundamental Techniques",
+          "Monotype Practice and Studio Work",
+          "Introduction to Gel Plate Monotype",
+          "Gel Plate Monotype: Experimental Approaches and Layering",
+          "İntroduction to Lİnocut: Fundamentals of Single - Collor Printing",
+          "Single - Color Linocut : İmage and Composition",
+          "Single - Color Lİnocut : Printing and Edition",
+          "Introduction to Multi-Color Linocut",
+          "Multi-Color Linocut Studio Practice",
+          "Multi - Color Linocut : Editioning and Multiple Production",
+          "Critique Analysis and Process Evaluation",
+          "Final Portfolio (All course work completed during the semester)"
+        ],
+        "textbooks": ["Recommended - Textbook: Modern Printmaking, Sylvie Covey, 2016","Recommended - Textbook: The Complete Printmaker, John Ross, 1991"],
+        "outcomes": [
+          "1. Have a technical command of multiple introductory printmaking and graveur processes including; monoprinting, drypoint, acid etching, aquatint, and chine colle.",
+          "2. Attain the ability to mix and apply oil based inks as well as the ability to handle and apply asphaltum and rosin.",
+          "3. Attain an understanding of the chemical processes involved with acid etching.",
+          "4. Understand and obey the health and safety regulations associated with graveur printing.",
+          "5. Possess an awareness of the historic traditions of the medium.",
+          "6. Explore and develop personal concepts in creative expression.",
+          "7. Develop self-motivation, self-direction and a strong work ethic.",
+          "8. Have a completed portfolio of work that represents all assignments."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:02.379Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 215": {
+    "sections": {"1":"1dd01c4828","2":"1dd01c4828"},
+    "variants": {
+      "1dd01c4828": {
+        "coordinator": "Ercan Sağlam",
+        "assessments": [
+          {"type":"Project","label":"","count":1,"weight":70},
+          {"type":"Project","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course",
+          "Basic materials and techniques of sculpture",
+          "Sketches, models and critics for project 1",
+          "Working on project 1",
+          "Holiday",
+          "Working on project 1",
+          "Holiday",
+          "Working on project 1",
+          "Working on project 1",
+          "Project 2: Research topic",
+          "Working on projects",
+          "Working on projects",
+          "Working on projecs",
+          "Deadline for projects"
+        ],
+        "textbooks": [],
+        "outcomes": ["1. Posess basic concepts, materials and processes of sculpture","2. Explore and realize two, three dimensional projects"],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:02.774Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 217": {
+    "sections": {"1":"01ea694658","2":"01ea694658","3":"01ea694658"},
+    "variants": {
+      "01ea694658": {
+        "coordinator": "Elvan Serin",
+        "assessments": [
+          {"type":"Portfolio","label":"Exercises on techniques","count":1,"weight":30},
+          {"type":"Project","label":"project on three dimensions","count":1,"weight":60},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction - Basic Materials and Techniques/ slap techniques and glaze / Introducing Project 1",
+          "drawing sketches for the project",
+          "Working on exercise 1",
+          "working on exercise 2",
+          "working on exercise 3",
+          "beginning the project",
+          "Working on project and critiques",
+          "working on project and critiques",
+          "Working on project and critiques",
+          "Working on project and critiques",
+          "Working on project and critiques",
+          "Working on project and critiques",
+          "Glazing",
+          "Glazing"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. Have a technical command of basic material and techniques in ceramics including design, glazing, firing, loading and unloading kiln.",
+          "2. Able to form functional and three-dimensional objects by using red, white and colored clay.",
+          "3. Able to design work with different texturing techniques.",
+          "4. Understand an artist’s life and work to see how ceramics principles are applied."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:03.175Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 219": {
+    "sections": {"1":"c112557459","2":"c112557459"},
+    "variants": {
+      "c112557459": {
+        "coordinator": "Caner Numan Seven",
+        "assessments": [
+          {"type":"Project","label":"Project 1 Two Dimensions","count":1,"weight":45},
+          {"type":"Project","label":"Project 2 Two Dimensions","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "General information Materials and techniques / slap techniques and glaze / Introducing Project 1",
+          "Working on project 1 and critiques",
+          "Working on project 1 and critiques",
+          "Working on project 1 and critiques",
+          "Working on project 1 and critiques",
+          "Working on project 1 and critiques",
+          "Working on project 1 and critiques",
+          "Deadline for project 1/ Introducing Project 2",
+          "Working on project 2 and critiques",
+          "Working on project 2 and critiques",
+          "Working on project 2 and critiques",
+          "Working on project 2 and critiques",
+          "Working on project 2 and critiques",
+          "Deadline for project 2 and portfolio"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. Able to combine the current techniques and the new technology in ceramics such as using ceramic colours on fired tiles.",
+          "2. Able to search new ways of expression in colour.",
+          "3. Able to use the clay as the canvas."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:04.381Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "FA 271": {
+    "sections": {"1":"99d9eb1bf8"},
+    "variants": {
+      "99d9eb1bf8": {
+        "coordinator": "Yasemin Gümüş Ağca",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Oral presentation","label":"","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":1,"weight":15}
+        ],
+        "fzText": "80% attendance",
+        "weekly": [
+          "Introduction",
+          "Prehistoric Art",
+          "The Art of the Ancient Near East",
+          "The Art of the Ancient Egypt",
+          "Early Asian Art",
+          "Art of the Ancient Greek and The Aegean",
+          "Introduction to Etruscan and Roman Art and Discussion before midterm",
+          "Midterm",
+          "Hellenistic and Roman Painting and Mosaics; Roman Architecture; Roman Sculpture; Late Antique Art; The Beginnings of Christian Art",
+          "Byzantine Art; Christian Art in Northern Europe and in Western Europe; Romanesque Art; Gothic Art",
+          "Discussion",
+          "Giotto; The Italian Renaissance; Van Eyck; Alberti; Uccello; Botticelli",
+          "Bellini; Dürer; Humanism; Bosch; The High Renaissance; Mannerism",
+          "Discussion"
+        ],
+        "textbooks": [
+          "Required - Textbook: Art History, Marilyn Stokstad, Michael W. Cothren, 2017, 6th Edition, Pearson",
+          "Recommended - Textbook: The Visual Arts: A History, Hugh Honour, John Fleming, 2013, 7th Edition, Laurence King Publishing"
+        ],
+        "outcomes": [
+          "1. Analyze art and its history within the frame of cultural studies.",
+          "2. Evaluate the history of art with its problems relating to political, theoretical, social and technical issues, participate in discussions.",
+          "3. Assess art history as a discipline with the capability of interpreting and reading an artwork within its historical context."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:03.977Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 290": {
+    "sections": {"1":"47f6bb3bc4"},
+    "variants": {
+      "47f6bb3bc4": {
+        "coordinator": "Elvan Serin",
+        "assessments": [
+          {"type":"Case study","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": ["1. Participate in different artistic activities and have first hand experience about arts-related institutions","2. Able to write reports about the practice."],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:04.777Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 390": {
+    "sections": {"1":"9e8d5abbd3"},
+    "variants": {
+      "9e8d5abbd3": {
+        "coordinator": "Elvan Serin",
+        "assessments": [
+          {"type":"Case study","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": ["1. Participate in different artistic activities and have first hand experience about arts-related institutions","2. Able to write reports about the practice."],
+        "ectsWorkloadTotal": 178,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:05.182Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 402": {
+    "sections": {"1":"11fc175f38"},
+    "variants": {
+      "11fc175f38": {
+        "coordinator": "Ercan Sağlam",
+        "assessments": [
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":60},
+          {"type":"Pre-jury","label":"","count":1,"weight":20},
+          {"type":"Pre-jury","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to course. In this course students are expected to realize 3 senior projects in different techniques such as sculpting, ceramics and painting/printmaking.",
+          "Working on projects, drawings, sketches, maquettes and critics",
+          "Working on projects",
+          "Working on projects",
+          "First prejury",
+          "Working on projects",
+          "Working on projects",
+          "Working on projects",
+          "Working on projects",
+          "Second prejury",
+          "Working on projects",
+          "Working on projects",
+          "Working on projects",
+          "Final Jury"
+        ],
+        "textbooks": [],
+        "outcomes": ["1. Able to develope and produce creative projects for their individual formative process on art.","2. Able to come up with a coherent body of work in their field of concentration."],
+        "ectsWorkloadTotal": 316,
+        "prerequisiteText": "FA 401",
+        "fetchedAt": "2026-11-30T16:05:05.576Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 462": {
+    "sections": {"1":"2089756502"},
+    "variants": {
+      "2089756502": {
+        "coordinator": "Ardan Özmenoğlu",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":25},
+          {"type":"Presentations","label":"","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "What is an Artistic Practice? An introduction to the idea of artistic practice and an exploration of how artists develop ideas, methods, materials and personal approaches.",
+          "The Artist Statement; Understanding the purpose and structure of an artist statement and developing a concise statement about one's own practice.",
+          "Presenting and Discussing Your Work; Developing effective strategies for presenting artworks and communicating artistic ideas through verbal presentations and critiques.",
+          "Presenting and Discussing Your Work; Developing effective strategies for presenting artworks and communicating artistic ideas through verbal presentations and critiques.",
+          "Influences, References and Artistic Position; Examining how artists engage with other artists, movements, images, texts and cultural references while developing their own position.",
+          "The Artist as a Researcher; Exploring how contemporary artists use research, archives, theory, documentations and experimentations as part of their practice.",
+          "Writing and Explaining about your own work; Learning how to describe, contextualize and discuss one's own artistic practice through clear and effective writing.",
+          "Portfolio and Professional Presentation; Learning how to organize a professional portfolio, select works, document artworks and present an artictic practice coherently.",
+          "Portfolio and Professional Presentation; Learning how to organize a professional portfolio, select works, document artworks and present an artictic practice coherently.",
+          "Applying to Art Competitions and Open Calls;Learning how to identify relevant art competitions and open calls, prepare application materials and present an artistic practice effectively for professional opportunities.",
+          "Applying to Art Competitions and Open Calls;Learning how to identify relevant art competitions and open calls, prepare application materials and present an artistic practice effectively for professional opportunities.",
+          "Preparing Your Final Portfolio; Feedback and Critique; Students develop and refine their portfolios through individual feedback, peer critiques and discussions focused on the selection, presentation and coherence of their work.",
+          "Final Portfolio Presentations",
+          "Final Portfolio Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Art in Theory 1900- 1990, Harrison, C. & Wood, P., 1996, Blackwell",
+          "Recommended - Textbook: The Originality of the Avant-Garde and Other Modernist Myths, Krauss, Rosalind E., 1985, MIT Press",
+          "Recommended - Textbook: Conceptual Art, Morgan, Robert C., 1994, Mc Farland",
+          "Recommended - Textbook: Art After Modernism; Rethinking Representation, ed. Wallis, B. & Tucker, M., 1988, the NMOCA, New York",
+          "Recommended - Textbook: Art Since 1900, Foster,Hal & Bois,Yve-Alain & Buchloh, Benjamin, 2004, Thames Hudson"
+        ],
+        "outcomes": ["1. Can do research on different approaches of art","2. Seeks to find alternative ways for artistic experience and communication"],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:05.980Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

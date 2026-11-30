@@ -1,0 +1,53 @@
+{
+  "MBG 110": {
+    "sections": {"1":"eb68fa76b6","2":"eb68fa76b6","3":"eb68fa76b6"},
+    "variants": {
+      "eb68fa76b6": {
+        "coordinator": "Ergül Dilan Çelebi",
+        "assessments": [
+          {"type":"Homework","label":"Essay Based Moodle Turn-it-in Assignment","count":1,"weight":5},
+          {"type":"Quiz","label":"Randomized Multiple Choice Moodle Quiz on cumulative Course Book Topics","count":3,"weight":15},
+          {"type":"Midterm","label":"Focus on Book Chapters 1,2,3,4. Info will be needed later.","count":1,"weight":20},
+          {"type":"Midterm","label":"Focus on Book Chapters 8,9,10,11. All info is cumulative.","count":1,"weight":25},
+          {"type":"Final","label":"Focus on Book Chapters 12,13,19,24. All info is cumulative.","count":1,"weight":25},
+          {"type":"Quiz","label":"3+ in-class quizzes totaling 5+ points and any other assessments as determined by section instructor","count":10,"weight":10}
+        ],
+        "fzText": "70% lecture attendance & above zero grade per midterm exam are necessary to avoid \"FZ\" letter grade.",
+        "weekly": [
+          "INTRODUCTION TO THE COURSE Chapter 1. Biology: Exploring Life",
+          "Chapter 2. The Chemical Basis of Life",
+          "Chapter 3. The Molecules of Cells",
+          "Chapter 4. A Tour of the Cell",
+          "Chapter 8. The Cellular Basis of Reproduction and Inheritance",
+          "Chapter 9. Patterns of Inheritance",
+          "Chapter 10. Molecular Biology of the Gene & Movie (GATTACA, available on DVD)",
+          "Chapter 10. Molecular Biology of the Gene",
+          "Chapter 11. How Genes are Controlled",
+          "Chapter 12. DNA Technology and Genomics",
+          "Chapter 13. How populations Evolve",
+          "Chapter 19. The Evolution of Vertebrate Diversity",
+          "Chapter 19. The Evolution of Vertebrate Diversity",
+          "Chapter 24. The Immune System"
+        ],
+        "textbooks": ["Main Course Book - Textbook: Campbell Biology: Concepts and Connections, Campbell, Reece, Taylor, Simon, Dickey, 9th or 10th Global Edition, Pearson"],
+        "outcomes": [
+          "Describe common properties shared by all forms of life and explain why evolution is the core theme of biology",
+          "Describe the life supporting properties of water",
+          "Describe the macromolecules building up cells and understand the biological organization of a cell",
+          "Understand the perpetuation of life: cell division and reproduction",
+          "Describe the patterns of inheritance",
+          "Explain how DNA serves as the basis of heredity, how it replicates, and how it controls the cell",
+          "Describe the patterns of gene expression in response to the organism’s needs.",
+          "Understand the basis of methods and applications of gene cloning, DNA profiling, genetically modified organisms and genomics",
+          "Understand how populations evolve",
+          "Figure out the primate diversity",
+          "Learn how varied defenses work to protect the body"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:34.391Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

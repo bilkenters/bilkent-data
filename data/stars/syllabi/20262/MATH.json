@@ -1,0 +1,561 @@
+{
+  "MATH 101": {
+    "sections": {"1":"68fdfc15d3","2":"68fdfc15d3","3":"68fdfc15d3","4":"68fdfc15d3","5":"68fdfc15d3","6":"68fdfc15d3"},
+    "variants": {
+      "68fdfc15d3": {
+        "coordinator": "Okan Tekman",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":28},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":28},
+          {"type":"Final","label":"Final","count":1,"weight":28},
+          {"type":"Homework","label":"Homework","count":1,"weight":16}
+        ],
+        "fzText": "Any student whose sum of Midterm 1 and Midterm 2 scores is less than 40 points (out of 200) earns an FZ grade and cannot enter the Final Exam.",
+        "weekly": [
+          "Limits 1.4, 1.5",
+          "Limits 1.6, 1.8",
+          "Derivatives 2.1, 2.2, 2.3",
+          "Derivatives 2.4, 2.5, 2.6, 2.8",
+          "Derivatives 2.9, 3.1, 3.2",
+          "Applications of Differentiation 3.3, 3.4, 3.5",
+          "Applications of Differentiation 3.6, 3.7, 3.9",
+          "Integrals 4.1, 4.2, 5.5, 4.3",
+          "Integrals 4.4, 4.5, 9.3, 5.1",
+          "Applications of Integration 5.2",
+          "Applications of Integration 5.3, 6.2*, 6.3*",
+          "Transcendental Functions 6.4*, 6.8, 6.6",
+          "Techniques of Integration 7.1, 7.8, 7.2",
+          "Techniques of Integration 7.3, 7.4, 7.5, 7.6"
+        ],
+        "textbooks": ["Required - Textbook: Calculus, Metric Version, Ninth Edition, James Stewart, 2020, Cengage"],
+        "outcomes": ["Apply knowledge of mathematics","Be able to critically assess proposed solutions to a problem","Communicate effectively in writing","Contribute effectively in problem solving dialog and teamwork"],
+        "ectsWorkloadTotal": 190,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:29.201Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 102": {
+    "sections": {"1":"4b28c05c60","2":"4b28c05c60","3":"4b28c05c60","4":"4b28c05c60","5":"4b28c05c60","6":"4b28c05c60","7":"4b28c05c60","8":"4b28c05c60","9":"4b28c05c60","10":"4b28c05c60","11":"4b28c05c60"},
+    "variants": {
+      "4b28c05c60": {
+        "coordinator": "Muhammet Yasir Kızmaz",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":28},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":28},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":28},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Homework","label":"Homework","count":1,"weight":6}
+        ],
+        "fzText": "Any student whose sum of Midterm 1 and Midterm 2 scores is less than 40 points (out of 200) earns an FZ grade and cannot enter the Final Exam.",
+        "weekly": [
+          "Sequences and Series 11.1",
+          "Sequences and Series 11.2",
+          "Sequences and Series 11.3, 11.4, 11.5",
+          "Sequences and Series 11.6, 11.7, 11.8",
+          "Sequences and Series 11.9, 11.10, 11.11",
+          "Vectors, Lines, Planes 12.1, 12.2, 12.3, 12.5",
+          "Curves, Partial derivatives 12.4, 10.1, 13.1, 13.2, 13.3, 14.1",
+          "Partial Derivatives 12.6, 14.2, 14.3",
+          "Partial Derivatives 14.4, 14.5",
+          "Partial Derivatives 14.6, 14.7",
+          "Multiple Integrals 15.1",
+          "Multiple Integrals 15.2, 10.3",
+          "Multiple Integrals 15.3, 15.6",
+          "Multiple Integrals 15.7, 15.8 , 15.9"
+        ],
+        "textbooks": ["Required - Textbook: Calculus, Metric Version, Ninth Edition, Stewart, 2020, Cengage Learning"],
+        "outcomes": ["Apply knowledge of mathematics","Be able to critically assess proposed solutions to a problem","Communicate effectively in writing","Contribute effectively in problem solving dialog and teamwork"],
+        "ectsWorkloadTotal": 196,
+        "prerequisiteText": "MATH 101 or MATH 106",
+        "fetchedAt": "2026-11-30T16:05:29.586Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 105": {
+    "sections": {"1":"575102ffdd","2":"575102ffdd","3":"575102ffdd","4":"575102ffdd","5":"575102ffdd","6":"575102ffdd"},
+    "variants": {
+      "575102ffdd": {
+        "coordinator": "Müfit Sezer",
+        "assessments": [
+          {"type":"Homework","label":"3 Homework Sets","count":3,"weight":9},
+          {"type":"Midterm:Essay/written","label":"Exam","count":2,"weight":60},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":31}
+        ],
+        "fzText": "A student whose Midterm score is less than 15 points (out of 100) earns an FZ grade and cannot enter the Final Exam.",
+        "weekly": [
+          "Real Numbers (0.1), Inequalities and absolute value (0.2), Lines and Circles (0.3)",
+          "Graphs of Equations (0.4), Functions and Their Graphs (0.5)",
+          "Operations on Functions (0.6), Trigonometric Functions (0.7), Intr. to Limits (1.1)",
+          "Limit Theorems (1.3), Limits Involving Trigonometric Functions (1.4), Limits at Infinity; Infinite Limits (1.5)",
+          "Asymptotes (1.5), Continuity of Functions (1.6)",
+          "Tangent Lines (2.1), The Derivative (2.2), Rules for Finding Derivatives (2.3), Derivatives of Trig. Functions (2.4)",
+          "The Chain Rule (2.5), Higher-order Derivatives (2.6), Implicit Differentiation (2.7), Related Rates (2.8)",
+          "Review for the Midterm Exam",
+          "Maxima and Minima (3.1), Monotonicity and Concavity (3.2)",
+          "Local extrema and Extrema on Open Intervals (3.3), The Mean Value Theorem (3.6)",
+          "Graphing Functions (3.5)",
+          "Graphing Functions (3.5) (cntd.)",
+          "Optimization Problems (3.4)",
+          "Economic Applications (3.4)"
+        ],
+        "textbooks": ["Required - Textbook: Calculus, Varberg - Purcell - Rigdon, 2007/9, Pearson New International Edition"],
+        "outcomes": ["Apply knowledge of mathematics","Be able to critically assess proposed solutions to a problem","Communicate effectively in writing","Contribute effectively in problem solving dialog and teamwork"],
+        "ectsWorkloadTotal": 196.8,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:29.987Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 132": {
+    "sections": {"1":"14df16346f","2":"14df16346f","3":"14df16346f","4":"14df16346f","5":"14df16346f","6":"14df16346f"},
+    "variants": {
+      "14df16346f": {
+        "coordinator": "Nil Şahin",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":66},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":34}
+        ],
+        "fzText": "At least 40 points out of 200 from the MT1+MT2 is required to qualify for the final exam.",
+        "weekly": [
+          "Cardinality of sets (2.5.1, ..., 2.5.3)",
+          "Modular arithmetic, primes and greatest common divisor (4.1.1,...,4.1.5, 4.2.4, 4.3.1,...,4.3.4)",
+          "Modular arithmetic, primes and greatest common divisor (4.3.6,...,4.3.8)",
+          "Congruences and their applications (4.4.1,...,4.4.7)",
+          "Congruences and applications (4.6.7, 5.1.1,...,5.1.8)",
+          "Induction (5.2.1,...,5.2.3, 5.2.5)",
+          "Pigeonhole Principle (6.1.1,...,6.1.6, 6.2.1,...,6.2.3, 6.3.1, 6.3.2, 6.3.3,)",
+          "Counting ( 6.4.1, 6.4.2, 6.4.3, 6.5.1,...,6.5.5)",
+          "Advanced Counting Techniques (8.1.1, 8.1.2, 8.2.1, 8.2.2, 8.2.3)",
+          "Advanced counting techniques: (8.3.1, 8.3.2)",
+          "Advanced counting techniques: (8.4.1,8.4.2,8.4.3,8.4.4,8.4.5)",
+          "Advanced counting techniques: (8.5.1,8.5.2,8.6.1,8.6.2,8.6.3,8.6.4,8.6.5)",
+          "Relations: (9.1.1, 9.1.2, 9.1.3, 9.1.4, 9.5.1,9.5.2,9.5.3,9.5.4)",
+          "Relations: (9.6.1,9.6.3,9.6.4)"
+        ],
+        "textbooks": ["Required - Textbook: Discrete Mathematics and its Applictaions, Kenneth H. Rosen, 2012, McGraw-Hill"],
+        "outcomes": [
+          "Apply knowledge of counting principles, logic, sets, probability, properties of integers, relations, functions, mathematical induction, pigeonhole principle, generating functions, solving recurrence relations, and graphs",
+          "Create and validate computer programs using logic, properties of integers, mathematical induction, pigeonhole principle, generating functions, and graphs",
+          "Optimize computer programs using counting principles, probability, relations, functions, solutions of recurrence relations, and graphs"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "MATH 101",
+        "fetchedAt": "2026-11-30T16:05:30.388Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 220": {
+    "sections": {"1":"57f8c33ab0"},
+    "variants": {
+      "57f8c33ab0": {
+        "coordinator": "Enis Kaya",
+        "assessments": [
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":45}
+        ],
+        "fzText": "If your midterm grade is less than 20 out of 100, then you will receive an FZ grade for the course grade.",
+        "weekly": [
+          "Systems of linear equations. Matrices (1.1-1.5)",
+          "Echelon form of a matrix. Nonsingular matrices (2.1-2.3)",
+          "Elementary matrices (2.3-2.4)",
+          "Determinants (3.1-3.5)",
+          "Applications",
+          "Vector spaces; subspaces (4.1-4.4)",
+          "Linear independence; basis and dimension (4.5-4.6)",
+          "Coordinates. Homogeneous systems (4.7-4.8)",
+          "Rank of a matrix (4.9). Standard inner product (5.1-5.2)",
+          "Inner product spaces; Gram-Schmidt process (5.3-5.4)",
+          "Orthogonal complement (5.5). Linear transformations (6.1)",
+          "Kernel and range of a matrix (6.2-6.3). Similarity (6.5)",
+          "Diagonalization. Eigenvalues and Eigenvectors (7.1-7.3)",
+          "Applications"
+        ],
+        "textbooks": ["Course Book - Textbook: Elementary Linear Algebra with Applications , Bernard Kolman and David R. Hill, 2014, 9th ed., new int. ed., Pearson"],
+        "outcomes": [
+          "Solve application problems of systems of linear equations",
+          "Calculate determinants using row operations, column operations",
+          "Use effectively the relationships between the invertibleness , determinant and the rank of a matrix",
+          "Find the kernel, rank, range and nullity of a matrix and the associated linear transformation",
+          "Calculate eigenvalues, eigenvectors and eigenspaces",
+          "Determine if a matrix is diagonalizable, and if it is, diagonalize it"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:30.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 225": {
+    "sections": {"1":"4e376f0aff","2":"4e376f0aff","3":"4e376f0aff","4":"4e376f0aff","5":"4e376f0aff"},
+    "variants": {
+      "4e376f0aff": {
+        "coordinator": "Bülent Ünal",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Homework","label":"Homework","count":5,"weight":15},
+          {"type":"Quiz","label":"Quiz","count":5,"weight":5}
+        ],
+        "fzText": "Any student whose midterm score is less than 20 points (out of 100) will receive an FZ and cannot take the final exam.",
+        "weekly": [
+          "Introduction to Linear Systems, Matrices and Gaussian Elimination, Reduced-Row Echelon Matrices: 3.1, 3.2, 3.3",
+          "Matrix Operations, Inverses of Matrices: 3.4, 3.5",
+          "Determinants, General Vector Spaces, Vectors and Vector Spaces: 3.6, 4.7, 4.1",
+          "Subspaces, Linear Combinations and Independence of Vectors: 4.2, 4.3",
+          "Linear Combinations and Independence of Vectors, Bases and dimensions for Vector Spaces: 4.4",
+          "Row and Column Spaces: 4.5",
+          "Orthogonal Vectors in R^n, Eigenvalues and Eigenvectors: 4.6, 6.1",
+          "Diagonalisation of Matrices and Applications: 6.2, 6.3",
+          "Introduction to Differential Equations, General and Particular Solutions: 1.1-1.3",
+          "Separable Equations and Applications, Linear 1st Order Equations: 1.4, 1.5",
+          "Substitution Methods and Exact Equations: 1.6",
+          "Systems of Differential Equations: 7.1-7.3",
+          "Second Order Linear Differential Equations, General Solutions of Linear Equations: 5.1, 5.2",
+          "Homogeneous Equations with Constant Coefficients, Nonhomogemeous Equations: Method of Undetermined coefficients, Variation of Parameters: 5.3, 5.5"
+        ],
+        "textbooks": [
+          "Required - Textbook: Differential Equations and Linear Algebra, C.H. Edwards, D.E. Penney and D.T. Calvis, 2010, 4th Edition, Prentice Hall",
+          "Required - Web Link: MyLab Math, C.H. Edwards, D.E. Penney and D.T. Calvis, 4th Edition, Pearson"
+        ],
+        "outcomes": [
+          "Express basic skills of ordinary differential equations and how such equations are used in engineering and science",
+          "Solve systems of linear equations",
+          "Compute and use determinants to solve system of linear equations",
+          "Analyze vectors in Euclidean spaces geometrically and algebraically",
+          "Discuss the concepts of span, linear independence, basis, dimension, and aplly these concepts to various vector spaces",
+          "Determine and use orthogonality to find a basis for the nullspace of a matrix",
+          "Compute eigenvectors and eigenvalues of a matrix and apply them to some diagonalization processes",
+          "Use MATLAB for visualization and calculation of differential equations and linear algebra concepts"
+        ],
+        "ectsWorkloadTotal": 199,
+        "prerequisiteText": "MATH 102 or MATH 106",
+        "fetchedAt": "2026-11-30T16:05:31.192Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 230": {
+    "sections": {"1":"aeba6bc008","2":"aeba6bc008","3":"aeba6bc008","4":"aeba6bc008"},
+    "variants": {
+      "aeba6bc008": {
+        "coordinator": "Naci Saldı",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":46},
+          {"type":"Quiz","label":"","count":1,"weight":8},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":46}
+        ],
+        "fzText": "At least 25/100 in the midterm exam.",
+        "weekly": [
+          "Interpreting Probabilities (2.1), Axioms, Interpretations, and Properties of Probability (2.2)",
+          "Counting Methods (2.3). Conditional Probability (2.4), Independence (2.5).",
+          "Random Variables (3.1), Probability Distributions for Discrete Random Variables (3.2), Expected Value and Standard Deviation (3.3), Moments and Moment Generating Functions (3.4)",
+          "The Binomial Distribution (3.5). Poisson Distribution (3.6) .",
+          "Other Discrete Distributions (3.7)",
+          "Continuous Random Variables. Probability Density Functions and Cumulative Distribution Functions (4.1). Expected Values and Moment Generating Functions (4.2).",
+          "The Normal (Gaussian) Distribution (4.3), Exponential and Gamma Distributions (4.4). Midterm.",
+          "Other Continuous Distributions (4.5), Transformations of a Random Variable (4.7).",
+          "Jointly Distributed Random Variables (5.1), Expected Values (5.2)",
+          "Covariance and Correlation (5.2), Linear Combinations (5.3)",
+          "Statistics and Their Distributions (6.1). Distribution of Sample Totals, Means, and Proportions; the Central Limit Theorem (6.2)",
+          "Chi-squared and t distributions (6.3). Distributions Based on Normal Random Samples (6.4)",
+          "Point Estimation (7.1). Method of Moments and Maximum Likelihood Method (7.2)",
+          "Confidence intervals (8.1)"
+        ],
+        "textbooks": ["Required - Textbook: Modern Mathematical Statistics with Applications, Jay L. Devore, Kenneth Berk, and Matthew A. Carlton, 3rd edition, Springer (free download from Bilkent campus)"],
+        "outcomes": [
+          "Compute probabilities by modeling sample spaces and applying rules of permutations and combinations, independency and conditional probability",
+          "Construct the probability distribution of a discrete random variable, based on a real-world situation",
+          "Identify the random variable(s) of interest in a given scenario",
+          "Find expected values and variances of both discrete and continuous random variables",
+          "Demonstrate knowledge of joint probability distributions",
+          "Find estimators for unknown parameters of distribution using mathematical methods; such as the Method of Moments and the Method of Maximum Likelihood",
+          "Demonstrate ability to do interval estimation for parameters of distribution/population"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-11-30T16:05:31.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 240": {
+    "sections": {"1":"0d51901135","2":"0d51901135"},
+    "variants": {
+      "0d51901135": {
+        "coordinator": "Mehmet Fatihcan Atay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":42},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":48},
+          {"type":"Quiz","label":"","count":1,"weight":0},
+          {"type":"Homework","label":"","count":4,"weight":6},
+          {"type":"In-class participation","label":"","count":1,"weight":4}
+        ],
+        "fzText": "At least 25/100 from the midterm exam.",
+        "weekly": [
+          "Introduction to Differential Equations. First order DEs. Linear DEs and integrating factors (Parts of Ch. 1 and Sec. 2.1)",
+          "Separable DEs. Mathematical models. Applications of first order DEs (2.2, 2.3, 2.5)",
+          "Exact DEs and integrating factors. Existence and uniqueness of solutions, Numerical Approximations (2.4, 2.6, 2.7)",
+          "Homogeneous constant coefficient linear DEs. Wronskian. Linear independence (3.1, 3.2)",
+          "Linear DEs with constant coefficients. Reduction of order (3.3, 3.4)",
+          "Method of undetermined coefficients (3.5)",
+          "Variation of parameters (3.6)",
+          "Applications of second order DEs (3.7, 3.8). Midterm.",
+          "Higher order linear DEs (Ch. 4)",
+          "The Laplace transform (6.1, 6.2)",
+          "Laplace transform method for solving DEs (6.3-6.5)",
+          "The convolution integral (6.6). Equations with non-constant coefficients. Euler equations (5.4)",
+          "Power series (5.1). Series solutions of DEs (5.2-5.3)",
+          "Series solutions of DEs (5.3-5.5)"
+        ],
+        "textbooks": ["Required - Textbook: Elementary Differential Equations and Boundary Value Problems, W. E. Boyce, R. C. DiPrima, D. B. Meade, 11th global edition, Wiley"],
+        "outcomes": [
+          "Demonstrate basic skills in the treatment of ordinary differential equations (ODEs) and the understanding of how such equations are used in engineering and science",
+          "Apply ODEs in various situations and use correct mathematical terminology and notation",
+          "Demonstrate an understanding of the theory of ODEs"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-11-30T16:05:31.999Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 241": {
+    "sections": {"1":"bb974f64b7"},
+    "variants": {
+      "bb974f64b7": {
+        "coordinator": "Tolga Çukur",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz","count":3,"weight":21},
+          {"type":"AI-Assisted Assignment","label":"AI-Assisted Assignment","count":3,"weight":9}
+        ],
+        "fzText": "75% attandance",
+        "weekly": [
+          "Complex Algebra(Textbook 21.1-21.3.2;21.4.1-21.4.3)",
+          "Systems of Linear Equations, Matrices(Textbook 8.1-8.3)",
+          "Vector Spaces(Textbook 9.1-9.6,12.2,12.3,9.7-9.10)",
+          "Vector Spaces",
+          "Vector Spaces",
+          "Matrix Operations, Determinant, Rank, Matrix Inverse(Textbook 10.1-10.6)",
+          "Matrix Operations, Determinant, Rank, Matrix Inverse",
+          "Eigenvalues, Eigenvectors, Diagonalization, Power of matrices, Singular Value Decomposition(Textbook 11.1-11.4)",
+          "Quadratic forms, approximations, curve fitting(Textbook 11.6, Lecture Notes)",
+          "Linear constant coefficient difference equations(Lecture Notes)",
+          "z-transform(Lecture Notes)",
+          "Linear constant coefficient differential equations(Textbook 3.4-3.5)",
+          "Laplace transforms(Textbook 5.1-5.4)",
+          "System of Linear differential equations(Textbook 3.9)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Advanced Engineering Mathematics, M. D. Greenberg, 2005/ 2nd Edition, Prentice Hall",
+          "Recommended - Textbook: Introduction to Linear Algebra, Gilbert Strang",
+          "Recommended - Textbook: Elementary Linear Algebra with applications, Bernard Kolman, David Hill"
+        ],
+        "outcomes": [
+          "Convert a linear system to a matrix equation",
+          "(i) Apply elimination methods to solve a linear sytem (ii) Analyze echelon forms asocciated to linear systems as no solutions/infinitely many solutions/unique solution.",
+          "(i) Find the inverse of a matrix (ii Relate solutions of linear systems with invertible/noninvertible coefficient matrices (iii) Calculate determinants using row operations (iv) Find rank and nulllity of a coefficient matrix (v) Use determinant, rank and nullity to analyze solutions of linear systems",
+          "(i) Prove algebraic statements about vector addition, scalar multiplication, inner products, projections, norms, orthogonal vectors, linear independence, spanning sets, subspaces, bases and dimension (ii) Use relationships between linearly independency, rank and determinant",
+          "(i) Find eigenvalues, eigenvectors of a matrix (ii) Determine if a matrix is diagonalizable and use eigenvalues to diagonalize matrices (iii) Compute powers of diagonalizable matrices (iv) Relate eigenvalues to positive/negative definiteness of a quadratic form.",
+          "Use z-transforms to solve linear constant coefficient difference equations",
+          "(i) Solve linear constant coefficient diferential equations. (ii) Compute Laplace/inverse Laplace transforms of functions. (iii) Use Laplace transforms to solve differential equations",
+          "Use linear algebra to solve a system of linear differential equations."
+        ],
+        "ectsWorkloadTotal": 200,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-11-30T16:05:32.384Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 242": {
+    "sections": {"1":"a9b07a8a98","2":"a9b07a8a98","3":"a9b07a8a98"},
+    "variants": {
+      "a9b07a8a98": {
+        "coordinator": "A. Bülent Özgüler",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"5 quizzes","count":1,"weight":30},
+          {"type":"Homework","label":"5 homework assignments","count":1,"weight":0},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"","count":1,"weight":0},
+          {"type":"Project","label":"","count":3,"weight":10}
+        ],
+        "fzText": "75% attandance",
+        "weekly": [
+          "Introduction to differential Equations,First order DE",
+          "First order DE",
+          "Linear DE second order and higher",
+          "Linear DE second order and higher",
+          "Numerical soln. of DE",
+          "Diff Calculus/ Func. of several variables",
+          "Taylor's Approximation and Jacobians",
+          "Maxima and Minima, Functions of a Complex Variable",
+          "Maxima and Minima, Functions of a Complex Variable",
+          "Functions of complex variable",
+          "Complex integral calculus",
+          "Taylor&Laurent series",
+          "Residue thm. Applications",
+          "Residue thm. Applications"
+        ],
+        "textbooks": [
+          "Required - Textbook: Engineering Mathematics, M. D. Greenberg, 2005, 2nd edition, Prentice Hall",
+          "Recommended - Reading: Complex Variables and Applications, J.W. Brown and R.V. Churchill, 2003, McGraw Hill",
+          "Recommended - Textbook: Fundamentals of Complex Analysis with Applications to engineering and Science, E. B. Saff, A. D. Snider, third edition , Prentice Hall"
+        ],
+        "outcomes": [
+          "Find analytical solutions of differential equations that may arise in engineering and phsicial sciences",
+          "(i) Find aproximate solutions to differential equations using numerical methods like Euler’s method and Runge-Kutta method. (ii) Analyze if the numerical solution is accurate or correct by checking the stability/instability",
+          "(i) Analyze the continuities and compute partial derivaties of multivariable functions; (ii) Apply chain differentiation to a multi function; (iii) Derive Taylor series of a multivariable function around a point up to a given order; (iv) Compute reverse derivatives by expressing them as Jacobian determinants; (v) Compute extremas of multivariable functions with or without constraints",
+          "(i) Use branch cuts to obtain single valued functions from multi valued functions; (ii) Analyze the differentiablity from Cauchy-Reimann equations; (iii) Find a conjugate harmonic function from a given harmonic function.",
+          "(i) Use branch cuts to obtain single valued functions from multi valued functions. (ii) Analyze differentiability from Cauchy-Reimann equations. (iii) Find a conjugate harmonic function from a given harmonic function.",
+          "(i) Evaluate complex integrals by using Cauchy theorem, fundemental theorem of complex integral calculus, Cauchy integral formula and residue theorem. (ii) Derive Taylor and Laurent series for functions of complex variable (iii) Classify singularities"
+        ],
+        "ectsWorkloadTotal": 192,
+        "prerequisiteText": "MATH 241",
+        "fetchedAt": "2026-11-30T16:05:32.783Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 250": {
+    "sections": {"1":"1410c82e10"},
+    "variants": {
+      "1410c82e10": {
+        "coordinator": "Azer Kerimov",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":45},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":45},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "At least 20/100 points in the midterm.",
+        "weekly": [
+          "Introduction to probability. Randomness concept, sets. Definition of probability, counting rules.",
+          "Conditional probability, independence.",
+          "Rules of probability.",
+          "Random variables, discrete random variables. Functions of random variables. Expectation and variance.",
+          "Bernoulli, Binomial random variables.",
+          "Geometric, negative binomial, hypergeometric, Poisson random variables.",
+          "Continuous random variables.",
+          "Uniform, exponential distributions.",
+          "Gamma, normal random variables.",
+          "Weibull distribution.",
+          "Bivariate Distributions. Marginal distributions.",
+          "Conditional distributions, Independent random variables.",
+          "Covariance and correlation coefficient.",
+          "Conditional expectations."
+        ],
+        "textbooks": [
+          "Required - Textbook: Modern Mathematical Statistics with Applications, Jay L. Devore, Kenneth N. Berk, Second Edition, Springer",
+          "Recommended - Textbook: Probability and statistics for Engineers, Fourth Edition, , Richard L. Scheaffer, James T. McClave,, Duxbury Press"
+        ],
+        "outcomes": [
+          "Apply knowledge of probability and random variables",
+          "Assess proposed solutions to a probability problems",
+          "Communicate effectively in writing",
+          "Contribute effectively in problem solving dialogue and teamwork"
+        ],
+        "ectsWorkloadTotal": 155.5,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-11-30T16:05:33.181Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 255": {
+    "sections": {"1":"c863436a90","2":"c863436a90"},
+    "variants": {
+      "c863436a90": {
+        "coordinator": "Muhammed Ömer Sayın",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":30},
+          {"type":"Homework","label":"Average of Homeworks","count":1,"weight":4},
+          {"type":"Quiz","label":"Average of Quizzes","count":1,"weight":6}
+        ],
+        "fzText": "You get an FZ if you get less than 10 points out of 60 in the two midterms. Homework assignments and quizzes are not included in this calculation.",
+        "weekly": [
+          "Review of sets and set operations, sample space, probabilistic models, conditional probability",
+          "Total probability theorem, Bayes' rule, independence, counting",
+          "Discrete random variables, probability mass function (PMF), functions of random variables, expectation, mean and variance, moments",
+          "Multiple random variables and joint probability mass function. conditioning, independence",
+          "Continuous random variables, probability density function (PDF), cumulative distribution function (CDF), expectation, mean and variance, moments",
+          "Normal distribution, conditional probability density function, multiple continuous random variables",
+          "Independence of continuous random variables, joint CDF, continuous Bayes' Rule, derived distributions",
+          "Moment generating function, sums of independent random variables, covariance and correlation",
+          "Markov and Chebyshev inequalities, weak law of large numbers",
+          "Convergence in probability, central limit theorem, strong law of large numbers",
+          "Bayesian inference, hypothesis testing, least mean squares estimation",
+          "Bayesian linear least mean squares estimation, classical parameter estimation, linear regression",
+          "Binary hypothesis testing, significance testing",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Probability, D. P. Bertsekas and J. N. Tsitsiklis, 2008, 2nd edition, Athena Scientific"],
+        "outcomes": [
+          "Construct a mathematical model of a random experiment described in everyday language; identify the sample space, events, outcomes, and the probability assignment in a way consistent with the technical meaning of these terms in probability theory",
+          "Apply the laws of probability to calculate probabilities of various events",
+          "Model certain numerical outcomes in random experiments as discete/continuous random variables and determine their probability mass/density functions",
+          "Demonstrate the emergence of statistical regularities when random experiments are repeated a large number of times; explain the prevalence of Gaussian distribution in nature by probability theory",
+          "Formulate hypotheses as possible explanations of observed phenomenon; apply probability theory to select the most likely hypotheses; assess the probability of error and risk in decision making"
+        ],
+        "ectsWorkloadTotal": 198,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-11-30T16:05:33.594Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 260": {
+    "sections": {"1":"ada0dfd79c","2":"ada0dfd79c","3":"ada0dfd79c"},
+    "variants": {
+      "ada0dfd79c": {
+        "coordinator": "Gökhan Yıldırım",
+        "assessments": [
+          {"type":"Homework","label":"4 assignments","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":45},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": "Students will be qualified to take the final exam if their midterm score is at least 15 out of 100.",
+        "weekly": [
+          "Descriptive Statistics.",
+          "Statistics and Their Distributions.",
+          "Some General Consepts of Point Estimation. Methods of Point Estimation.",
+          "Statistical Intervals Based on a Single Sample.",
+          "Tests of Hypotheses Based on a Single Sample",
+          "Inferences Based on Two samples",
+          "Inferences Based on Two samples (Cont. )",
+          "Review Applications & MIDTERM",
+          "Simple Linear Regression and Correlation.",
+          "Simple Linear Regression and its Applications",
+          "Nonlinear and Multiple Regression Analysis.",
+          "Multiple Regression Analysis and its Applications",
+          "Goodness-of-Fit Tests and Categorical Data Analysis.",
+          "Goodness-of-Fit Tests and Categorical Data Analysis (Cont.)"
+        ],
+        "textbooks": ["Required - Textbook: Modern Mathematical Statistics with Applications, Jay L. Devore and Kenneth N. Berk, Third Edition, Springer"],
+        "outcomes": [
+          "Demonstrate the ability to use the statistical software MINITAB to do descriptive statistics and to verify Central Limit Theorem",
+          "Find estimators for unknown parameters of distribution using mathematical methods; such as the Method of Moments and the Method of Maximum Likelihood",
+          "Demonstrate the ability to do interval estimation for parameters of population, distribution and regression model",
+          "Demonstrate the ability to do statistical hypothesis testing with one or two samples",
+          "Demonstrate the ability to perform Chi-squared tests for categorical data",
+          "Demonstrate the ability to do linear regression analysis"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
+        "fetchedAt": "2026-11-30T16:05:33.987Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

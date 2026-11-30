@@ -1,0 +1,544 @@
+{
+  "LAUD 202": {
+    "sections": {"2":"ece2ab72e4"},
+    "variants": {
+      "ece2ab72e4": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Presentations","label":"","count":1,"weight":7},
+          {"type":"Pre-jury","label":"","count":1,"weight":20},
+          {"type":"Sketch problem","label":"","count":1,"weight":4},
+          {"type":"Class Jury 2","label":"","count":1,"weight":5},
+          {"type":"Presentations","label":"","count":1,"weight":5},
+          {"type":"Final Jury","label":"","count":1,"weight":40},
+          {"type":"Group presentations","label":"","count":1,"weight":10},
+          {"type":"Class Jury 1","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Attending the studio and getting critics at least 80% of the overall studio time is required for the final jury.",
+        "weekly": [
+          "Vertical Design Studio (Concept-Context-Form) introduction; assignment of the research; student groups; general discussion",
+          "Presentations I: 202; 302; 402 Lecture and discussion",
+          "Presentations II: 202; 302; 402",
+          "Fieldtrip to site and Studio work",
+          "GROUP PRESENTATIONS - Initial design proposals – 202; 302: PANEL CRITIQUES",
+          "Initial design proposals – 202; 302; 402 - DESK CRITIQUES",
+          "CLASS JURY I",
+          "SKETCH PROBLEM",
+          "VERTICAL STUDIO PRELIMINARY JURY - Design proposals – 202; 302; 402",
+          "Design proposals on – 202; 302; 402; PANEL CRITIQUES",
+          "Drawing Mid-Term",
+          "CLASS JURY II",
+          "DESK CRITIQUES",
+          "Final critiques and Submission of the projects"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Nature and the Idea of a Man-made World:An investigation into the evolutionary roots of form & order, Norman Crowe, 1995, The MIT Press",
+          "Recommended - Reading: Structure in Nature is a Strategy for Design, Peter Pierce, 1990, The MIT Press",
+          "Recommended - Reading: The Power of Limits: Proportional harmonies in Nature, Art and Architecture , György Doczi , 1981, Shambhala"
+        ],
+        "outcomes": [
+          "Differentiate between housing types",
+          "Design open spaces and connect them with urban systems and functions",
+          "Differentiate and design residential neighborhoods in comparison to other urban functions",
+          "Able to apply knowledge of urban systems and enviornmental sciences",
+          "Able to conduct surveys, as well as to analyze and interpret spatial data",
+          "Able to design urban systems of varying scales or processes to meet desired socio-spatial outcomes within realistic constraints such as economic, environmental, social, political, ethical, health and safety and sustainability"
+        ],
+        "ectsWorkloadTotal": 262,
+        "prerequisiteText": "LAUD 201",
+        "fetchedAt": "2026-11-30T16:05:24.386Z"
+      }
+    },
+    "fetched": ["2"]
+  },
+  "LAUD 232": {
+    "sections": {"1":"106ac46113"},
+    "variants": {
+      "106ac46113": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Case study","label":"P I - WI: CASE STUDY","count":1,"weight":5},
+          {"type":"Poster Presentation","label":"PART II - FINAL: PORTFOLIO","count":1,"weight":35},
+          {"type":"Performance","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"P I - W III: ANALYTICAL EXPRESSIONS","count":1,"weight":10},
+          {"type":"Homework","label":"P I - W IV: COLLAGE & PHOTOMONTAGE","count":1,"weight":10},
+          {"type":"Homework","label":"P I - W II: 2D REPRESENTATION","count":1,"weight":10},
+          {"type":"Homework","label":"Photography","count":1,"weight":10},
+          {"type":"Presentations","label":"PART ONE PRESENTATION","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "prologue: landscape representation & content; phase I: (re)interpretation, (re)construction; p I - work I: Decoding representations (5%)",
+          "lecture on two dimensional representations by Hatice Karaca; discussion on p I w I; p I - work II: 2d representation (10%)",
+          "no class",
+          "lecture on \"analytical representations\" by yiğit acar; discussion on w II; p I - work III: analytical expressions and storey telling (10%)",
+          "lecture on \"collage and photomontage\" by burcu balaban; p I - work IV: style imitation and storey telling (10%)",
+          "collage and photomontage by burcu balaban; critiques on w II",
+          "collage and photomontage by burcu balaban",
+          "2D & 3D representations: final critiques on phase I (w II & wIII & wIV)",
+          "presentation of phase I (10%)",
+          "lecture on \"composition and portfolio\" by gizem karabay can; phase II: visualisation and representation; p II: searching for a style, initial layout proposal (defining the concept; deciding color, font, line)",
+          "critiques on visualisation of design studio projects - color, font, line; p II: (re)production of analytical expressions and storey telling",
+          "critiques on 2D and 3D visualisations, storey telling and portfolio design",
+          "lecture on \"visual expressions\" by photography by koray kalay; p II - work I: photography (10%)",
+          "final critiques on portfolio"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The Fundamentals of Landscape Architecture, Waterman, T. , 2009, Ava Academia",
+          "Recommended - Textbook: Visualizing Lanscape Architecture – Functions, Concepts, Strategies, Mertens, E. , 2010, Birkhauser",
+          "Recommended - Textbook: Representing Landscape Architecture, Treib, M. , 2008, Francis and Taylor"
+        ],
+        "outcomes": [
+          "Demonstrate basic knowledge of photography and animation",
+          "Develop strategies of representation",
+          "Develop a graphic style by means of typography",
+          "Demonstrate use of technical skills of free-hand drawing, digital 3D representations, collage and computer-based image processing"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "ADA 131 or FA 131",
+        "fetchedAt": "2026-11-30T16:05:24.789Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 241": {
+    "sections": {"1":"db0c442aa0"},
+    "variants": {
+      "db0c442aa0": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50},
+          {"type":"Lab exam","label":"","count":1,"weight":20},
+          {"type":"Case study","label":"Assignment","count":1,"weight":10},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"Case study","label":"Assignment II","count":1,"weight":15}
+        ],
+        "fzText": "Attending regularly not less than 80% of the overall course hours, submitting plant portfolio and assignments, participating field trips are mandatory.",
+        "weekly": [
+          "Introduction of the course",
+          "Class Presentations",
+          "Student presentations (Assignment 2)",
+          "Introduction to Angiosperms / Urban green spaces",
+          "Angiosperms (cont'd) / Principles of planting design (1)",
+          "Shrubs, ground covers, vines and perennials / The Olmsted legacy: Central Park",
+          "Pre-Jury of Park Design Project",
+          "Principles of Planting Design (2)",
+          "Desk critics",
+          "Desk critics",
+          "Student presentations (Assignment 3)",
+          "Feast of Ramadan Holiday (No class)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Dış Mekan Süs Bitkileri ve Peyzajda Kullanımları, Ceylan, G., 2000, Flora Yayınları",
+          "Recommended - Textbook: Principles of Horticulture, Adams, C. R., 1999, Oxford; Boston : Butterworth-Heinemann",
+          "Recommended - Textbook: Landscape Graphics, Reid, Grant W., 1997, Whitney Library of Design",
+          "Recommended - Textbook: Trees, Allen J. Coombes, 1992, Eyewitness handbooks, London : Dorling Kindersley",
+          "Recommended - Textbook: Bitki Materyali 1-2-3, Pamay, B., 1992, İstanbul Üniversitesi",
+          "Recommended - Textbook: Atatürk Arboretumu Ağaç ve Çalıları, Şengönül,S., Yılmaz, H., 2008, Bahçeköy Orman İşletme Müdürlüğü",
+          "Recommended - Textbook: Professional Planting Design, Scarfone, Scott, C., 2007, John Wiley & Sons, New Jersey.",
+          "Recommended - Textbook: The Planting Design Handbook, Robinson, N., 2004, Ashgate Publishing Limited",
+          "Recommended - Textbook: Introduction to Landscape Design, Motloch, John L., 2000, Wiley, New York",
+          "Recommended - Textbook: Residential Landscape Architecture: Design Process for the Private Residence, Booth, Norman K. , 1991, Pearson"
+        ],
+        "outcomes": ["Identify and differentiate physical characteristics, ecological requirements and landscape uses of landscape plants","Correctly use plants in landscape design"],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:25.183Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 252": {
+    "sections": {"1":"af3ffc898a"},
+    "variants": {
+      "af3ffc898a": {
+        "coordinator": "Oktan Nalbantoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Sketch problem","label":"","count":1,"weight":15},
+          {"type":"Term project","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course",
+          "Site Selection and Resource Analysis Land Use and Circulation",
+          "Landforms and Contours Interpolation and Slope Analysis",
+          "Grading and Earthwork calculations Site Drainage, Storm Water Management",
+          "Sketch Problem",
+          "Paving materials",
+          "Public Holiday",
+          "Midterm Exam",
+          "Site Structures (steps, ramps, walls, fences, curbs and edgings) Site furnitures and fixtures",
+          "Sport facilities, Playgrounds, Rooftop Gardens",
+          "Plant Material",
+          "Lighting, Pools, Ponds, Fountains, Irrigation",
+          "Research Project: Presentations",
+          "Research Project: Presentations"
+        ],
+        "textbooks": [
+          "Required - Reading: Basic Elements of Landscape Architectural Design., Booth, N.K. , 1990",
+          "Required - Reading: Site Design and Construction Detailing., Theodore, W. , 1991",
+          "Required - Reading: Site Engineering for Landscape Architects, Steven, S. , 1998",
+          "Recommended - Reading: Peyzaj Yapıları II., Seçkin, B., 1997",
+          "Recommended - Reading: Peyzaj Uygulama Tekniği., Seçkin, B. , 2003",
+          "Required - Reading: A Guide to Site and Environmental Planning., Rubenstein, H. , 1987",
+          "Required - Reading: Time Saver Standards for Landscape Architecture., Harris, C. & Dines N. , 1998"
+        ],
+        "outcomes": [
+          "Demonstrate use of fundamentals of site design: site selection and resource analysis, topographic maps, site cross-section, grading, interpolation and slope analysis",
+          "Prepare contour maps, perform cut and fill calculation",
+          "Demostrate knowledge of materials and techniques used in site drainage and erosion control"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:25.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 290": {
+    "sections": {"1":"75a9bb8fb3"},
+    "variants": {
+      "75a9bb8fb3": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Evaluation of company","count":1,"weight":50},
+          {"type":"Report on Field Work","label":"Diary","count":1,"weight":10},
+          {"type":"Report on Field Work","label":"Summer Practice Report","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": ["Nursery training","Nursery training","Nursery training","Nursery training"],
+        "textbooks": [],
+        "outcomes": [
+          "Identify plant species of different climatic zones, their physical characteristics, ecological requirements, propogation techniques",
+          "Perform planting applications and maintenance.",
+          "Able to function on multidisciplinary teams"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": "LAUD 241",
+        "fetchedAt": "2026-11-30T16:05:25.980Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 302": {
+    "sections": {"1":"5a9102841c"},
+    "variants": {
+      "5a9102841c": {
+        "coordinator": "Bülent Batuman",
+        "assessments": [
+          {"type":"Sketch problem","label":"","count":1,"weight":3},
+          {"type":"Research presentations","label":"","count":1,"weight":4},
+          {"type":"Site study","label":"","count":1,"weight":10},
+          {"type":"FINAL JURY","label":"","count":1,"weight":40},
+          {"type":"Class jury","label":"","count":1,"weight":6},
+          {"type":"Mid-Term: Studio work","label":"","count":1,"weight":4},
+          {"type":"In-class participation","label":"","count":1,"weight":7},
+          {"type":"Class jury","label":"","count":1,"weight":6},
+          {"type":"Pre-jury","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Attending the studio and getting critiques at least 80% of the overall studio time. Project development requires at least 13 critiques out of 17 critique sessions, and no more than 8 half studio days of absence. In addition to those, accomplishing 30 % of the semester evaluation is required for being qualified for the final jury.",
+        "weekly": [
+          "Vertical Design Studio (Concept-Context-Form) introduction; assignment of the research; student groups; general discussion",
+          "Presentations I: 202; 302; 402 Lecture and discussion",
+          "Presentations II: 202; 302; 402",
+          "Fieldtrip to site and Studio work",
+          "GROUP PRESENTATIONS - Initial design proposals – 202; 302: PANEL CRITIQUES",
+          "Initial design proposals – 202; 302; 402 - DESK CRITIQUES",
+          "CLASS JURY I",
+          "SKETCH PROBLEM",
+          "PRELIMINARY JURY; Discussion",
+          "Design proposals on – 202; 302; 402; PANEL CRITIQUES",
+          "Drawing Mid-Term",
+          "CLASS JURY II",
+          "DESK CRITIQUES",
+          "Final critiques and Submission of the projects"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify types of city centers, their functions, building and density requirements, transportation modes",
+          "Design open spaces that are consistently connected to urban systems",
+          "Able to apply knowledge of urban systems and enviornmental sciences",
+          "Able to conduct surveys, as well as to analyze and interpret spatial data",
+          "Able to design urban systems of varying scales or processes to meet desired socio-spatial outcomes within realistic constraints such as economic, environmental, social, political, ethical, health and safety and sustainability",
+          "Able to identify, formulate, and provide policy proposals for urban problems"
+        ],
+        "ectsWorkloadTotal": 252,
+        "prerequisiteText": "LAUD 301",
+        "fetchedAt": "2026-11-30T16:05:26.392Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 342": {
+    "sections": {"1":"4c4d5a111b"},
+    "variants": {
+      "4c4d5a111b": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Studio work","label":"Juror","count":3,"weight":5},
+          {"type":"Homework","label":"Inspiration Board","count":1,"weight":5},
+          {"type":"Homework","label":"Fesitval du domaine Chaumont sur Loire","count":1,"weight":3},
+          {"type":"Project","label":"Project 1","count":1,"weight":25},
+          {"type":"Project","label":"Workshop","count":2,"weight":10},
+          {"type":"Project","label":"Final Project","count":1,"weight":35},
+          {"type":"In-class participation","label":"","count":1,"weight":7},
+          {"type":"Pre-jury","label":"","count":1,"weight":5},
+          {"type":"Homework","label":"Interpretation of the Artwork","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to “Planting Design”; ‘Analogy Between Landscape Architecture and Abstract Painting – Modernism in Landscape Architecture’ by HK",
+          "‘PROJECT 1: 'AN URBAN POCKET PARK DESIGN INSPIRED BY AN ARTIST’; Lecture on ‘Abstract Art’ by Ayşegül Tokol; Selection of the Art Work; In-class Work 1: Initial sketches on selected art work",
+          "‘Contemporary Approaches in Planting Design’ by HK; Critiques on Project 1; In-class Work 2: Preparation of “Plant List” and “Seasonal Daigram”",
+          "‘Planting Design’ by Tülin Munzur Göçer; Critiques; In-class Work 3: Planting Plan",
+          "Critiques on Project 1",
+          "Submission and Presentation of Project 1",
+          "‘A THEMATIC PARK DESIGN’; Presentation of “Inspiration Boards”; Presentation of “Festival du Domaine Chaumont sur Loire”",
+          "Spring Break",
+          "critiques on the general design layout",
+          "Critiques on plant composition; WORKSHOP: MY MOOD! MY GARDEN!",
+          "in-class work ‘benig piet oudolf’; critiques plant selection and composition",
+          "Preliminar Jury",
+          "Final Critiques on Plant Composition",
+          "Workshop 2: PRINCIPLE LIGHTING by Pınar Onat"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Garden Design, Asensio, Paco, 2003, Teneues, New York",
+          "Required - Textbook: Austin, Richard, Designing with Plants, 1982, Van Nostrand Reinhold, New York",
+          "Required - Textbook: Moods in the Landscape, Bye, A.E., 1999, Washington, DC",
+          "Recommended - Textbook: Garrett Eckbo: Modern Landscape for Living, Treib, Marc and Imbert, Dorothee, 1997, University of California Press",
+          "Recommended - Textbook: Creating a Garden for the Senses, Pavia, Jerry, 1993, Abbeville Press, New York",
+          "Recommended - Textbook: Landscape Design with Plants, Clouston, B., 1994, Oxford: Butterworth Architecture",
+          "Required - Web Link: Festival du Domaine de Chaumont sur Loire"
+        ],
+        "outcomes": [
+          "Identify structural characteristics, visual properties and symbolic meanings of plants",
+          "Demonstrate use of plants in design with regard to their psychological effects and sensual experiences",
+          "Able to communicate design ideas and proposals to clients and the public"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAUD 241",
+        "fetchedAt": "2026-11-30T16:05:26.780Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 372": {
+    "sections": {"1":"6b480ca34d"},
+    "variants": {
+      "6b480ca34d": {
+        "coordinator": "Onur Tümtürk",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Report on Field Work","label":"Preliminary studies","count":1,"weight":30},
+          {"type":"Sketch problem","label":"Innovative thinking & problem solving","count":1,"weight":10},
+          {"type":"Final","label":"Design Guidelines Series","count":1,"weight":35},
+          {"type":"Sketch problem","label":"Representation of spatial Analysis","count":1,"weight":15}
+        ],
+        "fzText": "participation+2 of the Assignments +midterm and to collect min 45%. Attendance is mandatory. Attending and taking critiques regularly, not less than 80% of the overall course hours is required to participate the final jury. Students who are chronically absent will be asked to withdraw from the course.",
+        "weekly": [
+          "INTRODUCTION: CONTEXT & CONCEPTS. SIZE & SCALE (MACRO- MEZO- MICRO ANALYSIS)",
+          "METHODS & TECHNIQUES of URBAN ANALYSIS: SPATIAL, STATISTICAL & THEMATIC. PROCESS of URBAN ANALYSIS: SURVEY & DOCUMENTATION, ANALYSIS & EVALUATION",
+          "No class",
+          "PHOTOGRAPHY. AN INTEGRATED TOOL IN URBAN DESIGN. SKETCH PROBLEM01.",
+          "TOOLS & TECHNIQUES for VISUALIZATION in URBAN STUDIES. GUEST LECTURER Dr. ECEM KUTLAY",
+          "INTEGRATED URBAN ANALYSIS. REPRESENTATION of Assignment 01",
+          "THEMATIC STUDIES: RESEARCH QUESTION & RESEARCH DESIGN. WORLD EXAMPLES, STANDARDS & LEGAL FRAMEWORK",
+          "KEYNOTES: PRINCIPALS, CRITERIAS & OBJECTIVES. SKETCH PROBLEM02: SPATIAL SWOT ANALYSIS, INNOVATIVE THINKING & PROBLEM",
+          "Spring Break",
+          "Ramadan feast",
+          "DESIGN GUIDELINES. SERIES OF DESIGN STATEMENTS AND IMAGES",
+          "DESIGN BRIEF: EVAULATION & ASSESSMENT, DEFINING PROGRAM AREAS, IDENTIFYING INTERVENTION MODES, TRANSLATING GUIDELINES INTO A DESIGN BRIEF",
+          "GUIDELINE–PROJECT INTEGRATION. AI-ASSISTED URBAN DESIGN GUIDELINES",
+          "REVIEW & REFINEMENT. FROM IMAGE TO DIAGRAM: INFOGRAPHICS, GUEST LECTURER Dr. EREN EFEOĞLU"
+        ],
+        "textbooks": [
+          "Recommended - Web Link: Social Justice and the City, David HARVEY, 1983, 2009, Georgia Press",
+          "Recommended - Web Link: Uneven Development, Nature, Capital and the Production of Space, Neil Smith, 2008, University of Georgia Press.",
+          "Required - Reading: Mobility innovation at the urban margins, Brand, P., Dávila, J.D., 2011,12 December publishing- September 08, 2014 web.",
+          "Recommended - Textbook: The Production of Space, Lefebvre, H., 1991, Blackwell Publshing",
+          "Required - Web Link: Can We Make the Cities We Want?. Centre for Liveable Cities, Feinstein,S., 2013, Lecture Series, 22 February 2013 , MND Auditorium, Singapore ."
+        ],
+        "outcomes": [
+          "Apply different analysis techniques to existing cities",
+          "Able to conduct surveys, as well as to analyze and interpret spatial data",
+          "Understand the impact of design solutions in a global, economic, environmental, and societal context"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:27.184Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 390": {
+    "sections": {"1":"4ad81e7efb"},
+    "variants": {
+      "4ad81e7efb": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Evaluation of company","count":1,"weight":50},
+          {"type":"Report on Field Work","label":"Diary","count":1,"weight":10},
+          {"type":"Report on Field Work","label":"Summer Practice Report","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": ["Office training","Office training","Office training","Office training","Office training","Office training"],
+        "textbooks": [],
+        "outcomes": [
+          "Participate in the design office environment",
+          "Witness the design process starting from the initial design idea to the implementation of built and planting elements",
+          "Prepare documents and presentations within a professional environment"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:27.581Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 402": {
+    "sections": {"1":"54b33b24af"},
+    "variants": {
+      "54b33b24af": {
+        "coordinator": "Oktan Nalbantoğlu",
+        "assessments": [
+          {"type":"presentations","label":"","count":1,"weight":4},
+          {"type":"Final Jury","label":"","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":1,"weight":7},
+          {"type":"Group presentations","label":"","count":1,"weight":10},
+          {"type":"Sketch problem","label":"","count":1,"weight":3},
+          {"type":"Class Jury I","label":"","count":1,"weight":6},
+          {"type":"Pre-jury","label":"","count":1,"weight":20},
+          {"type":"Drawing Mid-term","label":"","count":1,"weight":4},
+          {"type":"Class Jury II","label":"","count":1,"weight":6}
+        ],
+        "fzText": "Attending the studio and getting critics at least 80% of the overall studio time is required for the final jury.",
+        "weekly": [
+          "Vertical Design Studio (Concept-Context-Form) introduction; assignment of the research; student groups; general discussion",
+          "Presentations I: 202; 302; 402 Lecture and discussion",
+          "Presentations II: 202; 302; 402",
+          "Fieldtrip to site and Studio work",
+          "GROUP PRESENTATIONS - Initial design proposals – 202; 302: PANEL CRITIQUES",
+          "Initial design proposals – 202; 302; 402 - DESK CRITIQUES",
+          "CLASS JURY I",
+          "SKETCH PROBLEM",
+          "VERTICAL STUDIO PRELIMINARY JURY - Design proposals – 202; 302; 402",
+          "Design proposals on – 202; 302; 402; PANEL CRITIQUES",
+          "Drawing Mid-Term",
+          "CLASS JURY II",
+          "DESK CRITIQUES",
+          "Final critiques and Submission of the projects"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze a selected city in all its complexity",
+          "Design urban schemes with consideration to existing urban texture, climate, topography, and social and cultural dynamics",
+          "Demonstrate knowledge of urban culture and identity, demography, diversity, collective memory in the design proposals",
+          "Able to apply knowledge of urban systems and enviornmental sciences",
+          "Able to conduct surveys, as well as to analyze and interpret spatial data",
+          "Able to design urban systems of varying scales or processes to meet desired socio-spatial outcomes within realistic constraints such as economic, environmental, social, political, ethical, health and safety and sustainability",
+          "Able to identify, formulate, and provide policy proposals for urban problems",
+          "Able to communicate design ideas and proposals to clients and the public",
+          "Able to use design techniques, skills, and tools necessary for professional practice"
+        ],
+        "ectsWorkloadTotal": 262,
+        "prerequisiteText": "LAUD 401",
+        "fetchedAt": "2026-11-30T16:05:27.989Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 404": {
+    "sections": {"1":"a29742e385"},
+    "variants": {
+      "a29742e385": {
+        "coordinator": "Bülent Batuman",
+        "assessments": [
+          {"type":"Weekly Reports","label":"leading discussion on given topic","count":1,"weight":5},
+          {"type":"Weekly Reports","label":"in-class assignments","count":1,"weight":25},
+          {"type":"Presentations","label":"project and topic presentations","count":1,"weight":25},
+          {"type":"Paper Proposal","label":"title and abstract","count":1,"weight":5},
+          {"type":"Paper Proposal","label":"Paper Proposal - Outline and bibliography","count":1,"weight":5},
+          {"type":"Research essay/take-home midterm","label":"First draft of the project report","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Final Project Report","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course and discussion of LAUD402 themes",
+          "Introduction to research methods + searching for and locating academic resources",
+          "Place: Seminar discussion + presentations",
+          "Experience: Seminar discussion + presentations",
+          "Event: Seminar discussion + presentations",
+          "Time: Seminar discussion + presentations",
+          "Place-making: Summative discussion",
+          "Writing workhops 1-2",
+          "Writing workshops 3-4",
+          "Tutorials for Research Feedback",
+          "PechaKucha presentations",
+          "Tutorials for research feedback",
+          "Tutorials for research feedback",
+          "No class: Ramazan Bayramı"
+        ],
+        "textbooks": ["Required - Reading: reading list will be provided in class"],
+        "outcomes": [
+          "Analyze and produce solutions to situations and problems of professional practice",
+          "Reflect on various opinions raised by professionals and put forward their own viewpoint on certain projects",
+          "Able to demonstrate an understanding of professional and ethical responsibility"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "LAUD 401",
+        "fetchedAt": "2026-11-30T16:05:28.379Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAUD 418": {
+    "sections": {"1":"14ffb5a982"},
+    "variants": {
+      "14ffb5a982": {
+        "coordinator": "Hatice Karaca",
+        "assessments": [
+          {"type":"Report on Field Work","label":"Site Studies","count":1,"weight":5},
+          {"type":"Term project","label":"","count":7,"weight":85},
+          {"type":"In-class participation","label":"Hard Landscape Construction","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Kick-Off Session - Introduction",
+          "Initial Site Analysis: Confronting the Site and Its Memory",
+          "Guest Lecturer / Site Analysis Critiques",
+          "Site Analysis Submission + Preliminary Design Critiques",
+          "Preliminary Design Package Submission + Hard Landscape Constr. Critiques",
+          "Guest Lecturer / Hard Landscape Constr. Critiques",
+          "Hard Landscape Constr. + Soft Landscape Constr. Critiques",
+          "Guest Lecturer / Hard Landscape Construction Drawing Submission + Soft Land. Const. Critiques",
+          "NO CLASS (Spring Break + Feast of Ramadan Holiday)",
+          "Preliminary Jury",
+          "Soft Landscape Construction Drawing Submission",
+          "Guest Lecturer + Setting-Out Project Submission + Rendering Critiques",
+          "Details + Sections + Technical Report Package Submission (Quantity Surveying & Cost Estimate)",
+          "Final Critiques"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Time Saver Standarts for Landscape Architecture, Harris, Charles W., Dines Nicholas, 1988, Hill Arc. & Scien. Pub.",
+          "Recommended - Textbook: Spon`s Landscape Contract Manual, Hugh Clamp, 1986, E&F.N. Spon Ltd."
+        ],
+        "outcomes": [
+          "Identify stages of landscape design process and design management",
+          "Analyze and evaluate sample documents concerning design management",
+          "Able to demonstrate an understanding of professional and ethical responsibility",
+          "Able to use design techniques, skills, and tools necessary for professional practice"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:28.783Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

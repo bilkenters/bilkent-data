@@ -1,0 +1,1158 @@
+{
+  "ME 101": {
+    "sections": {"1":"a1e1ef9224"},
+    "variants": {
+      "a1e1ef9224": {
+        "coordinator": "Orçun Koray Çelebi",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":22},
+          {"type":"Midterm:Essay/written","label":"SW Midterm","count":1,"weight":20},
+          {"type":"Quiz","label":"SW Quizzes (Consolidated)","count":1,"weight":13},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": "No FZ grade is given in this course.",
+        "weekly": [
+          "Introduction to the Mechanical Engineering Profession, Curriculum, Course Objectives",
+          "Problem solving, Units, Dimensions",
+          "Forces and Moments in Structures and Machines",
+          "Forces and Moments in Structures and Machines",
+          "Materials and Stresses",
+          "Materials and Stresses",
+          "Fluids Engineering",
+          "Fluids Engineering",
+          "Thermal Engineering",
+          "Thermal Engineering",
+          "Motion and Power",
+          "Manufacturing Processes",
+          "Engineering Design Processes and Patents",
+          "Project Demonstrations"
+        ],
+        "textbooks": ["Required - Textbook: An Introduction to Mechanical Engineering, J. Wickert and K. Lewis, 2012 / 3rd Edition, Cengage Learning"],
+        "outcomes": [
+          "Acquiring an understanding for the proper handling of units and dimensions in engineering calculations",
+          "Acquiring the ability to analyze forces and moments, draw free body diagrams, and apply the principles of static equilibrium to two-dimensional structures and machines",
+          "Acquiring the ability to analyze stresses, strains and deformations associated with basic loading scenarios",
+          "Acquiring an understanding of fundamental concepts associated with fluids engineering",
+          "Displaying an understanding of fundamental concepts associated with thermal engineering",
+          "Acquiring the ability to analyze linear and rotational motion in terms of velocity, work and power; analyze simple and compound geartrains",
+          "Completion of an elementary mechanical design project as part of a team"
+        ],
+        "ectsWorkloadTotal": 102,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:34.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 103": {
+    "sections": {"1":"0ca6381d79"},
+    "variants": {
+      "0ca6381d79": {
+        "coordinator": "Orçun Koray Çelebi",
+        "assessments": [
+          {"type":"Quiz","label":"","count":4,"weight":36},
+          {"type":"Midterm","label":"","count":1,"weight":64}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Ch1: Introduction to SolidWorks",
+          "Ch1: Introduction to SolidWorks",
+          "Ch1: Introduction to SolidWorks",
+          "Ch2: Part Modeling, Features, Tolerancing",
+          "Ch2: Part Modeling, Features, Tolerancing",
+          "Ch2: Part Modeling, Features, Tolerancing",
+          "Ch3: Assembly Modeling",
+          "Ch3: Assembly Modeling",
+          "Ch3: Assembly Modeling",
+          "Ch4: Drawings and Animation",
+          "Ch4: Drawings and Animation",
+          "Ch4: Drawings and Animation",
+          "SolidWorks Review",
+          "SolidWorks Review"
+        ],
+        "textbooks": [],
+        "outcomes": ["Use of CAD software SolidWorks for engineering design"],
+        "ectsWorkloadTotal": 47,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:35.178Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 212": {
+    "sections": {"1":"a6759f7597","2":"a6759f7597","3":"a6759f7597","4":"a6759f7597"},
+    "variants": {
+      "a6759f7597": {
+        "coordinator": "Barbaros Çetin",
+        "assessments": [
+          {"type":"Final","label":"Final Exam","count":1,"weight":30},
+          {"type":"Lab work","label":"Lab work average (3 labs / semester)","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Quiz","label":"Quiz average","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Ch 9. Internal Flows: Differential Analysis of Fluid Flow",
+          "Ch 9. Internal Flows: Laminar and Turbulent Flows",
+          "Ch 9. Internal Flows: Head Loss",
+          "Ch 10. External Flows: Boundary Layer Concepts, Flow over Flat Plate",
+          "Ch 10. External Flows: Drag and Lift Concepts",
+          "Ch 11. Conduction Heat Transfer: Heat Conduction Equation, Multidimensional Conduction",
+          "Ch 11. Conduction Heat Transfer: Extended Surfaces, Contact Resistance",
+          "Ch 12. Convection Heat Transfer: Forced Convection in External Flows",
+          "Ch 12. Convection Heat Transfer: Laminar and Turbulent Convection in Internal Flows",
+          "Ch 12. Convection Heat Transfer: Natural Convection",
+          "Ch 13. Heat Exchangers: The Concept of Overall Heat Transfer Coefficient, The LMTD Method",
+          "Ch 13. Heat Exchangers: The ε–NTU Method, Heat Exchanger Selection Consideration",
+          "Ch 14. Radiation Heat Transfer: Fundamental Laws of Radiation, View Factors",
+          "Ch 14. Radiation Heat Transfer: Radiative Exchange Between Black Surfaces"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply extended Bernouilli equation to laminar or turbulent internal flow problem, determine the minor and major losses and analyze Poiseuille flow using analysis software",
+          "Able to identify an external flow problem, evaluate the drag and lift force",
+          "Able to analyze steady, transient, one dimensional and multidimensional heat conduction problems",
+          "Able to apply circuit analogy for heat conduction problems with extended surfaces and evaluate the thermal performance of the system",
+          "Able to identify and analyze forced and natural convection for internal/external flows",
+          "Able to estimate the overall heat transfer coefficient for a given heat exchanger and analyze rating and sizing problems for heat exchangers",
+          "Able to determine the view factor in radiation heat transfer problems and analyze radiative exchange between black, gray and diffuse surfaces"
+        ],
+        "ectsWorkloadTotal": 189,
+        "prerequisiteText": "MATH 102 and ME 211",
+        "fetchedAt": "2026-11-30T16:05:36.388Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "ME 232": {
+    "sections": {"1":"8c2156776f","2":"8c2156776f","3":"8c2156776f","4":"8c2156776f"},
+    "variants": {
+      "8c2156776f": {
+        "coordinator": "Orçun Koray Çelebi",
+        "assessments": [
+          {"type":"Quiz","label":"Reading & Homework","count":5,"weight":15},
+          {"type":"Lab work","label":"Lab Quiz","count":3,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Project","label":"Term Project","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, Generalized Hooke's Law",
+          "Thermoelasticity, Anisotropy",
+          "Principle Stresses and Strains",
+          "Mohr's Circle and Applications",
+          "Failure Criteria",
+          "Stress-Strain Curve",
+          "Plasticity",
+          "Fracture",
+          "Crack Growth",
+          "High-Cycle Fatigue",
+          "Low-Cycle Fatigue",
+          "Viscoelasticity",
+          "Nonlinear Elasticity",
+          "Project Presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Mechanical Behavior of Materials, N. E. Dowling, S. L. Kempe, M. V. Kral, 2019 / 5th Edition (Global), Pearson",
+          "Suggested - Web Link: Lecture-Lab-Recitation Videos, Assoc. Prof. İlker Temizer, Spring 2020, Bilkent Online Course"
+        ],
+        "outcomes": [
+          "Students can analyze structural problems involving three-dimensional states of stress",
+          "Students can address anisotropic and thermoelastic material behavior",
+          "Students can assess complex material failure through models of yielding, fatigue and fracture",
+          "Students can model the mechanical behavior of soft materials",
+          "Students can analyze theoretical models of failure in light of experimental data",
+          "Students can apply the broad range of skills acquired to the design of machine components and/or tools"
+        ],
+        "ectsWorkloadTotal": 197.5,
+        "prerequisiteText": "MATH 102 and ME 231",
+        "fetchedAt": "2026-11-30T16:05:35.983Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 299": {
+    "sections": {"1":"d04814a821"},
+    "variants": {
+      "d04814a821": {
+        "coordinator": "Barbaros Çetin",
+        "assessments": [
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": ["(This is an independently pursued course with no specific weekly syllabus.)"],
+        "textbooks": [],
+        "outcomes": [
+          "Gain Familiarity with the industrial environment and gain industrial experience",
+          "Recognize software, tools and equipment’s used at the company.",
+          "The students will learn the basics of manufacturing processes.",
+          "The students will learn the basic concepts in mechanical engineering.",
+          "Prepare a report based on the experiences gained during the summer practice."
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "ME 211 and ME 231",
+        "fetchedAt": "2026-11-30T16:05:36.779Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 342": {
+    "sections": {"1":"3b00183394","2":"3b00183394"},
+    "variants": {
+      "3b00183394": {
+        "coordinator": "Yıldıray Yıldız",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":7,"weight":25},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":35},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course Introduction Overview of Feedback Control",
+          "Laplace Transforms Block Diagrams",
+          "System Modeling: Electrical Components System Modeling: Mechanical Components",
+          "System Modeling: Fluid Systems System Modeling: Two-port Components",
+          "LTI System Response Standard Input Functions",
+          "Poles and Zeros Closed loop systems, transient response and steady-state errors",
+          "Performance of Closed Loop Systems (Stability, Sensitivity, Tracking and Tracking)",
+          "Root Locus Plots",
+          "Root Locus Analysis Effects of Poles and Zeros",
+          "Sinusoidal system response (Frequency Response)",
+          "Frequency Response Plots Bode Plots",
+          "Design Methods (Error based Controllers and PID control actions)",
+          "Design Methods (Lead/Lag Compensator Design and Implementation)",
+          "Design Methods (States and State-Space Based Approaches)"
+        ],
+        "textbooks": ["Required - Textbook: Feedback Control of Dynamic Systems, Franklin, Powell and Emami-Naeini., 6, Pearson Publishing"],
+        "outcomes": [
+          "Ability to use Laplace domain transformations and opeations to analyze dynamic processes",
+          "Ability to develop block diagrams and perform opeations to analyze dynamic processes",
+          "Ability to develop basic mathematical models common mechanical and electrical systems",
+          "Ability to calculate primary time domain response properties for dynamic processes",
+          "Working understanding of root locus, error-based control systems and ability to design PID controllers",
+          "Ability to develop frequency response plots for control systems and to analyze plots for frequency based control design"
+        ],
+        "ectsWorkloadTotal": 193,
+        "prerequisiteText": "(ME 341 and MATH 220) or (ME 341 and MATH 241)",
+        "fetchedAt": "2026-11-30T16:05:37.185Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 343": {
+    "sections": {"1":"677e2bfcab"},
+    "variants": {
+      "677e2bfcab": {
+        "coordinator": "Ata Dönmez",
+        "assessments": [
+          {"type":"Project","label":"Term Project","count":1,"weight":15},
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and Review of Mathematical Tools Related to the Course",
+          "Free Vibrations of Single Degree of Freedom Systems",
+          "Free Vibrations of Single Degree of Freedom Systems",
+          "Free Vibrations of Single Degree of Freedom Systems, Vibrations of Single Degree of Freedom Systems under Harmonic Excitation",
+          "Vibrations of Single Degree of Freedom Systems under Harmonic Excitation",
+          "Vibrations of Single Degree of Freedom Systems under Harmonic Excitation, Vibrations of Single Degree of Freedom Systems under General Excitation",
+          "Vibrations of Single Degree of Freedom Systems under General Excitation",
+          "Vibration Analysis of Two Degree of Freedom Systems",
+          "Vibration Analysis of Two Degree of Freedom Systems",
+          "Vibration Analysis of Multi-Degree of Freedom Systems",
+          "Vibration Analysis of Multi-Degree of Freedom Systems, Determination of Natural Frequencies and Mode Shapes",
+          "Determination of Natural Frequencies and Mode Shapes",
+          "Vibration Control, Vibration Measurement and Applications",
+          "Introduction to Updating of Structural Dynamic Models"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrating a fundamental understanding of harmonic motion",
+          "Acquiring the ability to properly model mechanical systems using spring, mass and damper elements",
+          "Acquiring the ability to compute the natural and damped frequencies of free 1-DOF mechanical systems",
+          "Acquiring the ability to analytically analyze the vibrational motion of 1-DOF mechanical systems under harmonic excitation conditions",
+          "Acquiring the ability to analytically analyze the vibrational motion of 1-DOF mechanical systems under general excitation conditions using Fourier expansions and Laplace transforms",
+          "Acquiring the ability to analytically analyze the vibrational motion of Muti-DOF mecahnical systems",
+          "Acquiring the ability to perform modal analysis by analytically calculating the natural frequencies and modal vectors of Multi-DOF systems",
+          "Demonstrating an understanding of basic vibration control by proper choice of vibration isolation elements"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "ME 341",
+        "fetchedAt": "2026-11-30T16:05:37.610Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 361": {
+    "sections": {"1":"31482fc97b"},
+    "variants": {
+      "31482fc97b": {
+        "coordinator": "Ali Javili",
+        "assessments": [
+          {"type":"Project","label":"1 Project x 8% = 8%","count":1,"weight":8},
+          {"type":"Quiz","label":"6 Lab Assignments x 8% = 48%","count":6,"weight":48},
+          {"type":"Midterm","label":"1 Exam x 22% = 22%","count":1,"weight":22},
+          {"type":"Final","label":"1 Exam x 22% = 22%","count":1,"weight":22}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Taylor Series, Approximations and Errors",
+          "Roots of Equations: Bisection, False Position, and Iteration Methods",
+          "Newton-Raphson and Secant Methods, System of Non-linear Equations",
+          "System of Linear Algebraic Equations: Gauss Elimination, Matrix Inversion, Gauss-Seidel Iteration",
+          "One-dimensional Unconstrained Optimization",
+          "Curve Fitting, Least Squares Regression",
+          "Polynomial Interpolation",
+          "Spline Interpolation",
+          "Numerical Differentiation",
+          "Numerical Integration, Newton-Cotes Formulae",
+          "Romberg’s and Gauss-Quadrature Integration",
+          "Solution of Ordinary Differential Equations",
+          "Euler, Runge-Kutta, Multi-Step Methods",
+          "System of ODE’s, Initial-Value Problems, Boundary-Value Problems"
+        ],
+        "textbooks": ["Required - Textbook: Numerical Methods for Engineers, S.C. Chapra and R.P. Canale, 7th edition / 2014, McGraw Hill"],
+        "outcomes": [
+          "Enhancing problem solving skills: Numerical methods are extremely powerful problem-solving tools. They are capable of handling large system of equations, non-linearities, and complicated geometries that are not uncommon in engineering practice, and that are often impossible to solve analytically.",
+          "Giving knowledge of the basic theory: the intelligent use of “pre-packaged” or “canned” computer programs that involve Numerical methods is often predicated on the knowledge of the basic theory underlying these methods.",
+          "Designing computer programs: Many engineering problems cannot be approached using “canned programs”. Being conversant with numerical methods and being adept at computer programming, gives the capability of solving problems without having to buy or commission expensive software.and global climate change, and will be able to assess the validity of energy conversion claims made in popular media.",
+          "Exhibit power and limitations of computers: Successfully implementation of numerical methods on a computer and then their application to solve otherwise intractable problems, provides a dramatic demonstration of how computers can serve one’s professional development, and helps acknowledge and control the errors of approximation that are part and parcel of all large-scale numerical calculations.",
+          "Reinforce understanding of mathematics: Because one function of numerical methods is to reduce higher mathematics to basic arithmetic operations, they get at the 'nuts and bolts' of some otherwise obscure topics. Enhanced understanding and insight can result from this alternative perspective."
+        ],
+        "ectsWorkloadTotal": 150.5,
+        "prerequisiteText": "(CS 114 or CS 115) and (MATH 220 or MATH 241 or MATH 224) and (MATH 240 or MATH 242)",
+        "fetchedAt": "2026-11-30T16:05:37.981Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 371": {
+    "sections": {"1":"94e9a92ad0","2":"94e9a92ad0"},
+    "variants": {
+      "94e9a92ad0": {
+        "coordinator": "Onur Özcan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Lab work","label":"Consolidated Post-Lab Grade","count":1,"weight":24},
+          {"type":"Lab exam","label":"Consolidated Pre-Lab Quizzes","count":1,"weight":6},
+          {"type":"Project","label":"Course Project","count":1,"weight":20}
+        ],
+        "fzText": "No FZ grade is given in this course.",
+        "weekly": [
+          "Signal Transduction and Sensors",
+          "Static Characteristics of Measurement Systems",
+          "Data Acquisition",
+          "Uncertainty Analysis",
+          "Uncertainty Analysis (Cont.)",
+          "Dynamic Characteristics of Measurement Systems",
+          "Intro. to Signal Analysis - amplitude, SNR, dynamic range, resolution",
+          "Frequency Domain Representation of Signals and Noise",
+          "Frequency Domain Representation of Signals and Noise (Cont.)",
+          "Frequency Domain Representation of Signals and Noise (Cont.)",
+          "Op-Amps for Instrumentation",
+          "Filtering and Matching Circuits",
+          "Bridge Circuits & Data Acquisition",
+          "Data Acquisiton - Revisited"
+        ],
+        "textbooks": [
+          "Required - Textbook: Theory and Design for Mechanical Measurements, Richard S. Figliola, Donald E. Beasley, International Adaptation, 7th Edition or 6th Edition, Wiley",
+          "Recommended - Textbook: Principles of Measurement and Instrumentation, A. S. Morris, 3rd edition, Butterworth Heinemann",
+          "Recommended - Textbook: Principles of Measurement Systems, John P. Bentley, 2005/4, Pearson"
+        ],
+        "outcomes": [
+          "Able to identify types of uncertainties in a measurement.",
+          "Able to do unit conversion",
+          "Able to calculate total measurement system errors",
+          "Perform statistical analysis on measurement data",
+          "Able to solve, design and identify basic circuits used in measurement",
+          "Able to determine transfer functions of filters",
+          "Able to measure temperature, pressure and viscosity",
+          "Able to measure dimension, velocity, acceleration, rotation",
+          "Able to measure mass, force, and torque",
+          "Able to measure vibration"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ME 341 and ME 384",
+        "fetchedAt": "2026-11-30T16:05:38.383Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 381": {
+    "sections": {"1":"c2afbf35c8","2":"c2afbf35c8"},
+    "variants": {
+      "c2afbf35c8": {
+        "coordinator": "İlker Temizer",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Quiz","label":"Quiz average","count":1,"weight":10},
+          {"type":"Project","label":"Project 1","count":1,"weight":10},
+          {"type":"Project","label":"Project 2","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":35}
+        ],
+        "fzText": "No requirements",
+        "weekly": [
+          "Introduction. Engineering materials",
+          "Metals",
+          "Plastics, Ceramic materials, Composite materials",
+          "Classification of manufacturing processes, Casting.",
+          "Bulk deformation processes",
+          "Bulk deformation processes",
+          "Metal removal machines and processes",
+          "Metal removal machines and processes",
+          "Sintering, Polimeric materials processes Additive manufacturing",
+          "Economic considerations in manufacturing, Quality consideration and SPC",
+          "Design principles, machine elements",
+          "Machine elements",
+          "Machine elements",
+          "Mahine elements"
+        ],
+        "textbooks": ["Recommended - Textbook: Manufacturing Engineering and Technology, S. Kalpakjian and S. R. Schmid, 2006/5, Prentice Hall"],
+        "outcomes": [
+          "Students will be able to calculate the deformation forces and energy requirements in forming processes",
+          "Students will be able to calculate the cutting forces and energy requirements in machining processes",
+          "Students will be able to set the optimum cutting conditions in machining processes",
+          "Students will be able to perform the conceptual design of products",
+          "Students will be able to select the machine elements from catalogs"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "CHEM 201 and ME 231",
+        "fetchedAt": "2026-11-30T16:05:38.786Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 399": {
+    "sections": {"1":"f5da8fd71f"},
+    "variants": {
+      "f5da8fd71f": {
+        "coordinator": "Barbaros Çetin",
+        "assessments": [
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": ["(This is an independently pursued course with no specific weekly syllabus.)"],
+        "textbooks": [],
+        "outcomes": [
+          "Gain familiarity with type of organization.",
+          "Theoretical and practical aspects of Mechanical Engineering works applied in company",
+          "Recognize software, tools and equipment used at the company.",
+          "The students will learn the manufacturing processes.",
+          "The students will learn the basic concepts in mechanical engineering.",
+          "Prepare a report based on the experiences gained during the summer practice."
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "ME 212 and ME 342 and ME 371 and ME 381",
+        "fetchedAt": "2026-11-30T16:05:39.181Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 455": {
+    "sections": {"1":"35fd60983d"},
+    "variants": {
+      "35fd60983d": {
+        "coordinator": "Mehmet Selim Hanay",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Midterm","label":"","count":2,"weight":50},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Overview of recent research topics on Cellular Mechanics. Introduction to Statistical Mechanics",
+          "Statistical Mechanics",
+          "Fundamentals of Cellular Biology.",
+          "Brief review of Solid Mechanics. Polymer Networks.",
+          "Review of Fluid Mechanics. Additional Information: Elements of a Research Proposal.",
+          "Cell Mechanics in the Laboratory.",
+          "Recent Experimental Techniques.",
+          "Polymer Networks and Cytoskeleton.",
+          "Biomembranes",
+          "Electrostatics Across Cell Membrane",
+          "Dynamic Filaments",
+          "Cellular Mechanotransduction.",
+          "The Whole Cell",
+          "Course Review"
+        ],
+        "textbooks": ["Required - Textbook: Mechanics of the Cell, , Boal, (Available online at library)"],
+        "outcomes": [
+          "Reviewing how the main results of Mechanical Engineering can be applied to the study of cells and subcellular components.",
+          "Describing different experimental techniques used in the cellular biomechanics research.",
+          "Describing main components of cellular structure and their elastic properties.",
+          "Describing fundamental mechanical processes in cellular motiliy, division and adhesion.",
+          "Citing examples of mechanotransduction in different tissues."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MATH 240 and ME 232",
+        "fetchedAt": "2026-11-30T16:05:39.582Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 464": {
+    "sections": {"1":"958ac5aa9d"},
+    "variants": {
+      "958ac5aa9d": {
+        "coordinator": "Mehmet Selim Hanay",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":2,"weight":50},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Dynamics, State Space and Flow Equilibrium, Stability, Response of Linear Systems. Case Study: Microswimmers",
+          "Nonlinear Dynamics and Chaos. Bifurcations in 1D and on a Circle.",
+          "Nonlinear Dynamics and Chaos. Bifurcations in 2D. Case Study: Dynamics of Ecological Systems.",
+          "Nonlinear Dynamics and Chaos. Chaos 1",
+          "Nonlinear Dynamics and Chaos. Chaos 2",
+          "Coupled Oscillators and Synchronization",
+          "Network Dynamics",
+          "Neurodynamics",
+          "Neurodynamics",
+          "Dynamics of Artificial Neural Networks",
+          "Physical Learning Systems - Hardware",
+          "Physical Learning Systems - Algorithms",
+          "Physical Learning Systems - Recent Progress from Literature",
+          "Physical Learning Systems - Benchmarks and Outlook"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Modern Dynamics: Chaos, Networks, Space and Time, Oxford University Press (2015), Nolte, Available online at Bilkent Library"],
+        "outcomes": [
+          "The students will explore modern examples of dynamics through mathematical analysis and simulations.",
+          "The students will work with linear, nonlinear and coupled systems.",
+          "The students will understand the dynamics of signal transmission in neurons.",
+          "The students will formulate game theoretic problems and network models.",
+          "The students will develop basic tools to analyze swimming in low Reynolds numbers.",
+          "The students will understand basic programming concepts for dynamics in computer games."
+        ],
+        "ectsWorkloadTotal": 163,
+        "prerequisiteText": "ME 341",
+        "fetchedAt": "2026-11-30T16:05:39.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 473": {
+    "sections": {"1":"f432226bdc"},
+    "variants": {
+      "f432226bdc": {
+        "coordinator": "Evren Samur",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":20},
+          {"type":"Quiz","label":"Quizzes / HWs","count":6,"weight":20},
+          {"type":"Project","label":"Project 1","count":1,"weight":20},
+          {"type":"Project","label":"Project 2","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, flexible robot history, flexible robot fabrication methods",
+          "Biomechanics: muscles, workloops, inverted pendulum vs. SLIP, gaits, scaling laws. Manufacturing introduction",
+          "Biomechanics: bioinspiration in robotics. Kinematics: introduction, DoF, joints, linkages, mechanisms",
+          "Project I topics discussions. Kinematics: Jacobians, vectors and vector operations, loop closure equations",
+          "Kinematics: rotations and reference frames, constraints.",
+          "Dynamics: dyads, dyadics, mass and inertia, energy",
+          "Dynamics: forces, mass and inertia, triple pendulum example, project I presentations",
+          "Dynamics: modeling",
+          "Mechanics and compliance.",
+          "Fabrication tutorial. Manufacturing.",
+          "Manufacturing computation and algorithms in Python.",
+          "Tutorials (Tracker, FEA, Mass and inertia and Solidworks, Pseudo-rigid body modeling)",
+          "Design optimization and final prototyping.",
+          "Experimental validation. Student demonstrations."
+        ],
+        "textbooks": ["Recommended - Textbook: Compliant Mechanisms , Larry L. Howell, 1st Ed, Wiley"],
+        "outcomes": [
+          "Using bio-inspired approaches in the development and design of mechanisms",
+          "Understanding the kinematic relationships between forces and motion for rigid mechanical systems",
+          "Understanding the relationships between force and deflection in flexible systems",
+          "Being able to build and use physics-based models for understanding the dynamic motion of robotic systems",
+          "Understanding how the limitations of fabrication processes translate to design constraints and guidelines for flexible systems.",
+          "The basics of data collection and experiment design",
+          "How to use optimization approaches in solving a robotics design problem."
+        ],
+        "ectsWorkloadTotal": 159,
+        "prerequisiteText": "CS 115 and ME 341",
+        "fetchedAt": "2026-11-30T16:05:40.382Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 480": {
+    "sections": {"1":"f75c172788"},
+    "variants": {
+      "f75c172788": {
+        "coordinator": "Emine Yegan Oyman",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz","count":5,"weight":25},
+          {"type":"Homework","label":"Homework","count":4,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Project","label":"Term Project","count":1,"weight":15},
+          {"type":"Final","label":"Final Exam","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Examples of successful MEMS devices, micro sensors and actuators, optical MEMS, RF MEMS and Microfluidics",
+          "Microfabrication Techniques",
+          "Microfabrication Techniques (cont'd)",
+          "Mechanical Properties: Sources of stress in mems structures",
+          "Microstructural Mechanical Elements: Beams, folded suspensions, their mathematical analysis, beams as springs",
+          "Microstructural Mechanical Elements cont'ed",
+          "MEMS Actuators: Electrostatic actuators, thermal actuators, piezoelectric actuators",
+          "MEMS Actuators cont'ed",
+          "MEMS Resonators: Accelerometers, gyroscopes, structural analysis",
+          "MEMS Resonators: Resonance frequency calculations",
+          "Input and Output Modelling of MEMS Devices",
+          "Measurement and Noise in MEMS Devices",
+          "Microfluidic Devices",
+          "Other applications of MEMS: Microrobots, micro-optical devices, RF MEMS"
+        ],
+        "textbooks": ["Recommended - Textbook: Microsystems Design , S.D. Senturia","Recommended - Textbook: Textbook: Micromachined Transducers Sourcebook, G. Kovacs"],
+        "outcomes": [
+          "Understand basic microfabrication techniques used for fabricating MEMS devices",
+          "Able to identify and model mechanical stress in MEMS devices",
+          "Able to analyse mechanical components of MEMS devices such as beams and able to design them for given parameters",
+          "Understand working principles of MEMS sensors",
+          "Understand working principles of MEMS electrostatic, thermal and piezoelectric actuators",
+          "Understand the working principles of MEMS resonators and able to evaluate their performances",
+          "Able to understand basic concepts of microfluidic systems",
+          "Able to design a MEMS device with given constaints"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "(ME 341 or EEE 313) and (MATH 230 or MATH 255)",
+        "fetchedAt": "2026-11-30T16:05:40.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 482": {
+    "sections": {"1":"7709bb4dcf","2":"7709bb4dcf"},
+    "variants": {
+      "7709bb4dcf": {
+        "coordinator": "Mazhar Müjdat Tohumcu",
+        "assessments": [
+          {"type":"Interviews","label":"IA and TA Evaluation","count":1,"weight":10},
+          {"type":"Interviews","label":"IA and TA Evaluation - Peer Assessment","count":1,"weight":15},
+          {"type":"Presentations","label":"Progress Presentation and Finl Presentation","count":2,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Progress Report and Final Report","count":2,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Presentations","label":"Fair Demonstration including Booklet and Video","count":1,"weight":15}
+        ],
+        "fzText": "No Requirements",
+        "weekly": [
+          "Course introduction, Interviews",
+          "Interviews, Guest Seminar: Manufacturing",
+          "Interviews",
+          "Interviews, Guest Seminar: Project Management",
+          "Interviews",
+          "Interviews",
+          "Feedback Meetings, Assignment#1, Peer Evaluation",
+          "Interviews",
+          "Progress presentations",
+          "Interviews",
+          "Interviews, Booklet & Video Assignment",
+          "Interviews",
+          "Interviews",
+          "Final project presentations, Assignment#2"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Implement individual designs and analyze their performance based on simulated and real measurements.",
+          "Fabricate the designed product by manufacturing and purchasing the individual components and integrating these components to obtain a working machine.",
+          "Conduct tests for the resulting product to validate and verify the product’s compatibility to the requirements and constraints of the design.",
+          "Prepare informative presentations/reports to communicate project progress and results."
+        ],
+        "ectsWorkloadTotal": 179,
+        "prerequisiteText": "ME 481",
+        "fetchedAt": "2026-11-30T16:05:41.205Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 489": {
+    "sections": {"1":"68683349d5"},
+    "variants": {
+      "68683349d5": {
+        "coordinator": "Mazhar Müjdat Tohumcu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":25},
+          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":15},
+          {"type":"Project","label":"Project","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":30}
+        ],
+        "fzText": "No requirements to Qualify for the Final",
+        "weekly": [
+          "Ch. 01 - COURSE INTRODUCTION .......... IA 01 - REDUNDANCY",
+          "Book Ch. 02 DATA DESCRIPTION .......... Book Ch. 03 PROBABILITY",
+          "Ch. 02 - BASIC RELIABILITY CONCEPTS .......... IA 02 - DERATING",
+          "Book Ch. 05 - TALE OF TWO DISTRIBUTIONS .......... Ch. 03A BINOMIAL DISTRIBUTION .......... CS 01 - PROBABILITY and STATISTICS",
+          "Ch. 03B - NORMAL DISTRIBUTION .......... CS 02 - IKEA CASE",
+          "Ch. 04 - EXPONENTIAL, GAMMA, WEIBULL DISTRIBUTION .......... IA 03 - JAL 123",
+          "Midterm I .......... IA 04 - PROJECT",
+          "RELIABILITY BLOCK DIAGRAMS (SIMPLE CIRCUITS) ......... CS 03 - BATHTUB CURVE",
+          "RELIABILITY BLOCK DIAGRAMS (COMPLEX CIRCUITS) .......... CS 04 - FMEA",
+          "Ch. 07 - RELIABILITY TESTING .......... IA 05 - ALT and HALT",
+          "Ch. 08 - Mil. STD 810 .......... CS 05 - 2 WEBINARS",
+          "MIDTERM II ........... IA 05 - RCA",
+          "Ch. 09 - HINTS FOR MAINTAINABILITY, RELIABILITY and SAFETY .......... IA 07 RELIABILITY IN GENERAL",
+          "COURSE CONCLUSION"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Cartoon Guide to Statistics , Larry Gonick, Woollcott Smith, HarperPerennial",
+          "Recommended - Reading: MIL-HDBK-338B ELECTRONIC RELIABILITY DESIGN HANDBOOK",
+          "Recommended - Reading: MIL-STD-810 G- ENVIRONMENTAL ENGINEERING CONSIDERATIONS AND LABORATORY TESTS",
+          "Required - Reading: The Bathtub Curve and Product Failure Behavior Part One , The Bathtub Curve, Infant Mortality and Burn-in, Reliability HotWire",
+          "Required - Reading: The Bathtub Curve and Product Failure Behavior Part Two, Normal Life and Wear-Out, Reliability HotWire",
+          "Recommended - Reading: MTBF and Product Reliability"
+        ],
+        "outcomes": [
+          "Reliability Concepts and Reliability Modelling",
+          "Concepts such as Maintainability, Fault Tolerant Design, Availability, etc.",
+          "Basic Probabability Densities used in Reliability",
+          "Failure Mechanisms",
+          "Effects of Environmental Factors on Performance and Environmental Testing",
+          "FMEA and FTA techniques"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
+        "fetchedAt": "2026-11-30T16:05:41.578Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 490": {
+    "sections": {"1":"20f1492ff7"},
+    "variants": {
+      "20f1492ff7": {
+        "coordinator": "İlker Temizer",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["(This is an independently pursued, research-oriented course with no specific weekly syllabus.)"],
+        "textbooks": [],
+        "outcomes": ["Students demonstrate potential to contribute to research in mechanical engineering"],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:41.979Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 552": {
+    "sections": {"1":"68e6ca4efa"},
+    "variants": {
+      "68e6ca4efa": {
+        "coordinator": "İlker Temizer",
+        "assessments": [
+          {"type":"Homework","label":"","count":6,"weight":75},
+          {"type":"Final:Take-home","label":"","count":1,"weight":25}
+        ],
+        "fzText": "(none)",
+        "weekly": [
+          "Introduction",
+          "Formulation of Engineering Problems",
+          "Weighted Residual and Weak Forms",
+          "Approximation Methods",
+          "Approximation Methods",
+          "1D-FEM",
+          "(cont.)",
+          "(cont.)",
+          "Time Dependent Problems",
+          "Mathematical Analysis and 3D",
+          "(cont.)",
+          "(cont.)",
+          "Special Topic I: Nonlinear Problems",
+          "Special Topic II: Multiphysics Problems"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students can convert between classical variational formulations and the finite element theory setting",
+          "Students can apply finite element discretizations to weak formulations of continuum problems",
+          "Students can carry out the computer implementations of finite element formulations and evaluate their efficacy",
+          "Students can apply the broad range of skills acquired to specialized topics in mechanical engineering"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:42.390Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 555": {
+    "sections": {"1":"3551646b5b"},
+    "variants": {
+      "3551646b5b": {
+        "coordinator": "Mehmet Selim Hanay",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Verbal Presentation","label":"Research Project","count":1,"weight":0}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Overview of recent research topics on Cellular Mechanics. Introduction to Statistical Mechanics",
+          "Statistical Mechanics",
+          "Fundamentals of Cellular Biology.",
+          "Brief review of Solid Mechanics. Polymer Networks.",
+          "Review of Fluid Mechanics. Additional Information: Elements of a Research Proposal.",
+          "Cell Mechanics in the Laboratory.",
+          "Recent Experimental Techniques.",
+          "Polymer Networks and Cytoskeleton.",
+          "Biomembranes",
+          "Electrostatics Across Cell Membrane",
+          "Dynamic Filaments",
+          "Cellular Mechanotransduction.",
+          "The Whole Cell",
+          "Course Review"
+        ],
+        "textbooks": ["Required - Textbook: Mechanics of the Cell, Boal, (Available online at library)"],
+        "outcomes": [
+          "Reviewing how the main results of Mechanical Engineering can be applied to the study of cells and subcellular components.",
+          "Describing different experimental techniques used in the cellular biomechanics research.",
+          "Describing main components of cellular structure and their elastic properties.",
+          "Describing fundamental mechanical processes in cellular motiliy, division and adhesion.",
+          "Citing examples of mechanotransduction in different tissues.",
+          "Conducting a literature search to identify the contributions of different papers in the Cellular Biomechanics and related fields.",
+          "Analyzing research problems in cellular biomechanics using software packages such as Comsol and Matlab.",
+          "Acquiring the ability to write a short research paper and project pre-proposal.",
+          "Presenting the literature survey and research results in front of the class."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:42.785Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 564": {
+    "sections": {"1":"8b7e959554"},
+    "variants": {
+      "8b7e959554": {
+        "coordinator": "Mehmet Selim Hanay",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":2,"weight":50},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Dynamics, State Space and Flow Equilibrium, Stability, Response of Linear Systems",
+          "Nonliner Dynamics and Chaos",
+          "Nonlinear Dynamics and Chaos",
+          "Nonlinear Dynamics and Chaos",
+          "Coupled Oscillators and Synchronization",
+          "Neurodynamics",
+          "Neurodynamics",
+          "Neurodynamics",
+          "Neurodynamics",
+          "Network Dynamics",
+          "Economic Dynamics & Evolutionary Dynamics",
+          "Dynamics of Microswimmer Robots",
+          "Simulating Dynamics",
+          "Dynamics of Computer Games: Physics Engine"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Modern Dynamics: Chaos, Networks, Space and Time, Oxford University Press (2015), Nolte, Available online at Bilkent Library"],
+        "outcomes": [
+          "The students will explore modern examples of dynamics through mathematical analysis and simulations.",
+          "The students will work with linear, nonlinear and coupled systems.",
+          "The students will understand the dynamics of signal transmission in neurons.",
+          "The students will formulate game theoretic problems and network models.",
+          "The students will develop basic tools to analyze swimming in low Reynolds numbers.",
+          "The students will understand basic programming concepts for dynamics in computer games."
+        ],
+        "ectsWorkloadTotal": 163,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:43.179Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 580": {
+    "sections": {"1":"f245e4e2a0"},
+    "variants": {
+      "f245e4e2a0": {
+        "coordinator": "Emine Yegan Oyman",
+        "assessments": [
+          {"type":"Quiz","label":"","count":5,"weight":25},
+          {"type":"Homework","label":"","count":4,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Term project","label":"","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Examples of successful MEMS devices, micro sensors and actuators, optical MEMS, RF MEMS and Microfluidics",
+          "Microfabrication Techniques",
+          "Microfabrication Techniques (cont'd)",
+          "Mechanical Properties: Sources of stress in mems structures",
+          "Microstructural Mechanical Elements: Beams, folded suspensions, their mathematical analysis, beams as springs",
+          "Microstructural Mechanical Elements cont'ed",
+          "MEMS Actuators: Electrostatic actuators, thermal actuators, piezoelectric actuators",
+          "MEMS Actuators cont'ed",
+          "MEMS Resonators: Accelerometers, gyroscopes, structural analysis",
+          "MEMS Resonators: Resonance frequency calculations",
+          "Input and Output Modelling of MEMS Devices",
+          "Measurement and Noise in MEMS Devices",
+          "Microfluidic Devices",
+          "Other applications of MEMS: Microrobots, micro-optical devices, RF MEMS"
+        ],
+        "textbooks": ["Recommended - Textbook: Microsystems Design, S.D. Senturia","Recommended - Textbook: Micromachined Transducers Sourcebook, G. Kovacs"],
+        "outcomes": [
+          "Understand basic microfabrication techniques used for fabricating MEMS devices",
+          "Able to identify and model mechanical stress in MEMS devices",
+          "Able to analyse mechanical components of MEMS devices such as beams and able to design them for given parameters.",
+          "Understand working principles of MEMS sensors",
+          "Understand working principles of MEMS electrostatic, thermal and piezoelectric actuators",
+          "Understand the working principles of MEMS resonators and able to evaluate their performances",
+          "Able to understand basic concepts of microfluidic systems",
+          "Able to design a MEMS device with given constaints"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:43.586Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 582": {
+    "sections": {"1":"379808f5c3"},
+    "variants": {
+      "379808f5c3": {
+        "coordinator": "Mazhar Müjdat Tohumcu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":25},
+          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":15},
+          {"type":"Assignment","label":"Project","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
+          {"type":"Exam","label":"Final Exam","count":1,"weight":30}
+        ],
+        "fzText": "No requirements to Qualify for the Final",
+        "weekly": [
+          "Ch. 01 - COURSE INTRODUCTION .......... IA 01 - REDUNDANCY",
+          "Book Ch. 02 DATA DESCRIPTION .......... Book Ch. 03 PROBABILITY",
+          "h. 02 - BASIC RELIABILITY CONCEPTS .......... IA 02 - DERATING",
+          "Book Ch. 05 - TALE OF TWO DISTRIBUTIONS .......... Ch. 03A BINOMIAL DISTRIBUTION .......... CS 01 - PROBABILITY and STATISTICS",
+          "Ch. 03B - NORMAL DISTRIBUTION .......... CS 02 - IKEA CASE",
+          "Ch. 04 - EXPONENTIAL, GAMMA, WEIBULL DISTRIBUTION .......... IA 03 - JAL 123",
+          "Midterm I .......... IA 04 - PROJECT",
+          "RELIABILITY BLOCK DIAGRAMS (SIMPLE CIRCUITS) ......... CS 03 - BATHTUB CURVE",
+          "RELIABILITY BLOCK DIAGRAMS (COMPLEX CIRCUITS) .......... CS 04 - FMEA",
+          "Ch. 07 - RELIABILITY TESTING .......... IA 05 - ALT and HALT",
+          "Ch. 08 - Mil. STD 810 .......... CS 05 - 2 WEBINARS",
+          "MIDTERM II ........... IA 05 - RCA",
+          "Ch. 09 - HINTS FOR MAINTAINABILITY, RELIABILITY and SAFETY .......... IA 07 RELIABILITY IN GENERAL",
+          "COURSE CONCLUSION"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Cartoon Guide to Statistics , Larry Gonick, Woollcott Smith, HarperPerennial",
+          "Recomended - Reading: MIL-HDBK-338B ELECTRONIC RELIABILITY DESIGN HANDBOOK",
+          "Required - Reading: MIL-STD-810 G- ENVIRONMENTAL ENGINEERING CONSIDERATIONS AND LABORATORY TESTS",
+          "Required - Reading: The Bathtub Curve and Product Failure Behavior I",
+          "Required - Reading: The Bathtub Curve and Product Failure Behaviour II",
+          "Recomended - Reading: MTBF and Product Reliability",
+          "Recomended - Reading: An Introduction to Reliability and Life Distributions , Dr Jane Marshall , The University of Warwick",
+          "Recommended - Reading: PredictingProduct Predicting Product LifeUsingReliability Life Using Reliability Analysis Methods , Steven Wachs, ©2011 ASQ & Presentation Steven Presented live on Nov 09th ~11th,2012"
+        ],
+        "outcomes": [
+          "Reliability Concepts and Reliability Modelling",
+          "Concepts such as Maintainability, Fault Tolerant Design, Availability, etc.",
+          "Basic Probabability Densities used in Reliability",
+          "Failure Mechanisms",
+          "Effects of Environmental Factors on Performance and Environmental Testing",
+          "FMEA and FTA techniques"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:43.982Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 590": {
+    "sections": {"1":"c45c87c8cb"},
+    "variants": {
+      "c45c87c8cb": {
+        "coordinator": "İlker Temizer",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["(This is an independently pursued, research-oriented course with no specific weekly syllabus.)"],
+        "textbooks": [],
+        "outcomes": ["Students demonstrate recognition of the importance of following state-of-the-art research in mechanical engineering and related fields"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:44.378Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 599": {
+    "sections": {"1":"a4b98174e9"},
+    "variants": {
+      "a4b98174e9": {
+        "coordinator": "İlker Temizer",
+        "assessments": [
+          {"type":"Thesis","label":"Dissertation","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence, including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students demonstrate the ability to demonstrate extensive knowledge of advanced mathematics, engineering and science, and the command of modern tools within these disciplines necessary for engineering practice and research",
+          "Students demonstrate the ability to evaluate literature and synthesize innovative solutions to address complex research tasks and contribute to original research",
+          "Students demonstrate the ability to evaluate the impact of engineering solutions and research practices in a global, economic, environmental, and societal context as well as professional and ethical responsibility",
+          "Students demonstrate the ability to recognize and self-learn contemporary developments in engineering and related disciplines",
+          "Students demonstrate the ability to effectively communicate problems, processes and results concerning complex engineering problems and research"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:44.781Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 615": {
+    "sections": {"1":"a23695b1b8"},
+    "variants": {
+      "a23695b1b8": {
+        "coordinator": "Emine Yegan Oyman",
+        "assessments": [
+          {"type":"Midterm Exam","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Term project","label":"","count":1,"weight":15},
+          {"type":"Homework #1","label":"","count":1,"weight":3.57},
+          {"type":"Homework #2","label":"","count":1,"weight":3.57},
+          {"type":"Homework #3","label":"","count":1,"weight":3.57},
+          {"type":"Homework #4","label":"","count":1,"weight":3.57},
+          {"type":"Homework #5","label":"","count":1,"weight":3.57},
+          {"type":"Homework #6","label":"","count":1,"weight":3.57},
+          {"type":"Homework #7","label":"","count":1,"weight":3.57}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Lab-on-a-chip Technology; Modeling Fluid Flow at Microscale",
+          "Modeling Fluid Flow at Microscale",
+          "Basics of Internal Fluid Flow; The Electric Double Layer",
+          "Basic Electrokinetic Phenomena in Microfluidics: Electro-osmosis, Electrophoresis, Streaming Potential",
+          "Electroviscous Effects",
+          "Electro-osmotic Flows; Simulation of Electroviscous Effects and Electro-osmotic Flow",
+          "Electromechanics of Particles: Electrophoresis, Dielectrophoresis",
+          "AC-Electrokinetics; Effect of Joule Heating on Electrokinetic Transport",
+          "Effect of Joule Heating on Electrokinetic Transport; Simulation of Electrokinetic Transport with Joule Heating",
+          "Miscellaneous Concepts in Microfludics: Optofluidics, Magnetophoresis, Acoustofluidics",
+          "Fabrication Techniques for Microfluidics",
+          "Elementary Convective Heat Transfer in Channels; Microscale Effects on Convective Heat Transfer",
+          "Convective Heat Transfer in Microchannels",
+          "Two-phase flow in Microchannels"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Micro and Nanoscale Fluid Mechanics, Brian J. Kirby",
+          "Recommended - Textbook: Theoretical Microfluidics, Henrik Bruus",
+          "Recommended - Textbook: Electrokinetics in Micro?uidics, Dongqing Li",
+          "Recommended - Textbook: Micro?ows and Nano?ows: Fundamentals and Simulations, G. Karniadakis, A. Beskok, N. Aluru",
+          "Recommended - Textbook: Basic Transport Phenomena in Biomedical Engineering, Ronald L. Fournier"
+        ],
+        "outcomes": [
+          "Understand applications of microsystems",
+          "Able to analyze capillary and wetting phenomena",
+          "Able to analyze flow dynamics of droplet-based transport",
+          "Able to solve low Reynolds number flow systems",
+          "Able to analyze Stokes flow",
+          "Able to understand and model mixing and diffusion at microscale",
+          "Able to model electrokinetic transport and electroosmosis",
+          "Able to design basic fabrication methods of microfluidic systems",
+          "Able to identify and model heat transfer in microchannels"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:45.188Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 690": {
+    "sections": {"1":"c45c87c8cb"},
+    "variants": {
+      "c45c87c8cb": {
+        "coordinator": "İlker Temizer",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["(This is an independently pursued, research-oriented course with no specific weekly syllabus.)"],
+        "textbooks": [],
+        "outcomes": ["Students demonstrate recognition of the importance of following state-of-the-art research in mechanical engineering and related fields"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:45.577Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 699": {
+    "sections": {"1":"73f8ed75d4"},
+    "variants": {
+      "73f8ed75d4": {
+        "coordinator": "İlker Temizer",
+        "assessments": [
+          {"type":"Thesis","label":"Dissertation","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence, including presentation","count":1,"weight":10},
+          {"type":"Oral Exam","label":"Thesis Monitoring Committees","count":1,"weight":5},
+          {"type":"Oral Exam","label":"Qualification Exam","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students demonstrate the ability to demonstrate extensive knowledge of advanced mathematics, engineering and science, and the command of modern tools within these disciplines necessary for engineering research and innovation",
+          "Students demonstrate the ability to evaluate literature and synthesize innovative solutions to independently address complex research problems and carry out independent original research",
+          "Students demonstrate the ability to evaluate the impact of novel developments in a global, economic, environmental, and societal context, in consideration of scientific impartiality as well as professional and ethical responsibility",
+          "Students demonstrate the ability to recognize and self-learn contemporary developments in engineering and related disciplines",
+          "Students demonstrate the ability to communicate research processes and results effectively with the scientific community through prestigious academic meetings and publications"
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-11-30T16:05:45.983Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}
