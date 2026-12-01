@@ -3476,8 +3476,8 @@
   "THM 418": {
     "name": "Senior Project",
     "description": "A project on a given subject matter, enrich theoretical and practical refinement, and new trends in tourism industry.",
-    "prerequisite": null,
-    "prerequisiteTree": null,
+    "prerequisite": "THM 303",
+    "prerequisiteTree": {"course":"THM 303"},
     "credits": 3,
     "ects": 5,
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
@@ -3736,7 +3736,7 @@
       ["19992","4",["1620"],27,2.66,2.45],
       ["19992","5",["1620"],24,3.25,2.45]
     ],
-    "fetchedAt": "2026-09-25T20:28:12.713Z"
+    "fetchedAt": "2026-12-01T21:10:54.302Z"
   },
   "THM 419": {
     "name": "Strategic Management in Hospitality",
