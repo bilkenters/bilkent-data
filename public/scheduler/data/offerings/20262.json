@@ -6840,6 +6840,30 @@
     }
   },
   "MBG": {
+    "MBG 102": {
+      "name": "Biology II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.73,
+      "letterGrade": "B",
+      "gpaSampleSize": 351,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Nikhil Gupta",
+          "instructors": [
+            {"id":"14394","name":"Nikhil Gupta"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","38":"N/A","44":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","38":"LL","44":"DY","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "MBG 110": {
       "name": "Introduction to Modern Biology",
       "credits": 3,
@@ -6852,30 +6876,627 @@
       "gpaSemesters": 11,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Ergül Dilan Çelebi",
+          "instructors": [
+            {"id":"9912","name":"Ergül Dilan Çelebi"}
+          ],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.71,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 407
         },
         "2": {
+          "instructor": "Ergül Dilan Çelebi",
+          "instructors": [
+            {"id":"9912","name":"Ergül Dilan Çelebi"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.71,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 407
+        },
+        "3": {
+          "instructor": "Volkan Yazar",
+          "instructors": [
+            {"id":"13357","name":"Volkan Yazar"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.97,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 379
+        },
+        "4": {
+          "instructor": "Volkan Yazar",
+          "instructors": [
+            {"id":"13357","name":"Volkan Yazar"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.97,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 379
+        },
+        "5": {
+          "instructor": "Tayfun Özçelik",
+          "instructors": [
+            {"id":"3729","name":"Tayfun Özçelik"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.92,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 195
+        },
+        "6": {
+          "instructor": "Tayfun Özçelik",
+          "instructors": [
+            {"id":"3729","name":"Tayfun Özçelik"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.92,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 195
+        },
+        "7": {
+          "instructor": "Pınar Önal",
+          "instructors": [
+            {"id":"13009","name":"Pınar Önal"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 216
+        }
+      }
+    },
+    "MBG 222": {
+      "name": "Fundamentals of Molecular Genetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.02,
+      "letterGrade": "C+",
+      "gpaSampleSize": 70,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Pınar Önal",
+          "instructors": [
+            {"id":"13009","name":"Pınar Önal"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.11,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 65
+        }
+      }
+    },
+    "MBG 223": {
+      "name": "Molecular Genetics",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.8,
+      "letterGrade": "B",
+      "gpaSampleSize": 317,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Pınar Önal",
+          "instructors": [
+            {"id":"13009","name":"Pınar Önal"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","15":"N/A","17":"N/A","22":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"1":"LL","8":"LL","15":"LL","17":"DY","22":"LL","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.81,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 255
+        }
+      }
+    },
+    "MBG 302": {
+      "name": "Molecular Biology of the Cell II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.79,
+      "letterGrade": "B",
+      "gpaSampleSize": 289,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Onur Çizmecioğlu",
+          "instructors": [
+            {"id":"11258","name":"Onur Çizmecioğlu"}
+          ],
+          "schedule": {"1":"N/A","2":"N/A","8":"N/A","9":"N/A","16":"N/A","23":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","2":"LL","8":"DY","9":"LL","16":"LL","23":"LL","38":"DY","45":"DY"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.79,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 289
+        }
+      }
+    },
+    "MBG 312": {
+      "name": "Biochemistry II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.95,
+      "letterGrade": "B",
+      "gpaSampleSize": 295,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
           "instructor": "Staff",
           "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
-          "quota": {"assigned":65,"total":65,"available":65},
+          "quota": {"assigned":60,"total":60,"available":60},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "3": {
-          "instructor": "Staff",
-          "instructors": [],
+        }
+      }
+    },
+    "MBG 316": {
+      "name": "Physiology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.93,
+      "letterGrade": "B",
+      "gpaSampleSize": 340,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Turgay Dalkara",
+          "instructors": [
+            {"id":"13665","name":"Turgay Dalkara"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.12,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 107
+        }
+      }
+    },
+    "MBG 338": {
+      "name": "Microbiology",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.88,
+      "letterGrade": "B",
+      "gpaSampleSize": 283,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ergül Dilan Çelebi",
+          "instructors": [
+            {"id":"9912","name":"Ergül Dilan Çelebi"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","39":"N/A","44":"N/A","46":"N/A","53":"N/A","60":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","39":"LL","44":"DY","46":"LL","53":"LL","60":"LL"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.91,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 53
+        }
+      }
+    },
+    "MBG 391": {
+      "name": "Summer Practice II",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ergül Dilan Çelebi",
+          "instructors": [
+            {"id":"9912","name":"Ergül Dilan Çelebi"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 418": {
+      "name": "Genomics",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 3.22,
+      "letterGrade": "B+",
+      "gpaSampleSize": 179,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "İlyas Chachoua",
+          "instructors": [
+            {"id":"12962","name":"İlyas Chachoua"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","36":"N/A","43":"N/A","49":"N/A","50":"N/A","56":"N/A","57":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","36":"LL","43":"LL","49":"DY","50":"LL","56":"DY","57":"LL"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.14,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 132
+        }
+      }
+    },
+    "MBG 470": {
+      "name": "Immunology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.27,
+      "letterGrade": "B+",
+      "gpaSampleSize": 144,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Işık Yuluğ",
+          "instructors": [
+            {"id":"3803","name":"Işık Yuluğ"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.22,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 83
+        }
+      }
+    },
+    "MBG 472": {
+      "name": "Introduction to Stem Cells",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.28,
+      "letterGrade": "B+",
+      "gpaSampleSize": 129,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Özlen Konu Karakayalı",
+          "instructors": [
+            {"id":"6236","name":"Özlen Konu Karakayalı"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 487": {
+      "name": "Special Techniques in Molecular Genetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.38,
+      "letterGrade": "A-",
+      "gpaSampleSize": 134,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Işık Yuluğ",
+          "instructors": [
+            {"id":"3803","name":"Işık Yuluğ"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.38,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 134
+        }
+      }
+    },
+    "MBG 491": {
+      "name": "Senior Project I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 6,
+      "averageGpa": 3.91,
+      "letterGrade": "A",
+      "gpaSampleSize": 274,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Nikhil Gupta",
+          "instructors": [
+            {"id":"14394","name":"Nikhil Gupta"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 492": {
+      "name": "Senior Project with Thesis",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 6,
+      "averageGpa": 3.9,
+      "letterGrade": "A",
+      "gpaSampleSize": 150,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Nikhil Gupta",
+          "instructors": [
+            {"id":"14394","name":"Nikhil Gupta"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 505": {
+      "name": "Advanced Molecular Genetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.84,
+      "letterGrade": "A",
+      "gpaSampleSize": 67,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "İlyas Chachoua",
+          "instructors": [
+            {"id":"12962","name":"İlyas Chachoua"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
-          "quota": {"assigned":65,"total":65,"available":65},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.94,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 32
+        }
+      }
+    },
+    "MBG 510": {
+      "name": "Special Topics in Molecular Biology II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.92,
+      "letterGrade": "A",
+      "gpaSampleSize": 59,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Fulya Türker",
+          "instructors": [
+            {"id":"13785","name":"Fulya Türker"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 513": {
+      "name": "Bioinformatics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.88,
+      "letterGrade": "A",
+      "gpaSampleSize": 109,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Özlen Konu Karakayalı",
+          "instructors": [
+            {"id":"6236","name":"Özlen Konu Karakayalı"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.88,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 109
+        }
+      }
+    },
+    "MBG 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 71,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Fulya Türker",
+          "instructors": [
+            {"id":"13785","name":"Fulya Türker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 602": {
+      "name": "Molecular and Cellular Immunology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.44,
+      "letterGrade": "A-",
+      "gpaSampleSize": 26,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Işık Yuluğ",
+          "instructors": [
+            {"id":"3803","name":"Işık Yuluğ"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 603": {
+      "name": "Molecular Bases of Cancer",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.52,
+      "letterGrade": "A-",
+      "gpaSampleSize": 43,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Onur Çizmecioğlu",
+          "instructors": [
+            {"id":"11258","name":"Onur Çizmecioğlu"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 617": {
+      "name": "Experimental Molecular Biology and Genetics II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 12,
+      "averageGpa": 3.99,
+      "letterGrade": "A",
+      "gpaSampleSize": 45,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Fulya Türker",
+          "instructors": [
+            {"id":"13785","name":"Fulya Türker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 624": {
+      "name": "Seminars in Molecular Genetics II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Fulya Türker",
+          "instructors": [
+            {"id":"13785","name":"Fulya Türker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBG 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 203,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Fulya Türker",
+          "instructors": [
+            {"id":"13785","name":"Fulya Türker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -7476,6 +8097,30 @@
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ME 565": {
+      "name": "Dynamics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.5,
+      "letterGrade": "A-",
+      "gpaSampleSize": 8,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Evren Samur",
+          "instructors": [
+            {"id":"14364","name":"Evren Samur"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8868,32 +9513,22 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Fatma Aksoy",
-          "instructors": [
-            {"id":"14063","name":"Fatma Aksoy"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.12,
-          "instructorLetterGrade": "C+",
-          "instructorGpaSampleSize": 45
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Fatma Aksoy",
-          "instructors": [
-            {"id":"14063","name":"Fatma Aksoy"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.12,
-          "instructorLetterGrade": "C+",
-          "instructorGpaSampleSize": 45
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -8909,32 +9544,22 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Büşra Kurt Uçar",
-          "instructors": [
-            {"id":"13186","name":"Büşra Kurt Uçar"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.78,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 43
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Büşra Kurt Uçar",
-          "instructors": [
-            {"id":"13186","name":"Büşra Kurt Uçar"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.78,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 43
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -8950,32 +9575,22 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Bahtınur Gündoğdu",
-          "instructors": [
-            {"id":"13062","name":"Bahtınur Gündoğdu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 1.83,
-          "instructorLetterGrade": "C",
-          "instructorGpaSampleSize": 40
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Bahtınur Gündoğdu",
-          "instructors": [
-            {"id":"13062","name":"Bahtınur Gündoğdu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 1.83,
-          "instructorLetterGrade": "C",
-          "instructorGpaSampleSize": 40
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -8991,10 +9606,8 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Mauro Cazzolla",
-          "instructors": [
-            {"id":"14449","name":"Mauro Cazzolla"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
@@ -9002,10 +9615,8 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Mauro Cazzolla",
-          "instructors": [
-            {"id":"14449","name":"Mauro Cazzolla"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
@@ -9026,32 +9637,22 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Zachary Murphy King",
-          "instructors": [
-            {"id":"13698","name":"Zachary Murphy King"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.15,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 99
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Zachary Murphy King",
-          "instructors": [
-            {"id":"13698","name":"Zachary Murphy King"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.15,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 99
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -9067,20 +9668,16 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Fatma Aksoy",
-          "instructors": [
-            {"id":"14063","name":"Fatma Aksoy"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Fatma Aksoy",
-          "instructors": [
-            {"id":"14063","name":"Fatma Aksoy"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":20,"total":22,"available":20},
@@ -9100,22 +9697,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Büşra Kurt Uçar, Barışcan Yılmaz",
-          "instructors": [
-            {"id":"13186","name":"Büşra Kurt Uçar"},
-            {"id":"13574","name":"Barışcan Yılmaz"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"36":"N/A","43":"N/A","50":"N/A","57":"N/A"},
           "kinds": {"36":"DY","43":"DY","50":"LL","57":"LL"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Büşra Kurt Uçar, Barışcan Yılmaz",
-          "instructors": [
-            {"id":"13186","name":"Büşra Kurt Uçar"},
-            {"id":"13574","name":"Barışcan Yılmaz"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"36":"N/A","43":"N/A","50":"N/A","57":"N/A"},
           "kinds": {"36":"LL","43":"LL","50":"DY","57":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
@@ -9135,32 +9726,22 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Safiye Bal Kuzucu",
-          "instructors": [
-            {"id":"13850","name":"Safiye Bal Kuzucu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.64,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 98
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Safiye Bal Kuzucu",
-          "instructors": [
-            {"id":"13850","name":"Safiye Bal Kuzucu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.64,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 98
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -9176,11 +9757,8 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Zeynep Şengel, Safiye Bal Kuzucu",
-          "instructors": [
-            {"id":"12548","name":"Zeynep Şengel"},
-            {"id":"13850","name":"Safiye Bal Kuzucu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","17":"N/A","24":"N/A","36":"N/A","43":"N/A","50":"N/A","57":"N/A"},
           "spare": [3,57],
           "kinds": {"3":"LL","10":"LL","17":"LL","24":"LL","36":"LL","43":"LL","50":"LL","57":"LL"},
@@ -9223,10 +9801,8 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Fatma Aksoy",
-          "instructors": [
-            {"id":"14063","name":"Fatma Aksoy"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
@@ -9261,8 +9837,10 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Duygu Duman",
+          "instructors": [
+            {"id":"12512","name":"Duygu Duman"}
+          ],
           "schedule": {},
           "quota": {"assigned":35,"total":35,"available":35},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -9310,10 +9888,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Duygu Duman",
-          "instructors": [
-            {"id":"12512","name":"Duygu Duman"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
@@ -9334,18 +9910,13 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Zeynep Şengel",
-          "instructors": [
-            {"id":"12548","name":"Zeynep Şengel"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":35,"total":35,"available":35},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.89,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 44
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -9361,10 +9932,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Büşra Kurt Uçar",
-          "instructors": [
-            {"id":"13186","name":"Büşra Kurt Uçar"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":35,"total":35,"available":35},
@@ -9384,11 +9953,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Zeynep Şengel, Safiye Bal Kuzucu",
-          "instructors": [
-            {"id":"12548","name":"Zeynep Şengel"},
-            {"id":"13850","name":"Safiye Bal Kuzucu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"2":"N/A","9":"N/A","16":"N/A","23":"N/A","35":"N/A","42":"N/A","49":"N/A","56":"N/A"},
           "spare": [2,56],
           "kinds": {"2":"LL","9":"LL","16":"LL","23":"LL","35":"LL","42":"LL","49":"LL","56":"LL"},
@@ -9409,30 +9975,20 @@
       "gpaSemesters": 3,
       "sections": {
         "1": {
-          "instructor": "Esmaeil Kalantari",
-          "instructors": [
-            {"id":"14070","name":"Esmaeil Kalantari"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.59,
-          "instructorLetterGrade": "A-",
-          "instructorGpaSampleSize": 49
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Esmaeil Kalantari",
-          "instructors": [
-            {"id":"14070","name":"Esmaeil Kalantari"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.59,
-          "instructorLetterGrade": "A-",
-          "instructorGpaSampleSize": 49
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     }
