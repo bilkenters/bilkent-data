@@ -1,29 +1,29 @@
 {
-  "lastUpdate": "2026-12-01T08:03:42.583Z",
+  "lastUpdate": "2026-12-02T09:44:13.976Z",
   "semester": "20262",
   "semesterName": "2026-2027 Spring",
-  "nextUpdate": "2026-12-01T12:00:00.000Z",
-  "lastChange": {"date":"2026-12-01T08:03:42.583Z","type":"update","description":"Güncelleme (417/576 şube saatli)"},
-  "stats": {"totalCourses":320,"totalDepartments":17},
+  "nextUpdate": "2026-12-02T12:00:00.000Z",
+  "lastChange": {"date":"2026-12-02T09:44:13.976Z","type":"update","description":"Güncelleme (486/701 şube saatli)"},
+  "stats": {"totalCourses":388,"totalDepartments":19},
   "run": {
-    "requests": 83,
-    "statuses": {"200":83},
-    "durationMs": 33125,
+    "requests": 139,
+    "statuses": {"200":139},
+    "durationMs": 56139,
     "halted": null,
     "coverage": {
       "departments": 57,
       "departmentsOk": 57,
-      "departmentsWithOfferings": 17,
-      "scheduleFetched": 21,
+      "departmentsWithOfferings": 19,
+      "scheduleFetched": 77,
       "schedulePending": 0,
       "scheduleMismatch": 0,
       "semester": "20262",
-      "sections": 576,
-      "withSchedule": 417,
-      "withKinds": 417,
-      "withSpare": 303,
-      "courses": 320,
-      "coursesWithGpa": 273
+      "sections": 701,
+      "withSchedule": 486,
+      "withKinds": 486,
+      "withSpare": 331,
+      "courses": 388,
+      "coursesWithGpa": 331
     }
   }
 }

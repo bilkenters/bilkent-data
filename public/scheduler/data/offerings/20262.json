@@ -1,4 +1,270 @@
 {
+  "ADA": {
+    "ADA 131": {
+      "name": "Architectural Drawing",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "averageGpa": 2.41,
+      "letterGrade": "B-",
+      "gpaSampleSize": 451,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Yiğit Acar",
+          "instructors": [
+            {"id":"11562","name":"Yiğit Acar"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","16":"N/A","23":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"LL","9":"LL","16":"LL","23":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.36,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 193
+        }
+      }
+    },
+    "ADA 134": {
+      "name": "Designing with Digital Media",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "averageGpa": 2.45,
+      "letterGrade": "B-",
+      "gpaSampleSize": 463,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Yiğit Acar",
+          "instructors": [
+            {"id":"11562","name":"Yiğit Acar"}
+          ],
+          "schedule": {"37":"N/A","44":"N/A","51":"N/A","58":"N/A"},
+          "spare": [58],
+          "kinds": {"37":"LL","44":"LL","51":"LL","58":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.51,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 100
+        },
+        "2": {
+          "instructor": "Carolina Belen Espinoza Sanhueza",
+          "instructors": [
+            {"id":"14405","name":"Carolina Belen Espinoza Sanhueza"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"37":"N/A","44":"N/A","51":"N/A","58":"N/A"},
+          "spare": [58],
+          "kinds": {"37":"LL","44":"LL","51":"LL","58":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ADA 264": {
+      "name": "History of Built Environment II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.35,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1024,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Semra Horuz",
+          "instructors": [
+            {"id":"13777","name":"Semra Horuz"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 175
+        },
+        "2": {
+          "instructor": "Pınar Sezginalp",
+          "instructors": [
+            {"id":"13773","name":"Pınar Sezginalp"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Aslıhan Günhan Çalışkan",
+          "instructors": [
+            {"id":"13206","name":"Aslıhan Günhan Çalışkan"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.72,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 89
+        },
+        "4": {
+          "instructor": "Aslıhan Günhan Çalışkan",
+          "instructors": [
+            {"id":"13206","name":"Aslıhan Günhan Çalışkan"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.72,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 89
+        }
+      }
+    },
+    "ADA 265": {
+      "name": "How Houses Build People",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.97,
+      "letterGrade": "B",
+      "gpaSampleSize": 1599,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Segah Sak",
+          "instructors": [
+            {"id":"8959","name":"Segah Sak"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.93,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 345
+        },
+        "2": {
+          "instructor": "Segah Sak",
+          "instructors": [
+            {"id":"8959","name":"Segah Sak"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.93,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 345
+        },
+        "3": {
+          "instructor": "Cem Dedekargınoğlu",
+          "instructors": [
+            {"id":"13067","name":"Cem Dedekargınoğlu"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.96,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 592
+        },
+        "4": {
+          "instructor": "Cem Dedekargınoğlu",
+          "instructors": [
+            {"id":"13067","name":"Cem Dedekargınoğlu"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.96,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 592
+        },
+        "5": {
+          "instructor": "Emine Çiğdem Asrav",
+          "instructors": [
+            {"id":"13967","name":"Emine Çiğdem Asrav"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ADA 401": {
+      "name": "Nexus:Creative Explorations Lab",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "averageGpa": 2.92,
+      "letterGrade": "B",
+      "gpaSampleSize": 79,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Onur Tümtürk",
+          "instructors": [
+            {"id":"13778","name":"Onur Tümtürk"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Serra Çağatay",
+          "instructors": [
+            {"id":"14526","name":"Serra Çağatay"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
   "AMER": {
     "AMER 116": {
       "name": "Methods and Texts II",
@@ -1518,25 +1784,11 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Boran Aksoy",
-          "instructors": [
-            {"id":"11860","name":"Boran Aksoy"}
-          ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.75,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 45
-        },
-        "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
-          "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -2100,7 +2352,7 @@
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -2124,7 +2376,7 @@
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.61,
           "instructorLetterGrade": "A-",
@@ -2147,7 +2399,7 @@
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -2171,7 +2423,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -2189,7 +2441,7 @@
             {"id":"13776","name":"Özen Baş"}
           ],
           "schedule": {},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -2207,7 +2459,7 @@
             {"id":"13776","name":"Özen Baş"}
           ],
           "schedule": {},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -2413,6 +2665,220 @@
           "instructorGpa": 2.32,
           "instructorLetterGrade": "C+",
           "instructorGpaSampleSize": 615
+        }
+      }
+    },
+    "CS 121": {
+      "name": "Introduction to Computer Applications and Programming",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 2,
+      "averageGpa": 2.53,
+      "letterGrade": "B-",
+      "gpaSampleSize": 4973,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "kinds": {"3":"LL","10":"LL","35":"DY","42":"DY"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Rabia Üşenmez",
+          "instructors": [
+            {"id":"5332","name":"Rabia Üşenmez"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "kinds": {"0":"DY","7":"DY","37":"LL","44":"LL"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.51,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1348
+        },
+        "3": {
+          "instructor": "Rabia Üşenmez",
+          "instructors": [
+            {"id":"5332","name":"Rabia Üşenmez"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "kinds": {"14":"DY","21":"DY","51":"LL","58":"LL"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.51,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1348
+        },
+        "4": {
+          "instructor": "Ayışığı Başak Sevdik Çallı",
+          "instructors": [
+            {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "kinds": {"1":"DY","8":"DY","38":"LL","45":"LL"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 752
+        },
+        "5": {
+          "instructor": "Sibel Uğurlubilek",
+          "instructors": [
+            {"id":"3742","name":"Sibel Uğurlubilek"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "kinds": {"2":"DY","9":"DY","39":"LL","46":"LL"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 2064
+        },
+        "6": {
+          "instructor": "Sibel Uğurlubilek",
+          "instructors": [
+            {"id":"3742","name":"Sibel Uğurlubilek"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "kinds": {"18":"LL","25":"LL","50":"DY","57":"DY"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 2064
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"17":"LL","24":"LL","49":"DY","56":"DY"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Sibel Uğurlubilek",
+          "instructors": [
+            {"id":"3742","name":"Sibel Uğurlubilek"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "kinds": {"4":"LL","11":"LL","36":"DY","43":"DY"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 2064
+        },
+        "9": {
+          "instructor": "Sibel Uğurlubilek",
+          "instructors": [
+            {"id":"3742","name":"Sibel Uğurlubilek"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"15":"DY","22":"DY","52":"LL","59":"LL"},
+          "quota": {"assigned":54,"total":54,"available":54},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 2064
+        }
+      }
+    },
+    "CS 125": {
+      "name": "Introduction to Data Analysis for Social Sciences",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 2,
+      "averageGpa": 2.36,
+      "letterGrade": "B-",
+      "gpaSampleSize": 4279,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Ayışığı Başak Sevdik Çallı",
+          "instructors": [
+            {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "kinds": {"4":"LL","11":"LL","36":"DY","43":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.34,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1529
+        },
+        "2": {
+          "instructor": "Rabia Üşenmez",
+          "instructors": [
+            {"id":"5332","name":"Rabia Üşenmez"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"15":"DY","22":"DY","52":"LL","59":"LL"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.34,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1125
+        },
+        "3": {
+          "instructor": "Ayışığı Başak Sevdik Çallı",
+          "instructors": [
+            {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "kinds": {"3":"LL","10":"LL","35":"DY","42":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.34,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1529
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "kinds": {"0":"DY","7":"DY","37":"LL","44":"LL"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "kinds": {"14":"DY","21":"DY","51":"LL","58":"LL"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Ayışığı Başak Sevdik Çallı",
+          "instructors": [
+            {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"17":"LL","24":"LL","49":"DY","56":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.34,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1529
+        },
+        "7": {
+          "instructor": "Rabia Üşenmez",
+          "instructors": [
+            {"id":"5332","name":"Rabia Üşenmez"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "kinds": {"1":"DY","8":"DY","38":"LL","45":"LL"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.34,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1125
         }
       }
     },
@@ -3150,7 +3616,7 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"EE-03","21":"EE-03","51":"EE-03","58":"EE-03"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -3269,7 +3735,7 @@
           "instructors": [
             {"id":"9412","name":"Can Alkan"}
           ],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "schedule": {"18":"EE-03","25":"EE-03","50":"EE-03","57":"EE-03"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -3283,7 +3749,7 @@
           "instructors": [
             {"id":"14322","name":"Mohammad Mahmoody"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "schedule": {"15":"EE-03","22":"EE-03","52":"EE-03","59":"EE-03"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -5100,7 +5566,7 @@
           "instructors": [
             {"id":"7641","name":"Yiğit Karpat"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"4":"N/A","11":"N/A","17":"EA-Z01","24":"EA-Z01","49":"EA-Z01","56":"EA-Z01"},
           "kinds": {"4":"LL","11":"LL","17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -5113,7 +5579,7 @@
           "instructors": [
             {"id":"7641","name":"Yiğit Karpat"}
           ],
-          "schedule": {"17":"N/A","18":"N/A","24":"N/A","25":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"EA-Z01","18":"N/A","24":"EA-Z01","25":"N/A","49":"EA-Z01","56":"EA-Z01"},
           "kinds": {"17":"DY","18":"LL","24":"DY","25":"LL","49":"DY","56":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -5621,7 +6087,7 @@
           "instructors": [
             {"id":"7641","name":"Yiğit Karpat"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"EA-Z01","10":"EA-Z01","35":"EA-Z01","42":"EA-Z01"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6020,9 +6486,12 @@
       "gpaSemesters": 5,
       "sections": {
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Oktan Nalbantoğlu",
+          "instructors": [
+            {"id":"3639","name":"Oktan Nalbantoğlu"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","35":"N/A","42":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","35":"LL","42":"LL","49":"LL","56":"LL"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6042,7 +6511,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
           "quota": {"assigned":16,"total":16,"available":16},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6062,7 +6533,8 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -7026,6 +7498,51 @@
           "instructorGpa": 2.81,
           "instructorLetterGrade": "B",
           "instructorGpaSampleSize": 255
+        }
+      }
+    },
+    "MBG 230": {
+      "name": "Experimental Approaches in Molecular and Cellular Biology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.72,
+      "letterGrade": "B",
+      "gpaSampleSize": 194,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Işık Yuluğ",
+          "instructors": [
+            {"id":"3803","name":"Işık Yuluğ"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.72,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 194
+        }
+      }
+    },
+    "MBG 291": {
+      "name": "Summer Practice I",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ergül Dilan Çelebi",
+          "instructors": [
+            {"id":"9912","name":"Ergül Dilan Çelebi"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -8267,6 +8784,1621 @@
       }
     }
   },
+  "MSC": {
+    "MSC 100": {
+      "name": "Freshman Concert",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 103": {
+      "name": "Symphony Orchestra I",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.68,
+      "letterGrade": "A",
+      "gpaSampleSize": 23,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","15":"N/A","22":"N/A"},
+          "kinds": {"1":"LL","8":"LL","15":"LL","22":"LL"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 104": {
+      "name": "Symphony Orchestra II",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.76,
+      "letterGrade": "A",
+      "gpaSampleSize": 20,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","15":"N/A","22":"N/A"},
+          "kinds": {"1":"LL","8":"LL","15":"LL","22":"LL"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 106": {
+      "name": "Ear Training for Non-Majors II",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3,
+      "letterGrade": "B+",
+      "gpaSampleSize": 44,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Nino Skhvitaridze Gagua",
+          "instructors": [
+            {"id":"5484","name":"Nino Skhvitaridze Gagua"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A"},
+          "kinds": {"16":"DY","23":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 44
+        }
+      }
+    },
+    "MSC 110": {
+      "name": "The Culture and Basics of Music Making",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.04,
+      "letterGrade": "B+",
+      "gpaSampleSize": 1425,
+      "gpaSemesters": 12,
+      "sections": {
+        "1": {
+          "instructor": "Aylin Yılmaz Çelov",
+          "instructors": [
+            {"id":"10519","name":"Aylin Yılmaz Çelov"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.04,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 1425
+        },
+        "2": {
+          "instructor": "Aylin Yılmaz Çelov",
+          "instructors": [
+            {"id":"10519","name":"Aylin Yılmaz Çelov"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.04,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 1425
+        },
+        "3": {
+          "instructor": "Aylin Yılmaz Çelov",
+          "instructors": [
+            {"id":"10519","name":"Aylin Yılmaz Çelov"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.04,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 1425
+        },
+        "4": {
+          "instructor": "Aylin Yılmaz Çelov",
+          "instructors": [
+            {"id":"10519","name":"Aylin Yılmaz Çelov"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.04,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 1425
+        }
+      }
+    },
+    "MSC 112": {
+      "name": "Composition II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.49,
+      "letterGrade": "A-",
+      "gpaSampleSize": 9,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Onur Yıldırım",
+          "instructors": [
+            {"id":"12729","name":"Onur Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Tahsin Tolga Yayalar",
+          "instructors": [
+            {"id":"9270","name":"Tahsin Tolga Yayalar"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Ülkemin Akbaş",
+          "instructors": [
+            {"id":"11321","name":"Ülkemin Akbaş"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 114": {
+      "name": "Instrumentation",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.74,
+      "letterGrade": "A",
+      "gpaSampleSize": 9,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Onur Yıldırım",
+          "instructors": [
+            {"id":"12729","name":"Onur Yıldırım"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 122": {
+      "name": "Fundamentals of Musicianship II",
+      "credits": 0,
+      "ects": 0.5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "sections": {
+        "1": {
+          "instructor": "Ülkemin Akbaş",
+          "instructors": [
+            {"id":"11321","name":"Ülkemin Akbaş"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","15":"N/A","22":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"LL","8":"LL","15":"LL","22":"LL"},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 132": {
+      "name": "Instrument II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 2.95,
+      "letterGrade": "B",
+      "gpaSampleSize": 24,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Tijana Silinger",
+          "instructors": [
+            {"id":"12998","name":"Tijana Silinger"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Leonid Volkov",
+          "instructors": [
+            {"id":"4184","name":"Leonid Volkov"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Gamze Kırtıl",
+          "instructors": [
+            {"id":"6384","name":"Gamze Kırtıl"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Kağan Korad",
+          "instructors": [
+            {"id":"4041","name":"Kağan Korad"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Kağan Korad",
+          "instructors": [
+            {"id":"4041","name":"Kağan Korad"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 152": {
+      "name": "Singing Voice II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.37,
+      "letterGrade": "A-",
+      "gpaSampleSize": 9,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 153": {
+      "name": "Bilkent Chorale I",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.88,
+      "letterGrade": "A",
+      "gpaSampleSize": 120,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":24,"total":24,"available":24},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 154": {
+      "name": "Bilkent Chorale II",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.91,
+      "letterGrade": "A",
+      "gpaSampleSize": 64,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":24,"total":24,"available":24},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 156": {
+      "name": "Diction for Singers German/ French",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.83,
+      "letterGrade": "A",
+      "gpaSampleSize": 10,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 172": {
+      "name": "Theory II: Harmony and Voice Leading",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 2.61,
+      "letterGrade": "B-",
+      "gpaSampleSize": 49,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Yiğit Aydın",
+          "instructors": [
+            {"id":"8994","name":"Yiğit Aydın"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.61,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 49
+        }
+      }
+    },
+    "MSC 174": {
+      "name": "Opera and Instrumental Music in the Baroque Period",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 2.89,
+      "letterGrade": "B",
+      "gpaSampleSize": 45,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.89,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 45
+        }
+      }
+    },
+    "MSC 182": {
+      "name": "Ear Training II",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 3.29,
+      "letterGrade": "B+",
+      "gpaSampleSize": 7,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Ülkemin Akbaş",
+          "instructors": [
+            {"id":"11321","name":"Ülkemin Akbaş"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":12,"total":12,"available":12},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 200": {
+      "name": "Career and Professional Development for Musicians",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 2,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin, Kağan Korad, Tahsin Tolga Yayalar, Aylin Yılmaz Çelov, Onur Yıldırım",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"},
+            {"id":"4041","name":"Kağan Korad"},
+            {"id":"9270","name":"Tahsin Tolga Yayalar"},
+            {"id":"10519","name":"Aylin Yılmaz Çelov"},
+            {"id":"12729","name":"Onur Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 203": {
+      "name": "Symphony Orchestra III",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.77,
+      "letterGrade": "A",
+      "gpaSampleSize": 16,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":7,"total":7,"available":7},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 204": {
+      "name": "Symphony Orchestra IV",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.59,
+      "letterGrade": "A-",
+      "gpaSampleSize": 16,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 212": {
+      "name": "Composition IV",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 2,
+      "labHours": 0,
+      "averageGpa": 3.61,
+      "letterGrade": "A-",
+      "gpaSampleSize": 10,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Ülkemin Akbaş",
+          "instructors": [
+            {"id":"11321","name":"Ülkemin Akbaş"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 231": {
+      "name": "Instrument III",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.29,
+      "letterGrade": "B+",
+      "gpaSampleSize": 18,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Süreyya Defne",
+          "instructors": [
+            {"id":"5861","name":"Süreyya Defne"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 232": {
+      "name": "Instrument IV",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.09,
+      "letterGrade": "B+",
+      "gpaSampleSize": 23,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Selen Özyıldırım",
+          "instructors": [
+            {"id":"5211","name":"Selen Özyıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "İmge Tilif Yalçınkaya",
+          "instructors": [
+            {"id":"14111","name":"İmge Tilif Yalçınkaya"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Kağan Korad",
+          "instructors": [
+            {"id":"4041","name":"Kağan Korad"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 250": {
+      "name": "Singing for Theatre II",
+      "credits": 1,
+      "ects": 2,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.99,
+      "letterGrade": "A",
+      "gpaSampleSize": 46,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Cem Berkan Değirmen",
+          "instructors": [
+            {"id":"11618","name":"Cem Berkan Değirmen"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A"},
+          "kinds": {"38":"LL","45":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 253": {
+      "name": "Bilkent Chorale III",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.83,
+      "letterGrade": "A",
+      "gpaSampleSize": 30,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 254": {
+      "name": "Bilkent Chorale IV",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.9,
+      "letterGrade": "A",
+      "gpaSampleSize": 17,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":12,"total":12,"available":12},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 256": {
+      "name": "Vocal Literature German/French",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.04,
+      "letterGrade": "B+",
+      "gpaSampleSize": 8,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Asude Nil Nihan Turnagöl",
+          "instructors": [
+            {"id":"8364","name":"Asude Nil Nihan Turnagöl"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 257": {
+      "name": "Opera Studio I",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","15":"N/A","22":"N/A"},
+          "kinds": {"1":"LL","8":"LL","15":"LL","22":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 272": {
+      "name": "Theory IV: Classical Form",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 2.95,
+      "letterGrade": "B",
+      "gpaSampleSize": 36,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Yiğit Aydın",
+          "instructors": [
+            {"id":"8994","name":"Yiğit Aydın"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.95,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 36
+        }
+      }
+    },
+    "MSC 274": {
+      "name": "19th Century Music and Modernity",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 2.39,
+      "letterGrade": "B-",
+      "gpaSampleSize": 42,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.39,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 42
+        }
+      }
+    },
+    "MSC 300": {
+      "name": "Junior Concert",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 303": {
+      "name": "Symphony Orchestra V",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.74,
+      "letterGrade": "A",
+      "gpaSampleSize": 20,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 304": {
+      "name": "Symphony Orchestra VI",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.77,
+      "letterGrade": "A",
+      "gpaSampleSize": 20,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":3,"total":3,"available":3},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 311": {
+      "name": "Composition V",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.44,
+      "letterGrade": "A-",
+      "gpaSampleSize": 9,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Tahsin Tolga Yayalar",
+          "instructors": [
+            {"id":"9270","name":"Tahsin Tolga Yayalar"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 312": {
+      "name": "Composition VI",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.11,
+      "letterGrade": "B+",
+      "gpaSampleSize": 9,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Onur Yıldırım",
+          "instructors": [
+            {"id":"12729","name":"Onur Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Ülkemin Akbaş",
+          "instructors": [
+            {"id":"11321","name":"Ülkemin Akbaş"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 316": {
+      "name": "Score Reading II",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "averageGpa": 3.34,
+      "letterGrade": "A-",
+      "gpaSampleSize": 7,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":12,"total":12,"available":12},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 322": {
+      "name": "Post - Tonal Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 3.25,
+      "letterGrade": "B+",
+      "gpaSampleSize": 12,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Tahsin Tolga Yayalar",
+          "instructors": [
+            {"id":"9270","name":"Tahsin Tolga Yayalar"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 326": {
+      "name": "Conducting I",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 3,
+      "averageGpa": 3.5,
+      "letterGrade": "A-",
+      "gpaSampleSize": 19,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":3,"total":3,"available":3},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 331": {
+      "name": "Instrument V",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.29,
+      "letterGrade": "B+",
+      "gpaSampleSize": 24,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Verda Çavuşoğlu",
+          "instructors": [
+            {"id":"5210","name":"Verda Çavuşoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 332": {
+      "name": "Instrument VI",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.09,
+      "letterGrade": "B+",
+      "gpaSampleSize": 24,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Davut Aliyev",
+          "instructors": [
+            {"id":"2788","name":"Davut Aliyev"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Zerin Rasul",
+          "instructors": [
+            {"id":"3340","name":"Zerin Rasul"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Zerin Rasul",
+          "instructors": [
+            {"id":"3340","name":"Zerin Rasul"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Kağan Korad",
+          "instructors": [
+            {"id":"4041","name":"Kağan Korad"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 352": {
+      "name": "Singing Voice VI",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.4,
+      "letterGrade": "A-",
+      "gpaSampleSize": 5,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 353": {
+      "name": "Bilkent Chorale V",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 11,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 354": {
+      "name": "Bilkent Chorale VI",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.87,
+      "letterGrade": "A",
+      "gpaSampleSize": 10,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 356": {
+      "name": "Pedagogy II: Technique Applications",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 3,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 399": {
+      "name": "Summer Practice",
+      "credits": 0,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 403": {
+      "name": "Symphony Orchestra VII",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.69,
+      "letterGrade": "A",
+      "gpaSampleSize": 18,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 404": {
+      "name": "Symphony Orchestra VIII",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.77,
+      "letterGrade": "A",
+      "gpaSampleSize": 18,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 411": {
+      "name": "Composition VII",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.39,
+      "letterGrade": "A-",
+      "gpaSampleSize": 8,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 412": {
+      "name": "Composition VIII: Graduation Project",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 2.53,
+      "letterGrade": "B-",
+      "gpaSampleSize": 12,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Tahsin Tolga Yayalar",
+          "instructors": [
+            {"id":"9270","name":"Tahsin Tolga Yayalar"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 427": {
+      "name": "Conducting IV",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.67,
+      "letterGrade": "A",
+      "gpaSampleSize": 3,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Işın Metin",
+          "instructors": [
+            {"id":"4038","name":"Işın Metin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 432": {
+      "name": "Instrument VIII: Graduation Concert",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 2.39,
+      "letterGrade": "B-",
+      "gpaSampleSize": 35,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Gülnara Aziz",
+          "instructors": [
+            {"id":"3339","name":"Gülnara Aziz"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Davut Aliyev",
+          "instructors": [
+            {"id":"2788","name":"Davut Aliyev"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Onurcan Çağatay",
+          "instructors": [
+            {"id":"11892","name":"Onurcan Çağatay"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "İmge Tilif Yalçınkaya",
+          "instructors": [
+            {"id":"14111","name":"İmge Tilif Yalçınkaya"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 452": {
+      "name": "Singing VIII: Graduation Concert",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.85,
+      "letterGrade": "A",
+      "gpaSampleSize": 2,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Greta Adalheid Feeney",
+          "instructors": [
+            {"id":"14109","name":"Greta Adalheid Feeney"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 453": {
+      "name": "Bilkent Chorale VII",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 2,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 454": {
+      "name": "Bilkent Chorale VIII",
+      "credits": 2,
+      "ects": 3.5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 1,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Yusuf Şahin",
+          "instructors": [
+            {"id":"14565","name":"Muhammed Yusuf Şahin"}
+          ],
+          "schedule": {"52":"N/A","59":"N/A"},
+          "kinds": {"52":"LL","59":"LL"},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 500": {
+      "name": "Department Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "İmge Tilif Yalçınkaya",
+          "instructors": [
+            {"id":"14111","name":"İmge Tilif Yalçınkaya"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Zerin Rasul",
+          "instructors": [
+            {"id":"3340","name":"Zerin Rasul"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Tahsin Tolga Yayalar",
+          "instructors": [
+            {"id":"9270","name":"Tahsin Tolga Yayalar"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Burak Onur Erdem",
+          "instructors": [
+            {"id":"13808","name":"Burak Onur Erdem"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 521": {
+      "name": "Master's Lecture Recital",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 4,
+      "averageGpa": 3.9,
+      "letterGrade": "A",
+      "gpaSampleSize": 6,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "İmge Tilif Yalçınkaya",
+          "instructors": [
+            {"id":"14111","name":"İmge Tilif Yalçınkaya"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Zerin Rasul",
+          "instructors": [
+            {"id":"3340","name":"Zerin Rasul"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Burak Onur Erdem",
+          "instructors": [
+            {"id":"13808","name":"Burak Onur Erdem"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 525": {
+      "name": "Bilkent Ensembles",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 4,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 1,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Zerin Rasul",
+          "instructors": [
+            {"id":"3340","name":"Zerin Rasul"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 541": {
+      "name": "Master's Final Concert",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 2,
+      "averageGpa": 3.83,
+      "letterGrade": "A",
+      "gpaSampleSize": 4,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Burak Onur Erdem",
+          "instructors": [
+            {"id":"13808","name":"Burak Onur Erdem"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MSC 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 66,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Onur Türkmen",
+          "instructors": [
+            {"id":"7969","name":"Onur Türkmen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Onur Yıldırım",
+          "instructors": [
+            {"id":"12729","name":"Onur Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":1,"total":1,"available":1},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
   "PHYS": {
     "PHYS 101": {
       "name": "General Physics I",
@@ -8640,6 +10772,24 @@
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHYS 522": {
+      "name": "Self-Organized and Self-Assembled Systems from Nanoscience to Biotechnology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
