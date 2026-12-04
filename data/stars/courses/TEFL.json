@@ -40,6 +40,18 @@
     ],
     "fetchedAt": "2026-09-25T20:28:01.715Z"
   },
+  "TEFL 502": {
+    "name": "Pedagogical Interaction",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
+  },
   "TEFL 503": {
     "name": "Linguistics: the Nature of Language",
     "description": "Foundations in linguistics with an emphasis on basic terminology, concepts, and analysis. Main topics include phonetics, phonology, morphology, syntax, semantics, and pragmatics. Discussion focuses on their relevance and application to second language acquisition and foreign language teaching.",
@@ -81,6 +93,18 @@
     ],
     "fetchedAt": "2026-09-25T20:53:24.255Z"
   },
+  "TEFL 504": {
+    "name": "Conversation Analysis in Applied Linguistics",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
+  },
   "TEFL 506": {
     "name": "Sociolinguistics",
     "description": "Examination of linguistic variation in English among social groups due to region, socio-economic status, gender, ethnicity, and age, especially as this variation relates to language learning. Linguistic registers, standard and non-standard dialects, language attitudes, and attitudes toward language learning are also treated.",
@@ -116,6 +140,30 @@
       ["19932","1",["2940"],17,3.84,3.84]
     ],
     "fetchedAt": "2026-09-25T20:53:24.653Z"
+  },
+  "TEFL 507": {
+    "name": "Current Issues in Language Teacher Education",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
+  },
+  "TEFL 508": {
+    "name": "Psychology in Language Education",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
   },
   "TEFL 510": {
     "name": "Language Testing",
@@ -180,6 +228,42 @@
       ["19923","1",[],23,3.97,3.97]
     ],
     "fetchedAt": "2026-09-25T20:53:25.448Z"
+  },
+  "TEFL 513": {
+    "name": "Human Language Processing",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
+  },
+  "TEFL 516": {
+    "name": "Eye-tracking in Language Research",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
+  },
+  "TEFL 520": {
+    "name": "The Psycholinguistics of Second Language Learning",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
+    "inCatalog": true,
+    "history": [],
+    "fetchedAt": "2026-12-04T03:36:59.867Z"
   },
   "TEFL 521": {
     "name": "EFL Methodology I",
