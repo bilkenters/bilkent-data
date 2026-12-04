@@ -2916,13 +2916,18 @@
       "gpaSemesters": 7,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
-          "spare": [59],
-          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
+          "instructor": "Serdar Bilici",
+          "instructors": [
+            {"id":"13109","name":"Serdar Bilici"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
           "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.73,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 261
         }
       }
     },
@@ -4284,6 +4289,20 @@
           "schedule": {},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -4342,6 +4361,94 @@
         }
       }
     },
+    "CTIS 163": {
+      "name": "Discrete Mathematics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.64,
+      "letterGrade": "B-",
+      "gpaSampleSize": 640,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":23,"total":23,"available":23},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":23,"total":23,"available":23},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 165": {
+      "name": "Fundamentals of Information Systems",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.5,
+      "letterGrade": "B-",
+      "gpaSampleSize": 697,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 166": {
+      "name": "Information Technologies",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.42,
+      "letterGrade": "B-",
+      "gpaSampleSize": 605,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":23,"total":23,"available":23},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":23,"total":23,"available":23},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":23,"total":23,"available":23},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "CTIS 186": {
       "name": "Business Computer Applications",
       "credits": 3,
@@ -4366,6 +4473,205 @@
           "instructorGpa": 2.79,
           "instructorLetterGrade": "B",
           "instructorGpaSampleSize": 159
+        }
+      }
+    },
+    "CTIS 221": {
+      "name": "Object Oriented Programming",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.5,
+      "letterGrade": "B-",
+      "gpaSampleSize": 630,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 222": {
+      "name": "Object Oriented Analysis and Design",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.56,
+      "letterGrade": "B-",
+      "gpaSampleSize": 483,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 256": {
+      "name": "Introduction to Backend Development",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.45,
+      "letterGrade": "B-",
+      "gpaSampleSize": 569,
+      "gpaSemesters": 13,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":21,"total":21,"available":21},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":21,"total":21,"available":21},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":21,"total":21,"available":21},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 259": {
+      "name": "Database Management Systems and Applications",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 3,
+      "averageGpa": 2.81,
+      "letterGrade": "B",
+      "gpaSampleSize": 528,
+      "gpaSemesters": 12,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 261": {
+      "name": "Fundamentals of Computer Networks",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2,
+      "letterGrade": "C+",
+      "gpaSampleSize": 594,
+      "gpaSemesters": 11,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":24,"total":24,"available":24},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":24,"total":24,"available":24},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 264": {
+      "name": "Computer Algorithms",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.66,
+      "letterGrade": "B-",
+      "gpaSampleSize": 524,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 266": {
+      "name": "Applied Linear Algebra for Artificial Intelligence",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -4422,9 +4728,422 @@
           "instructorGpaSampleSize": 68
         }
       }
+    },
+    "CTIS 310": {
+      "name": "Semester Internship",
+      "credits": 10,
+      "ects": 30,
+      "lectureHours": 0,
+      "labHours": 0,
+      "averageGpa": 3.9,
+      "letterGrade": "A",
+      "gpaSampleSize": 406,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":8,"total":8,"available":8},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":7,"total":7,"available":7},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":7,"total":7,"available":7},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 359": {
+      "name": "Principles of Software Engineering",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.49,
+      "letterGrade": "B-",
+      "gpaSampleSize": 473,
+      "gpaSemesters": 13,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 365": {
+      "name": "Applied Data Analysis",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 2,
+      "averageGpa": 2.53,
+      "letterGrade": "B-",
+      "gpaSampleSize": 442,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":29,"total":29,"available":29},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 456": {
+      "name": "Senior Project II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "averageGpa": 3.65,
+      "letterGrade": "A-",
+      "gpaSampleSize": 370,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":4,"total":4,"available":4},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "12": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "13": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "14": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "15": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "16": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "17": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":5,"total":5,"available":5},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "18": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":4,"total":4,"available":4},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "19": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":4,"total":4,"available":4},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "20": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":4,"total":4,"available":4},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 487": {
+      "name": "Mobile Application Development",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 2,
+      "averageGpa": 2.51,
+      "letterGrade": "B-",
+      "gpaSampleSize": 433,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":22,"total":22,"available":22},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 496": {
+      "name": "Computer and Network Security",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.79,
+      "letterGrade": "B",
+      "gpaSampleSize": 391,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
     }
   },
   "FA": {
+    "FA 102": {
+      "name": "Basic Design II",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 0,
+      "labHours": 8,
+      "averageGpa": 2.56,
+      "letterGrade": "B-",
+      "gpaSampleSize": 732,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "FA 103": {
       "name": "Drawing I",
       "credits": 3,
@@ -4495,16 +5214,25 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Can İzzet Birand",
+          "instructors": [
+            {"id":"10171","name":"Can İzzet Birand"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","35":"N/A","38":"N/A","42":"N/A","45":"N/A","49":"N/A","52":"N/A","56":"N/A","59":"N/A"},
+          "kinds": {"14":"DY","21":"DY","35":"LL","38":"LL","42":"LL","45":"LL","49":"LL","52":"LL","56":"LL","59":"LL"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.78,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 93
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Orhan Kavas",
+          "instructors": [
+            {"id":"13957","name":"Orhan Kavas"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","35":"N/A","38":"N/A","42":"N/A","45":"N/A","49":"N/A","52":"N/A","56":"N/A","59":"N/A"},
+          "kinds": {"14":"DY","21":"DY","35":"LL","38":"LL","42":"LL","45":"LL","49":"LL","52":"LL","56":"LL","59":"LL"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -4554,9 +5282,9 @@
           "instructors": [
             {"id":"11916","name":"Yasemin Gümüş Ağca"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.01,
@@ -4901,13 +5629,18 @@
           "instructorGpaSampleSize": 152
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Elvan Serin",
+          "instructors": [
+            {"id":"11367","name":"Elvan Serin"}
+          ],
           "schedule": {"39":"N/A","46":"N/A","53":"N/A","60":"N/A"},
           "spare": [60],
           "kinds": {"39":"LL","46":"LL","53":"LL","60":"LL"},
           "quota": {"assigned":15,"total":15,"available":15},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.49,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 152
         }
       }
     },
@@ -4923,8 +5656,10 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Elvan Serin",
+          "instructors": [
+            {"id":"11367","name":"Elvan Serin"}
+          ],
           "schedule": {"2":"N/A","9":"N/A","16":"N/A","23":"N/A"},
           "spare": [2],
           "kinds": {"2":"LL","9":"LL","16":"LL","23":"LL"},
@@ -4983,6 +5718,30 @@
           ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "FA 332": {
+      "name": "Art,Technology and Science",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.58,
+      "letterGrade": "B-",
+      "gpaSampleSize": 16,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Serdar Bilici",
+          "instructors": [
+            {"id":"13109","name":"Serdar Bilici"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -5072,9 +5831,7 @@
           "instructors": [
             {"id":"13540","name":"Ardan Özmenoğlu"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
-          "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "schedule": {},
           "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.92,
@@ -7793,6 +8550,86 @@
       }
     }
   },
+  "MAN": {
+    "MAN 525": {
+      "name": "Financial Economics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.9,
+      "letterGrade": "B",
+      "gpaSampleSize": 17,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Barış İnce",
+          "instructors": [
+            {"id":"12189","name":"Barış İnce"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 592": {
+      "name": "Management and Organization Studies",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.32,
+      "letterGrade": "B+",
+      "gpaSampleSize": 10,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Rasim Serdar Kurdoğlu",
+          "instructors": [
+            {"id":"12034","name":"Rasim Serdar Kurdoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 605": {
+      "name": "Qualitative Research",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ahmet Ekici",
+          "instructors": [
+            {"id":"6267","name":"Ahmet Ekici"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 631": {
+      "name": "Marketing Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
   "MATH": {
     "MATH 101": {
       "name": "Calculus I",
@@ -7956,6 +8793,26 @@
         }
       }
     },
+    "MATH 103": {
+      "name": "Thinking Mathematically I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.38,
+      "letterGrade": "B-",
+      "gpaSampleSize": 3692,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "MATH 105": {
       "name": "Introduction to Calculus I",
       "credits": 4,
@@ -8008,7 +8865,7 @@
           "instructor": "Staff",
           "instructors": [],
           "schedule": {},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":55,"total":55,"available":55},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8121,7 +8978,7 @@
           ],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.74,
           "instructorLetterGrade": "B",
@@ -8383,7 +9240,7 @@
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 1.79,
           "instructorLetterGrade": "C",
@@ -8479,7 +9336,7 @@
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8503,7 +9360,7 @@
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8527,7 +9384,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8598,7 +9455,7 @@
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -8651,6 +9508,187 @@
           "instructors": [],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
+  "MBA": {
+    "MBA 522": {
+      "name": "Corporate Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3,
+      "letterGrade": "B+",
+      "gpaSampleSize": 120,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Kürşat Aydoğan",
+          "instructors": [
+            {"id":"55","name":"Kürşat Aydoğan"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 120
+        }
+      }
+    },
+    "MBA 532": {
+      "name": "Marketing Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.41,
+      "letterGrade": "A-",
+      "gpaSampleSize": 109,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ahmet Ekici",
+          "instructors": [
+            {"id":"6267","name":"Ahmet Ekici"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBA 561": {
+      "name": "Managing People and Organizations",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.55,
+      "letterGrade": "A-",
+      "gpaSampleSize": 127,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Zahide Karakitapoğlu Aygün",
+          "instructors": [
+            {"id":"6367","name":"Zahide Karakitapoğlu Aygün"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.44,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 41
+        }
+      }
+    },
+    "MBA 591": {
+      "name": "Business Strategy",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.48,
+      "letterGrade": "A-",
+      "gpaSampleSize": 90,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Örsan Örge",
+          "instructors": [
+            {"id":"6876","name":"Örsan Örge"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBA 592": {
+      "name": "Business Practice Project",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.71,
+      "letterGrade": "A",
+      "gpaSampleSize": 89,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBA 602": {
+      "name": "MBA Project",
+      "credits": 0,
+      "ects": 3,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Fehmi Tanrısever",
+          "instructors": [
+            {"id":"10175","name":"Fehmi Tanrısever"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MBA 634": {
+      "name": "Strategic Behavior and Competition",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.76,
+      "letterGrade": "A",
+      "gpaSampleSize": 63,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Süheyla Özyıldırım",
+          "instructors": [
+            {"id":"622","name":"Süheyla Özyıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.76,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 63
+        }
+      }
+    },
+    "MBA 643": {
+      "name": "Business Analytics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.71,
+      "letterGrade": "A",
+      "gpaSampleSize": 19,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Fehmi Tanrısever",
+          "instructors": [
+            {"id":"10175","name":"Fehmi Tanrısever"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -11933,27 +12971,6 @@
         }
       }
     },
-    "PHYS 124": {
-      "name": "Freshman Project",
-      "credits": 2,
-      "ects": 3.5,
-      "lectureHours": 1,
-      "labHours": 3,
-      "averageGpa": 3.7,
-      "letterGrade": "A",
-      "gpaSampleSize": 136,
-      "gpaSemesters": 4,
-      "sections": {
-        "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"51":"N/A"},
-          "kinds": {"51":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        }
-      }
-    },
     "PHYS 212": {
       "name": "Modern Physics",
       "credits": 4,
@@ -12130,20 +13147,46 @@
         }
       }
     },
-    "PHYS 522": {
-      "name": "Self-Organized and Self-Assembled Systems from Nanoscience to Biotechnology",
+    "PHYS 542": {
+      "name": "Electromagnetic Theory II",
       "credits": 3,
       "ects": 5,
       "lectureHours": 3,
       "labHours": 0,
+      "averageGpa": 3.28,
+      "letterGrade": "B+",
+      "gpaSampleSize": 29,
+      "gpaSemesters": 4,
       "sections": {
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
-          "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHYS 544": {
+      "name": "Advanced Quantum Mechanics II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.59,
+      "letterGrade": "A-",
+      "gpaSampleSize": 26,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
