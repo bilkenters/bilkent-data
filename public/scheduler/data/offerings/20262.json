@@ -5053,6 +5053,1351 @@
       }
     }
   },
+  "EEE": {
+    "EEE 102": {
+      "name": "Digital Logic Design",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.34,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1283,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Ergin Atalar",
+          "instructors": [
+            {"id":"109","name":"Ergin Atalar"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","14":"N/A","18":"N/A","21":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"0":"LL","7":"LL","14":"LL","18":"DY","21":"LL","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.37,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 324
+        },
+        "2": {
+          "instructor": "Ergin Atalar",
+          "instructors": [
+            {"id":"109","name":"Ergin Atalar"}
+          ],
+          "schedule": {"1":"N/A","3":"N/A","8":"N/A","10":"N/A","17":"N/A","24":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","3":"LL","8":"DY","10":"LL","17":"LL","24":"LL","38":"DY","45":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.37,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 324
+        },
+        "3": {
+          "instructor": "Süleyman Serdar Kozat",
+          "instructors": [
+            {"id":"9754","name":"Süleyman Serdar Kozat"}
+          ],
+          "schedule": {"2":"N/A","3":"N/A","9":"N/A","10":"N/A","16":"N/A","23":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"2":"LL","3":"DY","9":"LL","10":"DY","16":"LL","23":"LL","35":"DY","42":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.54,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 160
+        }
+      }
+    },
+    "EEE 202": {
+      "name": "Circuit Theory",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.12,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1110,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","38":"N/A","43":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","38":"LL","43":"DY","45":"LL","52":"LL","59":"LL"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Ömer Morgül",
+          "instructors": [
+            {"id":"1078","name":"Ömer Morgül"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","51":"DY","58":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.02,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 150
+        },
+        "3": {
+          "instructor": "Levent Onural",
+          "instructors": [
+            {"id":"241","name":"Levent Onural"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","35":"N/A","42":"N/A","49":"N/A","53":"N/A","56":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","35":"LL","42":"LL","49":"LL","53":"DY","56":"LL","60":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 1.8,
+          "instructorLetterGrade": "C",
+          "instructorGpaSampleSize": 210
+        }
+      }
+    },
+    "EEE 211": {
+      "name": "Analog Electronics",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.51,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1068,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Melih Baştopçu",
+          "instructors": [
+            {"id":"13761","name":"Melih Baştopçu"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","39":"N/A","43":"N/A","46":"N/A","53":"N/A","60":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","39":"LL","43":"DY","46":"LL","53":"LL","60":"LL"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.64,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 116
+        }
+      }
+    },
+    "EEE 212": {
+      "name": "Microcontrollers and Embedded Systems",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.46,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1106,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Aykut Koç",
+          "instructors": [
+            {"id":"12140","name":"Aykut Koç"}
+          ],
+          "schedule": {"0":"N/A","1":"N/A","7":"N/A","8":"N/A","15":"N/A","22":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","1":"LL","7":"DY","8":"LL","15":"LL","22":"LL","37":"DY","44":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.53,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 476
+        },
+        "2": {
+          "instructor": "Recep Can Yavaş",
+          "instructors": [
+            {"id":"14279","name":"Recep Can Yavaş"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","38":"N/A","45":"N/A","50":"N/A","52":"N/A","57":"N/A","59":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","38":"LL","45":"LL","50":"DY","52":"LL","57":"DY","59":"LL"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Aykut Koç",
+          "instructors": [
+            {"id":"12140","name":"Aykut Koç"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","14":"N/A","18":"N/A","21":"N/A","25":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"4":"LL","11":"LL","14":"DY","18":"LL","21":"DY","25":"LL","51":"DY","58":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.53,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 476
+        }
+      }
+    },
+    "EEE 299": {
+      "name": "Summer Training I",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Çukur",
+          "instructors": [
+            {"id":"10163","name":"Tolga Çukur"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 313": {
+      "name": "Electronic Circuit Design",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 4,
+      "averageGpa": 2.2,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1046,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Abdullah Atalar",
+          "instructors": [
+            {"id":"83","name":"Abdullah Atalar"}
+          ],
+          "schedule": {"0":"N/A","2":"N/A","7":"N/A","9":"N/A","16":"N/A","23":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","2":"LL","7":"DY","9":"LL","16":"LL","23":"LL","37":"DY","44":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 324
+        },
+        "2": {
+          "instructor": "Abdullah Atalar",
+          "instructors": [
+            {"id":"83","name":"Abdullah Atalar"}
+          ],
+          "schedule": {"1":"N/A","3":"N/A","8":"N/A","10":"N/A","15":"N/A","22":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"1":"LL","3":"DY","8":"LL","10":"DY","15":"LL","22":"LL","35":"DY","42":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 324
+        }
+      }
+    },
+    "EEE 321": {
+      "name": "Signals and Systems",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 2,
+      "averageGpa": 2.32,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1168,
+      "gpaSemesters": 14,
+      "sections": {
+        "1": {
+          "instructor": "Haldun Özaktaş",
+          "instructors": [
+            {"id":"2206","name":"Haldun Özaktaş"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","39":"N/A","46":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","39":"LL","46":"LL","51":"DY","58":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 394
+        },
+        "2": {
+          "instructor": "Haldun Özaktaş",
+          "instructors": [
+            {"id":"2206","name":"Haldun Özaktaş"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","53":"N/A","56":"N/A","60":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","53":"LL","56":"DY","60":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 394
+        }
+      }
+    },
+    "EEE 342": {
+      "name": "Feedback Control Systems",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.36,
+      "letterGrade": "B-",
+      "gpaSampleSize": 944,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Hitay Özbay",
+          "instructors": [
+            {"id":"6281","name":"Hitay Özbay"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.29,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 380
+        },
+        "2": {
+          "instructor": "Hitay Özbay",
+          "instructors": [
+            {"id":"6281","name":"Hitay Özbay"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.29,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 380
+        }
+      }
+    },
+    "EEE 351": {
+      "name": "Engineering Electromagnetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.21,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1202,
+      "gpaSemesters": 11,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 361": {
+      "name": "Linear Algebra in Data Analysis and Machine Learning",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.02,
+      "letterGrade": "C+",
+      "gpaSampleSize": 160,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Orhan Arıkan",
+          "instructors": [
+            {"id":"2724","name":"Orhan Arıkan"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.02,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 160
+        }
+      }
+    },
+    "EEE 391": {
+      "name": "Basics of Signals and Systems",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.49,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1085,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Billur Barshan",
+          "instructors": [
+            {"id":"2326","name":"Billur Barshan"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.22,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 485
+        }
+      }
+    },
+    "EEE 392": {
+      "name": "Individual Research Study",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "averageGpa": 3.86,
+      "letterGrade": "A",
+      "gpaSampleSize": 89,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 399": {
+      "name": "Summer Training II",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Çukur",
+          "instructors": [
+            {"id":"10163","name":"Tolga Çukur"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 415": {
+      "name": "Analog CMOS Integrated Circuits",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.47,
+      "letterGrade": "B-",
+      "gpaSampleSize": 135,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Erdinç Tatar",
+          "instructors": [
+            {"id":"12153","name":"Erdinç Tatar"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.44,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 115
+        }
+      }
+    },
+    "EEE 424": {
+      "name": "Digital Signal Processing",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.38,
+      "letterGrade": "B-",
+      "gpaSampleSize": 529,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Süleyman Serdar Kozat",
+          "instructors": [
+            {"id":"9754","name":"Süleyman Serdar Kozat"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.39,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 185
+        }
+      }
+    },
+    "EEE 429": {
+      "name": "Photonics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.92,
+      "letterGrade": "B",
+      "gpaSampleSize": 76,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Orhan Aytür",
+          "instructors": [
+            {"id":"2725","name":"Orhan Aytür"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.92,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 76
+        }
+      }
+    },
+    "EEE 431": {
+      "name": "Digital Communications",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.49,
+      "letterGrade": "B-",
+      "gpaSampleSize": 790,
+      "gpaSemesters": 13,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Mete Duman",
+          "instructors": [
+            {"id":"6729","name":"Tolga Mete Duman"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.33,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 255
+        }
+      }
+    },
+    "EEE 432": {
+      "name": "Advanced Digital Communications",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.98,
+      "letterGrade": "B",
+      "gpaSampleSize": 108,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Özlem Tuğfe Demir",
+          "instructors": [
+            {"id":"14129","name":"Özlem Tuğfe Demir"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 442": {
+      "name": "Nonlinear Systems",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.68,
+      "letterGrade": "B",
+      "gpaSampleSize": 154,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ömer Morgül",
+          "instructors": [
+            {"id":"1078","name":"Ömer Morgül"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.68,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 154
+        }
+      }
+    },
+    "EEE 443": {
+      "name": "Neural Networks",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.08,
+      "letterGrade": "B+",
+      "gpaSampleSize": 484,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Çukur",
+          "instructors": [
+            {"id":"10163","name":"Tolga Çukur"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.01,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 307
+        }
+      }
+    },
+    "EEE 447": {
+      "name": "Introduction to Robotics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.33,
+      "letterGrade": "B-",
+      "gpaSampleSize": 83,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Billur Barshan",
+          "instructors": [
+            {"id":"2326","name":"Billur Barshan"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.33,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 83
+        }
+      }
+    },
+    "EEE 448": {
+      "name": "Reinforcement Learning and Dynamic Programming",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.5,
+      "letterGrade": "B-",
+      "gpaSampleSize": 208,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Ömer Sayın",
+          "instructors": [
+            {"id":"12723","name":"Muhammed Ömer Sayın"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.48,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 195
+        }
+      }
+    },
+    "EEE 452": {
+      "name": "Antenna Engineering",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 3,
+      "averageGpa": 3.03,
+      "letterGrade": "B+",
+      "gpaSampleSize": 45,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Vakur Ertürk",
+          "instructors": [
+            {"id":"5843","name":"Vakur Ertürk"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.98,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 26
+        }
+      }
+    },
+    "EEE 473": {
+      "name": "Medical Imaging",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.79,
+      "letterGrade": "B",
+      "gpaSampleSize": 121,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Emine Ülkü Sarıtaş",
+          "instructors": [
+            {"id":"10162","name":"Emine Ülkü Sarıtaş"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.79,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 121
+        }
+      }
+    },
+    "EEE 485": {
+      "name": "Statistical Learning and Data Analytics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.52,
+      "letterGrade": "B-",
+      "gpaSampleSize": 602,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Cem Tekin",
+          "instructors": [
+            {"id":"10629","name":"Cem Tekin"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.53,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 393
+        }
+      }
+    },
+    "EEE 491": {
+      "name": "Electrical and Electronics Engineering Design I",
+      "credits": 3,
+      "ects": 6.5,
+      "lectureHours": 2,
+      "labHours": 4,
+      "averageGpa": 2.71,
+      "letterGrade": "B",
+      "gpaSampleSize": 144,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "İsmail Enis Ungan",
+          "instructors": [
+            {"id":"9764","name":"İsmail Enis Ungan"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","41":"N/A","48":"N/A","55":"N/A","62":"N/A"},
+          "kinds": {"16":"DY","23":"DY","41":"LL","48":"LL","55":"LL","62":"LL"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.71,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 144
+        }
+      }
+    },
+    "EEE 492": {
+      "name": "Senior Project",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.95,
+      "letterGrade": "A",
+      "gpaSampleSize": 75,
+      "gpaSemesters": 11,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 494": {
+      "name": "Industrial Design Project II",
+      "credits": 3,
+      "ects": 6.5,
+      "lectureHours": 2,
+      "labHours": 2,
+      "averageGpa": 3.78,
+      "letterGrade": "A",
+      "gpaSampleSize": 546,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Mehmet Alper Kutay",
+          "instructors": [
+            {"id":"11078","name":"Mehmet Alper Kutay"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"15":"DY","22":"DY","52":"LL","59":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.78,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 546
+        },
+        "2": {
+          "instructor": "Mehmet Alper Kutay",
+          "instructors": [
+            {"id":"11078","name":"Mehmet Alper Kutay"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"15":"DY","22":"DY","52":"LL","59":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.78,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 546
+        }
+      }
+    },
+    "EEE 495": {
+      "name": "Electrical and Electronics Engineering Design II",
+      "credits": 3,
+      "ects": 6.5,
+      "lectureHours": 2,
+      "labHours": 4,
+      "averageGpa": 3.46,
+      "letterGrade": "A-",
+      "gpaSampleSize": 147,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Mehmet Alper Kutay",
+          "instructors": [
+            {"id":"11078","name":"Mehmet Alper Kutay"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A"},
+          "kinds": {"14":"DY","21":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.47,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 147
+        }
+      }
+    },
+    "EEE 497": {
+      "name": "Digital Signal Processing Laboratory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 4,
+      "sections": {
+        "1": {
+          "instructor": "Burak Soner",
+          "instructors": [
+            {"id":"14481","name":"Burak Soner"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 515": {
+      "name": "Analog CMOS Integrated Circuits",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.14,
+      "letterGrade": "B+",
+      "gpaSampleSize": 19,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Erdinç Tatar",
+          "instructors": [
+            {"id":"12153","name":"Erdinç Tatar"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 521": {
+      "name": "Introduction to Radar Signal Processing",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Orhan Arıkan",
+          "instructors": [
+            {"id":"2724","name":"Orhan Arıkan"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 525": {
+      "name": "Advanced Signal Processing",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.54,
+      "letterGrade": "A-",
+      "gpaSampleSize": 76,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Levent Onural",
+          "instructors": [
+            {"id":"241","name":"Levent Onural"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.54,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 76
+        }
+      }
+    },
+    "EEE 529": {
+      "name": "Photonics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.99,
+      "letterGrade": "B",
+      "gpaSampleSize": 15,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Orhan Aytür",
+          "instructors": [
+            {"id":"2725","name":"Orhan Aytür"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 530": {
+      "name": "Advanced Digital Communications",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.25,
+      "letterGrade": "B+",
+      "gpaSampleSize": 23,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Özlem Tuğfe Demir",
+          "instructors": [
+            {"id":"14129","name":"Özlem Tuğfe Demir"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 539": {
+      "name": "Detection and Estimation Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.41,
+      "letterGrade": "A-",
+      "gpaSampleSize": 89,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Sinan Gezici",
+          "instructors": [
+            {"id":"7305","name":"Sinan Gezici"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.41,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 89
+        }
+      }
+    },
+    "EEE 542": {
+      "name": "Nonlinear Systems",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.24,
+      "letterGrade": "B+",
+      "gpaSampleSize": 61,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ömer Morgül",
+          "instructors": [
+            {"id":"1078","name":"Ömer Morgül"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.24,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 61
+        }
+      }
+    },
+    "EEE 543": {
+      "name": "Neural Networks",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.53,
+      "letterGrade": "A-",
+      "gpaSampleSize": 151,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Çukur",
+          "instructors": [
+            {"id":"10163","name":"Tolga Çukur"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.59,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 91
+        }
+      }
+    },
+    "EEE 547": {
+      "name": "Introduction to Robotics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.96,
+      "letterGrade": "B",
+      "gpaSampleSize": 11,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Billur Barshan",
+          "instructors": [
+            {"id":"2326","name":"Billur Barshan"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 548": {
+      "name": "Reinforcement Learning and Dynamic Programming",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.22,
+      "letterGrade": "B+",
+      "gpaSampleSize": 49,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Muhammed Ömer Sayın",
+          "instructors": [
+            {"id":"12723","name":"Muhammed Ömer Sayın"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.2,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 48
+        }
+      }
+    },
+    "EEE 552": {
+      "name": "Antenna Engineering",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.13,
+      "letterGrade": "B+",
+      "gpaSampleSize": 17,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Vakur Ertürk",
+          "instructors": [
+            {"id":"5843","name":"Vakur Ertürk"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 560": {
+      "name": "Nanoengineering and Nanodevices",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 1,
+      "averageGpa": 3.92,
+      "letterGrade": "A",
+      "gpaSampleSize": 49,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ekmel Özbay",
+          "instructors": [
+            {"id":"3439","name":"Ekmel Özbay"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.92,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 49
+        }
+      }
+    },
+    "EEE 573": {
+      "name": "Medical Imaging",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.39,
+      "letterGrade": "A-",
+      "gpaSampleSize": 21,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Emine Ülkü Sarıtaş",
+          "instructors": [
+            {"id":"10162","name":"Emine Ülkü Sarıtaş"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.39,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 21
+        }
+      }
+    },
+    "EEE 585": {
+      "name": "Statistical Learning and Data Analytics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.47,
+      "letterGrade": "A-",
+      "gpaSampleSize": 75,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Cem Tekin",
+          "instructors": [
+            {"id":"10629","name":"Cem Tekin"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.38,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 47
+        }
+      }
+    },
+    "EEE 591": {
+      "name": "Graduate Seminar I",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 2,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Özlem Tuğfe Demir",
+          "instructors": [
+            {"id":"14129","name":"Özlem Tuğfe Demir"}
+          ],
+          "schedule": {"53":"N/A","60":"N/A"},
+          "kinds": {"53":"DY","60":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 592": {
+      "name": "Graduate Seminar II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 2,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Özlem Tuğfe Demir",
+          "instructors": [
+            {"id":"14129","name":"Özlem Tuğfe Demir"}
+          ],
+          "schedule": {"53":"N/A","60":"N/A"},
+          "kinds": {"53":"DY","60":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 603": {
+      "name": "Advanced Electromagnetic Theory I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.48,
+      "letterGrade": "A-",
+      "gpaSampleSize": 16,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Vakur Ertürk",
+          "instructors": [
+            {"id":"5843","name":"Vakur Ertürk"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "EEE 634": {
+      "name": "Information Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.31,
+      "letterGrade": "B+",
+      "gpaSampleSize": 54,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Mete Duman",
+          "instructors": [
+            {"id":"6729","name":"Tolga Mete Duman"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.35,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 41
+        }
+      }
+    }
+  },
   "FA": {
     "FA 102": {
       "name": "Basic Design II",
@@ -5827,16 +7172,11 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Ardan Özmenoğlu",
-          "instructors": [
-            {"id":"13540","name":"Ardan Özmenoğlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {},
           "quota": {"assigned":10,"total":10,"available":10},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.92,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 47
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     }
@@ -7180,6 +8520,46 @@
           "instructorGpa": 2.67,
           "instructorLetterGrade": "B",
           "instructorGpaSampleSize": 171
+        }
+      }
+    },
+    "IE 490": {
+      "name": "Introduction to Research in IE and OR I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.98,
+      "letterGrade": "A",
+      "gpaSampleSize": 93,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "IE 491": {
+      "name": "Introduction to Research in IE and OR II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.98,
+      "letterGrade": "A",
+      "gpaSampleSize": 31,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -9643,31 +11023,6 @@
           "schedule": {},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
-        }
-      }
-    },
-    "MBA 634": {
-      "name": "Strategic Behavior and Competition",
-      "credits": 3,
-      "ects": 5,
-      "lectureHours": 3,
-      "labHours": 0,
-      "averageGpa": 3.76,
-      "letterGrade": "A",
-      "gpaSampleSize": 63,
-      "gpaSemesters": 5,
-      "sections": {
-        "1": {
-          "instructor": "Süheyla Özyıldırım",
-          "instructors": [
-            {"id":"622","name":"Süheyla Özyıldırım"}
-          ],
-          "schedule": {},
-          "quota": {"assigned":10,"total":10,"available":10},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.76,
-          "instructorLetterGrade": "A",
-          "instructorGpaSampleSize": 63
         }
       }
     },
