@@ -7940,7 +7940,7 @@
           "instructors": [
             {"id":"11157","name":"Emre Uzun"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","39":"N/A","45":"N/A","46":"N/A"},
+          "schedule": {"1":"EE-04","8":"EE-04","38":"EE-04","39":"N/A","45":"EE-04","46":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","39":"LL","45":"DY","46":"LL"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -7954,7 +7954,7 @@
           "instructors": [
             {"id":"11157","name":"Emre Uzun"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","53":"N/A","59":"N/A","60":"N/A"},
+          "schedule": {"15":"EE-04","22":"EE-04","52":"EE-04","53":"N/A","59":"EE-04","60":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","53":"LL","59":"DY","60":"LL"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -8078,7 +8078,7 @@
             {"id":"1425","name":"M. Selim Aktürk"},
             {"id":"6231","name":"Alper Şen"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "schedule": {"4":"EA-Z03","11":"EA-Z03","36":"EA-Z03","43":"EA-Z03"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -8090,7 +8090,7 @@
             {"id":"1425","name":"M. Selim Aktürk"},
             {"id":"6231","name":"Alper Şen"}
           ],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "schedule": {"18":"EA-Z03","25":"EA-Z03","50":"EA-Z03","57":"EA-Z03"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -8214,7 +8214,7 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"B-Z01","21":"B-Z01","51":"B-Z01","58":"B-Z01"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -8276,7 +8276,7 @@
           "instructors": [
             {"id":"3246","name":"Mustafa Çelebi Pınar"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"EA-Z03","21":"EA-Z03","51":"EA-Z03","58":"EA-Z03"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
@@ -8404,7 +8404,7 @@
           "instructors": [
             {"id":"1425","name":"M. Selim Aktürk"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"EA-Z03","24":"EA-Z03","49":"EA-Z03","56":"EA-Z03"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -8513,7 +8513,7 @@
           "instructors": [
             {"id":"2452","name":"Bahar Yetiş"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"EA-302","10":"EA-302","35":"EA-302","42":"EA-302"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -8598,7 +8598,7 @@
           "instructors": [
             {"id":"3246","name":"Mustafa Çelebi Pınar"}
           ],
-          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "schedule": {"0":"EA-302","7":"EA-302","37":"EA-302","44":"EA-302"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -8676,7 +8676,7 @@
           "instructors": [
             {"id":"1426","name":"Ülkü Gürler"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"EA-302","24":"EA-302","49":"EA-302","56":"EA-302"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -8696,7 +8696,7 @@
           "instructors": [
             {"id":"3246","name":"Mustafa Çelebi Pınar"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"EA-Z03","21":"EA-Z03","51":"EA-Z03","58":"EA-Z03"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
