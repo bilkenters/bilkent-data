@@ -123,6 +123,47 @@
     },
     "fetched": ["1"]
   },
+  "COMD 205": {
+    "sections": {"1":"44058bb8aa"},
+    "variants": {
+      "44058bb8aa": {
+        "coordinator": "Andreas Treske",
+        "assessments": [
+          {"type":"Homework","label":"Homework, classwork","count":1,"weight":20},
+          {"type":"Project","label":"Location Project","count":1,"weight":20},
+          {"type":"Project","label":"Midterm Project","count":1,"weight":25},
+          {"type":"Project","label":"Final Project","count":1,"weight":35}
+        ],
+        "fzText": "Students must attend 80% of the classes!",
+        "weekly": [
+          "Introduction to course material, equipment and the studio",
+          "What is Photography?: First photographs",
+          "Framing, composition - Shooting Exercise",
+          "Feedback for shooting exercise",
+          "Elements of Light",
+          "Portrait Shooting Techniques",
+          "Black and White Photography",
+          "Location Project",
+          "Feedback for Location Project",
+          "Midterm Project",
+          "Feedback for Midterm Project",
+          "Final Project",
+          "Progress Reviews",
+          "Final Submission and Public Presentation"
+        ],
+        "textbooks": ["Required - Textbook: Digital Photography Complete Course: Learn Everything You Need to Know in 20 Weeks., Taylor, David, 2021, DK"],
+        "outcomes": [
+          "Integrating theory with practice through multifaceted photographic projects",
+          "Being able to design a composition to demonstrate new digital photography skills",
+          "Knowing how digital photographic techniques work in practice"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "COMD 102",
+        "fetchedAt": "2026-12-07T16:06:36.476Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "COMD 210": {
     "sections": {"1":"4cb2416e67","2":"4cb2416e67","3":"4cb2416e67","4":"4cb2416e67","5":"4cb2416e67"},
     "variants": {
@@ -478,7 +519,7 @@
     "fetched": ["1"]
   },
   "COMD 355": {
-    "sections": {"1":"6e1dd4031b","2":"6e1dd4031b"},
+    "sections": {"1":"6e1dd4031b"},
     "variants": {
       "6e1dd4031b": {
         "coordinator": "Boran Aksoy",
@@ -521,7 +562,7 @@
         "fetchedAt": "2026-11-30T16:04:23.586Z"
       }
     },
-    "fetched": ["1","2"]
+    "fetched": ["1"]
   },
   "COMD 356": {
     "sections": {"1":"3d0c88a0ec","2":"3d0c88a0ec"},

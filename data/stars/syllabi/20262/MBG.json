@@ -1,6 +1,58 @@
 {
+  "MBG 102": {
+    "sections": {"1":"4f67a3c4b0"},
+    "variants": {
+      "4f67a3c4b0": {
+        "coordinator": "Fulya Türker",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":30},
+          {"type":"Homework","label":"","count":2,"weight":10},
+          {"type":"Quiz","label":"","count":2,"weight":10},
+          {"type":"Lab work","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": "You have to attend at least 70% of the classes. You have to score a minimum of 50% from all other parts (MTs, quizzes, homeworks) except from labwork, final and attendance. Attendance to each laboratory session is compulsory. You will automatically get FZ grade if you do not attend any of the lab session without a valid excuse (i.e., special permission or health certificate).",
+        "weekly": [
+          "Introduction and syllabus",
+          "Membrane structure (Lodish Chapter 10)",
+          "Transport across membranes (Lodish Chapter 11)",
+          "Moving proteins into membranes and organelles (Lodish Chapter 13)",
+          "Vesicular traffic, secretion and endocytosis (Lodish Chapter 14)",
+          "Cytoskeleton I-II (Lodish Chapter 17-18)",
+          "Signal transduction (Lodish Chapter 15-16)",
+          "Integrating cells into tissues (Lodish Chapter 20)",
+          "Stem cells, cell asymmetry and cell death (Lodish Chapter 22)",
+          "Cancer (Lodish Chapter 25)",
+          "Nervous system (Lodish Chapter 23)",
+          "Descent with modification: A Darwinian view of life and how populations evolve (Campbell Biology: Concepts and Connections Chapter 13)",
+          "The evolution of vertebrate diversity (Campbell Biology: Concepts and Connections Chapter 19)",
+          "Recap and farewell"
+        ],
+        "textbooks": [
+          "Required - Textbook: Molecular Cell Biology, Lodish et al., 9th Edition",
+          "Recommended - Textbook: Campbell Biology, Campbell et al., 11th Edition",
+          "Recommended - Textbook: Campbell Biology: Concepts and Connections, Campbell et al., 9th Edition",
+          "Recommended - Textbook: The Biology of Cancer, Weinberg et al., 2nd Edition"
+        ],
+        "outcomes": [
+          "Understand and apply the basic principles of cellular and molecular biology",
+          "Understand cellular organization membranes and organelles and apply this knowledge for cellular assays and fractionation studies",
+          "Understand and apply knowledge of cellular transport and sorting of ions, small molecules, proteins and other macromolecules through cell membrane and other organelles",
+          "Understand and apply knowledge of cellular transport of vesicles and vesicular trafficking together with cytoskeletal organization for major cellular event such as endocytosis, phagocytosis, cell division and autophagy",
+          "Develop a sound understanding of basic evolutionary processes and phylogenetic trees",
+          "Perform biological experiments individually and in groups",
+          "Learn about scientific developments by critical reading of the recent literature"
+        ],
+        "ectsWorkloadTotal": 200.5,
+        "prerequisiteText": "MBG 101",
+        "fetchedAt": "2026-12-07T16:07:34.471Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MBG 110": {
-    "sections": {"1":"eb68fa76b6","2":"eb68fa76b6","3":"eb68fa76b6"},
+    "sections": {"1":"eb68fa76b6","2":"eb68fa76b6","3":"eb68fa76b6","4":"eb68fa76b6","5":"eb68fa76b6","6":"eb68fa76b6","7":"eb68fa76b6"},
     "variants": {
       "eb68fa76b6": {
         "coordinator": "Ergül Dilan Çelebi",
@@ -46,6 +98,1117 @@
         "ectsWorkloadTotal": 150,
         "prerequisiteText": null,
         "fetchedAt": "2026-11-30T16:05:34.391Z"
+      }
+    },
+    "fetched": ["1","3","5","7"]
+  },
+  "MBG 222": {
+    "sections": {"1":"a24e490da0"},
+    "variants": {
+      "a24e490da0": {
+        "coordinator": "Pınar Önal",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Term project","label":"","count":1,"weight":20}
+        ],
+        "fzText": "60% attendance & above zero grade per midterm exam are necessary to avoid \"FZ\" letter grade.",
+        "weekly": [
+          "Introduction to the course",
+          "Replication Is Connected to the Cell Cycle (Chapter 9 )",
+          "The Replicon: Initiation of Replication (Chapter 10)",
+          "DNA Replication (Chapter 11)",
+          "Extrachromosomal Replicons (Chapter 12)",
+          "Midterm I",
+          "Homologous and Site-Specific Recombination (Chapter 13)",
+          "Repair Systems (Chapter 14)",
+          "Prokaryotic Transcription (Chapter 17)",
+          "Midterm II",
+          "Translation (Chapter 22)",
+          "Using the Genetic Code (Chapter 23)",
+          "The Operon (Chapter 24)",
+          "Phage Strategies (Chapter 25)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Genes XII, Krebs, Goldstein, Kilpatrick, 2018",
+          "Recommended - Textbook: Genetics Analysis & Principles, Robert J Brooker, 6th or newer",
+          "Recommended - Textbook: Molecular Cell Biology, Harvey Lodish Arnold Berk S Lawrence Zipursky Paul Matsudaira David Baltimore and James Darnell, 4th or newer, https://www.ncbi.nlm.nih.gov/books/NBK21475/",
+          "Recommended - Textbook: Gene Cloning and DNA Analysis: An Introduction, T. A. Brown, 8th"
+        ],
+        "outcomes": [
+          "Discriminate prokaryotic mechanisms",
+          "Define fundamental concepts of molecular genetics",
+          "Propose a biomedical tool and design",
+          "Criticize and evaluate peer presentations",
+          "Debate research findings related to course material"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:34.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 223": {
+    "sections": {"1":"f54fc166bc"},
+    "variants": {
+      "f54fc166bc": {
+        "coordinator": "Pınar Önal",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Lab work","label":"","count":1,"weight":20}
+        ],
+        "fzText": "60% attendance & above zero grade per midterm exam are necessary to avoid \"FZ\" letter grade.",
+        "weekly": [
+          "Introduction to the course",
+          "Replication Is Connected to the Cell Cycle (Chapter 9 )",
+          "The Replicon: Initiation of Replication (Chapter 10)",
+          "DNA Replication (Chapter 11)",
+          "Extrachromosomal Replicons (Chapter 12)",
+          "Midterm I",
+          "Homologous and Site-Specific Recombination (Chapter 13)",
+          "Repair Systems (Chapter 14)",
+          "Prokaryotic Transcription (Chapter 17)",
+          "Midterm II",
+          "Translation (Chapter 22)",
+          "Using the Genetic Code (Chapter 23)",
+          "The Operon (Chapter 24)",
+          "Phage Strategies (Chapter 25)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Genes XII, Krebs, Goldstein, Kilpatrick, 2018",
+          "Recommended - Textbook: Genetics Analysis & Principles, Robert J Brooker, 6th or newer",
+          "Recommended - Textbook: Molecular Cell Biology, Harvey Lodish Arnold Berk S Lawrence Zipursky Paul Matsudaira David Baltimore and James Darnell., 4th or newer, https://www.ncbi.nlm.nih.gov/books/NBK21475/",
+          "Recommended - Textbook: Gene Cloning and DNA Analysis: An Introduction, T. A. Brown, 8th"
+        ],
+        "outcomes": [
+          "Discriminate prokaryotic mechanisms",
+          "Define fundamental concepts of molecular genetics.",
+          "Propose a biomedical tool and design",
+          "Criticize and evaluate peer presentations",
+          "Use microtools in the laboratory",
+          "Write a scientific report describing the experiments",
+          "Debate research findings related to course material",
+          "Deduce results from the experimental findings and design new procedures"
+        ],
+        "ectsWorkloadTotal": 192.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:35.271Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 230": {
+    "sections": {"1":"68bf69c62f"},
+    "variants": {
+      "68bf69c62f": {
+        "coordinator": "Işık Yuluğ",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":4,"weight":10}
+        ],
+        "fzText": "You have to get at least 55/100 from weighted average of two midterm exams plus homework assignments and presentations.",
+        "weekly": [
+          "• Why Gene Cloning and DNA Analysis are Important • Laboratory tools for molecular genetic applications (Restriction enzymes, vectors)",
+          "• Vectors for Gene Cloning: Plasmids and Bacteriophages",
+          "• Purification of DNA from Living Cells • Manipulation of Purified DNA",
+          "• Introduction of DNA into Living Cells",
+          "• Cloning Vectors for Escherichia coli • Cloning Vectors for Eukaryotes",
+          "• How to Obtain a Clone of a Specific Gene (Libraries)",
+          "• The Polymerase Chain Reaction • Sequencing Genes and Genomes",
+          "• Production of Protein from Cloned Genes",
+          "• Gene Cloning and DNA Analysis in Medicine",
+          "• Gene Cloning and DNA Analysis in Forensic Science",
+          "• Cell growth and cytotoxicity assays",
+          "• Cell adhesion, invasion, motility, apoptosis assays",
+          "• Nucleic acids as therapeutic agents",
+          "• Transgenic animals"
+        ],
+        "textbooks": [
+          "Required - Textbook: Gene Cloning and DNA Analysis: An Introduction, T. A. Brown, 2016, 7th edition, Wiley, Blackwell",
+          "Recommended - Textbook: Principles of Gene Manipulations and Genomics, Eds: S.B. Primrose, R.M. Twyman, 2006, Blackwell Publ"
+        ],
+        "outcomes": [
+          "Able to define the basic knowledge regarding some of the most common experimental methods used in molecular biology and recombinant DNA research.",
+          "Able to define critical molecular biology methods by lecture presentations and reading papers.",
+          "Able to understand how the methods work.",
+          "Able to understand limitations for these methods.",
+          "Able to analyze data by reading lots of primary literature and to learn to doubt what you read.",
+          "Able to define how molecular biology is used to answer a wide range of biological questions.",
+          "Able to differentiate that there are several experimental methods that can be used to get to the same endpoint",
+          "Able to see how basic research can lead to unexpected applications.",
+          "Able to design the next experiments."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "MBG 101",
+        "fetchedAt": "2026-12-07T16:07:35.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 291": {
+    "sections": {"1":"5e0e42d60f"},
+    "variants": {
+      "5e0e42d60f": {
+        "coordinator": "Ergül Dilan Çelebi",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Short Lab Report (brief and no more than single page)","count":1,"weight":10},
+          {"type":"Full Lab Report","label":"Comprehensive Report","count":1,"weight":35},
+          {"type":"Weekly Log","label":"Signed and Sent by Mentor","count":1,"weight":10},
+          {"type":"Internship Evaluation","label":"Signed and Sent by Mentor","count":1,"weight":45}
+        ],
+        "fzText": "For internships in Türkiye, students need prior SGK insurance issuance. The only two letter grades of this course are: S (Satisfactory) and U (Unsatisfactory). Requirements for S grade are listed under the course assessment methods. Failure to satisfactorily meet any course assessment method will result in U grade.",
+        "weekly": [
+          "Information about Course and Satisfactory Grade Requirements",
+          "Forms and Info available on MBG website: http://web2.bilkent.edu.tr/mbg/internships",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Reminder for Short/Full Report Submission to Moodle Turn-it-in Assignment Link",
+          "Reminder for Mentor-signed Weekly Log & Internship Evaluation",
+          "Deadline for All Required Documents & Late Submission Availability"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "to complete a research internship at a educational/research institute/university/company. The duration should be at least 20 work days",
+          "to write a scientific research report on the studies performed at a research lab",
+          "to obtain an evaluation from the host advisor for the studies performed during internship",
+          "participation into forums on Moodle for presenting the information on the research subject, research institute, and techniques learned/performed during the internship"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:36.071Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 302": {
+    "sections": {"1":"7062731a0c"},
+    "variants": {
+      "7062731a0c": {
+        "coordinator": "Onur Çizmecioğlu",
+        "assessments": [
+          {"type":"Midterm","label":"open notes","count":2,"weight":35},
+          {"type":"Final","label":"open notes; all inclusive","count":1,"weight":25},
+          {"type":"Lab exam","label":"","count":1,"weight":5},
+          {"type":"Lab work","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":3,"weight":10}
+        ],
+        "fzText": "Accumulate 50% of the grades, excluding the final. Participate in 70% of all lectures.",
+        "weekly": [
+          "Overview of cell cycle and its control",
+          "Control of mitosis and Cyclin-dependent kinase regulation during mitosis",
+          "Cell-cycle control",
+          "Checkpoints in cell cycle and Meiosis",
+          "Cell birth Stem Cells and Niches",
+          "Lineage and Specification and differentiation",
+          "Cell death and regulation",
+          "Immunology: Host defense",
+          "Immunoglobulin Structure and Function Antibody diversity",
+          "MHC and Antigen Presentation T and B cell Development MT-2",
+          "Cancer",
+          "Genetic bases of cancer",
+          "Oncogenic mutations Mutations causing loss of growth-inhibiting and cell-cycle controls",
+          "Cancinogens and care taker genes in cancer"
+        ],
+        "textbooks": ["Required - Textbook: Molecular Cell Biology, Harvey Lodish et al., 7th Ed., Macmillan"],
+        "outcomes": [
+          "Differentiate phases of the cell cycle",
+          "Compare how cyclin-dependent kinases and cyclins control the cell cycle normally and in cancer",
+          "Interpret the molecular basis of cell death and differentiation",
+          "Explain the three levels of vertebrate immunological defense including how skin prevents invasion by microbes",
+          "Compare and contrast B and T cell function",
+          "Analyze in depth 10 papers discussing principles of cell cycle, differentiation, immunology and carcinogenesis",
+          "Discuss the genetic bases of cancer",
+          "Demonstrate knowledge of contemporary scientific and technological issues.",
+          "Conduct qualitative and quantitative cell biology and tissue culture and experiments, as well as to analyze and interpret biology data."
+        ],
+        "ectsWorkloadTotal": 195.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:36.474Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 312": {
+    "sections": {"1":"12f1e0f4bf"},
+    "variants": {
+      "12f1e0f4bf": {
+        "coordinator": "Bahar Değirmenci Uzun",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Topics are all inclusive .","count":1,"weight":40},
+          {"type":"Oral presentation","label":"Paper Presentation","count":1,"weight":20},
+          {"type":"Case study","label":"","count":1,"weight":10}
+        ],
+        "fzText": "The students should ATTEND AT LEAST 70% of all the lectures in order to qualify for the FINAL EXAM.",
+        "weekly": [
+          "INTRODUCTION TO THE COURSE",
+          "Glycolysis and Gluconeogenesis",
+          "Glycolysis and Gluconeogenesis",
+          "The Citric Acid Cycle/ Paper presentations",
+          "Oxidative Phosphorylation/ Paper presentations",
+          "Oxidative Phosphorylation/ Paper presentations",
+          "The Calvin Cycle and Pentose Phosphate Pathway/ Paper presentations",
+          "The Calvin Cycle and Pentose Phosphate Pathway/ Paper presentations",
+          "Glycogen Metabolism/ Paper presentations",
+          "Glycogen Metabolism/ Paper presentations",
+          "Fatty Acid Metabolism/ Paper presentations",
+          "Fatty Acid Metabolism/ Paper presentations",
+          "Case studies",
+          "Case studies"
+        ],
+        "textbooks": ["Required - Textbook: Biochemistry, Jeremy M. Berg, John L. Tymoczko, Gregory J. Gatto Jr., Lubert Stryer, 8th Edition, W. H. Freeman"],
+        "outcomes": [
+          "Describe how a cell extracts energy and reducing power from its environment to synthesize the macromolecules and determine ATP as the universal currency of Free Energy in biological systems.",
+          "Perceive glycolysis, which is very tightly controlled, as an energy conversion pathway in many organisms and explain how glucose can be synthesized from non-carbohydrate precursors.",
+          "Define gluconeogenesis and explain that it is not simply the reverse of glycolysis.",
+          "Understand the citric acid cycle is the final common pathway for the oxidation of fuel molecules and serves as a source of building blocks for biosyntheses by locating the enzymes involved to the citric acid cycle in eukaryotic cells.",
+          "Describe how oxidative phosphorylation depends on electron transfer and takes place in mitochondria by comprehending the subunit structure and the function of ATP synthase in eukaryotic cells.",
+          "Recognize how the regulation of cellular respiration is controlled by the ATP demand.",
+          "Understand the function of pentose phosphate pathway and the key role of glucose-6-phosphate dehydrogenase in protection against reactive oxygen species.",
+          "Describe glycogen as the readily mobilized storage form of glucose and understand why it is preferred and where it is stored.",
+          "Explain how glycogen is synthesized and degraded by different, reciprocally regulated pathways and the role of allosteric responses and hormones in this regulation.",
+          "Examine the use of fatty acids as fuel understand how the catabolism of unsaturated and odd-chain fatty acids require additional steps.",
+          "Describe the elongation cycle of fatty acid synthesis and understand the accessory enzyme systems required for elongation and unsaturation to be able to contrast fatty acid oxidation and fatty acid synthesis eventually.",
+          "Understand the degradation of proteins to amino acids and how protein turnover is tightly regulated.",
+          "Trace the carbon atoms of degraded amino acids in major metabolic intermediates.",
+          "Appreciate the importance of nitrogen fixation and the biosynthesis of amino acids from intermediates of the citric acid cycle and other major pathways.",
+          "Describe de novo and salvage pathways in nucleotide biosynthesis.",
+          "Describe the key steps in the biosynthesis of membrane lipids and steroids.",
+          "State the biological significance of cholesterol.",
+          "Understand how the separately examined pathways are integrated and examine large-scale biochemical interactions that constitute the physiology of the organisms."
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:36.876Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 316": {
+    "sections": {"1":"d04ba876c5"},
+    "variants": {
+      "d04ba876c5": {
+        "coordinator": "Turgay Dalkara",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"on physiological disorders","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Participate in 70% of all lectures.",
+        "weekly": [
+          "Introduction, Compartmentation: Cells and Tissues, Communication, Integration, Homeostasis",
+          "Neurons: Cellular and Network Properties",
+          "Central Nervous System",
+          "Peripheral Nervous System, Sensory Physiology and Muscles",
+          "Control of body movement",
+          "Midterm 1",
+          "Endocrine and Reproductive Systems and Metabolism",
+          "Cardiovascular Physiology",
+          "Respiratory Physiology",
+          "Renal Physiology, Fluid and electrolyte balance",
+          "Digestive Physiology",
+          "Homework and quiz",
+          "Midterm-2",
+          "Pathophysiology"
+        ],
+        "textbooks": ["Required - Textbook: Human Physiology, Dee Unglaub Silverthorn, 6th Ed., Pearson"],
+        "outcomes": [
+          "Correctly demonstrate how vertebrate cells are organized into tissues, organs, and organ systems and give examples of each",
+          "Explain the reasons why homeostasis is a vital function of the human body",
+          "Identify and describe the functions of the hormones and know where these hormones are synthesized",
+          "Differentiate among the different types of neurons in CNS and PNS",
+          "Describe how the brain controls higher functions like learning and memory",
+          "Prepare well-designed presentations on physiological disorders",
+          "Differentiate among smooth, striated, and cardiac muscle in terms of derivation, location, and initiation of contraction",
+          "Evaluate the primary functions of the vertebrate circulatory system",
+          "Explain how the mammalian heart beats",
+          "Differentiate between the neural and hormonal regulation of digestion",
+          "Describe the metabolic and digestive activities of the liver.",
+          "Compare anabolic and catabolic processes in energy metabolism",
+          "Understand the events associated with human fertilization"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:37.275Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 338": {
+    "sections": {"1":"ea01cf1ca3"},
+    "variants": {
+      "ea01cf1ca3": {
+        "coordinator": "Ergül Dilan Çelebi",
+        "assessments": [
+          {"type":"Lab work","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"1","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"2","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Case study","label":"Group-work (Take Home)","count":1,"weight":15},
+          {"type":"Quiz","label":"Pop Quiz","count":3,"weight":15}
+        ],
+        "fzText": "Students should have at least 30 out of 100 as the average of two midterm exams to qualify to take final exam. Students must attend 75% of the class. 100% attendance to laboratory practice hours.",
+        "weekly": [
+          "Introduction to the Microbial World",
+          "Microbial Cell structure and Function",
+          "Microbial Growth and Its Control",
+          "Viruses : Assembly and Multiplication",
+          "Microbial Regulatory Systems",
+          "Molecular Aspects of Microbial Growth",
+          "Genetics of Bacteria and Archaea",
+          "Viral Genomics",
+          "Metabolic Diversity of Microbes",
+          "Microbial Symbioses",
+          "Microbial Infection and Pathogenesis",
+          "The Microbiome : Importance and Analytical Approaches",
+          "Infectious diseases - Detection, control and epidemiology",
+          "Microbial Biotechnology and Synthetic Biology"
+        ],
+        "textbooks": ["Required - Textbook: Brock Biology of Microorganisms, Michael T. Madigan, Kelly S. Bender, Daniel H. Buckley, David Stahl, W. Matthew Sattley, 15th or newer, Pearson"],
+        "outcomes": [
+          "Gain detailed knowledge of diversity of microorganisms, microbial cell structure and function, and microbial growth and metabolism",
+          "Show fundamental understanding of the microbial genetics.",
+          "Learn how the microbes can be utilized for biotechnology.",
+          "Learn about the interactions of microbes with plants and animals.",
+          "Show fundamental understanding of pathogenesis of infectious diseases and their transmission.",
+          "Learn and practice theoretical and practical skills in the experimental design and hypothesis testing.",
+          "Improve skills with oral and written scientific communication.",
+          "Learn and demonstrate practical skills in fundamental microbiological techniques."
+        ],
+        "ectsWorkloadTotal": 189.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:37.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 391": {
+    "sections": {"1":"8529cfe978"},
+    "variants": {
+      "8529cfe978": {
+        "coordinator": "Ergül Dilan Çelebi",
+        "assessments": [
+          {"type":"Short Lab Report","label":"Brief Report","count":1,"weight":10},
+          {"type":"Full Lab Report","label":"Comprehensive Report","count":1,"weight":35},
+          {"type":"Weekly Log","label":"Signed and Sent by Mentor","count":1,"weight":10},
+          {"type":"Internship Evaluation","label":"Signed and Sent by Mentor","count":1,"weight":45}
+        ],
+        "fzText": "For internships in Türkiye, students need prior SGK insurance issuance. The only two letter grades of this course are: S (Satisfactory) and U (Unsatisfactory). Requirements for S grade are listed under the course assessment methods. Failure to satisfactorily meet any course assessment method will result in U grade.",
+        "weekly": [
+          "Information about Course and Satisfactory Grade Requirements",
+          "Forms and Info available on MBG website: http://web2.bilkent.edu.tr/mbg/internships",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Preparation of Required Documents",
+          "Reminder for Short/Full Report Submission to Moodle Turn-it-in Assignment Link",
+          "Reminder for Mentor-signed Weekly Log & Internship Evaluation",
+          "Deadline for All Required Documents & Late Submission Availability"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "to complete a research internship at a educational/research institute/university. The duration should be at least 30 work days",
+          "to write a scientific research report on the studies performed at a research lab",
+          "to obtain an evaluation from the host advisor for the studies performed during internship",
+          "participation into forums on moodle for presenting the information on the research subject, research institute, and techniques learned/performed during the internship"
+        ],
+        "ectsWorkloadTotal": 190,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:38.068Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 418": {
+    "sections": {"1":"4d02341d72"},
+    "variants": {
+      "4d02341d72": {
+        "coordinator": "İlyas Chachoua",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":2,"weight":42},
+          {"type":"Final","label":"1 Final","count":1,"weight":24},
+          {"type":"Lab work","label":"8 topics computer based labs (2 points for worksheet and 1 point for each quiz)","count":8,"weight":24},
+          {"type":"In-class attendance","label":"in-class participation.","count":1,"weight":10}
+        ],
+        "fzText": "Students are expected to know basic R and/or Python, and fundamentals of programming and statistical data analysis.",
+        "weekly": [
+          "Genomes, Genome Browsers, Databases, Syllabus; Lab1a: GNOMAD",
+          "DNA/Protein variation and Next Generation Sequencing Technologies; LAB 1b: Ensembl Biomart",
+          "Next Generation Sequencing Analysis Basics; LAB2a: UCSC Genome Browser Tracks and Galaxy Basics I",
+          "Prokaryotic, Viral and Eukaryotic Genomes, Metagenomics; MIDTERM 1 (in class 50 mins); LAB2b: Galaxy Basics II",
+          "Metagenomics Analysis I; LAB3a: Metagenomics 16S fastq paired end data and quality control and data processing",
+          "Metagenomics Analysis II: LAB3b: metagenomics analysis clustering and visualization",
+          "Comparative Genomics/Transcriptomics; Spring Break; LAB4a: NGS I in galaxy;",
+          "Human Genome Variation GWAS; MIDTERM 2-3 in class (100 mins); LAB4b: NGS II in galaxy",
+          "Cancer Genomics; LAB5a: GWAS Catalog and VEP; LAB QUIZ 1 (labs 1-3); LAB 4c: NGS III",
+          "Epigenomics and Cistrome; LAB5: VEP and IGV",
+          "Systems Biology; LAB6: The Cancer Genome Atlas TCGA cbioportal.org",
+          "Presentations; LAB QUIZ 2 (Labs 4-6)",
+          "Presentations; MIDTERM 4-5 (in class 100 mins)",
+          "Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Book: Introduction to Genomics, Lesk, 4th edition",
+          "Required - Lecture Notes: Weekly Lecture Notes, Ilyas Chachoua",
+          "Recommended - Lecture Notes: Bioinformatics and Functional Genomics, Pevsner",
+          "Recommended - Textbook: Genomes 4"
+        ],
+        "outcomes": [
+          "Identify and compare critical aspects of next generation sequencing technologies",
+          "Compare and contrast classical vs. novel methods of genomic analysis",
+          "Analyze data generated by genome and epigenome research",
+          "Discuss the power of newer technologies in genome research",
+          "Discuss the utilization and power of newer in vitro and in silico technologies in genome research",
+          "Compute and thus generate answers to pre-prepared questions by performing various in silico analyses - Laboratory",
+          "Interpret data variations",
+          "Characterize principal epigenetic mechanisms that influence gene expression",
+          "Integrate biological and statistical knowledge gained in previous years into a comprehensive synthesis",
+          "Apply knowledge of life sciences, basic sciences and technology with a particular emphasis on molecular biology and genetics to solve problems.",
+          "Identify, formulate, solve biological problems and utilize computers and technical/scientific software including bioinformatics approaches."
+        ],
+        "ectsWorkloadTotal": 189.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:38.473Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 470": {
+    "sections": {"1":"7e72b47654"},
+    "variants": {
+      "7e72b47654": {
+        "coordinator": "Işık Yuluğ",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Presentations","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":4,"weight":10}
+        ],
+        "fzText": "Students should have (i) at least 65% attendance, (ii) 50 out of 100 from the mid-term exam and (iii) 50 out of 100 from the presentation.",
+        "weekly": [
+          "Introduction to the Course",
+          "Basic Concepts in Immunology",
+          "Innate Immunity: The First Lines of Defense",
+          "The Induced Response of Innate Immunity",
+          "Antigen Recognition by B-cell and T-cell Receptors",
+          "The Generation of Lymphocyte Antigen Receptors",
+          "Antigen Presentation to T Lymphocytes",
+          "Lymphocyte Receptor Signaling",
+          "The Development of B and T lymphocytes",
+          "T-cell-Mediated Immunity",
+          "The Humoral Immune Response",
+          "Presentations and case studies",
+          "Presentations and case studies",
+          "Presentations and case studies"
+        ],
+        "textbooks": ["Required - Textbook: Janeway`s Immunobiology, Kenneth Murphy & Casey Weaver, 8th or newer, Garland Sciences"],
+        "outcomes": [
+          "Learn basic concepts in immunology.",
+          "Gain detailed knowledge of the development and function of the immune system.",
+          "Learn the key characteristics of innate and adaptive immunity.",
+          "Learn how the immune system is regulated at molecular and cellular levels.",
+          "Show fundamental understanding of diseases associated with defects and dysfunction of the immune system.",
+          "Learn how the immune response can be manipulated to treat diseases: immune modulators, immunotherapy, and vaccines.",
+          "Understand immunological terminology and learn major modern techniques used in immunology research.",
+          "Improve skills with oral and written scientific communication."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:38.873Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 472": {
+    "sections": {"1":"ea7c4c7a4e"},
+    "variants": {
+      "ea7c4c7a4e": {
+        "coordinator": "Bahar Değirmenci Uzun",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Poster Presentation","label":"","count":1,"weight":10},
+          {"type":"Presentations","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": "The students should ATTEND AT LEAST 70% of all the lectures in order to qualify for the FINAL EXAM.",
+        "weekly": [
+          "The types of stem cells",
+          "Methods to obtain the stem cells",
+          "Article presentation",
+          "Cancer stem cells",
+          "Article discussion",
+          "Basic in vivo techniques to apply stem cells",
+          "Article Presentation",
+          "3D bioprinting",
+          "Article presentation &discussion",
+          "application of stem cells in disease treatment (basic approaches)",
+          "Paper discussion",
+          "Ethical aspects of stem cell technologies",
+          "Future directions in stem cell field"
+        ],
+        "textbooks": ["Recommended - Textbook: The Science of Stem Cells, Jonathan M. W. Slack"],
+        "outcomes": [
+          "Understand the types of stem cells, how they are derived and extend their plasticity",
+          "Analyze how tumor stem cells give rise to metastases and process of dedifferentiation.",
+          "Apply in vivo and in vitro models in stem cell biology",
+          "Know how stem cells are currently being used in the clinic and what kinds of future treatments lie on the horizon."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:39.272Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 487": {
+    "sections": {"1":"c4af552919"},
+    "variants": {
+      "c4af552919": {
+        "coordinator": "Işık Yuluğ",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Oral presentation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":5},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Research essay","label":"","count":1,"weight":10}
+        ],
+        "fzText": "You have to get at least 50/100 from weighted average of two midterm exams plus homework assignments and presentations.",
+        "weekly": [
+          "Laboratory tools for molecular genetic applications",
+          "Gene Analysis methods",
+          "Gene Analysis methods II",
+          "Expression of cloned genes in cultured cells",
+          "Expression of cloned genes in cultured cells",
+          "Isolation and characterization of gene transcripts",
+          "RNA world and RNA knockdown strategies",
+          "Microarray types, analysis and its applications",
+          "Proteomics",
+          "Gene manipulations in animals",
+          "Gene and cellular therapies",
+          "Class presentations",
+          "Class presentations",
+          "Class presentations"
+        ],
+        "textbooks": ["Required - Textbook: Principles of Gene Manipulations and Genomics, Eds: S.B. Primrose, R.M. Twyman, 2006, Blackwell Publ"],
+        "outcomes": [
+          "Understand the basic knowledge regarding some of the most common experimental methods used in molecular biology and recombinant DNA research.",
+          "Learn critical molecular biology methods by lecture presentations and reading papers.",
+          "Understand how the methods work.",
+          "Understand limitations for these methods.",
+          "Learn how to analyze data by reading lots of primary literature and to learn to doubt what you read.",
+          "Study how molecular biology is used to answer a wide range of biological questions.",
+          "Learn that there are several experimental methods that can be used to get to the same endpoint.",
+          "Observe how basic research can lead to unexpected applications.",
+          "Design the next experiments."
+        ],
+        "ectsWorkloadTotal": 146.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:39.676Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 491": {
+    "sections": {"1":"53f6420207"},
+    "variants": {
+      "53f6420207": {
+        "coordinator": "Nikhil Gupta",
+        "assessments": [
+          {"type":"Project","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Informing Students about Undergraduate Research Projects Offered by Faculty Members or UNAM Research Group Leaders",
+          "Matching Students with Research Groups",
+          "Start of Undergraduate Research Projects by Litterature Searches on Specific Topics",
+          "Litterature Searches and Gathering Scientific Knowledge on Specific Topics",
+          "Establishment of Steps of Specific Projects with Group Leaders",
+          "Scientific Experimentation in Research Laboratories",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Students Meet with Advisors to Present, Discuss and Evaluate Outcomes of the Scientific Project."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Learn how to write a research proposal",
+          "Obtain and use knowledge learned in undergraduate courses for the project",
+          "Follow the recent literature about the project done in the supervisor's lab",
+          "Learn how to interact with other researchers in a research lab setting",
+          "Effectively present and discuss technical/scientific/research data both in written and verbal forms of English."
+        ],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:40.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 492": {
+    "sections": {"1":"84a3100842"},
+    "variants": {
+      "84a3100842": {
+        "coordinator": "Nikhil Gupta",
+        "assessments": [
+          {"type":"Lab work","label":"","count":1,"weight":60},
+          {"type":"Presentations","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Informing Students about Undergraduate Research Projects Offered by Faculty Members or UNAM Research Group Leaders",
+          "Matching Students with Research Groups",
+          "Start of Undergraduate Research Projects by Litterature Searches on Specific Topics",
+          "Litterature Searches and Gathering Scientific Knowledge on Specific Topics",
+          "Establishment of Steps of Specific Projects with Group Leaders",
+          "Scientific Experimentation in Research Laboratories",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Scientific Experimentation in Research Laboratories (Continues)",
+          "Students Meet with Advisors to Present, Discuss and Evaluate Outcomes of the Scientific Project."
+        ],
+        "textbooks": ["Required - Reading:"],
+        "outcomes": ["Learn how to write a research proposal","Effectively present and discuss technical/scientific/research data both in written and verbal forms of English."],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "MBG 491",
+        "fetchedAt": "2026-12-07T16:07:40.471Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 505": {
+    "sections": {"1":"1d12b5657c"},
+    "variants": {
+      "1d12b5657c": {
+        "coordinator": "İlyas Chachoua",
+        "assessments": [
+          {"type":"Midterm","label":"Presentation","count":1,"weight":25},
+          {"type":"Midterm","label":"Presentation","count":1,"weight":25},
+          {"type":"Final","label":"Exam","count":1,"weight":35},
+          {"type":"In-class attendance","label":"attendance/participation","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the Course",
+          "Mendelian Inheritance & Its Extensions",
+          "Non-Mendelian Inheritance",
+          "Allelic Variations & Chromosomal Aberrations",
+          "Analysis of DNA & Medical Genetics",
+          "Genetic Analysis of Individuals and Populations",
+          "Midterm exam (Take-home) due March 31, 2024",
+          "March 26, 2024-- Presentation (Model organism: Fish)",
+          "April 2, 2024 -- Presentation (Model organism: Fly)",
+          "April 9, 2024 -- Presentation (Model organism: Mouse)",
+          "April 16, 2024 -- Presentation (Model organism: Worm)",
+          "April 30, 2024 -- Presentation (Model organism: Yeast)",
+          "May 7, 2024 -- Presentation (Model organism: Other)",
+          "May 14, 2024 -- Presentation (Model organism: Other)"
+        ],
+        "textbooks": ["Required - Textbook: Genetics Analysis & Principles, Robert J Brooker, 6th or newer"],
+        "outcomes": [
+          "evaluate Mendelian Genetics, Non-Mendelian Genetics and Complex Phenotypes",
+          "compare different epigenetics modifications on DNA and proteins",
+          "assess how genome is transmitted and diseases associated with it",
+          "compare different types of mutations and their consequences on phenotypes",
+          "evaluate recent literature on genome-wide association studies",
+          "interpret statistical methods in genetics",
+          "evaluate variation in human genome",
+          "participate in weekly presentations",
+          "evaluate use of model organisms in genetics",
+          "compare techniques used in model organism genetics studies",
+          "present a recent paper on a human disease animal model in class",
+          "prepare quizes to test knowledge",
+          "write a research proposal for a novel hypothesis"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:40.874Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 510": {
+    "sections": {"1":"394eb1bdca"},
+    "variants": {
+      "394eb1bdca": {
+        "coordinator": "Özlen Konu Karakayalı",
+        "assessments": [
+          {"type":"Quiz","label":"short quizzes after every seminar","count":10,"weight":30},
+          {"type":"Final","label":"Zoom Presentation of the proposal","count":1,"weight":30},
+          {"type":"In-class participation","label":"Min of 5 questions throughout the semester in class","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm-writing a proposal","count":1,"weight":30}
+        ],
+        "fzText": "Attendance to all seminars and quizzes",
+        "weekly": [
+          "28 January 2026. Speaker: Dr. Nikhil Gupta. \"“Integrative Functional Genomics for Precision Medicine through Digital Cell Platforms.\" AstraZeneca Functional Genomics Centre, Cambridge, UK",
+          "4 February 2026. Speaker: Nermin Akduman. \"Functional microbiome research: From therapeutic discovery to AI-enabled automated platforms .\" EMBL, Germany",
+          "11 Feb 2026. Speaker: Erkan Kiris. \"Leveraging Pluripotent Stem Cell-Derived Glial and Neuronal Models to Study Neurodegeneration and Neurotoxicology.\" METU, TR.",
+          "18 Feb. 2026. Speaker: M. Ece Kars. \"Dissecting the Genetic Architecture of Complex Disease with New Computational Approaches and Large-Scale Biobanks.\" Icahn School of Medicine at Mount Sinai, USA. OVER ZOOM",
+          "25 Feb. 2026. Speaker: Murat Yaman. \"Estrogen-Induced Thrombosis: Mechanistic Insights and Drug Screening Studies Using Zebrafish Models.\" University of Michigan Medical School, USA. OVER ZOOM",
+          "4 March 2026. Speaker: Turgay Dalkara. “Complex neuroinflammatory signalling in brain after a brief perturbation.\" Bilkent University, TR.",
+          "11 March 2025.Speaker: Can Alkan. \"String Processing using Locally Consistent Parsing and its Applications in Genomics.\" Bilkent University, TR.",
+          "18 March 2026 No Class",
+          "25 March 2026. Speaker: Tugba Bagci Onder. \"Why do cancer therapies fail? An epigenetic approach to overcome therapy resistance.\" Koc University, TR.",
+          "1 April 2026. Speaker: Baran Erman.\"Unveiling the Mystery of Immune System by Inborn Errors of Immunity Research: Can Sucak Lab.\" Hacettepe University, TR.",
+          "8 April 2026. Speaker: Atakan Ekiz. \"Investigating the roles of long noncoding RNAs in tumor immunity.\" IYTE, TR OVER ZOOM",
+          "15 April 2026. Speaker: Aktan Alpsoy. \"Lineage dependency and its therapeutic utility in cancer\", METU, TR.",
+          "22 April 2026. Speaker: Elif Eski. \"Redundant in Adults, Essential in Growth: Transdifferentiation Drives Organ Regeneration During Growth Spurts.\" IRIBHM ULB, Belgium OVER ZOOM",
+          "29 April 2026. Speaker: Cansu Dincer. TBA. Radcliffe Department of Medicine, University of Oxford, UK. IN PERSON 6 May 2026. Speaker: Nilufer Sayar-Atasoy. TBA. Department of Neuroscience and Pharmacology, the University of Iowa, USA. OVER ZOOM"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Learn the latest developments in the area of molecular biology and genetics from the expert scientists",
+          "Aply the knowledge obtained in these seminars to your graduate work",
+          "Write an abstract for a given research project",
+          "Effectively ask questions and discuss technical/scientific/research data both in written and verbal forms of English."
+        ],
+        "ectsWorkloadTotal": 142.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:41.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 513": {
+    "sections": {"1":"e93ad47350"},
+    "variants": {
+      "e93ad47350": {
+        "coordinator": "Özlen Konu Karakayalı",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"1 midterm 30 pts","count":1,"weight":30},
+          {"type":"Final:Take-home","label":"Final Project R based","count":1,"weight":30},
+          {"type":"Homework","label":"R practice in lab and worksheets","count":5,"weight":20},
+          {"type":"Oral presentation","label":"paper presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Intro to molecular data; Syllabus",
+          "Next generation sequencing",
+          "Genomic variation; biomart; Midterm Reading 1: Giraffe Genome",
+          "Transcriptomics; Presentation I",
+          "Hypothesis testing; Differentially Expressed Genes (DEGs); Presentation II",
+          "Clustering; Presentation III; Midterm Reading II",
+          "Dimension reduction; Presentation IV and V",
+          "Functional Enrichment and Systems Biology; Presentation VI; Midterm Reading III",
+          "NO CLASS WEEK",
+          "MIDTERM; R practice I: vectors, matrices, dataframes, lists, Rmarkdown",
+          "R practice II: intermediate R: conditionals, loops, apply, functions",
+          "R practice III; tidyverse: dplyr and ggplot2",
+          "R practice IV, various bioconductor packages",
+          "R practice V: various bioconductor packages"
+        ],
+        "textbooks": [
+          "Recommended - Lecture Notes: Bioinformatics and Functional Genomics , Pevsner, 3rd edition, chapters 8-21",
+          "Required - Lecture Notes: Class Notes",
+          "Recommended - Software: selected datacamp courses",
+          "Required - Textbook: Introduction to Data Science Part 1, Irizzary",
+          "Required - Textbook: Introduction to Data Science II, Irizzary"
+        ],
+        "outcomes": [
+          "access online databases",
+          "practice sequence alignment, phylogeny and motif finding",
+          "apply online tools for a biological problem",
+          "analyze DNA sequences",
+          "apply univariate statistics to biological data",
+          "extract data from genomic and transcriptomics databases",
+          "read a paper on bioinformatics",
+          "present a recent paper on a database/webtool",
+          "practice basics of R programming language",
+          "write a basic R program for a biological problem"
+        ],
+        "ectsWorkloadTotal": 146.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:41.675Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 599": {
+    "sections": {"1":"8399517a16"},
+    "variants": {
+      "8399517a16": {
+        "coordinator": "Fulya Türker",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":20},
+          {"type":"Thesis","label":"","count":1,"weight":80}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Independently carry out a complete scientific work process, including the understanding of theoretical background, hypothesis generation, collection and analysis of data, and interpretation and presentation of results.",
+          "Perform independent research work under the supervision of the thesis supervisor.",
+          "Master the methods necessary to carry out the relevant research project connected to the thesis.",
+          "Evaluate and apply relevant theory, methods and analytic approaches within the specialized field of molecular biology and genetics, including statistical methods.",
+          "Use foundational principles to analyze problems.",
+          "Develop hypotheses and test them using quantitative techniques.",
+          "Design controlled experiments to test specific hypotheses.",
+          "Interpret data, including identification of control versus experimental samples.",
+          "Analyze relevant issues in molecular biology, implement knowledge from several research fields and disciplines.",
+          "Effectively communicate scientific concepts both verbally and in writing.",
+          "Communicate one´s own research results in a scientifically correct fashion, both in written and oral contexts.",
+          "Complete a written thesis and an oral defense presenting the research findings with intellectual analysis are necessary for the assessment of the eligibility of graduation by the end of the study."
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:42.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 602": {
+    "sections": {"1":"9b345e0e9b"},
+    "variants": {
+      "9b345e0e9b": {
+        "coordinator": "Işık Yuluğ",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Presentations","label":"","count":1,"weight":15},
+          {"type":"Case study","label":"Group-work","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Students should have (i) at least 70% attendance, (ii) 10 out of 100 from the mid-term exam and (iii) 10 out of 100 from the presentation.",
+        "weekly": [
+          "Introduction to the Course",
+          "Basic Concepts in Immunology",
+          "Innate Immunity: The First Lines of Defense",
+          "The Induced Response of Innate Immunity",
+          "Antigen Recognition by B-cell and T-cell Receptors",
+          "The Generation of Lymphocyte Antigen Receptors",
+          "Antigen Presentation to T Lymphocytes",
+          "Lymphocyte Receptor Signaling",
+          "The Development of B and T lymphocytes",
+          "T-cell-Mediated Immunity",
+          "The Humoral Immune Response",
+          "Presentations and case studies",
+          "Presentations and case studies",
+          "Presentations and case studies"
+        ],
+        "textbooks": ["Required - Textbook: Janeway`s Immunobiology, Kenneth Murphy & Casey Weaver, 8th or newer, Garland Sciences"],
+        "outcomes": [
+          "Know current course content I",
+          "Know current course content II",
+          "Assessment of student knowledge and analytical thinking on the entire course",
+          "Analyze students ability to explore and digest and subsequently offer new ideas and postulation on the course related new findings",
+          "Improve students ability to present a topic in front of an audience related to course content."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:42.474Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 603": {
+    "sections": {"1":"506e075d0e"},
+    "variants": {
+      "506e075d0e": {
+        "coordinator": "Onur Çizmecioğlu",
+        "assessments": [],
+        "fzText": "Students should have at least 45/100 from a weighted average of two mid-terms, homework, quizzes, class-in participations and attendance (at least 60% of all lectures) to qualify to take final exam.",
+        "weekly": [
+          "Introduction to course Chapter 2: The Nature of Cancer",
+          "Chapter 3: Tumor Viruses",
+          "Chapter 4: Cellular Oncogenes",
+          "Chapter 5: Growth Factors, Receptors, and Cancer",
+          "Chapter 6: Cytoplasmic Signaling Circuitry Programs Many of the Traits of Cancer",
+          "Chapter 7: Tumor Suppressor Genes and Chapter 8: pRb and the Control of the Cell Cycle Clock",
+          "Spring Break (Midterm week)",
+          "Chapter 9: p53 and Apoptosis: Master Guardian and Executioner",
+          "Chapter 11: Multi-Step Tumorigenesis",
+          "Chapter 12: Maintenance of Genomic Integrity and the Development of Cancer",
+          "Chapter 13 Dialogue Replaces Monologue: Heterotypic Interactions and the Biology of Angiogenesis",
+          "Chapter 14: Moving Out: Invasion and Metastasis",
+          "Chapter 15: Crowd Control: Tumor Immunology and Immunotherapy",
+          "Chapter 16: The Rational Treatment of Cancer"
+        ],
+        "textbooks": ["Required - Textbook: The Biology of Cancer, Robert A. Weinberg, 2nd edit, Garland Science","Required - Reading: Recent Journal articles--will be provided"],
+        "outcomes": [
+          "Understand the nature of cancer",
+          "Learn how tumor suppressor and oncogenes contribute to the cancer development and progression",
+          "Develop a sound understanding of how key tumor suppressor genes e.g. pRB and p53 regulate cell cycle clock and apoptosis of cancer cells",
+          "Understand and apply the processes of cell immortalization and tumorigenesis",
+          "Comprehend the contribution of tumor microenvironment ot tumor development and progression",
+          "Understand the basisi of multi-step tumor progression, invasion and metastasis",
+          "Learn and apply state-of-art cancer treatment approches"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:42.872Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 617": {
+    "sections": {"1":"093973564b"},
+    "variants": {
+      "093973564b": {
+        "coordinator": "Tayfun Özçelik",
+        "assessments": [
+          {"type":"Lab exam","label":"Assesment will be done by the principle investigators of each laboratory.","count":1,"weight":0}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading.",
+          "Laboratory assignments, experiments and reading."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Gain an understanding of both theoretical and practical molecular biology and acquire central laboratory skills.",
+          "Demonstrate an effort in actively participating and conducting your laboratory experiments in an accurate and timely manner."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:43.266Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 624": {
+    "sections": {"1":"7cd9833dcd"},
+    "variants": {
+      "7cd9833dcd": {
+        "coordinator": "Işık Yuluğ",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Chigdem Mustafa",
+          "Tulin Ersahin",
+          "Sumru Bayin",
+          "Eylul Haputlugil",
+          "Tamer Kahraman",
+          "Ahmet Rasit Ozturk",
+          "Kerem Mert Senses",
+          "Ibrahim Firat Tas",
+          "İrem Gürbüz",
+          "Muammer Üçal",
+          "Gokhan Yildiz",
+          "Sinem Yilmaz",
+          "Discussion",
+          "Discussion"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "To become familiar with primary articles from leading peer-reviewed journals and to discuss by means of PowerPoint-based journal clubs.",
+          "To learn the most recent and advanced developments in the field of cell and molecular biology.",
+          "To develop effective, creative and innovative solutions, both independently and cooperatively, to current and future research problems in Molecular Biology.",
+          "To read, interpret and discuss major contributions to Molecular Biology research published in scientific research literature.",
+          "To develop an understanding of the observational and experimental character of science, including an appreciation of the need for good experimental design and scientific research practices.",
+          "Effectively communicate scientific concepts both verbally and in writing."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:43.670Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBG 699": {
+    "sections": {"1":"ae7c1c5b2e"},
+    "variants": {
+      "ae7c1c5b2e": {
+        "coordinator": "Fulya Türker",
+        "assessments": [
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor.",
+          "Research studies (wet or in silico) and lab meetings with the advisor."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Independently carry out a complete scientific work process, including the understanding of theoretical background, hypothesis generation, collection and analysis of data, and interpretation and presentation of results.",
+          "Successfully complete the qualifying examination and proposal assessment.",
+          "Perform independent research work under the supervision of the thesis supervisor.",
+          "Use foundational principles to analyze problems.",
+          "Develop hypotheses and test them using quantitative techniques.",
+          "Design controlled experiments to test specific hypotheses.",
+          "Interpret data, including identification of control versus experimental samples.",
+          "Analyze relevant issues in molecular biology, implement knowledge from several research fields and disciplines.",
+          "Work both independently or in teams and communicate scientific outcomes.",
+          "Effectively communicate scientific concepts both verbally and in writing.",
+          "Communicate scientific results to the general public and experts by writing well structured reports and contributions for scientific publications and posters, and by oral presentations.",
+          "Complete a written thesis and an oral defense presenting the research findings with intellectual analysis are necessary for the assessment of the eligibility of graduation by the end of the study."
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:44.076Z"
       }
     },
     "fetched": ["1"]

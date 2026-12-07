@@ -502,5 +502,95 @@
       }
     },
     "fetched": ["1"]
+  },
+  "PHYS 542": {
+    "sections": {"1":"7596cc3ac7"},
+    "variants": {
+      "7596cc3ac7": {
+        "coordinator": "Bilal Tanatar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":1,"weight":35},
+          {"type":"Oral Presentation","label":"","count":1,"weight":0}
+        ],
+        "fzText": "not more than 6 hours of missed classes",
+        "weekly": [
+          "01 February Maxwell equations",
+          "08 February Maxwell Equations continued",
+          "15 February Electromagnetic Waves",
+          "22 February Electromagnetic Waves continued",
+          "29 February Waveguides",
+          "07 March Waveguides continued",
+          "14 March Radiation",
+          "21 March Radiation continued",
+          "28 March Scattering",
+          "04 April Scattering continued",
+          "11 April Relativity",
+          "18 April Dynamics of Relativistic Fields",
+          "25 April Radiation of Moving Charges",
+          "02 May Review"
+        ],
+        "textbooks": ["Required - Textbook: Classical Electridynamics, J. D. Jackson, Wiley"],
+        "outcomes": [
+          "Apply Maxwell’s equations to time-dependent systems including radiation by moving charges, wave propagation in plasmas, and relativistic electrodynamics.",
+          "Analyze relativistic kinematics and dynamics of charged particles, including bremsstrahlung and radiative beta processes, within the framework of special relativity.",
+          "Evaluate radiation damping, self-fields, and multipole expansions to understand the behavior of realistic charged particle systems.",
+          "Solve complex problems in magnetohydrodynamics and plasma physics using advanced mathematical and computational techniques.",
+          "Present and explain solutions to advanced problems in electromagnetism clearly and rigorously through oral presentations and written work."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:16.080Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 544": {
+    "sections": {"1":"8c6383105d"},
+    "variants": {
+      "8c6383105d": {
+        "coordinator": "Mehmet Özgür Oktel",
+        "assessments": [
+          {"type":"Homework","label":"","count":1,"weight":30},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":20},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Jan.27-29 Time-independent perturbation theory ; nondegenerate case .",
+          "Feb.1-5 Time-independent perturbation theory ; degenerate case .",
+          "Feb.8-12 Hydrogen-like atoms ; fine sturucture , Zeeman effect . Variational methods .",
+          "Feb.15-19 Time-dependent potentials , interaction picture .",
+          "Feb.22-26 Time-dependent perturbation theory .",
+          "Feb.29 , March 4 Applications to interactions with classical radiation field .",
+          "March 7-11 1.Midterm . Scattering as time-dependent perturbation . Born approximation .",
+          "March 14-18 Phase shifts and partial waves .",
+          "March 21-25 Low-energy scattering and bound states . Resonance scattering .",
+          "March 28 , April 1 Identical particles , permutation symmetry .",
+          "April 4-8 Multiparticle states , second quantization .",
+          "April 11-15 2.Midterm . Quantization of the electromagnetic field .",
+          "April 8-22 Quantization of the electromagnetic field .",
+          "April 25-29 Relativistic quantum mechanics . Dirac equation ."
+        ],
+        "textbooks": [
+          "Required - Textbook: Modern Quantum Mechanics, J.J.Sakurai , Jim Napolitano",
+          "Recommended - Textbook: Quantum Mechanics, E.Merzbacher, 3.Edition",
+          "Recommended - Textbook: Quantum Mechanics, B.H.Brasden , C.J.Joachin, 2.Edition",
+          "Recommended - Textbook: Quantum Mechanics, S.Gasiorowicz, 3.Edition"
+        ],
+        "outcomes": [
+          "Apply time-independent and time-dependent perturbation theory to solve advanced quantum mechanical problems involving degenerate and non-degenerate systems.",
+          "Analyze quantum scattering processes using partial wave expansion and the Born approximation, with relevance to atomic and condensed matter systems.",
+          "Formulate and solve problems involving open quantum systems and generalized measurement theory, including quantum decoherence and Lindblad evolution.",
+          "Understand and use permutation symmetry principles to describe identical particles, including applications to fermionic and bosonic systems and their many-body wavefunctions."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:16.887Z"
+      }
+    },
+    "fetched": ["1"]
   }
 }

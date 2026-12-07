@@ -1083,6 +1083,96 @@
     },
     "fetched": ["1"]
   },
+  "IE 490": {
+    "sections": {"1":"abbdc400ac"},
+    "variants": {
+      "abbdc400ac": {
+        "coordinator": "Firdevs Ulus",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":20},
+          {"type":"Paper Proposal","label":"","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":30},
+          {"type":"Oral presentation","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Student must submit and present the project proposal to qualify for the final presentations.",
+        "weekly": [
+          "Problem Definition",
+          "Problem Definition",
+          "Literature Search",
+          "Literature Search",
+          "Project Proposal & Presentation",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Final Report & Presentation"
+        ],
+        "textbooks": [
+          "Recommended - Reading: Writing Scientific Research Articles: Strategy and Steps , Margaret Cargill, 2013, Wiley",
+          "Recommended - Reading: From Research to Manuscript: A Guide to Scientific Writing , Michael Jay Katz , 2009, Springer",
+          "Required - Advisor: Students have to contact an advisor prior to the course registration period, and fill an override form to enroll."
+        ],
+        "outcomes": [
+          "Develop an understanding of an appreciation for scholarly research",
+          "Review library and internet based resources to identify the literature",
+          "Analyze a given problem, and investigate and evaluate different solution methodologies",
+          "Demonstrate and improve analytical and critical thinking abilities",
+          "Develop the students’ technical writing and presentation skills"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:08.867Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IE 491": {
+    "sections": {"1":"95c6957c25"},
+    "variants": {
+      "95c6957c25": {
+        "coordinator": "Firdevs Ulus",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":20},
+          {"type":"Paper Proposal","label":"","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":30},
+          {"type":"Oral presentation","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Problem Definition",
+          "Problem Definition",
+          "Literature Search",
+          "Literature Search",
+          "Project Proposal & Presentation",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Final Report & Presentation"
+        ],
+        "textbooks": ["Required - Advisor: Students have to contact an advisor prior to the course registration period, and fill an override form to enroll."],
+        "outcomes": [
+          "Develop an understanding of an appreciation for scholarly research",
+          "Review library and internet based resources to identify the literature",
+          "Analyze a given problem, and investigate and evaluate different solution methodologies",
+          "Demonstrate and improve analytical and critical thinking abilities",
+          "Develop the students’ technical writing and presentation skills"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "IE 490",
+        "fetchedAt": "2026-12-07T16:07:09.263Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "IE 496": {
     "sections": {"1":"76fe2f8451"},
     "variants": {

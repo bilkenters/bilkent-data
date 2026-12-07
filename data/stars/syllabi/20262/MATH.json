@@ -74,6 +74,49 @@
     },
     "fetched": ["1"]
   },
+  "MATH 103": {
+    "sections": {"1":"79d9edea56"},
+    "variants": {
+      "79d9edea56": {
+        "coordinator": "Arzu Sibel İkinci",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":2,"weight":50},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Homework","label":"Homework","count":1,"weight":15}
+        ],
+        "fzText": "To collect at least 12 points from Midterms and not to exceed 12 hours of absence after add/drop",
+        "weekly": [
+          "Introduction & Chapter 1: Problem solving and critical thinking",
+          "Problem solving and critical thinking - continued",
+          "Chapter 2: Set theory",
+          "Set theory - continued (Homework orientation - HWO and HW1",
+          "Set Theory - continued (HW2)",
+          "Chapter 3: Logic --- MIDTERM 1 ---",
+          "Logic - continued (only 26-27 October classes will be done; 28-29-30 No Classes) 29 October REPUBLIC DAY (HW3)",
+          "Logic - continued",
+          "Logic - continued Chapter 4: Section 1:Hindu Arabic (Decimal) Number System (HW4)",
+          "Chapter 5: The Real Number System; Irrationals and rationals (HW5)",
+          "The real number system. Rational and irrational numbers continued...--- MIDTERM 2 ---",
+          "The real number system. Rational and irrational numbers continued... Chapter 6: Algebra: Equations and Inequalities (HW6)",
+          "Algebra: Equations and Inequalities - continued (HW8 & HW Extra)",
+          "Week 14-15- Algebra Equations and Inequalities / Chapter 6: Graphs and Functions"
+        ],
+        "textbooks": ["Required - Online - Textbook: Thinking Mathematically , Robert F. Blitzer, 8th , Pearson"],
+        "outcomes": [
+          "Adapt inductive-deductive reasoning, and estimation techniques to information given by combined statements or graphs",
+          "Develop mathematical models that estimate relationship between variables",
+          "Adapt set theory to organize, visualize, and classify information",
+          "Assess mathematical reasoning to determine the validity of given statements and arguments",
+          "Assess number representations, calculations, the set of Real Numbers and the Number Theory",
+          "Solve problems modelled by linear equalities, inequalities, and quadratic equations using algebra and graphs"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:26.471Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MATH 105": {
     "sections": {"1":"575102ffdd","2":"575102ffdd","3":"575102ffdd","4":"575102ffdd","5":"575102ffdd","6":"575102ffdd"},
     "variants": {
@@ -106,6 +149,56 @@
         "ectsWorkloadTotal": 196.8,
         "prerequisiteText": null,
         "fetchedAt": "2026-11-30T16:05:29.987Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 124": {
+    "sections": {"1":"f0f4d04762"},
+    "variants": {
+      "f0f4d04762": {
+        "coordinator": "Gökhan Yıldırım",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz4","count":1,"weight":15},
+          {"type":"Homework","label":"Homework4","count":1,"weight":10}
+        ],
+        "fzText": "If your midterm exams is less than 15 out of 100 then you will receive an FZ grade.",
+        "weekly": [
+          "Principles of inclusion-exclusion",
+          "Recurrence relations",
+          "Generating Functions-I",
+          "Generating Functions-II",
+          "Groups, permutation groups, cycle structure.",
+          "Homomorphisms, isomorphisms",
+          "Cosets, Lagrange's Theorem",
+          "Burnside's Theorem, Polya's method of enumeration, basics of graphs, trees, counting unlabeled graphs.",
+          "Number systems, natural numbers, integers, rationals, real numbers.",
+          "Construction of reals numbers. Dedekind Cuts.",
+          "Completeness of the reals.",
+          "Euclidean topology on the real numbers. Open, closed, compact sets.",
+          "Continuous functions. Intermediate value Theorem.",
+          "Bolzano-Weierstrass Theorem."
+        ],
+        "textbooks": [
+          "Required - Textbook: Elementary Analysis:The Theory of Calculus, Kenneth A. Ross, 2013, Springer",
+          "Recommended - Textbook: The Elements of Advanced Mathematics, Stephen G. Krantz, 4th edition, 2017, CRC Press",
+          "Recommended - Textbook: Abstract Algebra, David S. Dummit, Richard M. Foote, 3rd edition, 2004, Wiley, 2004",
+          "Recommended - Textbook: Introduction to Mathematical Structures, Steven Galovich, 1989, Harcourt Brace Jovanovich",
+          "Recommended - Textbook: Introduction to Real Analysis, Robert G. Bartle, Donald, R. Sherbert, 3rd edition, 2000, Wiley",
+          "Recommended - Textbook: Elementary Number Theory, David M. Burton, 7th edition, 2010, McGraw-Hill",
+          "Recommended - Textbook: The Joy of Sets, Kieth Devlin, 2nd edition, 1993, Springer"
+        ],
+        "outcomes": [
+          "Demonstrate knowledge of the axiomatic theory, able to apply limit concepts and results and to communicate mathematics in writing",
+          "use Cantor-Cauchy construction for specific questions, to test hypotheses, to formulate alternatives, and to communicate mathematics in writing",
+          "Apply basic analysis and topology, demonstrate knowledge of abstract structures, able to communicate mathematics in writing",
+          "Test hypotheses and formulate alternatives, in a given short time"
+        ],
+        "ectsWorkloadTotal": 198.6,
+        "prerequisiteText": "MATH 123",
+        "fetchedAt": "2026-12-07T16:07:26.871Z"
       }
     },
     "fetched": ["1"]
@@ -145,6 +238,59 @@
         "ectsWorkloadTotal": 150,
         "prerequisiteText": "MATH 101",
         "fetchedAt": "2026-11-30T16:05:30.388Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 214": {
+    "sections": {"1":"49d619232a"},
+    "variants": {
+      "49d619232a": {
+        "coordinator": "Özgün Ünlü",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Quiz","label":"6 In Class Quizzes","count":1,"weight":10},
+          {"type":"Homework","label":"5 Homework","count":1,"weight":10}
+        ],
+        "fzText": "Students should not miss any midterm exam, more than two quizzes, two homework.",
+        "weekly": [
+          "Euclidean Spaces and Norms",
+          "Topology and Geometry of R^n, Inner Products, Linear Maps on Euclidean Spaces",
+          "Continuous Functions, Directional and Partial Derivatives, Total Differentiability",
+          "Chain Rule, Mean Value Property",
+          "Clairaut's Theorem, Taylor's Theorem",
+          "Inverse and Implicit Function Theorems",
+          "Integration",
+          "Integration, continued",
+          "Integration, continued",
+          "Line Integrals",
+          "Vector Calculus",
+          "Green's Theorem",
+          "Stokes and Gauss Theorems",
+          "Applications of Surface Integrals"
+        ],
+        "textbooks": [
+          "Recommended - Lecture Notes: Advanced Calculus, Runde Volker, 2023, Unpublished",
+          "Recommended - Textbook: Multivariable Calculus with Applications, P. D. Lax and M. S. Terell, 2017, Springer",
+          "Recommended - Reading: Real Mathematical Analysis (Chapter 5), Charles C. Pugh, 2015, Springer",
+          "Recommended - Textbook: The Elements of Real Analysis, Robert G. Bartle, 2nd Edition, Wiley",
+          "Recommended - Textbook: Introduction to Analysis, W.R. Wade, 4e/2010, Pearson",
+          "Recommended - Reading: Mathematical Analysis (Chapters 12,13,14), Tom M. Apostol, 1973, Second edition",
+          "Recommended - Textbook: Calculus II (Chapters 8, 10, 11, 12), Tom M. Apostol, 1975, John Wiley & Sons",
+          "Recommended - Textbook: Foundations of Analysis, J.L. Taylor, 2012, Amer. Math. Soc."
+        ],
+        "outcomes": [
+          "Demonstrate knowledge of multidimensional spaces and topology, able to apply limits and continuity and to communicate mathematics in writing",
+          "Apply multidimensional differentiability to particular cases, to test hypotheses, to formulate alternatives, and to communicate mathematics in writing",
+          "Apply multidimensional analysis knowledge , demonstrate knowledge of abstract structures, able to communicate mathematics in writing",
+          "Test hypotheses and formulate alternatives, in a given short time",
+          "Use multidimensional analysis knowledge in particular cases, able to organize study, to plan projects, to review information, and to communicate orally and in writing"
+        ],
+        "ectsWorkloadTotal": 202,
+        "prerequisiteText": "MATH 213",
+        "fetchedAt": "2026-12-07T16:07:27.280Z"
       }
     },
     "fetched": ["1"]
@@ -471,6 +617,51 @@
     },
     "fetched": ["1"]
   },
+  "MATH 253": {
+    "sections": {"1":"6d230c6872"},
+    "variants": {
+      "6d230c6872": {
+        "coordinator": "Syed Waqar Ali Shah",
+        "assessments": [
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Assignments","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Chapter 1: Mathematical induction (and other proof techniques)",
+          "Chapter 2. Divisibility theory",
+          "Chapter 3: Primes and the fundamental theorem of arithmetic",
+          "Chapter 4: Theory of congruences",
+          "Chapter 5: Fermat's little theorem and Wilson's theorem",
+          "Chapter 6: Number theoretic functions",
+          "Chapter 6: Number theoretic functions",
+          "Chapter 7: Euler's phi function and applications",
+          "Chapter 8: Primitive roots and indices",
+          "Chapter 9: Primitive roots and indices",
+          "Chapter 9: Quadratic residues",
+          "Chapter 9: The quadratic reciprocity law",
+          "Chapter 13: Representation of integers as sums of squares",
+          "Problem solving and review. Some special topics can be covered depending on audience interest"
+        ],
+        "textbooks": [
+          "Required - Textbook: Elementary Number Theory, David M. Burton, 2010/7th edition, ISBN 978-0073383149, McGraw-Hill Education",
+          "Recommended - Textbook: Elementary Number Theory, J. Strayer, 2001/1st edition, ISBN 978-1577662242, Waveland Press"
+        ],
+        "outcomes": [
+          "Demonstrate proficiency of proof techniques and use them to give rigorous proofs of simple statements",
+          "Demonstrate knowledge of number theoretic algorithms to detect and solve a relevant numerical problem",
+          "Given a problem demonstrate knowledge by identifying facts that are relevant to its solution",
+          "Apply theoretical knowledge in practical settings such as applications to cryptography"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:27.673Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MATH 255": {
     "sections": {"1":"c863436a90","2":"c863436a90"},
     "variants": {
@@ -554,6 +745,383 @@
         "ectsWorkloadTotal": 152.5,
         "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
         "fetchedAt": "2026-11-30T16:05:33.987Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 310": {
+    "sections": {"1":"9f130d0e14"},
+    "variants": {
+      "9f130d0e14": {
+        "coordinator": "Özgün Ünlü",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Homework","label":"HW assignments","count":1,"weight":8},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":8},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":44}
+        ],
+        "fzText": "Midterm 1 grade must be at least 25 out of 100.",
+        "weekly": [
+          "Topological Spaces, Basis for a Topology,",
+          "Product Topology, Subspace Topology",
+          "Closed Sets and Limit Points, Continuous Functions",
+          "Metric Topology, Quotient Topology",
+          "Connected Spaces, Components, Path Components",
+          "Compactness",
+          "Separation Axioms",
+          "Topological Manifolds",
+          "Tychonoff Theorem",
+          "Complete Metric Spaces",
+          "Homotopy and Fundamental Group",
+          "Covering Spaces",
+          "Fundamental Group of a Circle",
+          "Fundamental Groups of Surfaces"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Topology, James R. Munkres, Second Edition, Prentice Hall",
+          "Recommended - Textbook: Introduction to Topological Manifolds, John M. Lee, Second Edition, Springer-Verlag",
+          "Recommended - Textbook: Combinatorial Algebraic Topology, Dmitry Kozlov, 2008, Springer"
+        ],
+        "outcomes": [
+          "Demonstrate how the techniques from advanced calculus can be used to produce new proofs in more abstract settings of point set topology",
+          "Integrate the techniques from proofs of well-known theorems to produce proofs for similar statements in point-set topology and algebraic topology",
+          "Compute algebraic topological invariants of spaces",
+          "Analyze known proofs, suggest similar arguments",
+          "Construct topological spaces with different topological properties"
+        ],
+        "ectsWorkloadTotal": 148.25,
+        "prerequisiteText": "MATH 213",
+        "fetchedAt": "2026-12-07T16:07:28.072Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 319": {
+    "sections": {"1":"8f3ad3eb22"},
+    "variants": {
+      "8f3ad3eb22": {
+        "coordinator": "Alexander Goncharov",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"MT1","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"MT2","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Homework","label":"5 Homework assignments","count":1,"weight":20}
+        ],
+        "fzText": "To be qualified for the final exam a student has to take not less than 10 points (out of 40) from both midterms and not less than 5 points from 20 for the homework assignments.",
+        "weekly": [
+          "Chebyshev polynomials",
+          "Polynomial interpolation",
+          "Lebesgue functions and Lebesgue constants",
+          "Hermite interpolation, Fejer-Hermite polynomials",
+          "Uniform approximation of functions",
+          "Bernstein polynomials",
+          "Characterization of best approximations",
+          "Uniqueness of the best approximation, Haar systems",
+          "Degree of approximation, Jackson and Bernstein theorems",
+          "Polynomial inequalities",
+          "Fekete points, Leja sequence and approximation of the Green function",
+          "Classical orthogonal polynomials",
+          "Convergence of orthogonal expansions",
+          "Interpolation and approximation by splines"
+        ],
+        "textbooks": [
+          "Recommended - Reading: Introduction to Approximation Theory, Cheney E.W., 1982, New York, Chelsea Pub.",
+          "Recommended - Reading: Interpolation and Approximation, Davis P.J., 1976, Dover",
+          "Recommended - Reading: Constructive Approximation, Ronald A.DeVore, G.G.Lorentz, 1993, Springer",
+          "Recommended - Reading: Chebyshev Polynomials, Rivlin T.J, 1990, New York, Wiley",
+          "Recommended - Reading: Approximation Theory and Methods, Powell M.J.D., 1981, Cambridge Un.Press"
+        ],
+        "outcomes": [
+          "Describe different types of interpolation as Lagrange, Newton, Hermite",
+          "Characterize existence and uniqueness of best approximations in normed spaces, depending on properties of sets and norms",
+          "Distinguish Haar and non-Haar systems",
+          "Relate the degree of approximation of a function by polynomials and the smoothness of the function"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "(MATH 102 or MATH 106) and (MATH 220 or MATH 223 or MATH 241)",
+        "fetchedAt": "2026-12-07T16:07:28.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 323": {
+    "sections": {"1":"28eefd0371"},
+    "variants": {
+      "28eefd0371": {
+        "coordinator": "Müfit Sezer",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"a total of 5 homework assignments","count":4,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Proofs, Sets, Functions, Equivalence Relations, Binary Operations, Symmetries, Regular Polygons and Polyhedra (Sections 1.1, 1.2, 2.1, 2.2, 3.1)",
+          "Groups, Subgroups, Normal Subgroups, Centralizers, Normalizers, Symmetric Groups, Dihedral Groups (Sections 3.2, 3.3, 5.2)",
+          "Homomorphisms, Isomorphisms, Kernels, Direct Products, Quotient Groups (Sections 9.1, 9.2, 10.1, 11.1)",
+          "Multiplicative Group of Complex Numbers, Subgroups Generated by Subsets of a Group, Cyclic Groups, Cosets, Lagrange's Theorem (Sections 4.1, 4.2, 5.1, 6.1, 6.2)",
+          "Isomorphism Theorems, Composition Series and the Hölder Program (11.2)",
+          "Group Actions, Automorphisms, Stabilizres, Orbit-Stabilizer Theorem, Cayley's Theorem, Class Equation (14.1, 14.2)",
+          "Sylow Theorems, p-groups (15.1)",
+          "Application of Sylow's Theorems (15.2)",
+          "Alternating Group (10.2)",
+          "Fundamental Theorem of Finitely Generated Abelian Groups, Semidirect Products, Recognition Theorems (Section 13.1)",
+          "Nilpotent Groups, Solvable Groups, Free Groups (Sections 13.2)",
+          "Rings (16.1, 16.2)",
+          "Rings, Ideals, Quotient Rings, Ring of Fractions (16.3, 16.4)",
+          "Polynomials, Matrix Rings, Group Rings, Chinese Remainder Theorem, Matrix Groups, Quaternion Group, Matrix Groups, Classical Linear Groups, Primitive Roots (Section 12.1, 17.1)"
+        ],
+        "textbooks": ["Recommended - Textbook: Abstract Algebra, D. S. Dummit and R. M. Foote, 3rd Edition, Wiley","Recommended - Textbook: Abstract Algebra: Theory and Applications,, Tom Judson, 2022, open textbook"],
+        "outcomes": [
+          "Explain the fundamental concepts of finite group theory",
+          "Use Lagrange’s Theorem to analyse the cyclic subgroups of a group",
+          "Explain the significance of the notion of a normal subgroup, and of a simple group",
+          "Identify normal subgroups, and use homomorphisms and factor groups to analyse groups",
+          "Describe the structure of finite abelian groups",
+          "Explain Sylow’s theorems and derive properties of certain finite groups using these theorems"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "MATH 123 or MATH 132",
+        "fetchedAt": "2026-12-07T16:07:28.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 328": {
+    "sections": {"1":"94a9e85f30"},
+    "variants": {
+      "94a9e85f30": {
+        "coordinator": "Deniz Yılmaz",
+        "assessments": [
+          {"type":"Midterm","label":"","count":2,"weight":60},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":3,"weight":10}
+        ],
+        "fzText": "Average of midterm scores (out of 100) ≥ 20",
+        "weekly": [
+          "Field Extensions, Algebraic Extensions",
+          "Classical Straightedge and Compass Constructions, Splitting Fields and Algebraic Closure",
+          "Separable and Inseparable Extensions",
+          "Cyclotomic Polynomials and Extensions",
+          "Galois Theory, Fundamental Theorem of Galois Theory",
+          "Finite Fields, Composite Extensions and Simple Extensions, Abelian Extensions over Rationals",
+          "Galois Groups of Polynomials",
+          "Solvable and Radical Extensions, Insolvability of the Quintic",
+          "Computation of Galois Groups over Rationals",
+          "Transcendental Extensions, Inseparable Extensions, Infinite Galois Groups",
+          "Noetherian Rings, Affine Varieties, Hilbert's Nullstellensatz",
+          "Localization, The Prime Spectrum of a Ring",
+          "Artinian Rings",
+          "Discrete Valuation Rings, Dedekind Domains"
+        ],
+        "textbooks": ["Recommended - Textbook: Abstract Algebra, Dummit and Foote, 3rd edition, John Wiley & Sons, Inc"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MATH 323 and MATH 327",
+        "fetchedAt": "2026-12-07T16:07:29.274Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 330": {
+    "sections": {"1":"9f56105af9"},
+    "variants": {
+      "9f56105af9": {
+        "coordinator": "Mehmet Fatihcan Atay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Project","label":"Project","count":1,"weight":25},
+          {"type":"Homework","label":"Homework and in-class assignments","count":1,"weight":10}
+        ],
+        "fzText": "At least 20/100 in midterm exam, regular attendance and class participation as well as successful completion of all assignments and the term project are mandatory to qualify for the final.",
+        "weekly": [
+          "Fundamental ideas of applied mathematics",
+          "Dimensional analysis",
+          "Perturbation methods",
+          "Asymptotic expansions",
+          "Mathematical modeling",
+          "Commonly used models in applied mathematics",
+          "Steady-states and stability analysis",
+          "Random walks and diffusion",
+          "Modeling by PDEs",
+          "Reaction-diffusion equations",
+          "Pattern formation",
+          "Wave phenomena",
+          "Variational principles",
+          "Modeling from data"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to the Foundations of Applied Mathematics, Mark H. Holmes, 2019 - 2nd edition, Springer"],
+        "outcomes": [
+          "Demonstrate an understanding of how mathematics can be used to tackle a wide range of problems originating in engineering and science, as well as in other disciplines.",
+          "Understand how various tools and branches of mathematics are related to each other. In particular, establish connections between linear algebra, differential equations, complex analysis, and functional analysis.",
+          "Apply mathematical tools in various situations; use correct mathematical terminology and notation."
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": "MATH 223 and MATH 240",
+        "fetchedAt": "2026-12-07T16:07:29.672Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 473": {
+    "sections": {"1":"675b7573c9"},
+    "variants": {
+      "675b7573c9": {
+        "coordinator": "Mehmet Fatihcan Atay",
+        "assessments": [],
+        "fzText": "Mastering the martingale convergence and optimal stopping theorems during the presentation of the research paper, which open to the public.",
+        "weekly": [
+          "A review of basic probability theory. Convergence modes in probability.",
+          "Basic results from measure theory and integration and their relations with probability, L^p-spaces.",
+          "The notion of sigma algebras and conditional expectations.",
+          "The Radon-Nikodym Theorem.",
+          "The discrete martingales, stopping times and stopping theorems for martingales. .",
+          "The Doob's inequalities.",
+          "Optimal stopping problem in the discrete case.",
+          "Applications of martingale convergence theorems to strong law of large numbers.",
+          "Properties of random walk.",
+          "Calculation of the laws of hitting times for random walk and applications to convergence problems.",
+          "Discrete-time models of finance.",
+          "Introduction to continuous time processes.",
+          "Presentations of the research papers.",
+          "Presentation of the research papers."
+        ],
+        "textbooks": ["Recommended - Textbook: Introduction to Stochastic Calculus Applied to Finance, D. Lamberton and B. Lapeyre"],
+        "outcomes": [
+          "Demonstrate a good understanding of convergence of random variables, discrete martingales, integrability, and optimal stopping.",
+          "Demonstrate a good understanding of stochastic differential equations and their solution methods, and the Black-Scholes model."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "MATH 250 or MATH 314",
+        "fetchedAt": "2026-12-07T16:07:30.069Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 491": {
+    "sections": {"1":"bfba4145ea"},
+    "variants": {
+      "bfba4145ea": {
+        "coordinator": "Syed Waqar Ali Shah",
+        "assessments": [
+          {"type":"Supervised individual study","label":"","count":1,"weight":50},
+          {"type":"Oral Presentation","label":"","count":1,"weight":30},
+          {"type":"Written Project","label":"","count":1,"weight":20},
+          {"type":"Homework","label":"weekly homework assignments","count":1,"weight":0}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Time to choose the topics and the adviser, by direct contact and discussions",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the written project",
+          "Finishing the written project"
+        ],
+        "textbooks": ["Recommended - Textbook: Guide to LaTeX. 4th edition, H. Kopka, P.W. Daly, 2004, Addison-Wesley"],
+        "outcomes": [
+          "Organize study, plan projects, collaborate on projects, critically assess proofs, interpret, review, assess information from relevant sources, communicate orally, demonstrate professional and ethical values, engage in life-long learning",
+          "Prepare presentations and communicate orally",
+          "Use professional mathematical typesetting, organize material in writing, adhere to ethical values"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:30.475Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 599": {
+    "sections": {"1":"86911c8ea4"},
+    "variants": {
+      "86911c8ea4": {
+        "coordinator": "Azer Kerimov",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Oral presentation","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Independent study closely monitored by advisor",
+          "Thesis follow-up presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Plan and produce research at an intermediate level",
+          "Review the information about the research problems",
+          "Propose solutions for the assigned research problems",
+          "Present research findings to experts in seminars and writing",
+          "Compose a thesis"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:30.872Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 699": {
+    "sections": {"1":"4e59827c86"},
+    "variants": {
+      "4e59827c86": {
+        "coordinator": "Azer Kerimov",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Qualifying exam",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser and thesis follow-up presentation",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser and thesis follow-up presentation",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser and thesis follow-up presentation",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser and thesis follow-up presentation",
+          "Independent study monitored by the adviser",
+          "Independent study monitored by the adviser and thesis follow-up presentation",
+          "Semester progress presentation and submitting progress report"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop new ideas and methods in mathematics",
+          "Perform scientific research independently and in research groups",
+          "Extend the borders of mathematical knowledge by publishing at least one article in international peer-reviewed journals",
+          "Present research findings to experts in seminars and writing",
+          "Compose a dissertation",
+          "Build the necessary mathematical foundation for thesis research."
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:31.269Z"
       }
     },
     "fetched": ["1"]

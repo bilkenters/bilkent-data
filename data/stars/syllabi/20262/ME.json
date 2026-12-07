@@ -679,16 +679,16 @@
     "fetched": ["1"]
   },
   "ME 489": {
-    "sections": {"1":"68683349d5"},
+    "sections": {"1":"adc712ed90"},
     "variants": {
-      "68683349d5": {
+      "adc712ed90": {
         "coordinator": "Mazhar Müjdat Tohumcu",
         "assessments": [
-          {"type":"Midterm","label":"Midterm I","count":1,"weight":25},
-          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":15},
-          {"type":"Project","label":"Project","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":20},
+          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":20},
+          {"type":"Project","label":"Project","count":1,"weight":8},
           {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
-          {"type":"Final","label":"Final Exam","count":1,"weight":30}
+          {"type":"Final","label":"Final Exam","count":1,"weight":32}
         ],
         "fzText": "No requirements to Qualify for the Final",
         "weekly": [
@@ -725,7 +725,7 @@
         ],
         "ectsWorkloadTotal": 0,
         "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
-        "fetchedAt": "2026-11-30T16:05:41.578Z"
+        "fetchedAt": "2026-12-07T16:10:01.273Z"
       }
     },
     "fetched": ["1"]
@@ -877,6 +877,48 @@
     },
     "fetched": ["1"]
   },
+  "ME 565": {
+    "sections": {"1":"d55bab941d"},
+    "variants": {
+      "d55bab941d": {
+        "coordinator": "Evren Samur",
+        "assessments": [
+          {"type":"Homework","label":"","count":3,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Project","label":"Project+Presentation","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction & Review of Basic Concepts",
+          "Kinematics of a Particle",
+          "Dynamics of a Particle",
+          "Dynamics of a System of Particles",
+          "Dynamics of a System of Particles",
+          "Lagrange's Equations",
+          "Lagrange's Equations",
+          "Kinematics of Rigid Body Motion",
+          "Dynamics of a Rigid Body I (planar motion)",
+          "Dynamics of a Rigid Body II (3D motion)",
+          "Hamilton's Principle",
+          "Variational Methods and Applications to Dynamics Problems",
+          "Gyroscopic Effects",
+          "Summary and Project Presentations"
+        ],
+        "textbooks": ["Recommended - Textbook: Principles of Dynamics, Donald T. Greenwood, 1988, Prentice Hall","Recommended - Reading: Engineering Dynamics, Jerry Ginsberg, 2007, Cambridge"],
+        "outcomes": [
+          "Ability to analyze the motion of objects with different coordinate systems.",
+          "Ability to analyze dynamical problems by applying Newton’s Equations.",
+          "Ability to describe the dynamical motion of rigid bodies under given forces and torques in three dimensional space",
+          "Acquiring the ability to calculate the dynamics of a bodies with constraints using alternative formalisms (Lagrange, Hamilton, ...)"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:44.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "ME 580": {
     "sections": {"1":"f245e4e2a0"},
     "variants": {
@@ -925,16 +967,16 @@
     "fetched": ["1"]
   },
   "ME 582": {
-    "sections": {"1":"379808f5c3"},
+    "sections": {"1":"a546d27b2a"},
     "variants": {
-      "379808f5c3": {
+      "a546d27b2a": {
         "coordinator": "Mazhar Müjdat Tohumcu",
         "assessments": [
-          {"type":"Midterm","label":"Midterm I","count":1,"weight":25},
-          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":15},
-          {"type":"Assignment","label":"Project","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm I","count":1,"weight":20},
+          {"type":"Homework","label":"Case Studies and Individual Assignments","count":1,"weight":20},
+          {"type":"Project","label":"Project","count":1,"weight":8},
           {"type":"Midterm","label":"Midterm II","count":1,"weight":20},
-          {"type":"Exam","label":"Final Exam","count":1,"weight":30}
+          {"type":"Final","label":"Final Exam","count":1,"weight":32}
         ],
         "fzText": "No requirements to Qualify for the Final",
         "weekly": [
@@ -973,7 +1015,7 @@
         ],
         "ectsWorkloadTotal": 154,
         "prerequisiteText": null,
-        "fetchedAt": "2026-11-30T16:05:43.982Z"
+        "fetchedAt": "2026-12-07T16:10:03.672Z"
       }
     },
     "fetched": ["1"]

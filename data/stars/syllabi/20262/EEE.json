@@ -1,0 +1,2066 @@
+{
+  "EEE 102": {
+    "sections": {"1":"99218948f6","2":"99218948f6","3":"99218948f6"},
+    "variants": {
+      "99218948f6": {
+        "coordinator": "Ergin Atalar",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Term project","label":"Term project","count":1,"weight":16},
+          {"type":"Lab work","label":"Lab","count":1,"weight":14},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":5}
+        ],
+        "fzText": "Students should 1) obtain non-zero grade from each of the project presentations and labs AND 2) Collect at least 20/49 from midterm + lab work + attendance AND 3) attend at least 29 lectures. Attendance is taken with a signature in every lecture hour. Signing the attendance sheet in the name of another student is a disciplinary offence under Law 2547. It is reported for both students, the one who signs and the one who is signed for.",
+        "weekly": [
+          "Digital information. Number systems and conversions. Binary, octal and hexadecimal.",
+          "Logic gates, truth tables and Boolean algebra. Timing diagrams and propagation delay. Canonical forms, cost and levels of a two-level circuit, the look-up table.",
+          "CMOS gates: the transistor as a switch, inverter, NAND, NOR, RC origin of delay, power. Delay in gate networks: critical path and hazards. Minimization with Karnaugh maps.",
+          "Inside the FPGA: look-up tables, slices, carry chain, routing, clock network, bitstream. Introduction to VHDL: entity, architecture, concurrent statements, processes, simulation.",
+          "Combinational building blocks: decoders, encoders, multiplexers, tristate buffers, comparators, parity.",
+          "Binary arithmetic: signed numbers, two's complement, overflow and codes. Adders and subtractors, ripple-carry delay, carry-lookahead.",
+          "Tutorial and problem session (Republic Day holiday).",
+          "Feedback: the ring oscillator and the latch. Flip-flops, setup time, hold time, clock-to-output delay. Midterm review.",
+          "The clock: generation, PLL, clock tree, clock enables, jitter, clock constraints. Registers, shift registers and counters. Maximum clock frequency and the Vivado timing report.",
+          "Synchronous design discipline: clock skew, metastability, synchronizers, debouncing, reset. Finite state machine design methodology.",
+          "Finite state machine design examples and their timing.",
+          "Finite state machines in VHDL, state encoding. Clock domain crossing: synchronizers, handshake, Gray codes, asynchronous FIFO.",
+          "Digital system design: datapath and control.",
+          "Timing closure: pipelining, throughput and latency. Review of the course."
+        ],
+        "textbooks": [
+          "Required - Textbook: Fundamentals of Digital Logic with VHDL Design, Stephen Brown and Zvonko Vranesic, Fourth Edition, McGraw-HIll",
+          "Recommended - Textbook: Logic and Computer Design Fundamentals, M.M. Mano and C. R. Kime, Prentice Hall",
+          "Recommended - Textbook: Digital Design Principles and Practices, John F. Wakerly, Pearson Prentice Hall"
+        ],
+        "outcomes": [
+          "An ability to analyze and design combinational digital circuits",
+          "An ability to analyze and design basic sequential digital circuits",
+          "Demonstrate knowledge of the experimental skills on digital circuits",
+          "Ability to design basic digital circuits using a hardware description programming language",
+          "An ability to digital design basic circuits using FPGA",
+          "Demonstrate engineering skills by successfully implementing a complete project"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "CS 101 or CS 115",
+        "fetchedAt": "2026-12-07T16:06:47.671Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "EEE 202": {
+    "sections": {"1":"d8cc9fb5bd","2":"d8cc9fb5bd","3":"d8cc9fb5bd"},
+    "variants": {
+      "d8cc9fb5bd": {
+        "coordinator": "Levent Onural",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz Average (There will be many pop quizzes)","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab quiz and a single report for software design and hardware implementation of an experiment.","count":5,"weight":25},
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": "All labs must be attended and all lab works must be completed. All lab reports must be submitted.",
+        "weekly": [
+          "Current, voltage, i-v characteristics, ideal resistor, voltage supply, current supply, Kirchhoff current law (KCL), Kirchhoff voltage law (KVL)",
+          "Node and mesh analysis. Introduction to linearity. Superposition. Thevenin and Norton equivalent circuits.",
+          "Active Circuits: Dependent sources, OPAMPs.",
+          "First- and Second-Order Circuits: solution via differential equations.",
+          "Laplace Transform",
+          "s-Domain Circuit Analysis",
+          "Network Functions",
+          "Frequency Response",
+          "Sinusoidal Steady State Response, Phasors and phasor circuit analysis",
+          "Active Filter Design",
+          "Two-Port Systems",
+          "Mutual Inductance and Transformers",
+          "AC Power Systems: 3-phase",
+          "Other topics"
+        ],
+        "textbooks": [
+          "Course Book - Textbook: The Analysis and Design of Linear Circuits (electronic version OK), Roland E. Thomas and Albert J. Rosa and Gregory J. Toussaint, Wiley",
+          "Recommended - Textbook: Microelectonics Circuit Analysis and Design, Donald A. Neamen, 4th Edition, McGraw-Hill"
+        ],
+        "outcomes": [
+          "Formulate basic circuit equations, apply basic analysis techniques (e.g. node analysis, mesh analysis).",
+          "Exploit linearity in linear circuits, apply basic circuit theorems (e.g. superposition, Thevenin and Norton equivalent circuits), use linear algebraic techniques.",
+          "Perform basic time-domain analysis techniques for first and second order circuits, identify various components of solutions.",
+          "Perform basic sinusoidal steady state analysis, apply phasor transformation, apply circuit analysis techniques in frequency domain.",
+          "Apply Laplace transform analysis to linear circuits, apply circuit analysis techniques by using Laplace transformation.",
+          "Formulate the relation between Laplace transform analysis, frequency domain analysis and time domain analysis, utilize transfer function concept and apply it to frequency domain calculations.",
+          "Propose solutions to some real life engineering problems, utilize modern engineering tools and conduct related experiments."
+        ],
+        "ectsWorkloadTotal": 198,
+        "prerequisiteText": "EEE 211 and MATH 241",
+        "fetchedAt": "2026-12-07T16:06:48.873Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "EEE 211": {
+    "sections": {"1":"fd46157413"},
+    "variants": {
+      "fd46157413": {
+        "coordinator": "Emine Ülkü Sarıtaş",
+        "assessments": [
+          {"type":"Lab work","label":"Lab Reports & Interviews","count":9,"weight":18},
+          {"type":"Lab work","label":"Lab Final Demo","count":1,"weight":12},
+          {"type":"Quiz","label":"","count":5,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":4},
+          {"type":"Homework","label":"","count":6,"weight":6},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":25}
+        ],
+        "fzText": "There is no condition for being eligible for the final exam.",
+        "weekly": [
+          "Chapter 1: Signals and communications; Chapter 2: Circuit theory primer, energy sources, resistors, Kirchhoff's voltage and current laws",
+          "Chapter 2: Nodal analysis, Voltage Divide, Current Divider, Power Line, RMS",
+          "Chapter 2: Capacitors, RC circuits, inductors, RL circuits",
+          "Chapter 3: Operational Amplifiers, Linear Circuits, Phasors",
+          "Chapter 3: Impedance, transfer function, Logarithmic plots",
+          "Chapter 3: Decibel, Power using phasors, Thevenin and Norton equivalent circuits",
+          "Chapter 3: Superposition principle; Chapter 2: Diodes, half-wave rectifier, full-wave rectifier",
+          "Chapter 4: PN junction, Bipolar Junction Transistor (BJT), BJT states",
+          "Chapter 4: BJT biasing, Small-signal BJT model",
+          "Chapter 5: Resonant circuits, quality factor, bandwidth, tuned amplifier, transformer, realistic LC",
+          "Chapter 5: Maximum power transfer; Chapter 6: Polynomial filters, Butterworth low pass filter, Butterworth high pass filter",
+          "Chapter 6: Butterworth band pass filter, real transformers, impedance matching",
+          "Chapter 6: Crystal Filter; Chapter 7: Envelope detector, automatic gain control",
+          "Chapter 8: Frequency conversion, amplitude modulator, oscillator; Chapter 9: Antennas"
+        ],
+        "textbooks": ["Required - Textbook: Analog Electronics, Hayrettin Koymen, Abdullah Atalar, 2015/4.2, Bilkent University"],
+        "outcomes": [
+          "Identify passive circuit elements (R, L, C) and their working principles; analyze electrical circuits undergoing sinusoidal excitation; identify active devices (voltage/current sources) and integrated circuits such as OPAMPs",
+          "Design and simulate electrical circuits from a given problem to perform various functions such as rectification, amplitude modulation, filtering, impedance matching",
+          "Understand the relationship between ideal component models and the deviation from this model for real components; model a real component using combinations of ideal element models",
+          "Model and analyze electrical circuits using a mathematical framework, phasor notation, complex arithmetic, first-order differential equations",
+          "Read circuit diagrams of intermediate complexity; understand the commonly used component symbols; recognize OPAMP circuits, filters; deduce function from the combination of building blocks",
+          "Build electrical circuits block-by-block; test and analyze electrical circuits that operate in the frequency range from DC to 30 MHz, conduct measurements/experiments with electrical circuits",
+          "Acquire skills to use basic electrical engineering tools such as soldering iron, oscilloscope, power supply, function generator, network analyzer"
+        ],
+        "ectsWorkloadTotal": 190,
+        "prerequisiteText": "PHYS 102",
+        "fetchedAt": "2026-12-07T16:06:48.473Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 212": {
+    "sections": {"1":"cfd0367825","2":"cfd0367825","3":"cfd0367825"},
+    "variants": {
+      "cfd0367825": {
+        "coordinator": "Aykut Koç",
+        "assessments": [
+          {"type":"Lab work","label":"Lab 1","count":1,"weight":2},
+          {"type":"Lab work","label":"Lab 2","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab 3","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab 4","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab 5","count":1,"weight":5},
+          {"type":"Lab work","label":"Lab 6","count":1,"weight":5},
+          {"type":"Project","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":33}
+        ],
+        "fzText": "No FZ will be assigned.",
+        "weekly": [
+          "Introduction to computing and microcontrollers",
+          "Introduction to ARM Assembly language programming",
+          "ARM Assembly – Arithmetic and Logic",
+          "ARM Assembly – Branch & Call",
+          "ARM Assembly – Signed Numbers",
+          "ARM Addressing",
+          "Introduction to C Programming",
+          "GPIO",
+          "LCD/Keyboard",
+          "Timers",
+          "Serial Port",
+          "Interrupt",
+          "Analog-to-digital (ADC) and Digital-to-analog (DAC) conversions",
+          "Problem Solving"
+        ],
+        "textbooks": ["Required - Textbook: The STM32F103 Arm Microcontroller and Embedded Systems: Using Assembly and C, Sepehr Naimi, Sarmad Naimi, and Muhammad Ali Mazidi, Microdigitaled"],
+        "outcomes": [
+          "Calculate the execution time of a subroutine written in assembly language and write a subroutine which generates a desired amount of delay",
+          "Generate binary waveforms with arbitrary frequency and duty cycles using timers",
+          "Generate arbitrary analog waveforms by interfacing a digital to analog converter to a microcontroller",
+          "Interface an analog to digital converter to a microcontroller so as to monitor a physical quantity such as temperature, distance, etc. by using sensors",
+          "Build interrupt-driven systems using the interrupt interface of the microcontroller",
+          "Design and build a microcontroller-based system"
+        ],
+        "ectsWorkloadTotal": 198,
+        "prerequisiteText": "CS 223 or EEE 102",
+        "fetchedAt": "2026-12-07T16:06:50.072Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "EEE 299": {
+    "sections": {"1":"c2e3109bfa"},
+    "variants": {
+      "c2e3109bfa": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [
+          {"type":"Performance and attendance","label":"Performance and attendance of the student are assessed by the employer (supervisor)","count":1,"weight":35},
+          {"type":"Reports about an internship","label":"Content of the intership report","count":1,"weight":35},
+          {"type":"Reports about an internship","label":"Style and language of intership report","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Orientation and learning company structure and activities. Initial assignments.",
+          "Carrying out assigned duties.",
+          "Carrying out assigned duties.",
+          "Carrying out assigned duties. Compiling and filing information related to internship report."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "A detailed internship report is prepared where students explain the organization and purpose of the company they have done their internship in and also present in detail the work they have carried out",
+          "Students apply electronics engineering tools and knowledge to the specific problems dealt with by the company. They may be engaged in design, measurement, manufacture etc.",
+          "Students get experience about hows and whys of team work within a company setting",
+          "Students appreciate the need for life-long learning while being exposed to real life problems",
+          "Students get exposed to societal impacts of engineering, contemporary issues, professional and ethical issues"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "EEE 102 and EEE 211",
+        "fetchedAt": "2026-12-07T16:06:49.672Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 313": {
+    "sections": {"1":"f9573a0fa5","2":"f9573a0fa5"},
+    "variants": {
+      "f9573a0fa5": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Lab work","label":"Lab assignments","count":1,"weight":14},
+          {"type":"Project","label":"Project","count":1,"weight":10},
+          {"type":"Quiz","label":"4 quizzes","count":1,"weight":12},
+          {"type":"Homework","label":"HW Assignments","count":1,"weight":0},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":4}
+        ],
+        "fzText": "No condition for the final exam eligibility.",
+        "weekly": [
+          "Semiconductor Physics, P-N diode Physics",
+          "Fundamentals of diode operation",
+          "Bipolar Junction Transistor (BJT) operation basics and DC analysis",
+          "Small signal analysis and BJT amplifiers",
+          "BJT amplifiers",
+          "Metal oxide semiconductor (MOS) device basics",
+          "MOSFET device biasing, DC analysis, and amplifiers",
+          "MOSFET amplifiers",
+          "Current mirrors",
+          "BJT differential amplifiers",
+          "MOSFET differential amplifiers",
+          "Frequency response of the BJT amplifiers",
+          "Frequency response of MOSFET amplifiers",
+          "Output stages and power amplifiers"
+        ],
+        "textbooks": [
+          "Required - Textbook: Fundamentals of Microelectronics, Behzad Razavi, 2014, Wiley",
+          "Recommended - Textbook: Microelectronics Circuit Analysis and Design, Donald A. Neamen, Fourth Edition, 2010, McGraw-Hill"
+        ],
+        "outcomes": [
+          "Learn the models of circuit elements, piecewise linear diode models, small signal models and apply modeling concept of electronic circuits in DC and AC operation",
+          "Understand Field Effect Transistor (FET) and Bipolar Junction Transistors (BJT) operation principle, DC analysis and biasing of transistors circuits, small signal models of FETs and BJTs",
+          "Design and analyze FET and BJT amplifiers and calculate FET and BJT amplifier characteristics",
+          "Understand single stage and multi stage amplifiers and two-port representations and hybrid parameters; apply two-port representations to FET and BJT amplifiers",
+          "Understand the concept of differential amplification; learn biasing and analysis of differential amplifiers; calculate gain of differential amplifiers",
+          "Understand frequency response of amplifier circuits; calculate low frequency and high frequency characteristics of amplifier circuits"
+        ],
+        "ectsWorkloadTotal": 190,
+        "prerequisiteText": "EEE 202 and EEE 211",
+        "fetchedAt": "2026-12-07T16:06:50.468Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 321": {
+    "sections": {"1":"eb45ac5207","2":"eb45ac5207"},
+    "variants": {
+      "eb45ac5207": {
+        "coordinator": "Haldun Özaktaş",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40},
+          {"type":"Lab work","label":"Average Grade of All Lab Work (6 Labs)","count":6,"weight":20},
+          {"type":"Quiz","label":"Homework Quiz","count":2,"weight":10}
+        ],
+        "fzText": "There is no requirement for the Final Exam",
+        "weekly": [
+          "Introduction to Signals and Systems",
+          "Linear Time-Invariant Systems I",
+          "Linear Time-Invariant Systems II",
+          "Fourier Series Representation of Periodic Signals",
+          "The Continuous-Time Fourier Transform I",
+          "The Continuous-Time Fourier Transform II",
+          "The Discrete-Time Fourier Transform I",
+          "The Discrete-Time Fourier Transform II",
+          "Time and Frequency Characterization of Signals and Systems",
+          "Sampling I",
+          "Sampling II",
+          "The Z-Transform I",
+          "The Z-Transform II",
+          "Communication Systems"
+        ],
+        "textbooks": ["Required - Textbook: Signals and Systems, Alan V. Oppenheim, Alan S. Willsky, with S. Hamid Nawab, second (new international) edition, 2014, Pearson"],
+        "outcomes": [
+          "Master the mathematical foundations of linear signal theory including concepts such as discrete and continuous time systems, shift-invariant systems, the Fourier transform and frequency-domain analysis, filtering, sampling, modulation, and so forth.",
+          "Exhibit mastery of mathematical foundations by applying it to the formulation and solution of signal processing problems",
+          "Acquire working knowledge of numerical tools such as Matlab",
+          "Use numerical tools to formulate and solve signal processing problems with computers"
+        ],
+        "ectsWorkloadTotal": 193,
+        "prerequisiteText": "EEE 202",
+        "fetchedAt": "2026-12-07T16:06:50.869Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 342": {
+    "sections": {"1":"5da1993fa7","2":"5da1993fa7"},
+    "variants": {
+      "5da1993fa7": {
+        "coordinator": "Hitay Özbay",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":29},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Lab work","label":"","count":3,"weight":15},
+          {"type":"Quiz","label":"","count":3,"weight":21}
+        ],
+        "fzText": "You must obtain at least 15 points out of 65 (total weight of the midterm, laboratory work and quizzes).",
+        "weekly": [
+          "Introduction",
+          "Mathematical Models of Systems",
+          "Feedback Control System Characteristics and Performance",
+          "Feedback Control System Characteristics and Performance",
+          "Stability",
+          "Root Locus Technique",
+          "Frequency Response Methods",
+          "Stability in the Frequency Domain",
+          "Relative Stability",
+          "Design of Feedback Controllers",
+          "Design of Feedback Controllers",
+          "State Variable Models",
+          "State Feedback and Observers",
+          "State Feedback and Observers"
+        ],
+        "textbooks": ["Required - Textbook: Modern Control Systems, R. C. Dorf and R. H. Bishop, 2011/12, Pearson"],
+        "outcomes": [
+          "Linearize a non-linear system (represented by differential equations) around an equilibrium point; obtain transfer function of a linear time invariant system using simple block diagram (cascade, parallel, feedback connections) or signal flow graph manipulations.",
+          "Perform stability analysis of a feedback system using Routh-Hurwitz and Root Locus techniques or frequency domain methods (Bode and Nyquist plots).",
+          "Design simple feedback controllers (PID and lead-lag) to meet transient and steady state performance objectives with specified stability margins.",
+          "Analyze and synthesize feedback control systems represented in state-space form using linear algebraic methods."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "EEE 321 and MATH 242",
+        "fetchedAt": "2026-12-07T16:06:51.275Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 351": {
+    "sections": {"1":"85b7619a17","2":"85b7619a17"},
+    "variants": {
+      "85b7619a17": {
+        "coordinator": "Vakur Ertürk",
+        "assessments": [
+          {"type":"Project","label":"P","count":1,"weight":7},
+          {"type":"Midterm:Essay/written","label":"MT1","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"F","count":1,"weight":35},
+          {"type":"Quiz","label":"Q1","count":1,"weight":6},
+          {"type":"Quiz","label":"Q2","count":1,"weight":6},
+          {"type":"Quiz","label":"Q3","count":1,"weight":6},
+          {"type":"Homework","label":"HW","count":1,"weight":10}
+        ],
+        "fzText": "Each student should earn a total of 12 points from the quizzes and the midterm (out of 48) to avoid FZ.",
+        "weekly": [
+          "Vector Analysis",
+          "Vector Analysis",
+          "Vector Analysis with Static Electric Fields and Static Magnetic Fields",
+          "Vector Analysis with Static Electric Fields and Static Magnetic Fields",
+          "Vector Analysis with Static Electric Fields and Static Magnetic Fields",
+          "Vector Analysis with Static Electric Fields and Static Magnetic Fields",
+          "Faraday's Law in Time-Varying Fields",
+          "Faraday's Law in Time-Varying Fields and Maxwell's Equations",
+          "Maxwell's equations and Time-Harmonic Fields",
+          "Maxwell's equations and Time-Harmonic Fields",
+          "Maxwell's equations and Time-Harmonic Fields and Statics as Special Case",
+          "Solution of Wave Equation and Plane Waves",
+          "Plane Waves",
+          "Plane Waves and Transmission Lines (if time permits)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Fundamentals of Engineering Electromagnetics, D. K. Cheng, Addison Wesley.",
+          "Recommended - Textbook: Field and Wave Electromagnetics, D. K. Cheng, 1983/Second Edition, Addison Wesley",
+          "Recommended - Textbook: Engineering Electromagnetics, U. S. Inan, A. S. Inan, 1999, Addison Wesley",
+          "Recommended - Textbook: Fundamentals of Applied Electromagnetics, Fawwaz T. Ulaby, 2004, Pearson/Prentice Hall"
+        ],
+        "outcomes": [
+          "Review of vector calculus; gradient, divergence and curl; line, surface and volume integrals.",
+          "Apply fundamental postulates of electrostatics to derive electric fields and potentials for various charge distributions; analyze field properties/behavior for dielectric media and capacitors.",
+          "Apply fundamental postulates of magnetostatics to derive magnetic fields and potentials for steady current distributions; analyze field properties for magnetic media and inductors.",
+          "Apply Maxwell's equations to analyze time-varying electromagnetic fields and boundary conditions across media boundaries.",
+          "Propose, formulate, solve, and implement a complex experimental class project and present it to a range of audiences."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "MATH 242 and PHYS 102",
+        "fetchedAt": "2026-12-07T16:06:51.674Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 361": {
+    "sections": {"1":"fefc0883fd"},
+    "variants": {
+      "fefc0883fd": {
+        "coordinator": "Orhan Arıkan",
+        "assessments": [
+          {"type":"Midterm","label":"MT1","count":1,"weight":40},
+          {"type":"Final","label":"Final","count":1,"weight":50},
+          {"type":"Homework","label":"Homework","count":5,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Statistical learning and its applications",
+          "Linear regression and its linear algebra fundamentals",
+          "Extensions of Linear Models in Linear Regression",
+          "Classification and use of Linear Models",
+          "Resampling Techniques and Model Selection",
+          "Compressive Sensing and its applications",
+          "Principal Component Analysis",
+          "Nonlinear Regression",
+          "Tree Based Methods for Classification",
+          "Support Vector Machine for Binary Classification and its Applications",
+          "Clustering Techniques and Applications",
+          "Learning From Data: Deep Neural Netwotrks and Convolutional Neural Nets",
+          "Learning From Data: Backpropagation and the Chain Rule",
+          "Learning From Data: The World of Machine Learning"
+        ],
+        "textbooks": [
+          "Required - Textbook: Linear Algebra and Learning from Data, Gilbert Strang, 2019, Wellesley-Cambridge Press. ISBN: 9780692196380",
+          "Recommended - Textbook: An Introduction to Statistical Learning with Applications in Python, Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani, Jonathan Taylor, 2023"
+        ],
+        "outcomes": [
+          "1. an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics",
+          "6. an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "(CS 101 or CS 114 or CS 115) and (MATH 225 or MATH 220 or MATH 224 or MATH 241) and (MATH 230 or MATH 255 or MATH 250)",
+        "fetchedAt": "2026-12-07T16:06:52.067Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 391": {
+    "sections": {"1":"c38e9237d9"},
+    "variants": {
+      "c38e9237d9": {
+        "coordinator": "Billur Barshan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Project","label":"Mini Project (MATLAB)","count":2,"weight":10}
+        ],
+        "fzText": "To attend the midterm exam and get a grade >=32.",
+        "weekly": [
+          "overview of the course, sinusoidal signals and their parameters, complex exponential signals and phasor representation",
+          "time domain vs frequency domain, frequency spectrum representation of signals",
+          "Fourier series representation of periodic signals",
+          "quantization, discrete-time sequences, sampling, oversampling, undersampling, Shannon/Nyquist sampling theorem",
+          "Nyquist rate, folding frequencies, reconstruction, aliasing",
+          "discrete-time sequences, digital computation, causality, finite impulse response (FIR) filters",
+          "linearity, time-invariance, linear time-invariant (LTI) systems, discrete-time convolution sum (1D, 2D, 3D)",
+          "frequency response of finite impulse response (FIR) filters",
+          "z-transformation",
+          "infinite impulse response (IIR) filters, 1st- and 2nd-order systems, pole-zero diagrams",
+          "continuous-time systems, linearity, time invariance, and causality revisited, convolution integral for continuous-time systems, stability of systems",
+          "frequency response of continuous-time systems",
+          "continuous-time Fourier transform",
+          "continuous-time Fourier transform pairs and properties"
+        ],
+        "textbooks": [
+          "Required - Textbook: Signal Processing First, J. H. McClellan, R. W. Schafer, and M. A. Yoder, 2003, Pearson, Prentice-Hall",
+          "Recommended - Textbook: Signals & Systems, A. V. Oppenheim, A. S. Willsky with S. H. Nawab, 1997, Prentice Hall Signal Processing Series"
+        ],
+        "outcomes": [
+          "mastering the mathematical foundations of linear signal theory including concepts such as discrete- and continuous-time systems, shift-invariant systems, the Fourier transform and frequency-domain analysis, sampling, and filtering.",
+          "representing signals in different domains and mastering the related transformations (z and Fourier transforms).",
+          "understanding digital computation within the context of digital filters; modeling systems using first- and second-order digital filters.",
+          "understanding and testing for basic system properties such as linearity, time invariance, causality, and stability.",
+          "exhibiting mastery of mathematical foundations by applying it to the formulation and solution of signal processing problems.",
+          "acquiring a working knowledge of MATLAB.",
+          "using numerical tools to formulate and solve signal processing problems with computers."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "MATH 102",
+        "fetchedAt": "2026-12-07T16:06:52.474Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 392": {
+    "sections": {"1":"55934c3ccf"},
+    "variants": {
+      "55934c3ccf": {
+        "coordinator": "Sinan Gezici",
+        "assessments": [
+          {"type":"Project","label":"Project","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Review of research project goals",
+          "Review of student's proposed work plan",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of project report.",
+          "Review of project report.",
+          "Review of project presentation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "An ability to apply knowledge of mathematics, science, and engineering",
+          "An ability to identify, formulate, and solve engineering problems",
+          "An ability to effectively present project results as a written report.",
+          "An abilitiy to conduct diverse surveys on a technical area.",
+          "An ability to use the techniques, skills, and modern engineering tools necessary for engineering practice."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "EEE 202",
+        "fetchedAt": "2026-12-07T16:06:52.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 399": {
+    "sections": {"1":"e480707b14"},
+    "variants": {
+      "e480707b14": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [
+          {"type":"Performance and attendance","label":"Performance and attendance of the student are assessed by the employer (supervisor)","count":1,"weight":35},
+          {"type":"Reports about an internship","label":"Content of the intership report","count":1,"weight":35},
+          {"type":"Reports about an internship","label":"Style and language of intership report","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Orientation and learning company structure and activities. Initial assignments.",
+          "Carrying out assigned duties.",
+          "Carrying out assigned duties.",
+          "Carrying out assigned duties. Compiling and filing information related to internship report."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "A detailed internship report is prepared where students explain the organization and purpose of the company they have done their internship in and also present in detail the work they have carried out",
+          "Students apply electronics engineering tools and knowledge to the specific problems dealt with by the company. They may be engaged in design, measurement, manufacture etc.",
+          "Students get experience about hows and whys of team work within a company setting",
+          "Students appreciate the need for life-long learning while being exposed to real life problems",
+          "Students get exposed to societal impacts of engineering, contemporary issues, professional and ethical issues"
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "EEE 299",
+        "fetchedAt": "2026-12-07T16:06:53.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 415": {
+    "sections": {"1":"821d77f03f"},
+    "variants": {
+      "821d77f03f": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Project","label":"Project","count":1,"weight":20},
+          {"type":"Homework","label":"Homework","count":1,"weight":14},
+          {"type":"In-class attendance","label":"","count":1,"weight":6}
+        ],
+        "fzText": "No FZ condition.",
+        "weekly": [
+          "Single stage amplifiers",
+          "Differential amplifiers",
+          "Current mirrors, frequency response of amplifiers",
+          "Operational amplifiers",
+          "Slew rate, power suppl rejection, stability and frequency compansation",
+          "MOS Device physics",
+          "IC Layout",
+          "Project discussion",
+          "Noise in amplifiers",
+          "Bandgap references",
+          "Switched capacitor circuits",
+          "Nonlinearities,, linearization, offset",
+          "Oscillators",
+          "Phase locked loops"
+        ],
+        "textbooks": ["Required - Textbook: Design of Analog CMOS integrated circuits, Behzad Razavi, 1st or 2nd, McGraw Hill"],
+        "outcomes": [
+          "Ability to mathematically analyze an analog CMOS discrete/integrated circuit using large-signal models and small-signal parameters.",
+          "Ability to use computer-aided-design tools for the analysis of analog CMOS discrete/integrated circuits",
+          "Ability to design an analog CMOS integrated circuit using computer-aided design tools satisfying the design-rules of the CMOS foundry",
+          "Ability to characterize a CMOS discrete circuit such as an OPAMP using laboratory measuring equipment",
+          "Ability to design the printed-circuit board suitable to use for an analog CMOS discrete circuit using computer-aided-design tools."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "EEE 313",
+        "fetchedAt": "2026-12-07T16:06:53.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 424": {
+    "sections": {"1":"04e57b0aca"},
+    "variants": {
+      "04e57b0aca": {
+        "coordinator": "Süleyman Serdar Kozat",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Homework","label":"Assignments","count":5,"weight":20},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "The total points collected from the midterm and quiz(zes) should be at least 20% of the total contribution of the midterm and quiz(zes).",
+        "weekly": [
+          "Introduction to digital signal processing and its applications. Review of discrete signals and systems, discrete-time Fourier transform and z-transform",
+          "Digital processing of analog signals; sampling and interpolation",
+          "Vector space framework for signals and linear systems",
+          "Signal space, basis functions, signal decompositions, approximations",
+          "Discrete Fourier Transform (DFT)",
+          "Computation and applications of DFT",
+          "FIR and IIR filter design",
+          "Continuous and discrete wavelet transform",
+          "Continuous and discrete wavelet transform",
+          "Short-time Fourier transform",
+          "Sampling rate change by digital processing",
+          "Random signals; autocorrelation and power spectral density; stationarity and ergodicity.",
+          "Quantization and its effects",
+          "Introduction to signal restoration in the presence of noise, Wiener filter"
+        ],
+        "textbooks": [
+          "Required - Textbook: Signal Processing for Communications, P. Prandoni and M. Vetterli, 2008, EPFL Press",
+          "Recommended - Textbook: Foundations of Signal Processing, M. Vetterli, M. Kovacevic and V. Goyal , 2013, Cambridge University Press",
+          "Recommended - Textbook: Dsicrete-Time Signal Processing, A. V. Oppenheim and R. W. Schafer, 2013, Pearson New International Edition, 3rd edition, Pearson"
+        ],
+        "outcomes": [
+          "Understanding and utilization of the Fourier transform and the z-transform.",
+          "Understanding of sampling, interpolation and related theorems and their applications.",
+          "Understanding and utilization of vector space framework for signals and linear systems.",
+          "Ability to implement analog systems using discrete-time processing; understanding of different FIR and IIR filters and their implementations.",
+          "Ability to design finite extent impulse (FIR) and infinite extent impulse response (IIR) filters.",
+          "Understanding of Discrete Fourier Transform (DFT), Fast Fourier Transform (FFT) and ability to utilize them.",
+          "Basic understanding of wavelets and short-time Fourier transform.",
+          "Acquaintance with multirate signal processing and time-frequency representations.",
+          "Understanding of various inverse filtering techniques; statistical and probabilistic signal processing techniques; Wiener filter.",
+          "Utilization of statistical techniques to understand the quantization effects on filtering."
+        ],
+        "ectsWorkloadTotal": 194,
+        "prerequisiteText": "EEE 321 and MATH 255",
+        "fetchedAt": "2026-12-07T16:06:54.072Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 429": {
+    "sections": {"1":"3de0e6906b"},
+    "variants": {
+      "3de0e6906b": {
+        "coordinator": "Orhan Aytür",
+        "assessments": [
+          {"type":"Midterm exam 1","label":"","count":1,"weight":30},
+          {"type":"Final exam","label":"","count":1,"weight":15},
+          {"type":"Quizzes","label":"","count":1,"weight":20},
+          {"type":"Midterm exam 2","label":"","count":1,"weight":35}
+        ],
+        "fzText": "- At least 70% attendance, based on random sampling. - At least a grade of 35/100 from an unweighted average of two midterm exams.",
+        "weekly": [
+          "Photons. Standing-wave and traveling-wave electromagnetic modes. Mode amplitude, mode energy.",
+          "Overview of quantum mechanics. Quantum states and measurement of observables. Quantization of the electromagnetic field.",
+          "Properties of photons and photon streams. Quantum states of light.",
+          "Atomic systems and enegy levels.",
+          "Interaction of electromagnetic modes with atomic systems. Spontaneous emission, absorption, stimulated emission.",
+          "Blackbody radiation. Atomic rate equations.",
+          "Principles of light amplifiers. Gain and gain saturation.",
+          "Resonators and optical feedback.",
+          "Principles of lasers.",
+          "Properties of lasers. Mode-locking.",
+          "Semiconductors. Photonic interactions in semiconductors.",
+          "Semiconductor lasers and laser amplifiers.",
+          "Semiconductor photodetectors.",
+          "Introduction to elecro-optics and nonlinear optics."
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Photonics, Saleh & Teich, 2nd Ed., 2007, Wiley"],
+        "outcomes": [
+          "Develop a basic understanding of quantum mechanical systems. Understand the principles of quantum measurement and the quantization of electromagnetic fields. Develop an understanding of number states, coherent states, and thermal light. Perform basic calculations regarding photon statistics.",
+          "Develop an understanding of atomic and molecular energy levels and thermal equilibrium occupancy statistics.",
+          "Calculate rates of spontaneous emission, absorption, and stimulated emission, using transition cross-sections and lineshape functions.",
+          "Calculate steady-state poulation dynamics in pumped atomic systems.",
+          "Calculate the gain coefficient and saturation properties of laser materials.",
+          "Calculate the output power and other porperties of various lasers. Describe properties of fundamental laser systems. Calculate properties of pulsed lasers.",
+          "Calculate carrier concentrations in semiconductor materials under various injection conditions. Calculate the rates of spontaneous emission, absorption, and stimulated emission in semiconductor materials.",
+          "Calculate properties of semiconductor laser amplifiers and lasers.",
+          "Calculate properties of semiconductor detectors."
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "EEE 351",
+        "fetchedAt": "2026-12-07T16:06:54.473Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 431": {
+    "sections": {"1":"9fe5d2cafd"},
+    "variants": {
+      "9fe5d2cafd": {
+        "coordinator": "Sinan Gezici",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Quiz","label":"Quiz","count":3,"weight":30},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":35},
+          {"type":"Project","label":"MATLAB Projects","count":2,"weight":10}
+        ],
+        "fzText": "To qualify for the final exam (to avoid FZ), both of the following conditions must be met: (1) Total of three quizzes and midterm is at least 20 (out of 55). (2) Matlab based projects are completed satisfactorily.",
+        "weekly": [
+          "Communications overview",
+          "Digital Representation of Sources",
+          "Digital Representation of Sources",
+          "Digital Representation of Sources",
+          "Analog Communications",
+          "Random Processes",
+          "Random Processes",
+          "Random Processes",
+          "Linear Modulation",
+          "Linear Modulation",
+          "Linear Modulation",
+          "Linear Modulation",
+          "Capacity and Reliable Transmission",
+          "Capacity and Reliable Transmission"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Digital Communication Systems, T. M. Duman, 2025, Cambridge University Press"],
+        "outcomes": [
+          "Develop understanding of measure of information and concept of entropy; learn about lossless and lossy data compression algorithms and their implementation",
+          "Use concept from random processes to model noise in communication systems; apply basic mathematical principles to quantify its effects",
+          "Develop fundamental understanding of how digital information can be transmitted over noisy channels; analyze communication systems",
+          "Quantify the fundamental limits of communication over noisy channels and learn about different channel coding techniques to approach these limits",
+          "Conduct computer simulations to study different aspects of digital communications and to implement different algorithms; Report on the results"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "EEE 321 and MATH 255",
+        "fetchedAt": "2026-12-07T16:06:54.874Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 432": {
+    "sections": {"1":"8b2b224eef"},
+    "variants": {
+      "8b2b224eef": {
+        "coordinator": "Melih Baştopçu",
+        "assessments": [
+          {"type":"Project","label":"Project","count":3,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10}
+        ],
+        "fzText": "None.",
+        "weekly": [
+          "Review of digital modulation, and channel capacity",
+          "Linear modulation with memory",
+          "Channel coding: linear block codes",
+          "Channel coding: convolutional codes",
+          "Channel coding: convolutional codes",
+          "Synchronization: carrier phase and frequency estimation, time synchronization",
+          "Synchronization: carrier phase and frequency estimation, time synchronization",
+          "Bandlimited channels, intersymbol interference, power spectrum",
+          "Nyquist ISI free condition",
+          "Channel equalization",
+          "Wireless channel characterization",
+          "Digital transmission through fading channels, diversity techniques",
+          "Diversity techniques, multiple antenna systems",
+          "Multicarrier modulation and OFDM"
+        ],
+        "textbooks": ["Required - Textbook: Digital Communications, John G. Proakis and Masoud Salehi, 2008 / 5th edition, McGraw Hill"],
+        "outcomes": [
+          "Review basic digital modulation techniques; develop an understanding of linear modulation with memory",
+          "Investigate different ways of synchronization and timing recovery for digital communication systems",
+          "Develop models for bandlimited channels and channel equalization algorithms required for signaling over these channels",
+          "Recognize orthogonal frequency division multiplexing as a way to transmit over dispersive channels; determine parameters of OFDM systems according to specific channel characteristics",
+          "Model wireless channels as time varying multipath channels; classify transmission schemes based on multipath and rapidity of channel variations",
+          "Analyze performance of digital modulation techniques over wireless channels",
+          "Simulate digital communication systems under different assumptions; implement as examples timing recovery and synchronization algorithms, channel equalization algorithms, etc."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "EEE 431",
+        "fetchedAt": "2026-12-07T16:06:55.271Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 443": {
+    "sections": {"1":"6686677c1e"},
+    "variants": {
+      "6686677c1e": {
+        "coordinator": "Tolga Çukur",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz Average","count":1,"weight":25},
+          {"type":"Homework","label":"Tutorial Average","count":1,"weight":15},
+          {"type":"Project","label":"Project Assignment 1","count":1,"weight":10},
+          {"type":"Project","label":"Project Assignment 2","count":1,"weight":10},
+          {"type":"Project","label":"Project Assignment 3","count":1,"weight":10},
+          {"type":"Project","label":"Final Project","count":1,"weight":30}
+        ],
+        "fzText": "All in-class and take-home assignments should be completed and submitted. Grades, except the final exam, should justify a letter grade of D or better. (Note that meeting this criterion does not guarantee that you will eventually pass the course. Your letter grade still depends on your overall performance including the final.)",
+        "weekly": [
+          "Primer on Linear Algebra, Probability and Optimization for Machine Learning / Introduction to Neural Networks (NNs)",
+          "Neurons: Biophysical and Mathematical Models",
+          "Neural Network Structures: Perceptrons",
+          "Learning Algorithms: Supervised, Unsupervised, Reinforcement Learning",
+          "Training Single Layer NNs",
+          "Training Multilayer NNs: Back Propagation, Empirical Risk Minimization",
+          "Optimization Methods and Generalization",
+          "Recurrent Neural Networks (RNNs): BP Through Time, LSTM",
+          "Restricted Boltzmann Machines (RBMs): Contrastive Divergence",
+          "Autoencoders: Denoising, Contractive, Stacked NNs",
+          "Deep Learning: Deep Autoencoders, Deep Belief Networks",
+          "Vision Models: Convolutional and Transformer Networks for Computer Vision",
+          "Language Models: RNNs and Transformers for Natural Language Processing",
+          "Generative Modeling: Adversarial Models, Variational Models, Diffusion Probabilistic Models"
+        ],
+        "textbooks": [
+          "Required - Textbook: Deep Learning, Ian Goodfellow and Yoshua Bengio and Aaron Courville, 2016, The MIT Press",
+          "Recommended - Textbook: Neural Networks and Learning Machines, Simon S. Haykin, 2009, Upper Saddle River: Pearson Education",
+          "Recommended - Textbook: Introduction to Artificial Neural Systems, J. M. Zurada, 1992., West Pub. Co"
+        ],
+        "outcomes": [
+          "Understand the basic neuron structure, related mathematical neuron models and basic neural network models.",
+          "Understand the basisc of learning in neural systems, formulate various learning rules and investigate their properties",
+          "Understand the relation between dynamical systems and some neural network structures, utilize feedback control systems ideas to investigate their properties",
+          "Apply the neural network structures in solving some engineering problems"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "EEE 321 or EEE 391",
+        "fetchedAt": "2026-12-07T16:06:56.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 447": {
+    "sections": {"1":"c6cb7fa1ec"},
+    "variants": {
+      "c6cb7fa1ec": {
+        "coordinator": "Billur Barshan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz 1","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz 2","count":1,"weight":10}
+        ],
+        "fzText": "To attend the midterm exam and get a grade >=32.",
+        "weekly": [
+          "nomenclature, robot manipulators, kinematic chain, links, joints, actuators, degrees of freedom, overview of forward and inverse kinematics",
+          "rigid body transformations, properties of matrix transformations, translational, rotational, and scaling transformations, composite transformations",
+          "center of rotation, Euler angles, homogeneous coordinates and transformations, composite homogeneous transformation matrix",
+          "Denavit-Hartenberg representation (links, joints, and their parameters), arm matrix",
+          "kinematic chain examples, forward kinematics equations",
+          "inverse manipulator kinematics: methods of solution (numerical, closed-form)",
+          "examples to algebraic and geometric solutions, workspace (dexterous, reachable), 6-DOF manipulator solution",
+          "velocity kinematics and the Jacobian, derivation of the Jacobian, linear and angular velocity Jacobians, singularities",
+          "Midterm Exam",
+          "robot arm dynamics, forward and inverse dynamics, equivalent formulations, Lagrange-Euler formulation, equations of motion",
+          "Newton-Euler and Generalized d'Alambert formulations to robot arm dynamics, forward and backward recursive equations",
+          "planning of manipulator trajectories in joint space and Cartesian space, knot points, cubic spline trajectories, trajectories with polynomial segments, bounded deviations method",
+          "introduction to sensing, classification of sensors, time-of-flight range sensors (ultrasonic, laser-based ranging), triangulation systems, proximity sensing (inductive, capacitive, magnetic, ultrasonic, optical)",
+          "dead-reckoning systems (odometry, potentiometers, optical encoders, inertial sensing: gyroscopes, accelerometers, tilt sensors), multi-sensor data fusion"
+        ],
+        "textbooks": [
+          "Required - Textbook: Robot Modeling and Control , M.W. Spong, S. Hutchinson, and M. Vidyasagar , 2006, John Wiley",
+          "Recommended - Textbook: Introduction to Robotics, Analysis, Sytems, Applications , S. B. Niku , 2001, Pearson Education",
+          "Recommended - Textbook: Robotics: Control, Sensing, Vision, and Intelligence, K.S. Fu, R.C. Gonzalez, C.S.G. Lee, 1987 , McGraw-Hill"
+        ],
+        "outcomes": [
+          "understanding rigid body transformations, properties of matrix transformations, basic translational, rotational, and scaling transformations, formulating homogeneous transformation matrices and composite transformations.",
+          "understanding Denavit-Hartenberg (D-H) representation and identifying D-H parameters; deriving the forward kinematics equations of a robot arm; being able to design more complicated kinematic chains based on simple and basic modules such as the 3-D wrist and the planar arm.",
+          "determining the existence and the number of inverse kinematics solutions for a robot arm; finding inverse kinematics solutions of manipulators analytically and geometrically.",
+          "deriving equations of motion (dynamics equations) of manipulators using two equivalent approaches (Lagrange-Euler and Newton-Euler methods).",
+          "mastering different approaches to trajectory planning in Cartesian and joint spaces.",
+          "learning the characteristics and principles of operation of different sensing modalities for robots and applications of sensing in the field of robotics.",
+          "acquiring working knowledge of numerical tools such as MATLAB Robotics Toolbox.",
+          "using numerical tools to formulate and solve robotics problems with computers."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "(MATH 241 or (MATH 220 and MATH 240)) and PHYS 102",
+        "fetchedAt": "2026-12-07T16:06:56.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 448": {
+    "sections": {"1":"d2a11c9c9b"},
+    "variants": {
+      "d2a11c9c9b": {
+        "coordinator": "Muhammed Ömer Sayın",
+        "assessments": [
+          {"type":"Quiz","label":"Quizzes","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Project","label":"Individual Project","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and Probability Review",
+          "Markov Chains",
+          "Markov Decision Processes",
+          "Bellman Equation",
+          "Bellman Optimality Equation",
+          "Value Iteration & Policy Iteration",
+          "Monte Carlo Methods",
+          "Multi-armed Bandits",
+          "Stochastic Approximation",
+          "Temporal Difference Methods",
+          "Value Function Methods & Function Approximation",
+          "Policy Gradient Methods",
+          "Actor-Critic Methods",
+          "Project Demos"
+        ],
+        "textbooks": [
+          "Required - Textbook: Mathematical Foundation of Reinforcement Learning, Shiyu Zhao, 2025, Springer",
+          "Recommended - Textbook: Reinforcement Learning: An Introduction, Sutton and Barto, 2020/2nd Edition, MIT Press"
+        ],
+        "outcomes": [
+          "Ability to formulate a given engineering problem involving sequential decision-making within the dynamic programming framework",
+          "Ability to formulate a given engineering problem involving sequential decision-making under uncertainty and limited-model knowledge within the reinforcement learning framework",
+          "Ability to choose the right dynamic programming or reinforcement learning methods to solve the sequential decision-making problem formulated",
+          "Ability to implement dynamic programming and reinforcement learning methods, such as Q-learning and policy gradient, on modern software environments or programming languages",
+          "Demonstrate engineering skills by successfully implementing a complete project"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "(MATH 250 or MATH 255 or MATH 230) and (MATH 220 or MATH 224 or MATH 225 or MATH 241)",
+        "fetchedAt": "2026-12-07T16:06:56.874Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 452": {
+    "sections": {"1":"d50cfc43f4"},
+    "variants": {
+      "d50cfc43f4": {
+        "coordinator": "Vakur Ertürk",
+        "assessments": [
+          {"type":"Quiz","label":"Q","count":4,"weight":20},
+          {"type":"Final:Essay/written","label":"FN","count":1,"weight":32},
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":23},
+          {"type":"Project","label":"P","count":1,"weight":20},
+          {"type":"Homework","label":"HW","count":2,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to antennas and radiation",
+          "Electromagnetic fundamentals",
+          "Fundamentals of radiation",
+          "Fundamentals of radiation and far-field concept",
+          "Far-field calculations",
+          "Fundamental parameters of antennas; Additional Information: Field pattern, power pattern, half-power beamwidth, radiation density, radiation intensity",
+          "Fundamental parameters of antennas: Additional Information: Directivity, antenna efficiency, gain, equivalent circuits for receiving and transmitting antennas",
+          "Reciprocity, polarization, effective length and effective aperture",
+          "Friis transmission equation and radar cross section (RCS)",
+          "Introduction to antenna arrays",
+          "Array Theory: Additional Information: The concept of array factor",
+          "Array theory; Additional Information: Principle of pattern multiplication, uniform one-dimensional arrays",
+          "Array theory; Additional Information: More on one-dimensional arrays and two-dimensional arrays",
+          "Array theory; Additional Information: More on two-dimensional arrays and feed networks"
+        ],
+        "textbooks": ["Required - Textbook: Antenna Theory, C. A. Balanis , 2016/4 , John Wiley & Sons","Recommended - Textbook: Antenna Theory and Design , W. L. Stutzman and G. A. Thiele , 2012/3 , John Wiley & Sons"],
+        "outcomes": [
+          "Demonstrate an awareness of basic antenna parameters.",
+          "Demonstrate an awareness of the far-field concept and to be able to calculate the radiation pattern and gain of simple and basic antennas.",
+          "Construct a mathematical model for transmitting and receiving antennas, as well as the wave propagation between them.",
+          "Demonstrate an awareness of array theory",
+          "To be able to formulate the radiation pattern and gain of linear and planar arrays",
+          "To be able to design a basic antenna (usually dipole, loop, patch)",
+          "To be able to understand the requirements of antenna engineering in industry"
+        ],
+        "ectsWorkloadTotal": 188,
+        "prerequisiteText": "EEE 351",
+        "fetchedAt": "2026-12-07T16:06:57.284Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 473": {
+    "sections": {"1":"f72afc3c71"},
+    "variants": {
+      "f72afc3c71": {
+        "coordinator": "Emine Ülkü Sarıtaş",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":15},
+          {"type":"Quiz","label":"","count":3,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":25}
+        ],
+        "fzText": "Each student must work on and turn in all HW assignments and project-related submissions.",
+        "weekly": [
+          "Introduction - Overview of Medical Imaging Modalities",
+          "Signals and Systems",
+          "Image Quality",
+          "X-ray",
+          "X-ray",
+          "Computed Tomography",
+          "Computed Tomography",
+          "Magnetic Resonance Imaging",
+          "Magnetic Resonance Imaging",
+          "Nuclear Medicine Imaging",
+          "Nuclear Medicine Imaging",
+          "Magnetic Particle Imaging",
+          "Magnetic Particle Imaging",
+          "Ultrasound"
+        ],
+        "textbooks": ["Required - Textbook: Medical Imaging Signals and Systems, Prince & Links, 2/2014, Pearson","Recommended - Textbook: Principles of Magnetic Resonance Imaging, Dwight G. Nishimura, Lulu"],
+        "outcomes": [
+          "Demonstrate knowledge on basic operation principles of medical imaging techniques",
+          "Demonstrate knowledge on basic operation principles of ultrasound imaging",
+          "Demonstrate knowledge on basic operation principles of X-ray and CT imaging",
+          "Demonstrate knowledge on basic operation principles of PET and SPECT imaging",
+          "Demonstrate knowledge on basic operation principles of MRI imaging",
+          "Ability to learn a new medical imaging technique",
+          "Demonstrate knowledge enough to develop an advanced medical imaging technique"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "EEE 321",
+        "fetchedAt": "2026-12-07T16:06:57.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 485": {
+    "sections": {"1":"e7364f69df"},
+    "variants": {
+      "e7364f69df": {
+        "coordinator": "Cem Tekin",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Quiz","label":"Problem sets + Quiz","count":4,"weight":20},
+          {"type":"Term project","label":"Multi-phase term project","count":1,"weight":20}
+        ],
+        "fzText": "All project reports should be completed and submitted on time. No disciplinary penalty related with the course. The total points collected from the midterm and quizzes should be at least 20% of the total contribution of the midterm and quizzes.",
+        "weekly": [
+          "Probability review for machine learning and data science (random variables, random vectors, Bayes rule, independence, law of large numbers, concentration inequalities",
+          "Bayesian and frequentist machine learning (credible intervals, confidence intervals) and their use in data science",
+          "Linear regression, ordinary least squares",
+          "Ridge regression, lasso, Bayesian linear regression",
+          "Generalized linear models",
+          "Perceptron, neural networks and backpropagation",
+          "Blind signal separation",
+          "Probabilistic clustering, mixture of Gaussians and expectation maximization",
+          "Feature extraction and feature selection",
+          "Inference and learning in graphical models",
+          "Naive Bayes, Restricted Boltzmann Machines, Contrastive Divergence",
+          "Deep learning",
+          "Reinforcement learning",
+          "Online learning"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The elements of statistical learning, T. Hastie, R. Tibshirani, J. Friedman, 2003, Springer",
+          "Recommended - Textbook: An introduction to statistical learning, James G, Witten D, Hastie T, Tibshirani R., 2013, Springer",
+          "Recommended - Textbook: Machine learning: A probabilistic perspective, Murphy, Kevin P, 2012, MIT Press",
+          "Recommended - Textbook: Probabilistic graphical models: principles and techniques, Koller, Daphne, and Nir Friedman, 2009, MIT press",
+          "Recommended - Textbook: Pattern Recognition and Machine Learning, Christopher M. Bishop, 2011, Springer"
+        ],
+        "outcomes": [
+          "Ability to apply probability and linear algebra knowledge to analyze the performance of statistical learning algorithms.",
+          "Ability to train and test machine learning algorithms on a given dataset.",
+          "Ability to implement machine learning algorithms on modern software environments or programming languages.",
+          "Demonstrate engineering skills by successfully implementing a complete project."
+        ],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": "(MATH 255 or MATH 230 or MATH 260) and (MATH 241 or MATH 225 or MATH 220 or MATH 224)",
+        "fetchedAt": "2026-12-07T16:06:58.073Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 491": {
+    "sections": {"1":"962f85bd1c"},
+    "variants": {
+      "962f85bd1c": {
+        "coordinator": "Mehmet Alper Kutay",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10},
+          {"type":"Term project","label":"","count":1,"weight":35},
+          {"type":"Lab work","label":"","count":1,"weight":15},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Lecture: Introduction to EEE491, discussion on the project, requirements. Speech Recognition. Introduction to FPGA, FPGA Design Flow. Lab: Identification of the groups. Introduction to FPGAs. Discussion on system components, presentation of Basys-3 board and “Using the Vivado Design Suit”. All lab assignments.",
+          "Lecture: Circuit design, Amplifier circuits, Operational Amplifier. Low-pass, high-pass, band-pass filters. Lab: Study of lab assignments.",
+          "Lecture: Finite-State Machines (FSM), FSM state-transition diagrams. VHDL practice, variable vs. signal assignments. Lab: Study of lab assignments and Lab-DEBUG assignment demonstration",
+          "Lecture: VHDL practice. Noise on PCB layout, coupling R, L, C. Lab: Study of lab assignments and Lab-ADC assignment demonstration",
+          "Lecture: VHDL practice on FSM. FPGA Design Implementation. Lab: Study of lab assignments and Lab-WINDOW assignment demonstration",
+          "Lecture: Quantization, Sampling, Aliasing, A/D conversion, ADC datasheet, SPI interface. Lab: Study of lab assignments.",
+          "Lecture: Introduction to FFT IP block. Lab: Study of lab assignments and Lab-PCB assignment demonstration",
+          "Lecture: Configuration of FFT IP block. Lab: Study of lab assignments and Lab-CTRL assignment demonstration",
+          "Lecture: Linear Time-Invariant Systems, Fast Fourier Transform, Discrete Time Fourier Transform, Discrete Fourier Transform, Spreading of energy (leakage) and time-domain windowing Lab: Study of lab assignments and Lab-FFT assignment demonstration",
+          "Lecture: Product Development, System Engineering Lab: Study of lab assignments and Lab-MATLAB assignment demonstration tests.",
+          "Lecture: Process V-model, System Modeling. Lab: Study of lab assignments and Lab-MEL assignment demonstration",
+          "Lecture: Requirements Engineering, Testing (Verification and Validation) Lab: Study of lab assignments and Lab-DCT assignment demonstration",
+          "Lecture: Project Management Lab: Study of lab assignments and Lab-COMPARE assignment demonstration",
+          "Lecture: System on Chip by FPGA, Embedded systems, FPGA SoC architecture examples, FPGA technology Lab: Study of lab assignments."
+        ],
+        "textbooks": ["Recommended - Software: MATLAB, Xilinx Vivado, LT-Spice","Recommended - Reading: Properties of sound signals and speech recognition.","Recommended - Lecture Notes:"],
+        "outcomes": [
+          "Conduct lab experiments in preparation for the term project; demonstrate and report on the results obtained",
+          "Develop mathematical models and conduct analysis for complex engineering problems,",
+          "Design and implement a complete electrical and electronics engineering system involving multi-disciplinary work as a team"
+        ],
+        "ectsWorkloadTotal": 194,
+        "prerequisiteText": "EEE 212 and EEE 313 and EEE 321",
+        "fetchedAt": "2026-12-07T16:06:58.466Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 492": {
+    "sections": {"1":"870e080326"},
+    "variants": {
+      "870e080326": {
+        "coordinator": "Sinan Gezici",
+        "assessments": [
+          {"type":"Project","label":"Project","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Review of research project goals",
+          "Review of student's proposed work plan",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student progress.",
+          "Review of student report.",
+          "Review of student report.",
+          "Review of student presentation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "an ability to apply knowledge of mathematics, science, and engineering",
+          "an ability to identify, formulate, and solve engineering problems",
+          "an ability to effectively present project results as a written report.",
+          "An abilitiy to conduct diverse surveys on a technical area.",
+          "An ability to use the techniques, skills, and modern engineering tools necessary for engineering practice."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "EEE 212 and EEE 313 and EEE 321",
+        "fetchedAt": "2026-12-07T16:06:58.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 494": {
+    "sections": {"1":"87917afcc7","2":"87917afcc7"},
+    "variants": {
+      "87917afcc7": {
+        "coordinator": "Mehmet Alper Kutay",
+        "assessments": [
+          {"type":"Company Mentor Evaluations","label":"","count":2,"weight":10},
+          {"type":"Academic Mentor Evaluations","label":"","count":2,"weight":10},
+          {"type":"Oral presentation","label":"Progress and Committee Presentations","count":4,"weight":10},
+          {"type":"Project Report","label":"","count":2,"weight":20},
+          {"type":"Laboratory Interview","label":"Project TA Evaluation","count":2,"weight":20},
+          {"type":"Project Progress","label":"","count":2,"weight":20},
+          {"type":"Interview","label":"Course Coordinator Evaluation","count":2,"weight":10}
+        ],
+        "fzText": "None, as there is no final exam. This is a project course.",
+        "weekly": [
+          "Lab Interviews",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Lab Work and Seminars",
+          "Lab Work and Seminars",
+          "Third Committee Meeting Presentations and Lab Work",
+          "Third Committee Meeting Presentations, Lab Work and CM3 Report Submission",
+          "Lab Work and Seminars",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Progress Presentations, Lab Interviews and Lab work",
+          "Fourth Committee Meeting Presentations and Lab Work",
+          "Fourth Committee Meeting Presentations, Lab Work and CM4-Final Report Submission"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Design systems or components to meet the project requirements within realistic constraints.",
+          "Implement individual designs and analyze their performance based on simulated and real measurements.",
+          "Integrate individual subsystems and components to build an overall system.",
+          "Conduct presentations and demos on results of a project work.",
+          "Prepare status reports on a project."
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "EEE 493",
+        "fetchedAt": "2026-12-07T16:06:59.266Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 495": {
+    "sections": {"1":"f85f4bb633"},
+    "variants": {
+      "f85f4bb633": {
+        "coordinator": "Mehmet Alper Kutay",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Project Proposal / Presentation","count":1,"weight":5},
+          {"type":"Papers(s)/Reports","label":"Product Specifications","count":1,"weight":7.5},
+          {"type":"Papers(s)/Reports","label":"Design Document/Presentation","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Test Plan","count":1,"weight":5},
+          {"type":"Project","label":"Final Presentations/Project Demo","count":1,"weight":27.5},
+          {"type":"Papers(s)/Reports","label":"Final Report","count":1,"weight":10},
+          {"type":"In-class participation","label":"Weekly Lab Reports/Progress Interviews","count":8,"weight":20},
+          {"type":"Performance","label":"Peer Evaluation","count":1,"weight":5}
+        ],
+        "fzText": "No requirements as there is no final exam",
+        "weekly": [
+          "Introduction, assignment of Project Proposal",
+          "Introduction to IoT, Project Proposal Review",
+          "Project Proposal Presentations",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Product Specification submission and Interviews",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Progress Interviews",
+          "Design Document Submission and Presentations",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Progress Interviews",
+          "Laboratory work, Progress Interviews, Test Plan submission",
+          "Final Presentations and Demo"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify a real world IoT based problem and/or need",
+          "Formulate a solution to the problem/need by specifying system/product requirements",
+          "Design system/product to meet given specifications/requirements within realistic constraints such as technic, economic, environmental, social, ethical, safety.",
+          "Implement the design on a hardware and test it against requirements/specifications by performing appropriate observations and measurements",
+          "Preparation of project documents and presentations",
+          "Effective participation in team work"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "EEE 491",
+        "fetchedAt": "2026-12-07T16:06:59.666Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 497": {
+    "sections": {"1":"b98e6cd0f9"},
+    "variants": {
+      "b98e6cd0f9": {
+        "coordinator": "Burak Soner",
+        "assessments": [
+          {"type":"Quiz","label":"","count":6,"weight":18},
+          {"type":"Homework","label":"","count":6,"weight":9},
+          {"type":"Lab work","label":"","count":6,"weight":36},
+          {"type":"Project","label":"","count":1,"weight":36},
+          {"type":"In-class participation","label":"","count":1,"weight":1}
+        ],
+        "fzText": "At least 75% attendance in lectures and 75% attendance in laboratory sessions, counted separately, is required.",
+        "weekly": [
+          "Course overview. Sampling, complex baseband (IQ), quantization, dynamic range, gain.",
+          "Spectral analysis of IQ data: DFT, PSD, spectrogram, windows. FIR/IIR, mixing, decimation. Amplitude and angle modulation (skim). Lab 1: recover a signal from an offline IQ capture.",
+          "RTL-SDR bring-up (streaming vs file, gain, clipping). Leakage, windows, and frequency estimation below the bin grid. Lab 2: estimate a tone frequency in noise.",
+          "Detection vs estimation. Cramer-Rao bound. Matched filter. Pulsed interference: energy detection, blanking.",
+          "Correlation and direct-sequence spreading. Lab 3: recover a live signal under pulsed interference.",
+          "Phase/frequency lock (PLL/FLL). Arrays and spatial combining.",
+          "Lab 4: known spreading sequence under a jammer. Optional: beamforming over multiple collaborating receivers.",
+          "Adaptive filtering. Tracking a moving interferer. Lab 5: recover a wide signal under a drifting tone.",
+          "Resolution limits. Interpolation vs subspace methods. Two tones inside one DFT bin.",
+          "Independent component analysis. Lab 6: remove a closely spaced interferer, then separate mixed audio sources.",
+          "Design-project case study (search then lock). Project mid-check.",
+          "Project work.",
+          "Project work.",
+          "Project work and demonstrations."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Discrete-Time Signal Processing, A. V. Oppenheim & R. W. Schafer",
+          "Recommended - Textbook: Digital Signal Processing: Principles, Algorithms, and Applications, J. G. Proakis & D. G. Manolakis",
+          "Recommended - Textbook: Fundamentals of Statistical Signal Processing, Vol. I: Estimation + Vol. II: Detection, S. M. Kay",
+          "Recommended - Textbook: Adaptive Filter Theory, S. Haykin",
+          "Recommended - Textbook: Matrix Computations, G. H. Golub & C. F. Van Loan",
+          "Recommended - Textbook: Fundamentals of Digital Communication, U. Madhow"
+        ],
+        "outcomes": [
+          "Implement core DSP algorithms in Python on measured and live signals.",
+          "Acquire and interpret complex baseband (IQ) data from an SDR, including sample rate, gain, and RF/IF mapping.",
+          "Detect a signal under noise or interference and estimate its parameters, reporting both the estimate and its spread.",
+          "Recover a signal of interest in time, frequency, code, or space, including adaptive filtering and statistical methods.",
+          "Design, document, and demonstrate a working DSP system on audio, video, or radio hardware."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "EEE 321 and MATH 255",
+        "fetchedAt": "2026-12-07T16:07:00.069Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 515": {
+    "sections": {"1":"654f409cf4"},
+    "variants": {
+      "654f409cf4": {
+        "coordinator": "Abdullah Atalar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Single stage amplifiers",
+          "Differential amplifiers",
+          "Current mirrors",
+          "Frequency response of amplifiers, Miller effect",
+          "Operational amplifiers",
+          "Slew rate, Power supply rejection",
+          "Stability and frequency compensation",
+          "Review of MOS Device Physics",
+          "Noise in amplifiers",
+          "Feedback",
+          "Bandgap references",
+          "Switched capacitor circuits",
+          "Nonlinearities, linearization",
+          "Offset"
+        ],
+        "textbooks": ["Required - Textbook: Design of Analog CMOS Integrated Circuits , Behzad Razavi , 2000, McGraw Hill"],
+        "outcomes": [
+          "Ability to mathematically analyze an analog CMOS discrete/integrated circuit using large-signal models and small-signal parameters.",
+          "Ability to use computer-aided-design tools for the analysis of analog CMOS discrete/integrated circuits",
+          "Ability to design an analog CMOS integrated circuit using computer-aided design tools satisfying the design-rules of the CMOS foundry",
+          "Ability to characterize a CMOS discrete circuit such as an OPAMP using laboratory measuring equipment",
+          "Ability to design the printed-circuit board suitable to use for an analog CMOS discrete circuit using computer-aided-design tools."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:00.466Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 521": {
+    "sections": {"1":"9d2b4fa266"},
+    "variants": {
+      "9d2b4fa266": {
+        "coordinator": "Orhan Arıkan",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Project","label":"","count":1,"weight":45}
+        ],
+        "fzText": "Submitting the project proposal.",
+        "weekly": [
+          "Introduction to radar systems. Basic radar functions",
+          "Radar signal models Radar Range Equation Radar cross section Range and angular resolution Distributed Targets Range Equation Volume and Area Target Range Equation",
+          "RCS of complex targets Statistical Models of RCS Swerling RCS models Noise and Signal to Noise Ratio Clutter and Jamming Doppler Shift",
+          "Spatial Doppler Shift Pulsed radar data acquisition Nyquist and fast time sampling Slow time sampling",
+          "Range and Doppler ambiguity Straddle loss Spatial and angular sampling I/Q Errors and correction Digital I/Q",
+          "Radar waveforms Matched filter Range Resolution Uncertainty principle Matched filtering moving targets Ambiguity function",
+          "Pulse burst waveform Pulse burst ambiguity function Pulse compression LFM waveform Delay sidelobe control",
+          "Strech processing Barker coded waveforms Polyphase codes MTI concept",
+          "Pulse cancellers Vector matched filter MTI matched filters Improvement factors",
+          "Pulsed Doppler processing DFT as a matched filter Ambiguity resolution techniques FMCW Radar",
+          "Detection concept Likelihood ratio test Noncoherent integration Albersheim's equation Detection of fluctuating targest Shinidman's equation",
+          "Binary integration CFAR concept",
+          "Array Signal Processing",
+          "Introduction to SAR Strip map SAR operation SAR autofocus Spotlight Mode SAR operation"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Radar Signal Processing , Mark Richards , McGraw-Hill"],
+        "outcomes": [
+          "An abilitiy to design radar systems to meet user specified operational goals.",
+          "An ability to analyze performance of a radar system with respect to classical radar performance metrics.",
+          "An ability to model radar returns in various operational environments"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:00.872Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 525": {
+    "sections": {"1":"83ecd7bc58"},
+    "variants": {
+      "83ecd7bc58": {
+        "coordinator": "Levent Onural",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Homework","label":"Several homeworks that may require programming","count":6,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Oral presentation","label":"A presentation about a selected topic from current issues","count":1,"weight":25}
+        ],
+        "fzText": "None.",
+        "weekly": [
+          "Introduction to course contents. Basics of random signals. AR, MA and ARMA models.",
+          "Vector spaces, inner product spaces, Hilbert spaces. Orthogonality.",
+          "Basis functions, sampling and discrete representation of analog signals. Recovery of signals from their samples.",
+          "Signal transforms: Fourier, Sine, Cosine, Haar, Hadamard, Karhunen-Loeve, etc., eigenanalysis",
+          "Wavelet transforms. Multirate signal processing. Up-sampling, down-sampling, polyphase filters.",
+          "Linear filtering. Toepliz matrices. Inverse operators and inversion techniques.",
+          "Iterative inversion methods. Projections onto convex sets (POCS).",
+          "Adaptive filtering, the LMS algorithm.",
+          "RLS (recursive least squares) algorithm.",
+          "Classical spectrum estimation methods. Model based spectrum estimation, Maximum Entropy method, Levinson-Durbin Algorithm.",
+          "Markov and hidden Markov models.",
+          "Introduction to signal compression",
+          "Introduction to multi-dimensional signals and processing",
+          "An overview of current research topics"
+        ],
+        "textbooks": ["Recommended - Textbook: Mathematical Methods and Algorithms for Signal Processing, Todd K. Moon and Wynn C. Stirling, Prentice Hall"],
+        "outcomes": [
+          "Ability to model signals and systems in both deterministic and stochastic framework",
+          "Be able to embed a practical signal processing problem in a vector space setting and use advanced linear algebra skills to conduct state of the art techniques.",
+          "Be able to access and search signal processing related journals; select, read, assess and interpret papers focusing around a defined current research topic; make an oral resentation on that selected research topic, based on the selected papers."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:01.268Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 529": {
+    "sections": {"1":"4e3725704f"},
+    "variants": {
+      "4e3725704f": {
+        "coordinator": "Orhan Aytür",
+        "assessments": [
+          {"type":"Midterm exam 1","label":"","count":1,"weight":30},
+          {"type":"Final exam","label":"","count":1,"weight":15},
+          {"type":"Quizzes","label":"","count":1,"weight":20},
+          {"type":"Midterm exam 2","label":"","count":1,"weight":35}
+        ],
+        "fzText": "- At least 70% attendance, based on random sampling. - At least a grade of 35/100 from an unweighted average of two midterm exams.",
+        "weekly": [
+          "Photons. Standing-wave and traveling-wave electromagnetic modes. Mode amplitude, mode energy.",
+          "Overview of quantum mechanics. Quantum states and measurement of observables. Quantization of the electromagnetic field.",
+          "Properties of photons and photon streams. Quantum states of light.",
+          "Atomic systems and enegy levels.",
+          "Interaction of electromagnetic modes with atomic systems. Spontaneous emission, absorption, stimulated emission.",
+          "Blackbody radiation. Atomic rate equations.",
+          "Principles of light amplifiers. Gain and gain saturation.",
+          "Resonators and optical feedback.",
+          "Principles of lasers.",
+          "Properties of lasers. Mode-locking.",
+          "Semiconductors. Photonic interactions in semiconductors.",
+          "Semiconductor lasers and laser amplifiers.",
+          "Semiconductor photodetectors.",
+          "Introduction to elecro-optics and nonlinear optics."
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Photonics, Saleh & Teich, 2nd Ed., 2007, Wiley"],
+        "outcomes": [
+          "Develop a basic understanding of quantum mechanical systems. Understand the principles of quantum measurement and the quantization of electromagnetic fields. Develop an understanding of number states, coherent states, and thermal light. Perform basic calculations regarding photon statistics.",
+          "Develop an understanding of atomic and molecular energy levels and thermal equilibrium occupancy statistics.",
+          "Calculate rates of spontaneous emission, absorption, and stimulated emission, using transition cross-sections and lineshape functions.",
+          "Calculate steady-state poulation dynamics in pumped atomic systems.",
+          "Calculate the gain coefficient and saturation properties of laser materials.",
+          "Calculate the output power and other porperties of various lasers. Describe properties of fundamental laser systems. Calculate properties of pulsed lasers.",
+          "Calculate carrier concentrations in semiconductor materials under various injection conditions. Calculate the rates of spontaneous emission, absorption, and stimulated emission in semiconductor materials.",
+          "Calculate properties of semiconductor laser amplifiers and lasers.",
+          "Calculate properties of semiconductor detectors."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:01.665Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 530": {
+    "sections": {"1":"fda60c09e7"},
+    "variants": {
+      "fda60c09e7": {
+        "coordinator": "Melih Baştopçu",
+        "assessments": [
+          {"type":"Project","label":"Project","count":3,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Review of digital modulation, and channel capacity",
+          "Linear modulation with memory",
+          "Channel coding: linear block codes",
+          "Channel coding: convolutional codes",
+          "Channel coding: convolutional codes",
+          "Synchronization: carrier phase and frequency estimation, time synchronization",
+          "Synchronization: carrier phase and frequency estimation, time synchronization",
+          "Bandlimited channels, intersymbol interference, power spectrum",
+          "Nyquist ISI free condition",
+          "Channel equalization",
+          "Wireless channel characterization",
+          "Digital transmission through fading channels, diversity techniques",
+          "Diversity techniques, multiple antenna systems",
+          "Multicarrier modulation and OFDM"
+        ],
+        "textbooks": ["Required - Textbook: Digital Communication, John G. Proakis and Masoud Salehi, 2008 / 5th edition, McGraw Hill"],
+        "outcomes": [
+          "Review basic digital modulation techniques; develop an understanding of linear modulation with memory",
+          "Investigate different ways of synchronization and timing recovery for digital communication systems",
+          "Develop models for bandlimited channels and channel equalization algorithms required for signaling over these channels",
+          "Recognize orthogonal frequency division multiplexing as a way to transmit over dispersive channels; determine parameters of OFDM systems according to specific channel characteristics",
+          "Model wireless channels as time varying multipath channels; classify transmission schemes based on multipath and rapidity of channel variations",
+          "Analyze performance of digital modulation techniques over wireless channels",
+          "Simulate digital communication systems under different assumptions; implement as examples timing recovery and synchronization algorithms, channel equalization algorithms, etc."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:02.066Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 539": {
+    "sections": {"1":"b917fd4c3f"},
+    "variants": {
+      "b917fd4c3f": {
+        "coordinator": "Sinan Gezici",
+        "assessments": [
+          {"type":"Homework","label":"Homework","count":4,"weight":10},
+          {"type":"Project","label":"Project","count":1,"weight":12},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":43}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, Bayesian hypothesis testing (HT)",
+          "Bayesian HT, Minimax HT",
+          "Neyman-Pearson HT, Composite HT",
+          "Composite HT",
+          "Signal detection in discrete time",
+          "Signal detection in discrete time",
+          "Advanced detection techniques",
+          "Bayesian parameter estimation",
+          "Non-random parameter estimation",
+          "Non-random parameter estimation",
+          "Maximum likelihood estimation",
+          "Maximum likelihood estimation",
+          "Kalman-Bucy filtering (if time)",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: An Introduction to Signal Detection and Estimation, H. Vincent Poor, 1994/2nd, Springer"],
+        "outcomes": [
+          "Construct a hypothesis testing problem; specify the probability distributions of the observations under each hypothesis; formulate optimal decision rules according to various criteria",
+          "Apply the Bayesian, minimax or Neyman-Pearson approaches to design optimal decision rules; assess the Bayes risk, minimax risk, detection probability, and false-alarm probability.",
+          "Apply detection theory for signal detection in discrete time; design optimal receiver structures",
+          "Construct a parameter estimation problem; specify the likelihood function; formulate optimal estimators according to various criteria",
+          "Design Bayesian estimator in presence of prior information; design minimum variance unbiased estimator or maximum likelihood estimation in absence of prior information"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:02.467Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 543": {
+    "sections": {"1":"706408e86c"},
+    "variants": {
+      "706408e86c": {
+        "coordinator": "Tolga Çukur",
+        "assessments": [],
+        "fzText": "All in-class and take-home assignments should be completed and submitted. Grades, except the final exam, should justify a letter grade of D or better. (Note that meeting this criterion does not guarantee that you will eventually pass the course. Your letter grade still depends on your overall performance including the final.)",
+        "weekly": [
+          "Primer on Linear Algebra, Probability and Optimization for Machine Learning / Introduction to Neural Networks (NNs)",
+          "Neurons: Biophysical and Mathematical Models",
+          "Neural Network Structures: Perceptrons",
+          "Learning Algorithms , Supervised, Unsupervised, Reinforcement Learning",
+          "Training Single Layer NNs",
+          "Training Multilayer NNs: Back Propagation, Empirical Risk Minimization",
+          "Optimization Methods and Generalization",
+          "Recurrent Neural Networks (RNNs): BP Through Time, LSTM",
+          "Restricted Boltzmann Machines (RBMs): Contrastive Divergence",
+          "Autoencoders: Denoising, Contractive, Stacked NNs",
+          "Deep Learning: Deep Autoencoders, Deep Belief Networks",
+          "Vision Models: Convolutional NNs for Computer Vision",
+          "Language Models: RNNs for Natural Language Processing",
+          "Generative Modeling: Adversarial Models, Variational Models, Diffusion Probabilistic Models"
+        ],
+        "textbooks": [
+          "Required - Textbook: Deep Learning, Ian Goodfellow and Yoshua Bengio and Aaron Courville, 2016, The MIT Press",
+          "Recommended - Textbook: Neural Networks : A Comprehensive Foundation, S. Haykin, 1999/2nd , Macmillan"
+        ],
+        "outcomes": [
+          "Understand the basic neuron structure, related mathematical neuron models and basic neural network models.",
+          "Understand the basisc of learning in neural systems, formulate various learning rules and investigate their properties",
+          "Understand the relation between dynamical systems and some neural network structures, utilize feedback control systems ideas to investigate their properties",
+          "Apply the neural network structures in solving some engineering problems"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:03.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 547": {
+    "sections": {"1":"2950d81e6c"},
+    "variants": {
+      "2950d81e6c": {
+        "coordinator": "Billur Barshan",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz 1","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz 2","count":1,"weight":10}
+        ],
+        "fzText": "To attend the midterm exam and get a grade >=32.",
+        "weekly": [
+          "nomenclature, robot manipulators, kinematic chain, links, joints, actuators, degrees of freedom, overview of forward and inverse kinematics",
+          "rigid body transformations, properties of matrix transformations, translational, rotational, and scaling transformations, composite transformations",
+          "center of rotation, Euler angles, homogeneous coordinates and transformations, composite homogeneous transformation matrix",
+          "Denavit-Hartenberg representation (links, joints, and their parameters), arm matrix",
+          "kinematic chain examples, forward kinematics equations",
+          "inverse manipulator kinematics: methods of solution (numerical, closed-form)",
+          "examples to algebraic and geometric solutions, workspace (dexterous, reachable), 6-DOF manipulator solution",
+          "velocity kinematics and the Jacobian, derivation of the Jacobian, linear and angular velocity Jacobians, singularities",
+          "Midterm Exam",
+          "robot arm dynamics, forward and inverse dynamics, equivalent formulations, Lagrange-Euler formulation, equations of motion",
+          "Newton-Euler and Generalized d'Alambert formulations to robot arm dynamics, forward and backward recursive equations",
+          "planning of manipulator trajectories, knot points, bounded deviations method, cubic spline trajectory, quaternions",
+          "introduction to sensing, classification of sensors, time-of-flight range sensors (ultrasonic, laser-based ranging), triangulation systems, proximity sensing (inductive, capacitive, magnetic, ultrasonic, optical)",
+          "dead-reckoning systems (odometry, potentiometers, optical encoders, inertial sensing: gyroscopes, accelerometers, tilt sensors), multi-sensor data fusion"
+        ],
+        "textbooks": [
+          "Required - Textbook: Robot Modeling and Control , M.W. Spong, S. Hutchinson, and M. Vidyasagar, 2006, John Wiley",
+          "Recommended - Textbook: Introduction to Robotics, Analysis, Sytems, Applications , S. B. Niku , 2001, Pearson Education",
+          "Recommended - Textbook: Robotics: Control, Sensing, Vision, and Intelligence , K.S. Fu, R.C. Gonzalez, C.S.G. Lee , 1987, McGraw-Hill"
+        ],
+        "outcomes": [
+          "understanding rigid body transformations, properties of matrix transformations, basic translational, rotational, and scaling transformations, formulating homogeneous transformation matrices and composite transformations.",
+          "understanding Denavit-Hartenberg (D-H) representation and identifying D-H parameters; deriving the forward kinematics equations of a robot arm; being able to design more complicated kinematic chains based on simple and basic modules such as the 3-D wrist and the planar arm.",
+          "determining the existence and the number of inverse kinematics solutions for a robot arm; finding inverse kinematics solutions of manipulators analytically and geometrically.",
+          "deriving equations of motion (dynamics equations) of manipulators using two equivalent approaches (Lagrange-Euler and Newton-Euler methods).",
+          "mastering different approaches to trajectory planning in Cartesian and joint spaces.",
+          "learning the characteristics and principles of operation of different sensing modalities for robots and applications of sensing in the field of robotics.",
+          "acquiring working knowledge of numerical tools such as MATLAB Robotics Toolbox.",
+          "using numerical tools to formulate and solve robotics problems with computers."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:03.673Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 548": {
+    "sections": {"1":"8177ebf6e4"},
+    "variants": {
+      "8177ebf6e4": {
+        "coordinator": "Muhammed Ömer Sayın",
+        "assessments": [
+          {"type":"Quiz","label":"Quizzes","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Project","label":"Individual Project","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and Probability Review",
+          "Markov Chains",
+          "Markov Decision Processes",
+          "Bellman Equation",
+          "Bellman Optimality Equation",
+          "Value Iteration & Policy Iteration",
+          "Monte Carlo Methods",
+          "Multi-armed Bandits",
+          "Stochastic Approximation",
+          "Temporal Difference Methods",
+          "Value Function Methods & Function Approximation",
+          "Policy Gradient Methods",
+          "Actor-critic Methods",
+          "Project Demos"
+        ],
+        "textbooks": ["Required - Textbook: Mathematical Foundation of Reinforcement Learning, Shiyu Zhao, 2025, Springer","Recommended - Textbook: Reinforcement Learning: An Introduction, Sutton and Barto"],
+        "outcomes": [
+          "Ability to formulate a given engineering problem involving sequential decision-making within the dynamic programming framework",
+          "Ability to formulate a given engineering problem involving sequential decision-making under uncertainty and limited-model knowledge within the reinforcement learning framework",
+          "Ability to choose the right dynamic programming or reinforcement learning methods to solve the sequential decision-making problem formulated",
+          "Ability to implement dynamic programming and reinforcement learning methods, such as Q-learning and policy gradient, on modern software environments or programming languages",
+          "Demonstrate engineering skills by successfully implementing a complete project"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:04.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 552": {
+    "sections": {"1":"e1c670139c"},
+    "variants": {
+      "e1c670139c": {
+        "coordinator": "Vakur Ertürk",
+        "assessments": [
+          {"type":"Quiz","label":"Q","count":4,"weight":20},
+          {"type":"Final:Essay/written","label":"FN","count":1,"weight":32},
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":23},
+          {"type":"Project","label":"P","count":1,"weight":20},
+          {"type":"Homework","label":"HW","count":2,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to antennas and radiation",
+          "Electromagnetic fundamentals",
+          "Fundamentals of radiation",
+          "Fundamentals of radiation and far-field concept",
+          "Far-field calculations",
+          "Fundamental parameters of antennas; Additional Information: Field pattern, power pattern, half-power beamwidth, radiation density, radiation intensity",
+          "Fundamental parameters of antennas; Additional Information: Directivity, antenna efficiency, gain, equivalent circuits for receiving and transmitting antennas",
+          "Reciprocity, polarization, effective length and effective aperture",
+          "Friis transmission equation and radar cross section (RCS)",
+          "Introduction to antenna arrays",
+          "Array Theory: Additional Information: The concept of array factor",
+          "Array theory; Additional Information: Principle of pattern multiplication, uniform one-dimensional arrays",
+          "Array theory; Additional Information: More on one-dimensional arrays and two-dimensional arrays",
+          "Array theory; Additional Information: More on two-dimensional arrays and feed networks"
+        ],
+        "textbooks": [
+          "Required - Textbook: Antenna Theory, C. A. Balanis, 2016/4, John Wiley & Sons",
+          "Recommended - Textbook: Antenna Theory and Design , W. L. Stutzman and G. A. Thiele , 2012/3 , John Wiley & Sons",
+          "Recommended - Textbook: Antennas and Radio Wave Propagation, Robert E. Collin, 1985/International Edition, McGrae w-Hill"
+        ],
+        "outcomes": [
+          "Demonstrate an awareness of basic antenna parameters.",
+          "Demonstrate an awareness of the far-field concept and to be able to calculate the radiation pattern and gain of simple and basic antennas.",
+          "Construct a mathematical model for transmitting and receiving antennas, as well as the wave propagation between them.",
+          "Demonstrate an awareness of array theory.",
+          "To be able to formulate the radiation pattern and gain of linear and planar arrays",
+          "To be able to design a basic antenna (usually dipole, loop, patch)",
+          "To be able to understand the requirements of antenna engineering in industry"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:04.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 560": {
+    "sections": {"1":"b09c827d6e"},
+    "variants": {
+      "b09c827d6e": {
+        "coordinator": "Ekmel Özbay",
+        "assessments": [
+          {"type":"Homework","label":"HWAvg","count":1,"weight":0},
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":30},
+          {"type":"Lab work","label":"CompHWAvg","count":4,"weight":20},
+          {"type":"Quiz","label":"QuizAvg","count":5,"weight":30},
+          {"type":"Term project","label":"TP","count":1,"weight":40}
+        ],
+        "fzText": "Attendance >75%",
+        "weekly": [
+          "Review of Maxwell’s equations, Light interaction with matter",
+          "Introduction to metal optics",
+          "Localized plasmons and surface plasmons",
+          "Plasmonic nanodevices and nanocircuits",
+          "Applications of plasmonics",
+          "Introduction to photonic crystals",
+          "1D and 2D photonic crystals",
+          "Introduction and review of quantum mechanics",
+          "Simple quantum mechanical problems",
+          "Review of basic semiconductor physics",
+          "Particle motion and effective mass, Fermi function and carrier statistics",
+          "Semiconductor junctions",
+          "Optical absorption and emission processes",
+          "Survey of advanced devices"
+        ],
+        "textbooks": ["Required - Textbook: Too many to list, will be announced in class"],
+        "outcomes": [
+          "Understand light interaction with matter from an electromagnetics perspective, understand oscillator models and apply to various different media such as dielectrics and metals",
+          "Understand concepts like plasmons, surface and local electron oscillations, surface plasmons and local plasmons",
+          "Learn about various practical applications of nanophotonic structures and devices based on photonic crystals and plasmonics",
+          "Gain intuition about light propagating in dielectric media, learn transfer matrix formalism (TMM); demonstrate the ability to design a code to calculate light propagation using TMM using a mathematical tool like Matlab",
+          "Understand electromagnetic wave and electron wave equations as eigenvalue problems; periodic boundary conditions, Bloch form and Bloch theorem, dispersion diagrams and concepts of photonic and electronic bands and band",
+          "Become proficient in using a commercial FDTD or FEM solver in analyzing and designing complex electromagnetic problems; complete a design experience",
+          "Understand fundamental limitations on modern electronic devices as scaling continues and learn about some materials and devices innovations to circumvent such limitations.",
+          "Understand fundamental limitations on modern photonic devices as scaling continues and learn about some materials and devices innovations to circumvent such limitations."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:04.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 573": {
+    "sections": {"1":"0a9c5a3424"},
+    "variants": {
+      "0a9c5a3424": {
+        "coordinator": "Emine Ülkü Sarıtaş",
+        "assessments": [
+          {"type":"Homework","label":"","count":4,"weight":15},
+          {"type":"Quiz","label":"","count":3,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":25}
+        ],
+        "fzText": "Each student must work on and turn in all HW assignments and project-related submissions.",
+        "weekly": [
+          "Introduction - Overview of Medical Imaging Modalities",
+          "Signals and Systems",
+          "Image Quality",
+          "X-ray",
+          "X-ray",
+          "Computed Tomography",
+          "Computed Tomography",
+          "Magnetic Resonance Imaging",
+          "Magnetic Resonance Imaging",
+          "Nuclear Medicine Imaging",
+          "Nuclear Medicine Imaging",
+          "Magnetic Particle Imaging",
+          "Magnetic Particle Imaging",
+          "Ultrasound"
+        ],
+        "textbooks": ["Required - Textbook: Medical Imaging Signals and Systems, Prince & Links, 2/2014, Pearson","Recommended - Textbook: Principles of Magnetic Resonance Imaging, Dwight G. Nishimura, Lulu"],
+        "outcomes": [
+          "Demonstrate knowledge on basic operation principles of medical imaging techniques",
+          "Demonstrate knowledge on basic operation principles of ultrasound imaging",
+          "Demonstrate knowledge on basic operation principles of X-ray and CT imaging",
+          "Demonstrate knowledge on basic operation principles of PET and SPECT imaging",
+          "Demonstrate knowledge on basic operation principles of MRI imaging",
+          "Ability to learn a new medical imaging technique",
+          "Demonstrate knowledge enough to develop an advanced medical imaging technique"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:05.283Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 585": {
+    "sections": {"1":"9841583119"},
+    "variants": {
+      "9841583119": {
+        "coordinator": "Cem Tekin",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":25},
+          {"type":"Quiz","label":"Problem Sets + Quiz","count":4,"weight":20},
+          {"type":"Term project","label":"Multi-phase term project","count":1,"weight":20},
+          {"type":"Research essay","label":"Research essay on a chosen topic","count":1,"weight":10}
+        ],
+        "fzText": "All project reports should be completed and submitted on time. No disciplinary penalty related with the course. The total points collected from the midterm and quizzes should be at least 20% of the total contribution of the midterm and quizzes.",
+        "weekly": [
+          "Probability review for machine learning and data science (random variables, random vectors, Bayes rule, independence, law of large numbers, concentration inequalities",
+          "Bayesian and frequentist machine learning (credible intervals, confidence intervals) and their use in data science",
+          "Linear regression, ordinary least squares",
+          "Ridge regression, lasso, Bayesian linear regression",
+          "Generalized linear models",
+          "Perceptron, neural networks and backpropagation",
+          "Blind signal separation",
+          "Probabilistic clustering, mixture of Gaussians and expectation maximization",
+          "Feature extraction and feature selection",
+          "Inference and learning in graphical models",
+          "Naive Bayes, Restricted Boltzmann Machines, Contrastive Divergence",
+          "Deep learning",
+          "Reinforcement learning",
+          "Online learning"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The elements of statistical learning, T. Hastie, R. Tibshirani, J. Friedman, 2003, Springer",
+          "Recommended - Textbook: An introduction to statistical learning, James G, Witten D, Hastie T, Tibshirani R, 2013, Springer",
+          "Recommended - Textbook: Machine learning: A probabilistic perspective, Murphy, Kevin P, 2012, MIT Press",
+          "Recommended - Textbook: Probabilistic graphical models: principles and techniques,, Koller, Daphne, and Nir Friedman, 2009, MIT Press",
+          "Recommended - Textbook: Pattern Recognition and Machine Learning, Christopher M. Bishop, 2011, Springer"
+        ],
+        "outcomes": [
+          "Ability to apply probability and linear algebra knowledge to analyze the performance of statistical learning algorithms.",
+          "Ability to train and test machine learning algorithms on a given dataset.",
+          "Ability to implement machine learning algorithms on modern software environments or programming languages.",
+          "Demonstrate engineering skills by successfully implementing a complete project.",
+          "Demonstrate research skills by writing a research essay on a topic in statistical learning"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:05.667Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 591": {
+    "sections": {"1":"1e5507c21e"},
+    "variants": {
+      "1e5507c21e": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [
+          {"type":"In-class attendance","label":"Attendance/Participation","count":6,"weight":100}
+        ],
+        "fzText": "A total of 6 seminars will be scheduled throughout the semester. Each student MUST attend all seminars in order to get a passing grade.",
+        "weekly": [
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Recognize current electrical and electronics engineering research topics; appreciate the broad spectrum of research taking place in the field",
+          "Identify common themes in different electrical engineering fields",
+          "Recognize various steps that goes into conducting a successful research project"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:06.065Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 592": {
+    "sections": {"1":"3689806145"},
+    "variants": {
+      "3689806145": {
+        "coordinator": "Erdinç Tatar",
+        "assessments": [],
+        "fzText": "A total of 6 seminars will be scheduled throughout the semester. Each student MUST attend all seminars in order to get a passing grade.",
+        "weekly": [
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date",
+          "Seminar will be announced 1 week before the seminar date"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Recognize current electrical and electronics engineering research topics; appreciate the broad spectrum of research taking place in the field",
+          "Identify common themes in different electrical engineering fields",
+          "Recognize various steps that goes into conducting a successful research project"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:06.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 603": {
+    "sections": {"1":"33acc5ce4a"},
+    "variants": {
+      "33acc5ce4a": {
+        "coordinator": "Vakur Ertürk",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"MT","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"FN","count":1,"weight":30},
+          {"type":"Special Homework(s)","label":"SH","count":2,"weight":15},
+          {"type":"Homework","label":"HW","count":7,"weight":35}
+        ],
+        "fzText": "Each student should attend at least 70% of the course lectures throughout the semester to qualify for the final exam.",
+        "weekly": [
+          "Introduction, Maxwell's equations, constitutive relations, classification of various media",
+          "Dielectrics, magnetics, polarization, permittivity, permeability",
+          "Wave equation and its solution in rectangular, cylindrical and spherical coordinate systems.",
+          "Wave propagation and polarization.",
+          "Reflection and transmission.",
+          "Auxiliary vector potentials, construction of solutions, and radiation and scattering equations.",
+          "Radiation and scattering equations, electromagnetic theorems.",
+          "Electromagnetic theorems and principles.",
+          "Rectangular waveguides.",
+          "Cylindrical waveguides.",
+          "Spherical transmission lines and cavities.",
+          "Scattering: Infinite line source cylindrical wave radiation",
+          "Scattering: plane wave scattering by planar surfaces, cylindrical wave transformations.",
+          "Scattering: spherical wave ortogonalities, transformations and theorems."
+        ],
+        "textbooks": [
+          "Required - Textbook: Advanced Engineering Electromagnetics, C. Balanis, 1989, Wiley",
+          "Recommended - Textbook: Electromagnetic Wave Theory, Kong,",
+          "Recommended - Textbook: Waves and Fields in Inhomogeneous Media, Chew,",
+          "Recommended - Textbook: Time Harmonic Electromagnetic Fields, Harrington,"
+        ],
+        "outcomes": [
+          "Understanding of time varying and time harmonic electromagnetic fields. Derivation of wave equation and solutions. Formulate wave propagation, reflection and transmission.",
+          "Develop auxiliary vector potentials, radiation and scattering equations. Understanding of Electromagnetic theorems and principles.",
+          "Formulation and solution of scattering problems. Numerical applications."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:06.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "EEE 634": {
+    "sections": {"1":"830cf8d808"},
+    "variants": {
+      "830cf8d808": {
+        "coordinator": "Recep Can Yavaş",
+        "assessments": [
+          {"type":"Homework","label":"Homework","count":7,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction. Probability theory recap. Entropy, mutual information, and KL divergence.",
+          "Entropy, mutual information, and KL divergence cont’d. Jensen’s inequality. Data processing inequality. Fano’s inequality.",
+          "Asymptotic equipartition property",
+          "Data compression. Shannon’s source coding theorem.",
+          "Variable-length source coding. Kraft’s inequality. Huffman codes.",
+          "Stationary sources, general AEP.",
+          "Capacity of discrete memoryless channels.",
+          "Differential entropy and capacity of the additive Gaussian noise channel.",
+          "Parallel Gaussian channels, waterfilling.",
+          "Binary hypothesis testing and its asymptotics.",
+          "Large deviations theory. Sanov’s theorem.",
+          "Rate distortion theory, Introduction to network information theory.",
+          "Distributed source coding. Slepian-Wolf theorem.",
+          "Multiple access channels. Broadcast channels."
+        ],
+        "textbooks": ["Required - Textbook: Elements of Information Theory, Thomas M. Cover and Joy A. Thomas, second edition, 2006, Wiley"],
+        "outcomes": [
+          "Develop an understanding of entropy and mutual information as measures of information and connect them to source and channel coding problems",
+          "Model discrete sources and quantify the information they generate in terms of entropy function",
+          "Model channels probabilistically and calculate their capacity – the maximum amount of information that can be transmitted through channels in a reliable manner",
+          "Establish connections between information theory and other disciplines such as statistics and communications engineering",
+          "Learn about well-known source and channel coding methods"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:07.269Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

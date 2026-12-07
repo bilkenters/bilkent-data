@@ -1,4 +1,46 @@
 {
+  "FA 102": {
+    "sections": {"1":"6e0f285d5a","2":"6e0f285d5a","3":"6e0f285d5a","4":"6e0f285d5a","5":"6e0f285d5a","6":"6e0f285d5a","7":"6e0f285d5a","8":"6e0f285d5a","9":"6e0f285d5a","10":"6e0f285d5a","11":"6e0f285d5a"},
+    "variants": {
+      "6e0f285d5a": {
+        "coordinator": "Ekin Bayrak",
+        "assessments": [
+          {"type":"Project","label":"Module 1: Workshops","count":1,"weight":25},
+          {"type":"Pre-jury","label":"Module 2: Pre-jury","count":1,"weight":15},
+          {"type":"Final","label":"Module 2: Final Jury","count":1,"weight":30},
+          {"type":"Performance","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":10}
+        ],
+        "fzText": "80% attendance is a must for the design studio. To qualify for the final jury, the student must have submitted and attended Module 2 Pre Jury. Students Who do not fulfill these requirements will receive an FZ grade. Students who do not submit their work for the Final Jury or do not attend the Final Jury will receive a failing grade (FX).",
+        "weekly": [
+          "Introduction: Aim and scope of the course / Warm-Up Project",
+          "Module 1: Spatial Dynamics (Workshop 1)",
+          "Module 1: Spatial Dynamics (Workshop 2)",
+          "Module 1: Spatial Dynamics (Workshop 3)",
+          "Module 1: Spatial Dynamics Project",
+          "Module 1: Spatial Dynamics Project",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Module 2: Spatial Design",
+          "Final Juries"
+        ],
+        "textbooks": ["Recommended - Textbook: Architecture: Form, Space, Order, Francis D.K. Ching, Wiley"],
+        "outcomes": [
+          "1. Equipped with basic design concepts such as space, proportion, scale, human dimensions and activities.",
+          "2.Design problem solving skills and the ability of achieving unique design solutions to abstract as well as real-life design problems that involve users, function and structure.",
+          "3. Work on a learning-by-doing basis and come up with creative and unique 2D and 3D solutions to abstract design problems."
+        ],
+        "ectsWorkloadTotal": 248,
+        "prerequisiteText": "FA 101",
+        "fetchedAt": "2026-12-07T16:07:07.663Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "FA 103": {
     "sections": {"1":"6a24d37d9f"},
     "variants": {
@@ -148,7 +190,7 @@
         "fetchedAt": "2026-11-30T16:04:58.383Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "FA 171": {
     "sections": {"1":"daca1d4d66","2":"daca1d4d66","3":"daca1d4d66","4":"daca1d4d66","5":"daca1d4d66","6":"daca1d4d66","7":"daca1d4d66","8":"daca1d4d66","9":"daca1d4d66"},
@@ -191,7 +233,7 @@
         "fetchedAt": "2026-11-30T16:04:59.985Z"
       }
     },
-    "fetched": ["1","2"]
+    "fetched": ["1","2","3","5","8"]
   },
   "FA 172": {
     "sections": {"1":"36451e1aff","2":"36451e1aff"},
@@ -319,7 +361,7 @@
     "fetched": ["1"]
   },
   "FA 211": {
-    "sections": {"1":"1e82b0c050"},
+    "sections": {"1":"1e82b0c050","2":"1e82b0c050"},
     "variants": {
       "1e82b0c050": {
         "coordinator": "Beata Zalewska Sladczyk",
@@ -366,7 +408,7 @@
     "fetched": ["1"]
   },
   "FA 212": {
-    "sections": {"1":"18c37a6c68","2":"18c37a6c68"},
+    "sections": {"1":"18c37a6c68"},
     "variants": {
       "18c37a6c68": {
         "coordinator": "Beata Zalewska Sladczyk",
@@ -673,6 +715,58 @@
     },
     "fetched": ["1"]
   },
+  "FA 332": {
+    "sections": {"1":"02bc0a0951"},
+    "variants": {
+      "02bc0a0951": {
+        "coordinator": "Serdar Bilici",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":50},
+          {"type":"Case study","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Participation in 75% of the classes Art Project or a Case Study",
+        "weekly": [
+          "⦁ Introduction to the idea of meeting Art and Science fields; Dedal and Ikar - Mythology inspired by nature and first technological attempts and art inspired by mythology",
+          "⦁ The journey to Renaissance - Leonardo da Vinci as a great scientist, constructor, anatomist and artist",
+          "⦁ From impressionism to pointillism - evolution or revolution.",
+          "⦁ When the Art gave up reflecting nature and begun creating its own reality. Introductory of the history of how paths of Art and technology intersected and how the joined forces begun the symbiotic relationship immersing within each other; Beginning of Photography and Cinematography.",
+          "⦁ Futurism - fascination by movement and speed, technical progress of the modern machine age, dynamism, energy, vitality and change.",
+          "⦁ Mobiles of Alexander Calder and Kinetic Art",
+          "⦁ Op Art - optical art.",
+          "⦁ Art and Science joint forces - introduction",
+          "⦁ Video Art, Digital Art, Light Art",
+          "⦁ Interactive Art, Virtual Reality",
+          "⦁ Art and Science - a continuation of the common journey",
+          "⦁ Art and Science - Follow-up",
+          "⦁ Art Therapy - Different Art Disciplines in the hands of psychologists; Art as a healing medium",
+          "⦁ Work on individual projects that will be the final ideas summarizing the course"
+        ],
+        "textbooks": [
+          "Required - Web Link: Deadalus and Ikarus",
+          "Recommended - Web Link: The Myth Of Daedalus And Icarus",
+          "Required - Web Link: Inventions of Leonardo da Vinci, Leonardo da Vinci net",
+          "Recommended - Web Link: 10 most extraordinary inventions of Leonardo da Vinci",
+          "Recommended - Web Link: Science and inventions of Leonardo da Vinci",
+          "Reccommended - Web Link: Impressionism, Pointyllism and Post-Impressionism, Google Arts",
+          "Required - Web Link: Pointillism Art Movement And Its Most Inspiring Artists, Widewalls Editorial",
+          "Required - Web Link: Divisionism (Pointillism), By Phillip Barcio, Ideel Art",
+          "Recommended - Web Link: Neo-Impressionism, THE ART STORY FOUNDATION",
+          "Recommended - Web Link: Pointillism, Wikipedia",
+          "Required - Web Link: Pointillism: 7 Things You Need to Know, Sotheby's",
+          "Required - Web Link:",
+          "Required - Web Link:",
+          "Required - Web Link:",
+          "Recommended - Web Link:"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:08.067Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "FA 390": {
     "sections": {"1":"9e8d5abbd3"},
     "variants": {
@@ -767,6 +861,49 @@
         "ectsWorkloadTotal": 150,
         "prerequisiteText": null,
         "fetchedAt": "2026-11-30T16:05:05.980Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 473": {
+    "sections": {"1":"7eaf9b3c3d"},
+    "variants": {
+      "7eaf9b3c3d": {
+        "coordinator": "Ardan Özmenoğlu",
+        "assessments": [
+          {"type":"Homework","label":"Essay","count":3,"weight":15},
+          {"type":"Presentations","label":"Presentation","count":3,"weight":15},
+          {"type":"In-class attendance","label":"Participation","count":1,"weight":15},
+          {"type":"Quiz","label":"Pop-up Quiz","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final Essay","count":1,"weight":30}
+        ],
+        "fzText": "Students must have attended 70% of the classes. In order to qualify the course, the student must have submitted three assignments and attended off campus visits (museums&galleries).",
+        "weekly": [
+          "Introduction to Contemporary Turkish Art",
+          "The Influence of Ottoman Art and Republican Era on Contemporary Turkish Art",
+          "Memory, Sequentiality, Simultaneity, Tradition and Feminism in Turkish Contemporary Art History",
+          "Case Studies: Contemporary Turkish Paintings & Sculptures",
+          "Field Studies: Ankara",
+          "Focusing on Museums, Institutions, Auctions, Art Fairs, Art Publications, Curators, Art Critics, Collectors",
+          "AI, Labor and Power; How do artists participate in these systems while simultaneously making them visible and subjecting them to critique?",
+          "Approaching the History of Contemporary Art in Turkey through the Art Works",
+          "Case Studies: Biennials and Fairs",
+          "Art Institutions and Markets (Guest Speaker will attend)",
+          "Revolutions in Contemporary Turkish Art; Art, Politics, Resistance and Scandals",
+          "Analyzing the Art works and the Artists",
+          "Conflicts, Fallouts, Discussions and Debates in Contemporary Turkish Art",
+          "Final Project"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "understand the influence of Ottoman Art and Republican Era on Contemporary Turkish Art",
+          "analyze Contemporary Turkish painting and sculpture",
+          "have a skill in tracing the historical developments of art institutions and the art market in Turkey",
+          "understand the current discussions and debates and be able to analyze their impact on Contemporary Turkish art"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:08.462Z"
       }
     },
     "fetched": ["1"]

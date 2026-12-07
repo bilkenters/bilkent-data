@@ -1,0 +1,184 @@
+{
+  "MAN 525": {
+    "sections": {"1":"815cedd39f"},
+    "variants": {
+      "815cedd39f": {
+        "coordinator": "Altan Pazarbaşı",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Paper Proposal","label":"","count":1,"weight":20},
+          {"type":"Presentations","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "The Theory of Finance Under Conditions of Certainty and Perfect Capital Markets",
+          "The Theory of Capital Market Equilibrium Under Uncertainty and Perfect Capital Markets: The Expected Utility Hypothesis",
+          "Stochastic Dominance",
+          "State Preference Theory",
+          "Mean Variance Analysis",
+          "Capital Asset Pricing Model",
+          "Midterm",
+          "Arbitrage Pricing Theory and Linear Factor Models",
+          "Option Pricing",
+          "Empirical Tests of Asset Pricing Models",
+          "Empirical Tests of Asset Pricing Models (continued)",
+          "Efficient Market Hypothesis",
+          "Efficient Market Hypothesis",
+          "Wrap up the semester Practice for Final Exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop an ability to understand, describe and discuss asset pricing theories in financial economics.",
+          "Develop an ability to analyse, interpret and question theoretical and empirical papers related to the theories .",
+          "Develop an ability to judge the value of the findings of the basic research papers by evaluating, reviewing and critiquing.",
+          "Produce a quality written research/analysis reports (Identify critical issues/questions, structure, persuasive and analytically rigorous and authentic) .",
+          "Deliver a quality presentation on a research paper (Level of preparedness and content, Mastery of the material that will be presented, clarity , creativity and handling questions ). o Authentic"
+        ],
+        "ectsWorkloadTotal": 154.25,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:24.873Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 592": {
+    "sections": {"1":"d6716e8ae9"},
+    "variants": {
+      "d6716e8ae9": {
+        "coordinator": "Rasim Serdar Kurdoğlu",
+        "assessments": [
+          {"type":"Project","label":"Project_Research Proposal","count":1,"weight":50},
+          {"type":"Verbal Presentation","label":"","count":1,"weight":26},
+          {"type":"Quiz","label":"","count":12,"weight":24}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and overview of the field",
+          "International Business",
+          "Motivation",
+          "Innovation Management",
+          "Decision-making",
+          "Leadership",
+          "Team Dynamics",
+          "Behavioral Ethics",
+          "Dynamic Capabilities",
+          "Emotions and Personality",
+          "Artificial Intelligence",
+          "Behavioral Strategy",
+          "Entrepreneurship",
+          "Presentation of research projects"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Having knowledge of some seminal theories and emprical studies within the field of management and organization.",
+          "Being able to analyze and criticize different theoretical views in the field.",
+          "Being able to conduct a literature review",
+          "Being able to understand gaps in the literature",
+          "Being able to engage in academic discussions"
+        ],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:25.268Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 605": {
+    "sections": {"1":"7fd1456ef0"},
+    "variants": {
+      "7fd1456ef0": {
+        "coordinator": "Saurabh Pandharinath Shinde",
+        "assessments": [
+          {"type":"Term project","label":"","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":45},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Term essay","label":"","count":1,"weight":5},
+          {"type":"Term essay","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "The Nature of Qualitative Research",
+          "The Theory-Method Link",
+          "Designing the Study & Quality of Interpretive Research",
+          "Ethnography",
+          "Data Collection: Historical, Archival, Material, Internet Accounts",
+          "Data Collection: Visual Data (images)",
+          "Data Collection: Observation (people & spaces)",
+          "Data Collection: Projective Techniques",
+          "Data Collection: Interviewing & Focus Groups",
+          "Analysis and Interpretation of Data I",
+          "Analysis and Interpretation of Data II",
+          "Analysis and Interpretation of Data III",
+          "Writing & Defending/Convincing"
+        ],
+        "textbooks": [
+          "Required - Textbook: Making Sense of Qualitative Data, Coffey and Atkinson, 1996, Sage",
+          "Required - Textbook: Writing ethnographic field notes, Emerson, et al, 1995, U of Chicago",
+          "Required - Textbook: Qualitative researching, Mason, 2002, Sage",
+          "Required - Textbook: Qualitative research design, MAxwell, 1996, Sage",
+          "Required - Textbook: The long interview, McCracken, 1988, Sage",
+          "Required - Textbook: Qualitative marketing research, Moisander and Valtonen, 2006, Sage"
+        ],
+        "outcomes": [
+          "Constructing a viable interpretive study design .",
+          "Collecting rich and insightful data using a variety of methods.",
+          "Analyzing and interpreting qualitative data.",
+          "Employing ethical and effective field practices.",
+          "Evaluating the quality (trustworthiness and dependability) of a study.",
+          "Grasping the epistemological bases of qualitative research.",
+          "Grasping the interrelatedness of theory and methodology.",
+          "Writing proposals and writing for publication."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:25.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 631": {
+    "sections": {"1":"35ea0fe7e3"},
+    "variants": {
+      "35ea0fe7e3": {
+        "coordinator": "Saurabh Pandharinath Shinde",
+        "assessments": [
+          {"type":"Paper Proposal","label":"Term Paper","count":1,"weight":50},
+          {"type":"Sketch problem","label":"Reflection on the weeks' articles","count":1,"weight":30},
+          {"type":"Performance","label":"Participation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "What is theory?",
+          "What constitutes theoretical contribution",
+          "Domains and development of marketing thought I",
+          "Domains and development of marketing thought II",
+          "Domains and development of marketing thought III",
+          "Domains and development of marketing thought IV",
+          "Theorizing marketing thought",
+          "Theoretical contributions in marketing strategy",
+          "Theoretical contributions in marketing channels",
+          "Theoretical contributions in pricing",
+          "Theoretical contributions in marketing communications",
+          "Theoretical contributions in services",
+          "Theoretical contributions in international marketing",
+          "Term paper presentations"
+        ],
+        "textbooks": ["Required - Reading: Journal articles"],
+        "outcomes": [
+          "1.Students will be able to describe, compare and critically discuss central theories in marketing.",
+          "2.Students will be able to demonstrate broad understanding of the role of theory in the research process.",
+          "3.Students will be able to analyze and synthesize relevant theories in marketing, and to use these to analyze empirical phenomena.",
+          "4.Students will be able to describe and utilize various theories that have been developed in marketing and allied disciplines such as economics, management, psychology, and sociology.",
+          "5.Students will be able to evaluate the significance of marketing theory in/for society.",
+          "6.Students will be able to apply theories to research problems in marketing, with the aim of writing a scholarly paper."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:26.069Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

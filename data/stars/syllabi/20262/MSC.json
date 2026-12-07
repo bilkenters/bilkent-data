@@ -1,0 +1,2477 @@
+{
+  "MSC 100": {
+    "sections": {"1":"33125ce499"},
+    "variants": {
+      "33125ce499": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Performance","label":"","count":1,"weight":100}
+        ],
+        "fzText": "Submit a proposal by the second week of the semester",
+        "weekly": [
+          "Determine repertoire with the course instructor and confirm the date and venue",
+          "Determine repertoire with the course instructor and confirm the date and venue by the end of the second week and submit a recital form.",
+          "Necessary personnel determined",
+          "Scores and parts obtained and distributed",
+          "Rehearsal schedule with accompanist and other personnel planned and approved by instructor.",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Concert"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Be able to prepare a recital at an appropriate artistic level sufficient to pass the faculty jury",
+          "student will demonstrate proper preparation for a recital performance including rehearsal and collaboration with other musicians, prepare pieces according to professionally accepted standards as appropriate, prepare recital program material and program notes in a timely manner."
+        ],
+        "ectsWorkloadTotal": 29,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:44.867Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 103": {
+    "sections": {"1":"bccaa9ffba"},
+    "variants": {
+      "bccaa9ffba": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Perform standard orchestral literature",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance.",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems"
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:45.274Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 104": {
+    "sections": {"1":"eb44fbb13f"},
+    "variants": {
+      "eb44fbb13f": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 103",
+        "fetchedAt": "2026-12-07T16:07:45.671Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 106": {
+    "sections": {"1":"bc7681e748"},
+    "variants": {
+      "bc7681e748": {
+        "coordinator": "Ülkemin Akbaş",
+        "assessments": [
+          {"type":"Homework","label":"","count":12,"weight":24},
+          {"type":"Quiz","label":"","count":2,"weight":16},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":30},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Diatonic Triads I and bass clef",
+          "Diatonic Triads II and bass clef",
+          "7th chords root position",
+          "7th chords inversions",
+          "Quiz",
+          "Singing diatonic melodies (treble and bass clef)",
+          "Singing diatonic melodies (treble and bass clef)",
+          "Midterm",
+          "Chromaticism I",
+          "Chromaticism II",
+          "Singing chromatic melodies I",
+          "Singing chromatic melodies II",
+          "Singing chromatic melodies III",
+          "Preparation for final exam"
+        ],
+        "textbooks": [],
+        "outcomes": ["Be able read music in treble and bass clefs","Be able to identify 7th chords and inversions","Be able to sing chromatic melodies in tune"],
+        "ectsWorkloadTotal": 100,
+        "prerequisiteText": "MSC 105",
+        "fetchedAt": "2026-12-07T16:07:46.071Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 110": {
+    "sections": {"1":"08a7682ee7","2":"08a7682ee7","3":"08a7682ee7","4":"08a7682ee7"},
+    "variants": {
+      "08a7682ee7": {
+        "coordinator": "Onur Türkmen",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Final","label":"Final Project","count":1,"weight":40},
+          {"type":"Homework","label":"","count":1,"weight":24},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":26}
+        ],
+        "fzText": "70% Attendance, minimum of 4 responses in Listening Journal and minimum of 10 points out of 26 in Midterm Exam",
+        "weekly": [
+          "Categories of Music Brief Definitions through history, concert venues, instrumentation, audience, performance practice etc., along with short examples. In an approximate chronological list: ● Ancient Music / Folk / Ethnic Music ● Classical Music ● Classical Turkish Music ● Jazz ● Pop ● Electronic Music Classical Music Pop Music (Club, dance, new genres, etc.) Homework: Writing an essay comparing the music given above, in terms of the relationship between the music and the listener.",
+          "Brief Genre Definitions Song, Concerto, Symphony, Opera, Oratorio, Cantata, Music Theater, Multi Media, Installation",
+          "Parameters of Music Brief Definitions and Examples: Rhythm, Tempo, Melody, Harmony and form",
+          "Song Concept, history and form Listening Examples: Medieval forme fix Madrigal Schubert Lied Hacı Arif Bey Jazz Standards Beatles Contemporary examples",
+          "Song (continued) Analyses Examples 19th Cent. Lied Beatles Jazz Standard Assignment – Essay – Popular music concert review.",
+          "Orchestra and its Instruments",
+          "General review for Midterm Examination",
+          "MIDTERM EXAMINATION",
+          "Symphony and Extended Composition Concept, history and form Listening Examples: Beethoven Symphony Extended Jazz/Big Band Composition Extended Rock Pieces",
+          "Concerto and Virtuosity Concept, history and form Listening Examples: Baroque Concerto 18th/19th Century examples Jazz Concerto New Music Concerto Virtuosity Rock Music and Virtuosity Assignment – Essay – Classical music concert review",
+          "Music and Drama Concept, history and genres Listening Examples: Handel Opera example Wagner Opera Example New Music Opera Example Rock Opera / Concept Album Example",
+          "Music and Drama Concept, history and genres Listening Examples: Handel Opera example Wagner Opera Example New Music Opera Example Rock Opera / Concept Album Example Assignment – Essay – Analytical Paper",
+          "Music and Dance Concept, history and genres Listening Examples: Baroque stylized dances Tchaikovsky Ballet Example Le Sacre du Printempts Funk – James Brown/Michael Jackson Examples",
+          "General Review for the Final Examination ."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The Enjoyment of Music, Machlis & Forney , Tenth Edition, W.W. Norton",
+          "Required - Textbook: Resonances: Engaging Music in Its Cultural Context, Esther M. Morgan-Ellis, 2020, University of North Georgia"
+        ],
+        "outcomes": [
+          "Analyze aural examples of a varied repertoire of music, representing diverse genres and cultures, by describing the uses of elements of music and expressive devices",
+          "Evaluate a performance , composition, arrangement, or improvisation by comparing it to similar or exemplary models",
+          "Classify by genre or style and by historical period or culture unfamiliar but representative aural examples of music and explain the reasoning behind their classification",
+          "Engage with music creatively by designing instruments and notation systems"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:46.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 112": {
+    "sections": {"1":"456d758ef1","2":"456d758ef1","3":"456d758ef1","4":"456d758ef1","5":"456d758ef1"},
+    "variants": {
+      "456d758ef1": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project Step 1","label":"","count":1,"weight":15},
+          {"type":"Project","label":"Project Step 2","count":1,"weight":15},
+          {"type":"Final Jury Presentation","label":"","count":1,"weight":60},
+          {"type":"In-class attendance","label":"Seminar Attendance","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Working with rhythms I: Rhythm as gesture",
+          "Working with rhythms II: Designing complex rhythmic structure: Polyrhythms, written out accelarando/ritardando",
+          "On simultaneity I: Musical textures: Homophony, Heterophony, Polyphony",
+          "On simultaneity II: Principles of counterpoint I",
+          "On simultaneity III: Principles of counterpoint II",
+          "Score study I",
+          "Score Study II",
+          "Advanced notational issues I",
+          "Advanced notational issues II",
+          "Project: Initial ideas",
+          "Project cont.",
+          "Project cont.",
+          "Project: Finishing up and score preperation",
+          "In-class presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to initiate and develop musical ideas in a short composition.",
+          "Able to work with different compositional techniques.",
+          "Able to apply basic motivic development in the compositions.",
+          "Able to compose music that is well written for the instruments",
+          "Able to notate compositions in a an clear way.",
+          "Demonstrate an acquaintance with the music of major 20th century composers.",
+          "Demonstrate a working knowledge of instrumentation.",
+          "Able to write a piece of music that demonstrates skills acquired during studies."
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "MSC 111",
+        "fetchedAt": "2026-12-07T16:07:49.263Z"
+      }
+    },
+    "fetched": ["1","2","3","5"]
+  },
+  "MSC 114": {
+    "sections": {"1":"611ae039b3"},
+    "variants": {
+      "611ae039b3": {
+        "coordinator": "Onur Yıldırım",
+        "assessments": [
+          {"type":"Homework","label":"Assignments","count":8,"weight":80},
+          {"type":"Project","label":"Final Project","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course | Physical and psychoacoustic aspects of instrumental sound production",
+          "Voice (Speech & Singing)",
+          "Flute",
+          "Clarinet, Saxophone",
+          "Oboe, Bassoon",
+          "Trumpet, Trombone, Horn, Tuba",
+          "Violin, Viola",
+          "Cello, Double Bass",
+          "Percussion (Unpitched)",
+          "Percussion (Unpitched, continued) | Percussion (Pitched)",
+          "Piano, Accordion, Synthesizer",
+          "Harp",
+          "Guitar (Classical and Electric)",
+          "Final Project Discussion"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Study of Orchestration 4th ed., Samuel Adler, 2016, W.W. Norton & Company",
+          "Recommended - Textbook: The Technique of Orchestration, Kennan, Kent W. and Grantham, Donald, 2001/6., Pearson",
+          "Recommended - Textbook: Orchestration, Piston, Walter, 1955, W. W. Norton & Company, Inc.",
+          "Recommended - Reading: Behind bars : the definitive guide to music notation, Gould, Elaine, 2011, Faber Music"
+        ],
+        "outcomes": [
+          "● Demonstrate theoretical, technical and practical knowledge, instrumentational and notational skills pertaining to the woodwind and brass instruments in following areas: structure and acoustical preconditions, historical evolution, members of corresponding instrumental family and their peculiarities, conventional and extended playing techniques, sound production and parts of instruments operative therein, properties of sounding, tessitura etc",
+          "● Devise original submissions on a weekly basis that demonstrate thorough knowledge of key ideas, instrumentation-practical and textural skills, ability to think up and formulate appropriate parts for individual instruments and their groupings, and engagement with material and visions presented in projects.",
+          "● Work progressively towards a deadline with regular partial submissions of an extensive project handling choirs, large ensembles or orchestras of wind instruments.",
+          "● Show ability to draw on acquired knowledge of instrumentation, music-practical experiences, critical thinking and creativity, applying music theory and analytical skills critically, linking and synthesizing diverse fields such as harmony and voice-leading, form and style imaginatively.",
+          "● Explore thoroughly creative works, i.e. music scores and their executions, scholarly and music-theoretical sources to discover others’ ideas and skills about course contents and refer to those correctly, providing as well specific examples to allow illustration and support of own ideas effectively.",
+          "● Communicate and justify findings, ideas and creations concerning own instrumentational designs through sufficiently sophisticated, coherent and logical ways of music notation and further verbal explanations"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "MSC 113",
+        "fetchedAt": "2026-12-07T16:07:47.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 122": {
+    "sections": {"1":"9f76977d50"},
+    "variants": {
+      "9f76977d50": {
+        "coordinator": "Ülkemin Akbaş",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":50}
+        ],
+        "fzText": "Minimum passing grade : 70 Fz : any absence reaching the maximum of 8 hours will recieve FZ.",
+        "weekly": [
+          "Lavingnac 2 – a no: 1 – 2 / Fontaine 51, 52 / Solfege contemporain vol 2. no: 1, 2 / Zbiour cwiczen no: 42 / aural exercises / sight reading / self accompanied Bach chorale singing / Michel Lysight, lectures rythmiques no:1",
+          "Lavingnac 2 – a no: 3 – 4 / Fontaine 53, 54 / Solfege contemporain vol no:2. 3, 4 / Zbiour cwiczen no: 44 / aural exercises, sight reading / self accompanied Bach chorale singing",
+          "Lavingnac 2 – a no: 5 – 6 / Fontaine 55, 56 / Solfege contemporain vol 1. no: 5,6 / Zbiour cwiczen no: 45 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 2",
+          "Lavingnac 2 – a no: 7 – 8 / Fontaine 57, 58 / Solfege contemporain vol 1. no: 7,8 / Zbiour cwiczen no: 48 / aural exercises / sight reading / self accompanied Bach chorale singing",
+          "Lavingnac 2 – a no: 8 – 9 / Fontaine 59, 60 / Solfege contemporain vol 2. no: 9, 10 / Zbiour cwiczen no: 49 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 3",
+          "Lavingnac 2 – a no: 10 – 11 / Fontaine 57, 58 / Solfege contemporain vol 2. no: 11, 12 / Zbiour cwiczen no: 51 / aural exercises / sight reading / self accompanied Bach chorale singing",
+          "Lavingnac 2 – a no: 12 – 13 / Fontaine 59, 60 / Solfege contemporain vol 2. no: 13,14 / Zbiour cwiczen no: 52 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 4",
+          "Midterm exam",
+          "Lavingnac 2 – a no: 14 – 15 / Fontaine 61, 62 / Solfege contemporain vol 2. no: 15, 16 / Zbiour cwiczen no: 54 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 5",
+          "Lavingnac 2 – a no: 16 – 17 / Fontaine 63 – 64 / Solfege contemporain vol 2. no: 17, 18 / Zbiour cwiczen no: 60 / aural exercises / sight reading / self accompanied Bach chorale singing",
+          "Lavingnac 2 – a no: 18 – 19 / Fontaine 65, 66 / Solfege contemporain vol 2. no: 19, 20 / Zbiour cwiczen no: 68 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 6",
+          "Lavingnac 2 - a no: 20 -21 / Fontaine 67 – 68 / Solfege contemporain vol 2. no: 22, 23 / Zbiour cwiczen no: 87 / aural exercises / sight reading / self accompanied Bach chorale singing",
+          "Lavingnac 2 – a no: 22 – 23 / Fontaine 69, 70 / Solfege contemporain vol 1. no: 24, 25 / Zbiour cwiczen no: 88 / aural exercises / sight reading / self accompanied Bach chorale singing, Michel Lysight, lectures rythmiques no: 7",
+          "Lavingnac 2 – a no: 24 – 25 / Solfege contemporain vol 1. no: 26, 27 / aural exercises / sight reading / Final exam review"
+        ],
+        "textbooks": [
+          "Required - Textbook: Solfege des Solfeges / 2-A, 2-B, Albert Lavignac, Henry Lemoine",
+          "Required - Textbook: Solfege Contemporain - vol 2, Albert Beaucamp, 1953, Gerard Billaudot Edition",
+          "Required - Textbook: Practical Elements of Rhythm and Time / Volume 1 , Fernand Fontaine, 1955, Editions Henry Lemoine",
+          "Required - Textbook: Zbior cwiczen , H.Danyszowa, 1986, PWM",
+          "Required - Textbook: 25 Lectures rythmiques, Michel Lysight, Fibonacci publishing"
+        ],
+        "outcomes": [
+          "Singing melodies accurately with a clear intonation while respecting the indicated tempo and dynamic markings",
+          "Identifying basic harmonic progressions and modulations by ear",
+          "Sight reading melodies with and without accompaniment in tonal,modal and atonal context",
+          "Rhythm sight reading based on simple,compound and complex time signatures containing mixed meters",
+          "Notating a two part dictation in major and minor keys",
+          "Notating a one part atonal dictation"
+        ],
+        "ectsWorkloadTotal": 16,
+        "prerequisiteText": "MSC 121",
+        "fetchedAt": "2026-12-07T16:07:48.073Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 132": {
+    "sections": {"1":"d110b4596d","2":"d110b4596d","3":"d110b4596d","4":"d110b4596d","5":"d110b4596d"},
+    "variants": {
+      "d110b4596d": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Midterm 1 - Technical exam: Scales, arpegiattos, slur ..... (with Jury)","count":1,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"Midterm 2","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final - Performance of the semester program (with Jury)","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Preparation for recital-final exam",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine.",
+          "Able to apply knowledge of art and classical music tradition"
+        ],
+        "ectsWorkloadTotal": 197.25,
+        "prerequisiteText": "MSC 131",
+        "fetchedAt": "2026-12-07T16:07:51.269Z"
+      }
+    },
+    "fetched": ["1","2","3","4"]
+  },
+  "MSC 152": {
+    "sections": {"1":"41a0eaffed","2":"41a0eaffed","3":"41a0eaffed","4":"41a0eaffed"},
+    "variants": {
+      "41a0eaffed": {
+        "coordinator": "Greta Adalheid Feeney",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":17},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, performance","count":1,"weight":17},
+          {"type":"Midterm:Practical (skills)","label":"Technical exam","count":1,"weight":16},
+          {"type":"Final:Practical(skills)","label":"Performance of the semester program (with Jury)","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to design practice methods, exercises, solutions to meet desired needs within realistic constraints",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine.",
+          "Recognize the ethical and social practices of the field and apply them practically.",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with",
+          "Demonstrate knowledge of repertoire and performers related to the field"
+        ],
+        "ectsWorkloadTotal": 192,
+        "prerequisiteText": "MSC 151",
+        "fetchedAt": "2026-12-07T16:07:50.073Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 153": {
+    "sections": {"1":"debe5647ea"},
+    "variants": {
+      "debe5647ea": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to learn choral parts aurally and through music reading",
+          "Students will be able to execute musical directions of choir director",
+          "Students will be able to accurately follow the conducting pattern of the director",
+          "Students will be able to hold a vocal line in three or four part singing",
+          "Students will be able to sing with musicality appropriate to musical style",
+          "Students will be able to to perform publicly as a member of choir"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:50.872Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 154": {
+    "sections": {"1":"6a3b571ba6"},
+    "variants": {
+      "6a3b571ba6": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to learn choral parts aurally and through music reading",
+          "Students will be able to execute musical directions of choir director",
+          "Students will be able to accurately follow the conducting pattern of the director",
+          "Students will be able to hold a vocal line in three or four part singing",
+          "Students will be able to sing with musicality appropriate to musical style",
+          "Students will be able to to perform publicly as a member of choir"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 153",
+        "fetchedAt": "2026-12-07T16:07:51.681Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 156": {
+    "sections": {"1":"6056eee0fc"},
+    "variants": {
+      "6056eee0fc": {
+        "coordinator": "Greta Adalheid Feeney",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":4,"weight":30},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Review of symbols, general rules and elements of German; Voiceless palatal fricative [ç] and voiceless velar fricative [x]",
+          "2. Long closed front, short open front",
+          "3. Long closed back, short open back; long closed mixed, short open mixed and back",
+          "4. Diphthongs [æ],[ɑo], and [ɔø], unvoicing of b, d, g and the sounds of c; Identifying multiple elements, open vowel prefixes and prefixes with diphthongs",
+          "5. Closed vowel prefixes, suffixes; Inflectional endings",
+          "6. Truncated Words, Compound Words; Transcription within the phrase",
+          "7. Midterm",
+          "8. General rules and elements of French, frequently occurring words; spoken french versus sung french",
+          "9. Closed front vowel [i], [e] and the [j] glide; open front vowel [ɛ] and bright [a]",
+          "10. Dark vowel [ɑ], open back vowel [ɔ], consonants; Closed back vowel [o] and [u]",
+          "11. Closed mixed vowel [y] and [ø]; open mixed vowel [œ], schwa [ə]",
+          "12. Dark nasal vowel [ɑ̃], Closed back nasal vowel [õ]; Open front nasal vowel [ɛ̃], open mixed nasal vowel [œ̃]",
+          "13. Semiconsonants [j], [w], and [ɥ] and consonants; Liaison and Elision, Forbidden and compulsory Liaison",
+          "15. Review"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify the classification of symbols and phonetic terminology",
+          "Demonstrate an understanding of the anatomy and physiology responsible vowels and consonants",
+          "Demonstrate an understanding of the lyric diction rules of German and French.",
+          "Demonstrate an understanding of IPA through recitation, translation, and performance."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:52.074Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 172": {
+    "sections": {"1":"6b113cb555"},
+    "variants": {
+      "6b113cb555": {
+        "coordinator": "Yiğit Aydın",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"MdT1","count":1,"weight":20},
+          {"type":"Midterm:Open-Book","label":"MdT2","count":1,"weight":20},
+          {"type":"In-class participation","label":"ICP","count":1,"weight":10},
+          {"type":"Final:Open-book","label":"Fnl","count":1,"weight":50}
+        ],
+        "fzText": "Students whose unattendance is equal to or more than 40% of all contact hours throughout the semester take the letter grade FZ and are not allowed to take the final exam. Also note that unattendance between 20-40% leads to some form of reduction in the letter grade and that below 20% is tolerated.",
+        "weekly": [
+          "Triads in Second Inversion and Cadences (review): Musical form (phrases, theme) • Cadences and harmonic rhythm • Motive, phrase, period, and sentence • Bass and soprano harmonization, formal considerations • Ear-Training (ET)",
+          "Review of bass and soprano harmonization with triads in second inversion • ET",
+          "Nonchord Tones (1): Harmonic analysis - Identifying chord and nonchord tones, chord labeling • Classification of nonchord tones (1) : Passing tones, neighboring tones, suspensions and retardations • Embellishing a simple texture • Analysing Bach’s Chorales • ET",
+          "Nonchord Tones (2): Harmonic analysis - Classification of nonchord tones (2) : Appogiaturas, escape tones, the neighbor group, anticipations, the pedal point • Special problems in the analysis of nonchord tones • ET",
+          "Review of nonchord-tone and harmonic analysis • ET",
+          "Secondary Functions (1) / Introduction to chromaticism and altered chords • Secondary dominant chords • Spelling secondary dominants • Recognizing secondary dominants • Secondary dominants in context • ET",
+          "Secondary Functions (2) / Secondary leading-tone chords • Spelling secondary leading-tone chords • Recognizing secondary leading-tone chords • Secondary leading-tone chords in context • Sequences involving secondary functions • Deceptive resolutions of secondary functions • Other secondary functions • Review of secondary functions and modulation with bass harmonization and harmonic analysis for the Midterm Exam • ET • Midterm Exam : secondary functions and modulation with bass harmonization, harmonic analysis",
+          "Secondary functions and modulation with soprano harmonization and harmonic analysis • ET",
+          "Modulations (1) Using Diatonic Common Chords / Modulation and change of key • Modulation and tonicization • Key relationships • Common-chord modulation • Analyzing common-chord modulation • ET",
+          "Modulations (2) Using Some Other Techniques / Altered chords as common-chords • Sequential modulation • Modulation by common-tone • Monophonic modulation • Direct modulation • ET",
+          "Review of modulations with soprano harmonization • ET",
+          "The V7 Chord / Considerations of voice-leading • The approach to the 7th • The V7 in root position • The V7 in three parts • Other resolutions of the V7 • The inverted V7 chord • The V5/6 chord • The V3/4 chord • The V2 chord • ET",
+          "The II7 and VII7 Chords / Considerations of voice-leading • The II7 chord • The VII7 chord in major • The VII7 chord in minor • ET",
+          "Review of seventh-chords with bass and soprano harmonization for the Final Exam • ET • Final Exam : bass and soprano realization involving 7th-chords, harmonic analysis"
+        ],
+        "textbooks": [
+          "Course Book - Textbook: Tonal harmony : with an introduction to twentieth-century music, Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill",
+          "Required - Textbook: Workbook for tonal harmony : with an introduction to twentieth-century music, Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill",
+          "Recommended - Listening: Tonal harmony : with an introduction to twentieth-century music (2 CDs), Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill",
+          "Recommended - Textbook: Traité d'harmonie théorique et pratique, Dubois, T., 1921, Heugel",
+          "Recommended - Textbook: Harmony, Piston, W.; DeVoto, M., 1987/5th, Norton",
+          "Recommended - Textbook: Harmonic practice in tonal music, Gauldin, R., 2004/2nd, Norton",
+          "Recommended - Textbook: Classical form : a theory of formal functions for the instrumental music of Haydn, Mozart, and Beeth, Caplin, W. E., 1998, Oxford University Press"
+        ],
+        "outcomes": [
+          "Aurally recognize and analyze simple harmonic progressions in diatonic environment with triads in root position and inversion.",
+          "Identify, analyze and write harmonic progressions with chromatic alterations, including secondary dominants and leading-tone chords.",
+          "Harmonize simple melodic lines in bass or soprano part with two or more phrases in a characteristically eighteenth-century style four-voice choral medium, applying chromatic relationships with triads and 7th chords in root position and inversions, exercising principles ofproper voice-leading, part-writing, and chord-spacing.",
+          "Distinguish between different appearances of chromaticism, including tonicization, modulation and their main working techniques.",
+          "Develop working knowledge of the structure of music, demonstrated through written, applied, and aural mediums, based on fundamental theoretical principles.",
+          "Apply roman numeral analysis in the tonal context of common practice period.",
+          "Harmonically analyze a four-part chorale texture distinguishing between non-chord tones and chord tones, naming each non-chord tone and labeling chords, and identifying cadences.",
+          "Understand and apply the working knowledge of figured bass notation in diatonic and chromatic environments."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "MSC 171",
+        "fetchedAt": "2026-12-07T16:07:52.474Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 174": {
+    "sections": {"1":"ca4e6d5358"},
+    "variants": {
+      "ca4e6d5358": {
+        "coordinator": "Onur Türkmen",
+        "assessments": [
+          {"type":"In Class Participation, Homework for Preperation","label":"","count":1,"weight":30},
+          {"type":"Midterm: Presentation and Report","label":"","count":1,"weight":30},
+          {"type":"Final","label":"Final Examination","count":1,"weight":40}
+        ],
+        "fzText": "If the sum of the %50 of the arithmetic means of the class performance and the %50 of midterm presentation grade is below 40 at the end of the class meeting on a certain date announced by the instructor at the first class hour of the semester, then the student gets an FZ grade for this course",
+        "weekly": [
+          "A general review of the first semester and introduction to HWMII/ General view to Baroque and Birth of Opera",
+          "Early Operas and Monteverdi’s Orfeo",
+          "Concertato Medium and the Grand Concerto",
+          "Cantata, Oratorio and Other Early vocal chamber music genres. Instrumental Music of the Early Baroque: Genres with continuous texture",
+          "Instrumental Music of the Early Baroque: Genres with discontinuous texture Variations and Dance Music, French Lute and Keyboard Music",
+          "Midterm Presentations",
+          "Opera in Rome and Venice in the 17th century Opera in France and England in the late 17th century",
+          "The North German Tradition: Toccata, fugue and genres based on chorale",
+          "Sonata during 1660-1710",
+          "Corelli and Trio Sonata",
+          "Ensemble Music and the Concerto Grosso",
+          "Music of Vivaldi",
+          "Music of Vivaldi",
+          "Discussions on Baroque and Classical as concepts Study for final exam"
+        ],
+        "textbooks": [
+          "Recommended - Lecture: Opera and Instrumental Music in the Baroque Period , Onur Türkmen, 2015, https://bilkentcomposition.wordpress.com/",
+          "Required - Textbook: A History of Western Music, 10th Edition, J. Peter Burkholder, Donald J. Grout, Claude V. Palisca, 2019, W.W.Norton &Company",
+          "Required - Textbook: Norton Anthology of Western Music 8th Edition, Vol.1, J. Peter Burkholder, Claude V. Palisca, 2019, W.W.Norton &Company",
+          "Required - Web Link: A History of Western Music, J. Peter Burkholder, Donald J. Grout, Claude V. Palisca , 2019, W. W. Norton & Company, Inc."
+        ],
+        "outcomes": [
+          "Able to acquire and apply knowledge of the history of classical music tradition through analytical skills",
+          "Able to identify different periods of the history of classical music",
+          "Able to classify specific structural and stylistic attributes of different periods of the history of classical music",
+          "Able to recognize the social and political context of music in history",
+          "Able to convey analytical and critical ideas relevantly based on a coherent outline before an professional audience",
+          "Able to develop writing skills in an academic format to expose analytical and critical ideas relevantly based on a coherent outline",
+          "Able to develop skills of research and writing about the history, traditions,practices, and cultures of Western art-music",
+          "Develop a working knowledge of all appropriate aspects related to the classical music history and its relation to other arts.",
+          "Recognize the need for, and an ability to engage in life-long learning",
+          "Develop skills on how to access to the authoritative sources of classical music history"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "MSC 173",
+        "fetchedAt": "2026-12-07T16:07:52.871Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 182": {
+    "sections": {"1":"1aa6ecd627"},
+    "variants": {
+      "1aa6ecd627": {
+        "coordinator": "Ülkemin Akbaş",
+        "assessments": [
+          {"type":"Final exam","label":"","count":1,"weight":40},
+          {"type":"Quiz","label":"","count":12,"weight":30},
+          {"type":"Midterm exam","label":"","count":1,"weight":30}
+        ],
+        "fzText": "The students will develop their perceptions of modal and tonal music, acquire competence for musical performance with good intonation, improve their ensemble skills and study the basic rhythms and patterns of irregular time signatures. The repertoire and exercice material include music from Gregorian chant to Late Romanticism",
+        "weekly": [
+          "Theory and solfege review.",
+          "Theory: The tonal chromatization of the major and minor scale. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory:Atonal chromaticization. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory: Seventh chords - inversions. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictaction: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervals, agogy etc.",
+          "Theory: The Dominant7 chord and resolutions. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervals, agogy etc.",
+          "Theory: The Dominant7 chord and resolutions - continued. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictaction: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory:Analyzing common-chord. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Midterm exam: theory and dictation - writing, solfege - orally.",
+          "Theory:Cadences. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory:Cadences-continued.. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory:Cadences -analyzing . Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory: Music terminology and analyzing. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Theory: Music terminology and analyzing. Solfege: Exercise for intonation and rhythm. The solo and collective musical reading - do clefs. Self accompanied solfege. Dictation: one-part, two-parts and three-parts 16 measure dictees containig mixed rhythms, intervalles, agogy etc.",
+          "Final exam: theory and dictation - writing, solfege - orally."
+        ],
+        "textbooks": [
+          "Required - Textbook: Manuel Pratique pour l'etude des cles, G.Dandelot, 1999, Max Eschig",
+          "Required - Textbook: Elements pratiques du rythme mesure, F.Fontaine, 1955, Henry Lemoine",
+          "Required - Textbook: Zbior cwiczen, H.Danyszowa, 1986/VIII, PWM",
+          "Required - Textbook: Singing exercises 3A, A.Lavignac, 2005, H.Lemoine",
+          "Required - Textbook: Le solfege contemporain vol.3, 4., A.Beaucamp, 1953, P.Noel",
+          "Recommended - Reading: Czytanie nut glosem, M.Wacholc, 1994, PWM",
+          "Recommended - Textbook: İki ve üc sesli solfej (do anahtarları), N.Laduhin, 1966, Muzyka Moskwa",
+          "Recommended - Textbook: Solfege, ear training, rhytm, dictation and music theory., M.Ghezzo, 1993/II, The University of Alabama Press",
+          "Recommended - Textbook: Cles and rythmes, O.Gartenlaub, 1979, Hortensia",
+          "Recommended - Textbook: Lecture et de rythme, A.Weber, 2000, A.Leduc",
+          "Recommended - Textbook: Modus Novus, L.Edlund, 1983, PWM",
+          "Recommended - Textbook: Etudes d'intervalles, J.Rueff, 1984, A.Leduc"
+        ],
+        "outcomes": [
+          "Notate a dictated one-part melody and two-part harmonizations in major and minor keys, containing mixed rhythms, syncopation and agogic accents.",
+          "Identify all diatonic scales, intervals and triads by ear.",
+          "Accurately sing melodies while respecting the indicated tempo and dynamic marks.",
+          "Accurately execute ear training exercises to recognize: pitch tones, simple and compound intervals, triads –the Major triads, the minor triad, the diminished triad, the augmented triad, and the scales of the tonal system – the natural Major and the natural minor, the harmonic minor and the melodic minor."
+        ],
+        "ectsWorkloadTotal": 110,
+        "prerequisiteText": "MSC 181",
+        "fetchedAt": "2026-12-07T16:07:53.271Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 200": {
+    "sections": {"1":"011ce36712"},
+    "variants": {
+      "011ce36712": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Performance","label":"","count":1,"weight":100}
+        ],
+        "fzText": "Submit a proposal by the second week of the semester",
+        "weekly": [
+          "Determine repertoire with the course instructor and confirm the date and venue Edit",
+          "Determine repertoire with the course instructor and confirm the date and venue by the end of the second week and submit a recital form.",
+          "Necessary personnel determined",
+          "Scores and parts obtained and distributed",
+          "Rehearsal schedule with accompanist and other personnel planned and approved by instructor.",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Concert"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Be able to prepare a recital at an appropriate artistic level sufficient to pass the faculty jury",
+          "student will demonstrate proper preparation for a recital performance including rehearsal and collaboration with other musicians, prepare pieces according to professionally accepted standards as appropriate, prepare recital program material and program notes in a timely manner."
+        ],
+        "ectsWorkloadTotal": 29,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:53.669Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 203": {
+    "sections": {"1":"786b948613"},
+    "variants": {
+      "786b948613": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 104",
+        "fetchedAt": "2026-12-07T16:07:54.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 204": {
+    "sections": {"1":"5faab68a25"},
+    "variants": {
+      "5faab68a25": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 203",
+        "fetchedAt": "2026-12-07T16:07:54.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 212": {
+    "sections": {"1":"ea264dfee5"},
+    "variants": {
+      "ea264dfee5": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project Step 1","label":"","count":1,"weight":15},
+          {"type":"Project","label":"Project Step 2","count":1,"weight":15},
+          {"type":"Final jury presentation","label":"","count":1,"weight":60},
+          {"type":"In-class attendance","label":"Seminar Attendance","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Working with different genres I",
+          "Working with different genres II",
+          "Repertoire study and discussion",
+          "Advanced polyphony comprehension and application I",
+          "Advanced polyphony comprehension and application II",
+          "Repertoire study and discussion",
+          "Writing idiomatically for instruments I",
+          "Writing idiomatically for instruments II",
+          "Project: Initial ideas",
+          "Working on the project",
+          "Working on the project",
+          "Working on the project",
+          "Project: finishing and score preperation",
+          "In-class presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to initiate and develop musical ideas in a medium length composition.",
+          "Able to work fluently with various compositional techniques",
+          "Able to compose music that demonstrates idiomatic awareness.",
+          "Able to notate compositions in a an efficient way.",
+          "Demonstrate an acquaintance with the music of major post 1945 composers.",
+          "Demonstrate an advanced knowledge of instrumentation.",
+          "Develop a working awareness of different polyphonic textures",
+          "Able to write a piece of music that demonstrates skills acquired during studies."
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "MSC 211",
+        "fetchedAt": "2026-12-07T16:07:54.869Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 231": {
+    "sections": {"1":"5d0464bc3a"},
+    "variants": {
+      "5d0464bc3a": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Technical exam: Scales, arpegiattos, slur ..... (with Jury)","count":1,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final - Performance of the semester program (with Jury)","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Preparation for recital-final exam",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine."
+        ],
+        "ectsWorkloadTotal": 197.25,
+        "prerequisiteText": "MSC 132",
+        "fetchedAt": "2026-12-07T16:07:55.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 232": {
+    "sections": {"1":"2ff098dbbb","2":"2ff098dbbb","3":"2ff098dbbb"},
+    "variants": {
+      "2ff098dbbb": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Technical exam: Scales, arpegios, slur ..... (with Jury)","count":1,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final - Performance of the semester program (with Jury)","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine.",
+          "Able to identify, formulate, and solve musical and performance related problems"
+        ],
+        "ectsWorkloadTotal": 197.25,
+        "prerequisiteText": "MSC 231",
+        "fetchedAt": "2026-12-07T16:07:57.268Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "MSC 250": {
+    "sections": {"1":"1f4eb42f48"},
+    "variants": {
+      "1f4eb42f48": {
+        "coordinator": "Greta Adalheid Feeney",
+        "assessments": [
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":60},
+          {"type":"Midterm:Practical (skills)","label":"","count":2,"weight":40}
+        ],
+        "fzText": "Students must attend 11 out of 14 sessions to qualify for the final exam. Students will not be penalized for medically excused absences.",
+        "weekly": [
+          "Lax Vox–style tube-in-water phonation technique: depth “dose” and transfer of sensation to speech and song. Learning the assigned pieces for the semester program: sight-reading, application of correct vocal technique, style interpretation, research on form, structure, and composer.",
+          "Cup phonation for easy high notes: using a cup to create balanced pressure on the vocal folds. SAB harmonization exercise. Learning the assigned pieces for the semester program: sight-reading, application of correct vocal technique, style interpretation, research on form, structure, and composer.",
+          "Nasal port occlusion techniques for increased resonance. Learning the assigned pieces for the semester program: sight-reading, application of correct vocal technique, style interpretation, research on form, structure, and composer.",
+          "Puff Cheeks (Buccal) SOVTE for resonance. Finalize semester repertoire. Learning the assigned pieces for the semester program: sight-reading, technical works, research of style, form, structure, composer.",
+          "Learning the assigned pieces for the semester program: sight-reading, technical works, research of style, form, structure, composer.",
+          "First assesment (midterm 1). Learning the assigned pieces for the semester program: sight-reading, technical works, research of style, form, structure, composer.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": ["Able to apply knowledge of art and classical music tradition","Able to apply knowledge of materials and techniques of music"],
+        "ectsWorkloadTotal": 63.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:56.072Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 253": {
+    "sections": {"1":"1847c2de22"},
+    "variants": {
+      "1847c2de22": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to perform appropriate class repertoire with high quality",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 131 or MSC 151 or MSC 154",
+        "fetchedAt": "2026-12-07T16:07:56.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 254": {
+    "sections": {"1":"a71c8f906a"},
+    "variants": {
+      "a71c8f906a": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with",
+          "Able to perform appropriate class repertoire with high quality",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 253",
+        "fetchedAt": "2026-12-07T16:07:57.670Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 256": {
+    "sections": {"1":"89c8210658"},
+    "variants": {
+      "89c8210658": {
+        "coordinator": "Asude Nil Nihan Turnagöl",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":10,"weight":20},
+          {"type":"Essay","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Mozart, Beethoven",
+          "2. Schubert",
+          "3. Schumanns, Brahms",
+          "4. Mendelssohns, Lang",
+          "5. Wolf, Mahler",
+          "6. Strauss, Schoenbeg, Weil",
+          "7. Midterm",
+          "8. Berlioz; Gounod, Saint-Saëns",
+          "9. Chabrier, Chausson; Duparc",
+          "10. Fauré",
+          "11. Debussy",
+          "12. Satie, Hahn, Ravel",
+          "13. Poulenc",
+          "14. Viardot, Chaminade; Nadia and Lili Boulanger"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Expand their knowledge of vocal repertoire, poetry, and performance practice",
+          "Demonstrate an understanding of historical and cultural context, style, and form",
+          "Identify and describe prominent German and French composers and their style",
+          "Develop the skills and resources to discover repertoire"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:58.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 257": {
+    "sections": {"1":"fff0e55c04"},
+    "variants": {
+      "fff0e55c04": {
+        "coordinator": "Greta Adalheid Feeney",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Auditions.",
+          "Independent study and preparation.",
+          "Independent study and preparation.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "MIDTERM: Sitzprobe I, on-book.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "Rehearsal schedule, updated weekly.",
+          "FINAL EXAM: Sitzprobe II, off-book. Public performance."
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "MSC 153",
+        "fetchedAt": "2026-12-07T16:07:58.473Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 272": {
+    "sections": {"1":"5e808698cb"},
+    "variants": {
+      "5e808698cb": {
+        "coordinator": "Yiğit Aydın",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"MdT","count":1,"weight":40},
+          {"type":"Final:Open-book","label":"Fnl","count":1,"weight":60}
+        ],
+        "fzText": "Students having missed more than 6 weeks of the course or a total of 24 contact hours are not allowed to receive the Final Exam and consequently take the letter grade FZ. Unattendance in a total of 24 contact hours is the maximum tolerable limit for passing the course. Also note that unattendance in more than 12 contact hours principally leads to some form of reduction in the letter grade.",
+        "weekly": [
+          "Two-part Counterpoint / Third and fourth species (review) • Ear-Training (ET)",
+          "Review of third and fourth species • ET",
+          "Fifth species preparatory exercises • Rules • Non-chord tones • The Cambiata figure • The counterpoint • ET",
+          "Two-part Free Counterpoint: Rules • The problem of text-setting and prosody • Examples and exercises • Two-part Imitative Counterpoint: The “manner of writing” • Imitation vis-à-vis melodic independence • Types of imitation: strict, free, tonal, and real • Styles and histories • Examples and exercises • ET",
+          "Review of fifth species, free counterpoint, and imitative counterpoint • ET",
+          "The Classical Form : A theory of formal functions by Caplin // Preliminaries / Some basic formal functions: An overview • Sentence • Period • Small ternary • Framing functions • Interthematic functions: A sonata exposition • Fundamental progressions of harmony: Harmonic functions and progressions • Tight-Knit Themes (1) : Sentence • Presentation phrase: Basic idea, repetition of basic idea, tonic prolongation, etc. • Continuation phrase: Continuation function, fragmentation, acceleration of harmonic rhythm, cadential function, etc. • Deviations from the norm",
+          "Review of sentence, etc., for the Midterm Exam • Midterm Exam : Harmonic and formal analysis with sentence, etc.",
+          "Overview of sentence and period in comparison",
+          "Tight-Knit Themes (2) : Period • Antecedant phrase: Contrasting idea, weak cadential closure, etc. • Consequent phrase: harmonic organization, modulating consequent and cadential strength, etc. • Deviations from the norm",
+          "Period (continued)",
+          "Review of sentence and period in comparison",
+          "Tight-Knit Themes (3) : Hybrid Themes • Hybrid 1: antecedent + continuation • Hybrid 2: antecedent + cadential • Hybrid 3: compound basic idea + continuation • Hybrid 4: compound basic idea + consequent / Tight-Knit Themes (4) : Compound Themes • Sixteen-measure period and its three categories • Antecedent = presentation + continuation • Antecedent = compound basic idea + continuation • Antecedent = antecedent + continuation • Sixteen-measure sentence: the model form, compressed continuation",
+          "Tight-Knit Themes (5) : Small Ternary • Exposition • Contrasting middle • Recapitulation • Tight-knit versus loose organization / Small Binary • First Part • Second Part • Presence of contrasting middle • Contrasting middle + continuation • Contrasting middle + cadential • Contrasting middle + consequent • Contrasting middle + further dominant prolongation • Absence of contrasting middle",
+          "Review of sentence, period, hybrid, compound, small ternary, and binary, etc., for the Final Exam • Final Exam : Harmonic and formal analysis with sentence, period, hybrid, compound, small ternary, and binary, etc."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Counterpoint : The Polyphonic Vocal Style of the Sixteenth Century, Jeppesen, K., 1992, Dover",
+          "Recommended - Textbook: Classical form : a theory of formal functions for the instrumental music of Haydn, Mozart, and Beeth, Caplin, W. E., 1998, Oxford University Press",
+          "Recommended - Textbook: Tonal harmony : with an introduction to twentieth-century music, Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill",
+          "Recommended - Textbook: Workbook for tonal harmony : with an introduction to twentieth-century music, Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill",
+          "Recommended - Listening: Tonal harmony : with an introduction to twentieth-century music (2 CDs), Kostka, S. M.; Payne, D.; Almén, B., 2013/7th, McGraw-Hill"
+        ],
+        "outcomes": [
+          "Demonstrate aural analysis of chorales by J. S. Bach, i.e. four-part homophonic textures including non-chord tones, cadences, tonicization and modulation, etc. using proper analytical symbols.",
+          "Identify and analyze, vis-à-vis written source and/or aurally, conventional theme types in the classical style examining involved harmonic progressions, formal functions, segments, and subjacent structural relationships.",
+          "Add 1 or 2 part/s to a given cantus firmus in accordance with the conventions of strict (species), free, and imitative counterpoint respectively.",
+          "Harmonize larger excerpts implementing non-chord tones, with an improved insight on textural, formal and stylistic relationships, and a reference to the acquired skills in counterpoint.",
+          "Develop working knowledge of the structure of music, demonstrated through written, applied, and aural mediums, based on fundamental theoretical principles.",
+          "Able to apply knowledge of art and classical music tradition"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "MSC 271",
+        "fetchedAt": "2026-12-07T16:07:58.873Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 274": {
+    "sections": {"1":"96e42525c5"},
+    "variants": {
+      "96e42525c5": {
+        "coordinator": "Onur Türkmen",
+        "assessments": [
+          {"type":"In class participation, Homework for preperation","label":"","count":1,"weight":30},
+          {"type":"Midterm: Presentation and Report","label":"","count":1,"weight":30},
+          {"type":"Final Project:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Students who do not attend more than 3 days of class meetings automatically get an Fx for this course",
+        "weekly": [
+          "Beethoven’s early period Beethoven’s middle period – Symphonies",
+          "Beethoven’s middle period – Piano Sonatas and Concertos Beethoven’s late period – Piano Pieces",
+          "Beethoven’s late period – 9th Symphony and late quartets Beethoven and his contemporaries",
+          "Definition of Romanticism Orchestral Music in the first part of the 19th Century",
+          "Piano Music of Mendelssohn, Chopin, Liszt (early period) Piano Music of Schubert and Schumann",
+          "Lied",
+          "Midterm Presentations",
+          "Chamber Music in the 19th century French Opera in the 19th century",
+          "Italian Opera in the 19th century Verdi Operas",
+          "German Opera and Wagner Wagner Operas",
+          "Late Romantic Opera in France and Italy War of The Romantics (F.Liszt)",
+          "War of The Romantics (J.Brahms) Late Romantic Music in Russia –Mighty Five",
+          "Late Romantic Music in Russia –Tchaikovsky Late Romantic Music in France",
+          "Music of Claude Debussy Turn of the century and Expressionism"
+        ],
+        "textbooks": [
+          "Required - Textbook: A History of Western Music, 10th Edition, J. Peter Burkholder, Donald J. Grout, Claude V. Palisca, 2019, W.W.Norton &Company",
+          "Recommended - Lecture: 19th Century Music and Modernity, Onur Türkmen, 2005, bilkentcomposition.wordpress.com",
+          "Course Book - Textbook: Norton Anthology of Western Music 8th Edition Vol. 2, J. Peter Burkholder, Claude V. Palisca, 2019, W.W.Norton &Company",
+          "Recommended - Web Link: A History of Western Music , J. Peter Burkholder, Donald J. Grout, Claude V. Palisca, 2019, W. W. Norton & Company, Inc."
+        ],
+        "outcomes": [
+          "Able to acquire and apply knowledge of the history of classical music tradition through analytical skills",
+          "Able to identify different periods of the history of classical music",
+          "Able to classify specific structural and stylistic attributes of different periods of the history of classical music",
+          "Able to recognize the social and political context of music in history",
+          "Able to recognize analytical associations between specific structural and stylistic attributes of different periods of the history of classical music and the social, political context of the same eras",
+          "Able to recognize associations between specific structural and stylistic attributes of different periods of the history of classical music and the performance practices of the same eras",
+          "Able to convey analytical and critical ideas relevantly based on an analytical context through a coherent outline before an professional audience",
+          "Able to develop writing skills in an academic format to expose analytical and critical ideas relevantly based on a coherent outline",
+          "Will develop critical and analytical thinking and skills of writing about the history, traditions, practices, and cultures of the Western art-music tradition",
+          "Able to develop skills of research and writing about the history, traditions,practices, and cultures of Western art-music",
+          "Able to function on multidisciplinary teams",
+          "Develop skills on how to access to the authoritative sources of classical music history"
+        ],
+        "ectsWorkloadTotal": 142.5,
+        "prerequisiteText": "MSC 273",
+        "fetchedAt": "2026-12-07T16:07:59.275Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 300": {
+    "sections": {"1":"47144e4ec8"},
+    "variants": {
+      "47144e4ec8": {
+        "coordinator": "Kağan Korad",
+        "assessments": [
+          {"type":"Performance","label":"","count":1,"weight":100}
+        ],
+        "fzText": "Concert project presenting works from fall and spring semesters. Event arranged and held by students.",
+        "weekly": [
+          "Determine repertoire with the course instructor and confirm the date and venue",
+          "Determine repertoire with the course instructor and confirm the date and venue by the end of the second week and submit a recital form.",
+          "Necessary personnel determined",
+          "Scores and parts obtained and distributed",
+          "Rehearsal schedule with accompanist and other personnel planned and approved by instructor.",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Concert"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "student will demonstrate proper preparation for a recital performance including rehearsal and collaboration with other musicians, prepare pieces according to professionally accepted standards as appropriate, prepare recital program material and program notes in a timely manner.",
+          "Be able to prepare a recital at an appropriate artistic level sufficient to pass the faculty jury"
+        ],
+        "ectsWorkloadTotal": 29,
+        "prerequisiteText": "MSC 212 or MSC 232 or MSC 252",
+        "fetchedAt": "2026-12-07T16:07:59.670Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 303": {
+    "sections": {"1":"9b20c0d734"},
+    "variants": {
+      "9b20c0d734": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 204",
+        "fetchedAt": "2026-12-07T16:08:00.071Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 304": {
+    "sections": {"1":"edda8dca83","2":"edda8dca83"},
+    "variants": {
+      "edda8dca83": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 303",
+        "fetchedAt": "2026-12-07T16:08:00.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 311": {
+    "sections": {"1":"05e9e403b7"},
+    "variants": {
+      "05e9e403b7": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project Step 1","label":"","count":1,"weight":15},
+          {"type":"Project","label":"Project Step 2","count":1,"weight":15},
+          {"type":"Final jury presentation","label":"","count":1,"weight":60},
+          {"type":"In-class attendance","label":"Seminar Attendance","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Working with texture I",
+          "Working with texture II",
+          "Working with texture III",
+          "Repertoire study and discussion",
+          "Exploring current styles\" materials and sources I",
+          "Exploring current styles\" materials and sources II",
+          "Exploring current styles\" materials and sources III",
+          "Repertoire study and discussion",
+          "Project: Initial ideas",
+          "Working on the project",
+          "Working on the project",
+          "Working on the project",
+          "Project: Finishing and score preperation",
+          "In-class presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to maintain stylistic consistency in a medium length composition.",
+          "Demonstrate an understanding of musical texture and be able to work with different textures",
+          "Able to work fluently with advanced compositional techniques",
+          "Able to compose idiomatically for instruments",
+          "Able to notate compositions in a professional manner.",
+          "Demonstrate an acquaintance with the most current musical styles and techniques",
+          "Able to work comfortable with different polyphonic textures",
+          "Able to write a piece of music that demonstrates skills acquired during studies",
+          "Able to use the techniques, skills and musical knowledge at professional level to compose original music that is technically adept, musically sophisticated and displaying idiomatic awareness and creativity.",
+          "Able to apply knowledge of materials and techniques of music"
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "MSC 212",
+        "fetchedAt": "2026-12-07T16:08:00.871Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 312": {
+    "sections": {"1":"d73ad04d16","2":"d73ad04d16"},
+    "variants": {
+      "d73ad04d16": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm 1","label":"","count":1,"weight":15},
+          {"type":"Project","label":"Project Step 2","count":1,"weight":15},
+          {"type":"Final jury submission","label":"","count":1,"weight":60},
+          {"type":"In-class attendance","label":"Seminar Attendance","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Exploring current musical styles and techniques I",
+          "Exploring current musical styles and techniques II",
+          "Exploring current musical styles and techniques III",
+          "Repertoire study and discussion",
+          "Preparing professional scores and parts I",
+          "Preparing professional scores and parts II",
+          "Working with larger forms",
+          "Project: initial ideas",
+          "Working on the project",
+          "Working on the project",
+          "Working on the project",
+          "Working on the project",
+          "Project: Finishing and score/parts preperation",
+          "In-class presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to maintain stylistic consistency in a medium length composition.",
+          "Able to work fluently with advanced compositional techniques",
+          "Able to compose idiomatically for instruments",
+          "Able to notate compositions in a professional manner.",
+          "Demonstrate an acquaintance with the most current musical styles and techniques",
+          "Able to work comfortable with different polyphonic textures",
+          "Able to write a piece of music that demonstrates skills acquired during studies.",
+          "Able to use the techniques, skills and musical knowledge at professional level to compose original music that is technically adept, musically sophisticated and displaying idiomatic awareness and creativity.",
+          "Able to apply knowledge of materials and techniques of music"
+        ],
+        "ectsWorkloadTotal": 197,
+        "prerequisiteText": "MSC 311",
+        "fetchedAt": "2026-12-07T16:08:02.067Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MSC 316": {
+    "sections": {"1":"68f1b10493"},
+    "variants": {
+      "68f1b10493": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Assignments - Composed and Applied","label":"Weekly","count":1,"weight":30},
+          {"type":"Midterm Performance and Project Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Performance and Project Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": "To have completed weekly composed and applied assignments. Having received a passing grade from assignments as well as the Midterm Performance and Project Assessment.",
+        "weekly": [
+          "Lecture and Individual Performance Outcome Knowledge: Theoretical knowledge of; - Transposing Instruments. - Utilization of clefs for transposition. - Score sturucture Skills: Students will be able to; - Read and perform on the keyboard fluently notes from a score intended for: - Chorales in 4 staves Soprano G, Alto C, Tenor C, Bass F clefs. - Polyphonic texture 2 staves in 2 different C clefs with part crossings. - 1 transposing instrument using C clefs and 1 non transposing instrument. - Keyboard and 1 transposing solo instrument. - String and wind trios. - Transcribing from ensemble to keyboard - Keyboard arrangement written and performed. - Achieve and develop; - Inner aural reading of group of instruments.",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Midterm, Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Lecture and Individual Performance",
+          "Individual Performance and Project",
+          "Individual Performance and Project"
+        ],
+        "textbooks": ["Required - Web Link: Chorales, J.S. Bach","Required - Web Link: Performance (Accompaniment), Repertoire","Required - Web Link: Repertoire, Repertoire"],
+        "outcomes": [
+          "Assessment Operations Students will be able to; - Read and perform on the keyboard fluently notes from a score intended for: - - Chorales in 4 staves Soprano G, Alto C, Tenor C, Bass F clefs.",
+          "Students will be able to - Read and perform on the keyboard fluently notes from a score intended for: - Polyphonic texture 2 staves in 2 different C clefs.",
+          "Students will be able to - Read and perform on the keyboard fluently notes from a score intended for: - - 1 transposing instrument using C clefs and 1 non transposing instrument.",
+          "- Achieve and develop; - Inner aural reading of single instrument with articulation, dynamics, tempo etc.",
+          "Students will be able to Read and perform on the keyboard fluently notes from a score intended for:Keyboard harmonisation written and performed."
+        ],
+        "ectsWorkloadTotal": 102,
+        "prerequisiteText": "MSC 315",
+        "fetchedAt": "2026-12-07T16:08:01.667Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 322": {
+    "sections": {"1":"e2ef3bd86b"},
+    "variants": {
+      "e2ef3bd86b": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"Composition projects","count":4,"weight":20},
+          {"type":"Homework","label":"Homework","count":10,"weight":25},
+          {"type":"Quiz","label":"Quiz","count":3,"weight":15},
+          {"type":"Presentations","label":"paper/analysis in-class presentation","count":1,"weight":5},
+          {"type":"Research essay","label":"","count":1,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Set Theory Analysis:Webern op. 11/III",
+          "Normal and Prime Forms Analysis: Berg: Op. 2/ii Reading: Perle (1977). p. 2-4, p. Jarman (1987). p. 285-288",
+          "Set Theory cont. Analysis: Schoenberg: Op.11/1 Reading: Wittlich (1974) p. 41-46, Ogdon (1981), p. 169-82",
+          "Set Theory cont. Analysis: Webern Op. 5 IV Reading: Beach (1979). p. 19-22, Burkhart (1980)",
+          "Set Theory cont. Analysis: Schoenberg: Op. 16/III “Farben” Reading: Burkhart (1974), Forte (1973). p. 166-177",
+          "UNIT 2: TWELVE TONE TOPICS Webern and symmetry Analysis: Webern op. 21 Readings: Bailey (1983). p. 184-195, Goldthwaite (1969)",
+          "Schoenberg and hexachordal combinatoriality Analysis: Schoenberg: Op. 33a Readings: Graebner",
+          "Stravinsky and rotational array Analysis: Stravinsky: Requiem Canticles Readings: TBA",
+          "UNIT 3: Centricity Introduction Analysis: Scriabin: Op. 74 / Debussy: Preludes Readings: NA",
+          "Debussy and Centricity Analysis: Les Jeux Readings: Eimert, Pasler (1982). p. 60-75, Kramer (1978)",
+          "Bartok and complementary Z relations Analysis: String Quartet No. 4 Readings: Antokoletz (1984)",
+          "Stravinsky and octatonicisim Analysis: Rite of Spring Readings: Berger",
+          "Stravinsky cont. Analysis: Rite of Spring Readings: Van den Toorn, Tymoczko",
+          "Student Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Post-Tonal Theory, Straus, Joseph"],
+        "outcomes": [
+          "Students will develop a critical understanding of set theory analysis pertaining to the early 20th century music",
+          "Students will be able to apply the analytical techniques in an analysis.",
+          "Students will develop skills in analytical writing in music through a final term essay.",
+          "On successful completion of the course, students will be able to prepare a comprehensive presentation applying set theory analysis methods to a specific piece of music from the repertoire.",
+          "On successful completion of the course, students will be able to compose three different pieces of music within the early 20th century conventions and practice."
+        ],
+        "ectsWorkloadTotal": 149.5,
+        "prerequisiteText": "MSC 272",
+        "fetchedAt": "2026-12-07T16:08:02.475Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 326": {
+    "sections": {"1":"9398567414"},
+    "variants": {
+      "9398567414": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Assignments - Written and Applied","label":"Weekly","count":1,"weight":20},
+          {"type":"Midterm Performance and Project Assessment","label":"","count":1,"weight":30},
+          {"type":"Presentation of essay/paper","label":"","count":1,"weight":10},
+          {"type":"Final Performance and Project Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Course is split into two formats: - Lecture: Knowledge, analysis and presentation. - Individual Lesson: Curriculum and exercises on repertoire. Requirements to meet to take the final exam are: To have attended to and participated in lectures and individual lessons. To have completed weekly written and applied assignments. To have presented a an essay/paper. Having received passing grades from assignments, presentation as well as the Midterm Performance and Project Assessment.",
+        "weekly": [
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance. Midterm.",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Modern Conductor, Green, Elizabeth A.H. and Mark Gibson:, 2004, Seventh Edition, Englewood Cliffs, NJ: Prentice‐Hall",
+          "Required - Textbook: The Conductor and His Baton, Malko, Nikolai, 1950, Copenhagen: Wilhelm Hansen",
+          "Required - Textbook: The Conductor and His Score, Malko, Nikolai and Elizabeth A. H. Green, 1975, Englewood Cliffs, NJ: Prentice‐Hall",
+          "Required - Textbook: The Techniques of Orchestral Conducting, Musin, Ilia. Translated by Oleg Proskurnya, 2014, Lewiston, NY: Edwin Mellen Press",
+          "Required - Textbook: The Grammar of Conducting, Rudolf, Max, 1994, third edition, New York: Schirmer Books",
+          "Required - Textbook: The Score, the Orchestra, and the Conductor, Meier, Gustav, 2009, New York: Oxford University Press",
+          "Recommended - Reading: Conducting Bibliography, Journal of the Conductors Guild, Green, Jonathan D., 2011, Leesburg, VA, The Conductors Guild"
+        ],
+        "outcomes": ["- Analyse, learn score.","Read the score with inner hearing, perform said score"],
+        "ectsWorkloadTotal": 103,
+        "prerequisiteText": "MSC 172 and MSC 174",
+        "fetchedAt": "2026-12-07T16:08:02.867Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 331": {
+    "sections": {"1":"7a5df33cdb"},
+    "variants": {
+      "7a5df33cdb": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Technical exam: Scales, arpegiattos, slur ..... (with Jury)","count":1,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final - Performance of the semester program (with Jury)","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine."
+        ],
+        "ectsWorkloadTotal": 197.25,
+        "prerequisiteText": "MSC 232",
+        "fetchedAt": "2026-12-07T16:08:03.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 332": {
+    "sections": {"1":"e500585ca9","2":"e500585ca9","3":"e500585ca9","4":"e500585ca9"},
+    "variants": {
+      "e500585ca9": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Technical exam: Scales, arpegios, slur ..... (with Jury)","count":1,"weight":25},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final - Performance of the semester program (with Jury)","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine."
+        ],
+        "ectsWorkloadTotal": 197.25,
+        "prerequisiteText": "MSC 331",
+        "fetchedAt": "2026-12-07T16:08:05.268Z"
+      }
+    },
+    "fetched": ["1","2","4"]
+  },
+  "MSC 352": {
+    "sections": {"1":"110b0a7acb","2":"110b0a7acb","3":"110b0a7acb"},
+    "variants": {
+      "110b0a7acb": {
+        "coordinator": "Kağan Korad",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":17},
+          {"type":"Midterm:Practical (skills)","label":"Technical exam","count":1,"weight":16},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, performance","count":1,"weight":17},
+          {"type":"Final:Practical(skills)","label":"Performance of the semester program (with Jury)","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to design practice methods, exercises, solutions to meet desired needs within realistic constraints",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine. Assessments",
+          "Recognize the ethical and social practices of the field and apply them practically.",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with",
+          "Demonstrate knowledge of repertoire and performers related to the field"
+        ],
+        "ectsWorkloadTotal": 192,
+        "prerequisiteText": "MSC 351",
+        "fetchedAt": "2026-12-07T16:08:04.073Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 353": {
+    "sections": {"1":"e13969d728"},
+    "variants": {
+      "e13969d728": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to learn choral parts aurally and through music reading",
+          "Students will be able to execute musical directions of choir director",
+          "Students will be able to accurately follow the conducting pattern of the director",
+          "Students will be able to hold a vocal line in three or four part singing",
+          "Students will be able to sing with musicality appropriate to musical style",
+          "Students will be able to to perform publicly as a member of choir"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 254",
+        "fetchedAt": "2026-12-07T16:08:04.867Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 354": {
+    "sections": {"1":"f777311512"},
+    "variants": {
+      "f777311512": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to learn choral parts aurally and through music reading",
+          "Students will be able to execute musical directions of choir director",
+          "Students will be able to accurately follow the conducting pattern of the director",
+          "Students will be able to hold a vocal line in three or four part singing",
+          "Students will be able to sing with musicality appropriate to musical style",
+          "Students will be able to to perform publicly as a member of choir"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "MSC 353",
+        "fetchedAt": "2026-12-07T16:08:05.670Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 356": {
+    "sections": {"1":"ad7e139269"},
+    "variants": {
+      "ad7e139269": {
+        "coordinator": "Greta Adalheid Feeney",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":10,"weight":30},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Caccini - Le Nouve Musiche",
+          "2. Lamperti - Vocal Wisdom",
+          "3. Manuel Garcia",
+          "4. Chiaroscuro",
+          "5. Registration",
+          "6. Appoggio",
+          "7. Vibrato",
+          "8. Midterm",
+          "9. Modern Pedagogues",
+          "10. Training Fachs",
+          "11. Training Young Voices",
+          "12. Music Theater Golden Age",
+          "13. Modern Musical Theater/Pop",
+          "14. Review"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop an ability to aurally analyze vocal sound and understand the mechanism behind it",
+          "Be conversant in the pedagogical language of voice",
+          "Develop a basic understanding of fachs their pedagogical similarities and differences",
+          "Demonstrate an understanding of the pedagogy of style"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:06.076Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 399": {
+    "sections": {"1":"2e3589aaff"},
+    "variants": {
+      "2e3589aaff": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": ["Orientation and Initial Assignments by Host Institution","Assignments by Host Institution","Assignments by Host Institution","Evaluation by Host Institution and Internship Report by Intern"],
+        "textbooks": [],
+        "outcomes": ["Develop work habits and attitudes necessary for job success.","Assess interests and abilities in their field of study.","Explore career alternatives prior to graduation"],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:06.467Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 403": {
+    "sections": {"1":"c109e305be"},
+    "variants": {
+      "c109e305be": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 304",
+        "fetchedAt": "2026-12-07T16:08:06.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 404": {
+    "sections": {"1":"1ea042fdb6"},
+    "variants": {
+      "1ea042fdb6": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Participation and Assignments","label":"","count":1,"weight":30},
+          {"type":"Midterm Musical Performance Assessment","label":"","count":1,"weight":30},
+          {"type":"Final Musical Performance Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Initial meeting and parts distributed",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Rehearsals",
+          "Final performance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to communicate effectively",
+          "Able to apply knowledge of art and classical music tradition",
+          "Able to identify, formulate, and solve musical and performing problems",
+          "Perform standard orchestral literature as well as contemporary music",
+          "Improve individual technical and musical performance skills.",
+          "Gain in understanding the rudiments of ensemble performance."
+        ],
+        "ectsWorkloadTotal": 105,
+        "prerequisiteText": "MSC 403",
+        "fetchedAt": "2026-12-07T16:08:07.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 411": {
+    "sections": {"1":"75905aeb3a"},
+    "variants": {
+      "75905aeb3a": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"Project Step 1","count":1,"weight":40},
+          {"type":"Project","label":"Project Step 2","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":14,"weight":10},
+          {"type":"Presentations","label":"Seminar Presentation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "\"Sound of Voice\" and \"Voice of Sound\" - Writing for human voice, instruments, and electronics",
+          "Beyond the pitch-duration paradigm",
+          "The nature of sonic space",
+          "Sound structures in the continuum",
+          "1st Assessment",
+          "Gesture and counterpoint",
+          "Sound landscape",
+          "Music and myth",
+          "2nd Assessment",
+          "Is there a natural morphology of sounds?",
+          "Spatial motion",
+          "Utterance",
+          "The human repertoire",
+          "3rd Assessment"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to compose music that displays creativity.",
+          "Able to compose music that is technically adept.",
+          "Able to notate compositions in a professional manner and prepare scores and parts that are publishable quality",
+          "Demonstrate an acquaintance with a wide selection of music literature, the principal eras, genres, and cultural sources.",
+          "Develop an individual compositional voice or style that reflects an awareness of prevalent musical styles and techniques of the 20th and 21st centuries.",
+          "Demonstrate a fundamental knowledge of instrumentation.",
+          "Able to maintain stylistic consistency in a large scale composition.",
+          "Able to use the techniques, skills and musical knowledge at professional level to compose original music that is technically adept, musically sophisticated and displaying idiomatic awareness and creativity.",
+          "Able to apply knowledge of evaluation criteria for musical composition"
+        ],
+        "ectsWorkloadTotal": 202,
+        "prerequisiteText": "MSC 312",
+        "fetchedAt": "2026-12-07T16:08:07.673Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 412": {
+    "sections": {"1":"fd260fe904","2":"fd260fe904"},
+    "variants": {
+      "fd260fe904": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Presentations","label":"Portfolio Presentation","count":1,"weight":10},
+          {"type":"Project","label":"Final Piece (Orchestra)","count":1,"weight":60},
+          {"type":"In-class attendance","label":"Seminar Attendence","count":1,"weight":5},
+          {"type":"Portfolio","label":"Portfolio","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "The orchestral sound // Writing for orchestral powers vis-à-vis the music of last decades",
+          "The idea // Comprehensibility and clarity • Instrumentation and form",
+          "Intention - Notation - Klang // Instrumentation and timbral result • Problems of timbral conveyance",
+          "Timbral structure // Allocation of tone colors upon pitches • Timbral layers - Tone mixtures - Combination of tone mixtures • Denseness of timbral structure • Timbral structure and dynamics",
+          "1st Assessment",
+          "Timbral space, surface, and groups // Space, real and imagined • Surface, as result of heterogeneous and homogeneous occurrences • Timbral groups",
+          "Timbral economy // Timbral austerity • Handling of timbral masses: Timbre blocks - Individualization and differentiation - Statistical distribution • Balance between austerity and amassing",
+          "Mimesis // Intramusical mimesis: Substitution - Percussive deployment of melodic instruments - Melodic deployment of percussive instruments - Music on music • Extramusical mimesis: Onomatopoeia - Transmitting extramusical motion into the musical - Gesture and expression - Instrument as symbol conveyor",
+          "2nd Assessment",
+          "Human voice as element of instrumentation // Phonetic aspect: Vocalic tone colors - Experimental completion through consonantal and noise-like tone colors - Phonetics and expression • Semantic aspect • Phonetic-semantic hybrids: Composed texts with de facto mere phonetic effect and with phonetic-semantically flowing transitions",
+          "The aspect of virtuosity // Soloistic virtuosity • Choristic virtuosity",
+          "Extra-European influences // Timbral imitation • Timbral enrichment • Rapprochement of different timbral worlds • Metamorphosis of different timbral worlds",
+          "Timbral extension and transformation with electroacoustic means // Timbral extension through addition of recorded media: Media with electronic sounds - Media with instrumental, vocal, and environmental sounds • Direct transformation of instrumental and vocal sounds with means of sound régie and live-electronics: Transformation of loudness, pitch, tone color, articulation, reverberation, and timbral perspective",
+          "3rd Assessment"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to maintain stylistic consistency in a large scale composition.",
+          "Able to notate compositions in a professional manner and able to prepare scores and parts that are publishable in quality",
+          "Able to write a piece of music that demonstrates skills acquired during studies.",
+          "Able to use the techniques, skills and musical knowledge at professional level to compose original music that is technically adept, musically sophisticated and displaying idiomatic awareness and creativity."
+        ],
+        "ectsWorkloadTotal": 202,
+        "prerequisiteText": "MSC 411",
+        "fetchedAt": "2026-12-07T16:08:08.870Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MSC 427": {
+    "sections": {"1":"f6fa146b70"},
+    "variants": {
+      "f6fa146b70": {
+        "coordinator": "Işın Metin",
+        "assessments": [
+          {"type":"Assignments - Written and Applied","label":"Weekly","count":1,"weight":20},
+          {"type":"Midterm Performance and Project Assessment","label":"","count":1,"weight":30},
+          {"type":"Presentation of essay/paper","label":"","count":1,"weight":10},
+          {"type":"Final Performance and Project Assessment","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Course is split into two formats: - Lecture: Knowledge, analysis and presentation. - Individual Lesson: Curriculum and exercises on repertoire. Requirements to meet to take the final exam are: To have attended to and participated in lectures and individual lessons. To have completed weekly written and applied assignments. To have presented a an essay/paper. Having received passing grades from assignments, presentation as well as the Midterm Performance and Project Assessment.",
+        "weekly": [
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance",
+          "Lecture and individual performance"
+        ],
+        "textbooks": [
+          "Required - Textbook: The Modern Conductor, Green, Elizabeth A.H. and Mark Gibson, 2004, Seventh Edition, Englewood Cliffs, NJ: Prentice‐Hall",
+          "Required - Textbook: The Conductor and His Baton, Malko, Nikolai, 1950, Copenhagen: Wilhelm Hansen",
+          "Required - Textbook: The Conductor and His Score, Malko, Nikolai and Elizabeth A. H. Green, 1975, Englewood Cliffs, NJ: Prentice‐Hall",
+          "Required - Reading: The Techniques of Orchestral Conducting, Musin, Ilia. Translated by Oleg Proskurnya, 2014, Lewiston, NY: Edwin Mellen Press",
+          "Recommended - Textbook: The Grammar of Conducting, Rudolf, Max, 1994, third edition, New York: Schirmer Books",
+          "Recommended - Textbook: The Score, the Orchestra, and the Conductor, Meier, Gustav, 2009, New York: Oxford University Press",
+          "Recommended - Reading: Conducting Bibliography, Journal of the Conductors Guild, Green, Jonathan D., 2011, Leesburg, VA, The Conductors Guild"
+        ],
+        "outcomes": [
+          "Will develop working knowledge of the structure of music, demonstrated through written, applied, and aural mediums, based on fundamental theoretical principles.",
+          "Analyze and learn tscores",
+          "Read the score with inner hearing"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "MSC 426",
+        "fetchedAt": "2026-12-07T16:08:08.468Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 432": {
+    "sections": {"1":"8d6e6381e4","2":"8d6e6381e4","3":"8d6e6381e4","4":"8d6e6381e4"},
+    "variants": {
+      "8d6e6381e4": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"Final Performance of the semester program (with Jury)","count":1,"weight":80},
+          {"type":"Presentations","label":"Graduation Presentation","count":1,"weight":10},
+          {"type":"In-class attendance","label":"","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assesment (technical midterm with Jury), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Recognize the ethical and social practices of the field and apply them practically.",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with Assessments",
+          "Be able to perform a professional level concert"
+        ],
+        "ectsWorkloadTotal": 194,
+        "prerequisiteText": "MSC 431",
+        "fetchedAt": "2026-12-07T16:08:11.667Z"
+      }
+    },
+    "fetched": ["1","2","3","4"]
+  },
+  "MSC 452": {
+    "sections": {"1":"88dbe3f170","2":"88dbe3f170"},
+    "variants": {
+      "88dbe3f170": {
+        "coordinator": "Kağan Korad",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Attendence, coming prepared to class","count":1,"weight":17},
+          {"type":"Midterm:Practical (skills)","label":"Attendence, performance","count":1,"weight":17},
+          {"type":"Midterm:Practical (skills)","label":"Technical exam","count":1,"weight":16},
+          {"type":"Final:Practical(skills)","label":"Performance of the semester program (with Jury)","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Third assesment (3 midterm), Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of composers, specific characteristics, musical period and all meanings of musical signs and words for each piece which repertory given to perform",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Able to grasp, simulate and internalize musical materials covered in class Assessments",
+          "Able to identify, formulate, and solve musical and technical problems",
+          "Able to design practice methods, exercises, solutions to meet desired needs within realistic constraints",
+          "Able to apply knowledge of music theory and history into practice",
+          "Able to perform appropriate class repertoire with high quality",
+          "Develop accurate and disciplined practice habits and routine.",
+          "Recognize the ethical and social practices of the field and apply them practically.",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with",
+          "Demonstrate knowledge of repertoire and performers related to the field"
+        ],
+        "ectsWorkloadTotal": 192,
+        "prerequisiteText": "MSC 451",
+        "fetchedAt": "2026-12-07T16:08:09.672Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 453": {
+    "sections": {"1":"6bc1a33a6a"},
+    "variants": {
+      "6bc1a33a6a": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs",
+          "Recognize the ethical and social practices of the field and apply them practically",
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 354",
+        "fetchedAt": "2026-12-07T16:08:10.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 454": {
+    "sections": {"1":"61472e2ca2"},
+    "variants": {
+      "61472e2ca2": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Project","label":"","count":2,"weight":75},
+          {"type":"In-class participation","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "First assesment (midterm 1), Learning the assigned pieces for the semester program: side-reading, , technical works, research of style, form, structure, composer…",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment, (technical midterm), Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate appropriate respect to the repertoire that the student is engaged with",
+          "Recognize the ethical and social practices of the field and apply them practically",
+          "Able to grasp, simulate and internalize musical materials covered in class",
+          "Able to apply knowledge of musical materials including metric and rhythmic structure, harmonic content, phrasing and articulations into the pieces that student performs"
+        ],
+        "ectsWorkloadTotal": 108,
+        "prerequisiteText": "MSC 453",
+        "fetchedAt": "2026-12-07T16:08:11.271Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 500": {
+    "sections": {"1":"2f907265e6","2":"2f907265e6","3":"2f907265e6","4":"2f907265e6"},
+    "variants": {
+      "2f907265e6": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":50},
+          {"type":"In-class participation","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Discussion on semester projects",
+          "Colloquium: Faculty member's recent works",
+          "Seminar by a guest composer; talk on his/her current pieces",
+          "Seminar on legal regulations of music industry",
+          "Discussion on the organisations of semester projects: recitals and concerts",
+          "Seminar by a quest ethnomusicologist on ethnomusicolgical perspectives in new music",
+          "Colloquium: Students' works in progress",
+          "Colloquium: Students' works in progress",
+          "Preperations for semester projects: recitals and concerts",
+          "Preperations for semester projects: recitals and concerts",
+          "Post- concert discussions after semester concert/recital",
+          "Colloquium: Faculty member's recent works",
+          "Seminar by a guest composer; talk on his/her current pieces",
+          "General views on the past semester and introducing ideas on the next semester projects"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of art and classical music tradition in order to identify current music composition subjects",
+          "Able to apply knowledge of materials and techniques of music in order to identify current music composition subjects",
+          "Able to identify methods and approaches of different disciplines",
+          "Able to recognize professional and ethical responsibilities",
+          "Able to develop critical and analytical thinking and skills of current music composition subjects",
+          "Able to develop critical and analytical thinking and skills of current music composition subjects",
+          "Able to convey ideas relevantly before an scholarly audience"
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:14.473Z"
+      }
+    },
+    "fetched": ["1","2","3","4"]
+  },
+  "MSC 521": {
+    "sections": {"1":"ad437f4c51","2":"ad437f4c51","3":"ad437f4c51"},
+    "variants": {
+      "ad437f4c51": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical","label":"Midterm","count":1,"weight":15},
+          {"type":"Project or Performance","label":"Final Concert/Project","count":1,"weight":60},
+          {"type":"Lecture Presentation","label":"Lecture Presentation","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Selecting the repertoire, consulting with the advisor",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer..",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer..",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer..",
+          "Learning the assigned pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer..",
+          "First Assessment",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second assessment. Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Preparation for the lecture component.",
+          "Preparation for recital-final exam",
+          "Preparation for recital-final exam"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to use the techniques, skills, and musical knowledge at a virtuoso level for concert performance",
+          "Able to identify, formulate, and solve musical and performing problems at virtuoso level performance situations",
+          "b) Able to expose knowledge of materials and techniques of music at a virtuoso level performance",
+          "Able to apply knowledge of art and classical music tradition at a level of masterly ability and technique"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:14.071Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "MSC 525": {
+    "sections": {"1":"c04ff468db"},
+    "variants": {
+      "c04ff468db": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":35},
+          {"type":"Final:Practical(skills)","label":"","count":1,"weight":65}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Midterm performance",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Weekly rehearsals",
+          "Preparation for the final performance",
+          "Final Preperation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of art and classical music tradition at a level of masterly ability and technique",
+          "b) Able to expose knowledge of materials and techniques of music at a virtuoso level performance",
+          "Able to demonstrate an understanding of professional and ethical responsibility",
+          "Able to apply and interpret knowledge of evaluation criteria for classical music performance",
+          "Able to use the techniques, skills, and musical knowledge at a virtuoso level for concert performance"
+        ],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:14.876Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 541": {
+    "sections": {"1":"6aedd7ccdb"},
+    "variants": {
+      "6aedd7ccdb": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":15},
+          {"type":"Final Project/Performance","label":"Final Project/Performance","count":1,"weight":60},
+          {"type":"Lecture Presentation","label":"Lecture Presentation","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Learning the chosen pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the chosen pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the chosen pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "Learning the chosen pieces for the semester program: side-reading, fingering, mechanical works, research of style, form, structure, composer…",
+          "First Assesment",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Advanced studies on the semester repertoire; Performing and interpretation.",
+          "Second Assesment",
+          "Advanced studies on the semester repertoire; Preparing for the final recital",
+          "Advanced studies on the semester repertoire; Preparing for the final recital",
+          "Advanced studies on the semester repertoire; Preparing for the final recital",
+          "Advanced studies on the semester repertoire; Preparing for the final recital",
+          "Third assesment"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Plan and undertake tasks, work to deadlines, and accept responsibility for their own learning.",
+          "Able to use the techniques, skills, and musical knowledge at professional level for concert performance",
+          "Able to understand stylistic differences among various types of music and applying that understanding in performance.",
+          "Able to apply knowledge of evaluation criteria for classical music performance"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:15.285Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSC 599": {
+    "sections": {"1":"ec758c4ca8","2":"ec758c4ca8"},
+    "variants": {
+      "ec758c4ca8": {
+        "coordinator": "Tahsin Tolga Yayalar",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": ["Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis","Thesis"],
+        "textbooks": [],
+        "outcomes": [
+          "Students will demonstrate their ability to complete scholarly research by successfully completing and defending an original thesis.",
+          "Able to to identify appropriate primary and secondary sources and effectively cite the sources in a research document.",
+          "Will demonstrate clear and cogent writing skills.",
+          "Will demonstrate scholarly research in music utilizing historical and theoretical methods.",
+          "Will be able to use of historical and critical methodologies across a wide variety of musical styles, genres, and time-periods."
+        ],
+        "ectsWorkloadTotal": 1975,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:08:16.476Z"
+      }
+    },
+    "fetched": ["1","2"]
+  }
+}

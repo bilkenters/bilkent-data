@@ -1,0 +1,1680 @@
+{
+  "LAW 104": {
+    "sections": {"1":"5cf1eed0e0","2":"5cf1eed0e0","3":"5cf1eed0e0","4":"5cf1eed0e0"},
+    "variants": {
+      "5cf1eed0e0": {
+        "coordinator": "Serkan Yolcu",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Giriş: Dersin içeriğinin ve kaynaklarının tanıtılması. Anayasanın düzenleme alanı, Osmanlı-Türk anayasacılık tarihinin köşetaşlarının anlatılması.",
+          "Türk-Osmanlı anayasal gelişmelerine bakış (1839-1908) Okuma Önerisi: Tarık Zafer Tunaya, “1876 Kanun-u Esasî ve Türkiye’de Anayasa Geleneği”, Tanzimattan Cumhuriyete Türkiye Ansiklopedisi, İstanbul, 1985, Cilt 1, s.27-45; E-reserve’dedir. Bülent Tanör, “Anayasal Gelişmelere Toplu Bir Bakış”, Tanzimattan Cumhuriyete Türkiye Ansiklopedisi, İstanbul, 1985, Cilt 1,s. 10-26. E- reserve’dedir.",
+          "1921, 1924 ve 1961 Anayasalarının tarihsel arka planı ve normatif içeriği. Okuma Önerisi: Murat Sevinç, “Prof. Mümtaz Soysal’ın Dinamik Anayasa Anlayışı Ve Kuruluş Anayasalarını Yeniden Okumak”, Prof. Dr. Mümtaz Soysal’a Armağan, Mülkiyeliler Birliği Yayınları, 2009, s.411-437. E-reserve’dedir.",
+          "1982 Anayasası'nın tarihsel arka planı; bugüne değin yapılan anayasa değişikliklerinin kapsamı ve içeriği; 16 Nisan 2017 halkoylaması sonrasındaki köklü değişikliğin anlamı",
+          "Cumhuriyetin Nitelikleri: Cumhuriyet kavramı, başlangıç hükümleri, Atatürk milliyetçiliğine bağlılık. Okuma Önerisi: Turhan Feyzioğlu, Atatürk milliyetçiliğine bağlılık, milliyetçilik \"Atatürk ve Milliyetçilik\", Atatürk Araştırma Merkezi Dergisi (1985), C. I, S.2, s. 353-411. E-reserve’dedir.",
+          "Laiklik İlkesi/Laik Devlet Okuma Önerisi: Mümtaz Soysal (1997), “Laik Devlet”, 100 Soruda Anayasanın Anlamı, Gerçek Yayınevi, s.172 - 177. E-reserve’dedir. Fazıl Sağlam (2009), \"Laiklik İlkesine Bağlı Güncel Anayasal Sorunlar\", Mümtaz Soysal’a Armağan, Mülkiyeliler Birliği Yayınları, s. 439-446. E-reserve’dedir. Cem Eroğul, “Öznel Bir Hak Olarak Laiklik”, A.Ü. Siyasal Bilgiler Fakültesi Dergisi Prof. Dr. Muammer Aksoy'a Armağan, Cilt XLVI, Sayı 1-2, Ocak - Haziran 1991. E-reserve’dedir. https://dergipark.org.tr/tr/download/article-file/38220",
+          "İnsan haklarına saygılı devlet: Temel hak ve özgürlükler rejiminin temel ilkeleri; temel hak ve özgürlüklerin tasnifi, düzenlenmesi ve sınırlandırılması Okuma Önerisi: Philip Kunig, Alman Kamu Hukukunda Ölçülülük İlkesi, Türk Alman Üniversitesi Hukuk Fakültesi Dergisi 2019-1. E-reserve’dedir. http://tau-admin.3fcampus.com/uploads/cms/hfd.tau/6605_4.pdf Zafer Gören, Temel Hakların Sınırlanması- Sınırlamanın Sınırları” İstanbul Ticaret Üniversitesi Sosyal Bilimler Dergisi Yıl:6 Sayı: 12 Güz 2007/2 s.39-59. E-reserve’dedir. https://ticaret.edu.tr/uploads/Kutuphane/dergi/s12/M00187.pdf",
+          "Hukuk devleti Okuma Önerisi: Sibel İnceoğlu (2015), \"Hukuk Devletinin İHAM ve Türk Anayasa Mahkemesi Kararlarında Tezahürü\", ANAYASA HUKUKU DERGİSİ C.4, S. 7, s. 85-108. E-reserve’dedir.",
+          "Demokratik devlet, sosyal devlet Okuma Önerisi: Mehmet Turhan (1991), \"Anayasamız ve Demokratik Toplum Düzeninin Gerekleri”, Anayasa Yargısı Dergisi, C.8, s. 401-420; E-reserve’dedir. https://www.anayasa.gov.tr/media/4802/mturhan.pdf Mümtaz Soysal (1997), “Sosyal Devlet”, 100 Soruda Anayasanın Anlamı, Gerçek Yayınevi, s.154 – 163. E-reserve’dedir. Fazıl Sağlam (2008), “Sosyal Devlet İlkesi ve Duyarsızlaşma”, Eksiksiz Demokrasi içinde., s. 62 – 74. E-reserve’dedir.",
+          "Eşitlik ilkesi Okuma Önerisi: Sibel İnceoğlu (2006), Türk Anayasa Mahkemesi ve İHAM Kararlarında Eşitlik ve Ayrımcılık Yasağı\", Çalışma ve Toplum 4, s. 45-62. http://www.calismatoplum.org/sayi11/inceoglu.pdf E-reserve’dedir. Additional Information: CASE OF ÜNAL TEKELI v. TURKEY (Application no. 29865/96), E-reserve’dedir. Selda Çağlar, “Anayasa Mahkemesi Kararlarında Eşitliğin Dar Yorumu”, Ankara Barosu Dergisi, 2012/3, s.43-86. E-reserve’dedir. Gülriz Uygur, “Hukuk ve Adaletsizlik: Bir Adaletsizlik Formu Olarak Hukuk”, Hukukta Adaletsizliği Görmek kitabı içerisinde, Türkiye Felsefe Kurumu Yayını, 2016, s. 115-140. E-reserve’dedir.",
+          "Yasama organı: Yapısı ve yetkileri; milletvekillerinin statüsü Okuma Önerisi: Erdal Onar/Bilgin Tiryakioğlu, 1982 Anayasasında Milletvekilliği Vatandaşlık İlişkisi, Faruk Erem Armağanı içinde. E-reserve’dedir.",
+          "Yürütme organı: Yapısı ve yetkileri",
+          "Anayasa yargısı Anayasanın bağlayıcılığı ve üstünlüğü; Normlar hiyerarşisi ve norm denetimi sorunu Okuma Önerisi: Bakır Çağlar, Parlamentolar ve Anayasa Mahkemeleri, Teori ve Pratikte Anayasa Yargısının Sınırları Problemi: Sentetik Bir Deneme İçin Notlar, Anayasa Yargısı Dergisi, Cilt 3, 1986, s.136-187. E-reserve’dedir.",
+          "Anayasa yargısı (devam) Dersin genel değerlendirmesi Okuma Önerisi: Mark Tushnet, “Taking the Constitution Away from the Courts”, Princeton University Press, 1999, s. 6-54. E-reserve’dedir."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Türk Anayasa Hukuku , Ergun Özbudun , 2025/25, Yetkin",
+          "Recommended - Textbook: 1982 Anayasasına Göre Türk Anayasa Hukuku, Bülent Tanör/Necmi Yüzbaşıoğlu , 2024/22, Beta",
+          "Recommended - Textbook: Anayasa Yargısı Dersleri, Şeref İba/Abbas Kılıç, 2025/8, Turhan",
+          "Recommended - Textbook: Türk Anayasa Yargısı, İsmail Köküsarı/Ömer Gedik, Şubat 2024, Yetkin",
+          "Recommended - Textbook: Anayasa Yargısı, Bülent Yücel, 2025/1, Seçkin",
+          "Recommended - Reading: Osmanlı-Türk Anayasal Gelişmeleri , Bülent Tanör, 2025/39, Yapı Kredi Yayıncılık",
+          "Recommended - Reading: İki Anayasa- 1961-1982, Bülent Tanör, 2019/5, Oniki Levha Yayınları,",
+          "Recommended - Reading: Anayasa Mahkemesi Kararlarının Yorum Yöntemleri Açısından İncelenmesi, Ömer Gedik, Temmuz 2022, Filiz",
+          "Recommended - Reading: Anayasa Yargısında İptal Kararlarının Etkileri, Özen Ülgen, 2016, On İki Levha",
+          "Recommended - Reading: Hukuk Eğitiminde Etkili Çalışma Yöntemleri & Hukukta Kariyer Plânlaması, Tamer Bozkurt, 2022, Yetkin"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler kuvvetler ayrılığı ilkesi çerçevesinde yasama, yürütme ve yargı fonksiyonunun yapısını ve işlemlerini tasnif edebilir",
+          "Dersi başarıyla tamamlayan öğrenciler yasama organının işleyişi, işlemleri ve milletvekillerinin hukuki statüsü hakkında yargıya varabilir",
+          "Dersi başarıyla tamamlayan öğrenciler yürütme organının işleyişini, işlemlerini ve olağanüstü hal rejimini analiz edebilir",
+          "Dersi başarıyla tamamlayan öğrenciler yargı fonksiyonunu ve anayasa devlette anayasa yargısını açıklayabilir",
+          "Dersi başarıyla tamamlayan öğrenciler Anayasa Mahkemesi’nin yetkilerini ve dava türlerini mahkeme kararları çerçevesinde tartışabilir"
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": "LAW 103",
+        "fetchedAt": "2026-12-07T16:07:09.667Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 105": {
+    "sections": {"1":"89fd3b8637"},
+    "variants": {
+      "89fd3b8637": {
+        "coordinator": "Osman Berat Gürzumar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Ara Sınav","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final Sınavı","count":1,"weight":60}
+        ],
+        "fzText": "The total of midterm and homework grades must be at least 10. The minimum attandance requirement is %70.",
+        "weekly": [
+          "Medeni Hukukun Anlamı ve Konusu, Tarihçesi, Sistemleri; Kaynaklar; Medeni Kanun ve Borçlar Kanunu",
+          "Kanun Hükmünün Uygulanması : Düz ve Zıt Anlamıyla; Yer, Zaman ve Nitelik İtibarıyla; Kanun Hükümlerinin Yorumu",
+          "Hakimin Takdir Yetkisi; Kanun ve Hukuk Boşluğu; Örf ve Adet Hukuku; Hakimin Hukuk Yaratması; Doktrin ve Mahkeme İçtihatları : TMK m.1, m.4.",
+          "Özel Hukukta Haklar : Hak Kavramı; Hakların Çeşitleri",
+          "Hakların Çeşitleri",
+          "Hakların Kazanılması : Aslen, Devren, Tesisen İktisap; Hukuki Olay / Hukuki Fiil / Hukuki İşlem; Hukuki İşlem Çeşitleri",
+          "Hukuki İşlem Çeşitleri",
+          "Hükümsüzlük",
+          "Dürüstlük Kuralı ve Hakkın Kötüye Kullanılması : TMK m.2; İyiniyet : TMK m.3",
+          "İyiniyet : TMK m.3; Ehliyet",
+          "Ehliyet",
+          "Kişilik Hakkı ve Korunması",
+          "Kişilik Hakkı ve Korunması",
+          "Kişilik Hakkı ve Korunması"
+        ],
+        "textbooks": [
+          "Required - Textbook: Medenî Hukuk, Giriş – Kaynaklar – Temel Kavramlar, Kemal OĞUZMAN / Nami BARLAS, Son Bası, 12 Levha",
+          "Recommended - Textbook: Türk Özel Hukuku, 1. cilt, Temel Kavramlar ve Medenî Kanunun Başlangıç Hükümleri, Mustafa DURAL / Suat SARI, Son Bası, Filiz Kitabevi",
+          "Recommended - Textbook: Medenî Hukuk, Genel Bölüm, Kişiler Hukuku, Rona SEROZAN - Yayına hazırlayanlar: B. İlkay Engin ve Yeşim Atamer, Son Bası, 12 Levha",
+          "Required - Textbook: Kişiler Hukuku, Gerçek ve Tüzel Kişiler, İstanbul. Son Bası., Kemal OĞUZMAN / Özer SELİÇİ / Saibe OKTAY ÖZDEMİR , Son Bası, Filiz Kitabevi",
+          "Recommended - Textbook: Türk Özel Hukuku, Cilt II, Kişiler Hukuku, Mustafa DURAL / Tufan ÖĞÜZ , Son Bası., Filiz Kitabevi"
+        ],
+        "outcomes": [
+          "1. Dersi başarıyla tamamlayan öğrenciler, medeni hukuk dalını, Türk Medeni Kanunu’nun tarihçesi ve kaynaklarından yararlanarak kategorize eder",
+          "Dersi başarıyla tamamlayan öğrenciler, Türk Medeni Kanunu'nun 1. ve 4. maddelerini dikkate alarak kanun hükümlerinin yorumu ve uygulanması yöntemlerini değerlendirir",
+          "Dersi başarıyla tamamlayan öğrenciler, hak kavramını, çeşitlerini, hakların kazanılma yollarını ve hukuki işlem çeşitlerini açıklar",
+          "Dersi başarıyla tamamlayan öğrenciler, dürüstlük kuralı ve iyiniyet kavramlarını uygulama alanlarından faydalanarak analiz eder",
+          "Dersi başarıyla tamamlayan öğrenciler kişilik hakkının yasal koruma yollarını tartışabilir"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:10.065Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 106": {
+    "sections": {"1":"a778844e32","2":"a778844e32"},
+    "variants": {
+      "a778844e32": {
+        "coordinator": "Kaan Can Yıldırım",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Final sınavına girebilmek için derslerin en az %60'ına katılım gerekmektedir.",
+        "weekly": [
+          "Tüzel Kişiler Hukukuna Giriş Tüzel Kişiliğin Genel Kuramı Tüzel Kişi Türleri Dernek Hukuku",
+          "Dernek Hukuku-Vakıf Hukuku",
+          "Aile Hukukunun Amacı, Kaynakları, İşlevleri Aile Hukukuna Egemen Olan İlkeler Dar Anlamda Aile Nişanlanma Evlenme",
+          "Evlenme, Evlenme Ehliyeti, Evlenme Engelleri",
+          "Evlenmenin Geçersizliği",
+          "Boşanma (sebepler )",
+          "Boşanma (sonuçlar)",
+          "Evliliğin genel hükümleri",
+          "Mal rejimleri - özellikle edinilmiş mallara katılma rejimi",
+          "Soybağının kurulması",
+          "Soybağının kurulması",
+          "Soybağının hükümleri",
+          "Velayet vb.",
+          "Velayet vb."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Türk Özel Hukuku Cilt III Aile Hukuku, Mustafa DURAL/ Tufan ÖĞÜZ/ Alper GÜMÜŞ, Son Bası, Filiz Kitabevi",
+          "Recommended - Textbook: Aile Hukuku, Ahmet KILIÇOĞLU, 2015, Turhan Kitabevi",
+          "Recommended - Textbook: Türk Medeni Hukuku 2. Cilt Yeni Medeni Kanuna Uyarlanmış Aile Hukuku, Turgut AKINTÜRK, Son Bası, Beta Yayınevi",
+          "Recommended - Textbook: Aile Hukuku, Bilge ÖZTAN, Son Bası, Turhan Kitabevi",
+          "Recommended - Textbook: Tüzel Kişiler, Rona SEROZAN, Filiz Kitabevi",
+          "Recommended - Textbook: Tüzel Kişiler, Bilge ÖZTAN, Son Bası, Turhan Kitabevi",
+          "Recommended - Textbook: Türk Medeni Hukukunda Tüzel Kişiler, Teoman AKÜNAL, Son Bası, Beta Yayınevi",
+          "Recommended - Textbook: Medeni Hukuk Pratik Çalışmaları, Ahmet KILIÇOĞLU, Son Bası",
+          "Recommended - Textbook: Aile Hukuku I: Evlilik Hukuku, Hüseyin HATEMİ, Son Bası, Vedat Kitabevi",
+          "Recommended - Textbook: Medeni Hukukumuzda Tüzel Kişiler, Ergun ÖZSUNAY, Son Bası",
+          "Recommended - Textbook: Medeni Hukuk Tüzel Kişileri, Hüseyin HATEMİ, Son Bası",
+          "Recommended - Textbook: Medeni Hukuk Pratik Çalışmaları, ZEVKLİLER/ HAVUTÇU/ ACABEY/ SERDAR, Son Bası, Turhan Kitabevi",
+          "Recommended - Textbook: Medeni Hukuk Pratik Çalışmaları Cilt I Umumi Esaslar-Şahıslar-Aile Hukuku, Kemal OĞUZMAN/ Aydın AYBAY/ Suat SARI, Son Bası, Filiz Kitabevi",
+          "Recommended - Textbook: MEDENİ HUKUK PRATİK ÇALIŞMALARI, ÜNAL/ ARAL/ BAŞPINAR/ OZANOĞLU, Son Bası, Yetkin Yayınevi"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler, dernek ve vakıfların amaçlarını, kuruluşunu, yapısını ve sona erme sebeplerini ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler, nişanlanma veya evlenmenin geçerli bir şekilde kurulup kurulmadığını tespit eder",
+          "Dersi başarıyla tamamlayan öğrenciler boşanma sebeplerinin gerçekleşip gerçekleşmediğini ve boşanmanın eşler ve çocuklar üzerindeki etkilerini tartışır",
+          "Dersi başarıyla tamamlayan öğrenciler, yasal ve seçimlik mal rejimi kavramlarını ayırt eder",
+          "Dersi başarıyla tamamlayan öğrenciler, soybağının kurulmasının yolları ve buna bağlanan sonuçlar hakkında yargıya varır"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "LAW 105",
+        "fetchedAt": "2026-12-07T16:07:10.469Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 201": {
+    "sections": {"1":"fcebe4014a"},
+    "variants": {
+      "fcebe4014a": {
+        "coordinator": "Başak Baysal",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Borçlar Hukuku'nun İlkeleri, Kaynakları ve Temel Kavramları",
+          "Borç İlişkileri ve Hukuki İşlemler",
+          "Sözleşmelerin Kuruluşu",
+          "Sözleşmelerin Kuruluşu, Yorumlanması ve Tamamlanması",
+          "Genel İşlem Koşulları",
+          "Sözleşmelerin Şekli ve Sözleşme Özgürlüğü",
+          "İrade Sakatlığı Halleri",
+          "İrade Sakatlığı Halleri ve Gabin",
+          "Temsil",
+          "Temsil",
+          "Kusura Dayalı Haksız Fiil Sorumluluğu",
+          "Kusura Dayalı Haksız Fiil Sorumluluğu",
+          "Kusura Dayalı Olmayan Haksız Fiil Sorumluluğu",
+          "Haksız Fiil ile İlgili Diğer Meseleler"
+        ],
+        "textbooks": [
+          "Required - Textbook: Borçlar Hukuku Genel Bölüm: Borçlar Hukukuna Giriş, Hukukî İşlem, Sözleşme, Prof. Dr. Necip Kocayusufpaşaoğlu, 2017, Filiz Kitabevi",
+          "Required - Textbook: Borçlar Hukuku Genel Hükümler Cilt:1 & Cilt: 2, Prof. Dr. Kemal Oğuzman, Prof. Dr. Turgut Öz, 2024, Vedat Kitabevi",
+          "Recommended - Textbook: Haksız Fiil Hukuku , Başak Baysal , 2019, On İki Levha Yayıncılık",
+          "Recommended - Textbook: Borçlar Hukuku Pratik Çalışmaları, Baki İlkay Engin, Işık Önay, Tülay Aydın Ünver, 2023 , On İki Levha Yayıncılık",
+          "Recommended - Textbook: Tekinay Borçlar Hukuku Genel Hükümler, Selâhattin Sulhi Tekinay, Sermet Akman, Haluk Burcuoğlu, Atilla Altop, 1993, Filiz Kitabevi",
+          "Recommended - Reading: Borçlar Hukukunun Umumi Kısmı Cilt: 1&2, Andreas von Tuhr, Çeviren:Cevat Edege, 1983, Yargıtay Yayınları",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler (6098 sayılı TBK’na Göre Hazırlanmış), Prof. Dr. Fikret Eren, 2024, Yetkin Yayınları",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler: Yeni Borçlar Kanunu'na Göre Hazırlanmış, Prof. Dr. Ahmet M. Kılıçoğlu, 2024, Turhan Kitabevi",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler , Haluk Nâmi Nomer, 2024/20. Bası, Beta"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler, Borçlar Hukuku’nun temel ilke ve kavramlarını dikkate alarak borç ilişkisinin kaynaklarını tespit eder.",
+          "Dersi başarıyla tamamlayan öğrenciler sözleşmenin kurulmasına ilişkin kuralları kavrayarak bir sözleşmenin kurulup kurulmadığını tespit eder",
+          "Dersi başarıyla tamamlayan öğrenciler sözleşmelerin şeklini, sözleşme özgürlüğü ilkesini ve sözleşmelerin hangi hallerde geçersiz olacağını açıklar.",
+          "Dersi başarıyla tamamlayan öğrenciler temsil ve yetkisiz temsil konularını açıklar.",
+          "Dersi başarıyla tamamlayan öğrenciler somut olayda kusura dayanan ve kusura dayanmayan haksız fiil sorumluluğunun mevcut olup olmadığını tespit eder."
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 105",
+        "fetchedAt": "2026-12-07T16:07:10.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 202": {
+    "sections": {"1":"c3b740a07a","2":"c3b740a07a"},
+    "variants": {
+      "c3b740a07a": {
+        "coordinator": "Başak Baysal",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Sebepsiz Zenginleşme",
+          "Edime Dayalı Sebepsiz Zenginleşme ve Edim Dışı Sebepsiz Zenginleşme",
+          "Sebepsiz Zenginleşmenin Benzer Taleplerle İlişkisi ve Sebepsiz Zenginleşmenin Hukuki Sonuçları",
+          "Borçların İfası",
+          "Borçların İfası",
+          "Borçların İfa Edilmemesi, Sorumsuzluk Anlaşması ve İfa Yardımcılarından Sorumluluk",
+          "Borçlunun Temerrüdü",
+          "Borçlunun Para Borcunda ve Tam İki Tarafa Borç Yükleyen Sözleşmelerde Temerrüdü",
+          "Borcun Sona Ermesi",
+          "Borcun Sona Ermesi ve Zamanaşımı",
+          "Özellik Arz Eden Borç İlişkileri",
+          "Özellik Arz Eden Borç İlişkileri",
+          "Borç İlişkilerinde Taraf Değişiklikleri",
+          "Borç İlişkilerinde Taraf Değişiklikleri"
+        ],
+        "textbooks": [
+          "Required - Textbook: Serozan Borçlar Hukuku Genel Hükümler fa, İfa Engelleri ve Haksız Zenginleşme), Rona Serozan/Başak Baysal/Kerem Cem Sanlı, 2022, On İki Levha",
+          "Required - Textbook: Borçlar Hukuku (Genel Hükümler) Cilt: 1 & Cilt: 2, Prof. Dr. Kemal Oğuzman, Prof. Dr. Turgut Öz, 2024, Vedat Kitapçılık",
+          "Recommended - Textbook: Türk Mesuliyet Hukuku: Akit Dışı ve Akdi Mesuliyet, Haluk Tandoğan, 2010, Vedat Kitapçılık",
+          "Recommended - Textbook: Tekinay Borçlar Hukuku Genel Hükümler, Selâhattin Sulhi Tekinay, Sermet Akman, Haluk Burcuoğlu, Atilla Altop, 1993,, Filiz Kitabevi",
+          "Recommended - Textbook: Borçlar Hukukunun Umumi Kısmı Cilt: 1&2, , Andreas von Tuhr, Çeviren:Cevat Edege, , 1983, , Yargıtay Yayınları",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler (6098 sayılı TBK’na Göre Hazırlanmış), Prof. Dr. Fikret Eren, 2024 , Yetkin Yayınevi",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler: Yeni Borçlar Kanunu'na Göre Hazırlanmış, Prof. Dr. Ahmet M. Kılıçoğlu , 2024 , Turhan Kitabevi",
+          "Recommended - Textbook: Borçlar Hukuku Pratik Çalışmaları, Baki İlkay Engin, Işık Önay, Tülay Aydın Ünver, 2023, On İki Levha Yayıncılık",
+          "Recommended - Textbook: Borçlar Hukuku Genel Hükümler , Haluk Nâmi Nomer, 2024/20. Bası, Beta"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler sebepsiz zenginleşme teşkil eden durumları sıralayarak iade borcunun kapsamını ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler ifa modalitelerinin neler olduğunu açıklayarak borçlarının ifa edilmemesinin sebeplerini ve sonuçlarını ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler kanuni dayanaklarından hareketle bir borcun sona erip ermediğini tespit eder.",
+          "Dersi başarıyla tamamlayan öğrenciler özellik arz eden borç ilişkilerini birbirinden ayırt eder ve hukuki sonuçlarını ortaya koyar.",
+          "Dersi başarıyla tamamlayan öğrenciler borç ilişkilerinde taraf değişikliklerini birbirinden ayırt eder ve hukuki sonuçlarını ortaya koyar"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 201",
+        "fetchedAt": "2026-12-07T16:07:11.266Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 204": {
+    "sections": {"1":"977d2fd016","2":"977d2fd016","3":"977d2fd016"},
+    "variants": {
+      "977d2fd016": {
+        "coordinator": "Haluk Toroslu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": "Öğrencinin final sınavına girebilmek için derslerin %70'ine devam etmiş olması zorunludur.",
+        "weekly": [
+          "Suçun oluşumunu engelleyen sübjektif nedenler",
+          "Suça etki eden nedenler",
+          "Teşebbüs, işlenemez suç, gönüllü vazgeçme",
+          "Suça iştirak",
+          "Suça iştirak",
+          "Suçların içtimaı",
+          "Genel olarak isnat yeteneği",
+          "İsnat yeteneğini kaldıran sebepler",
+          "Tehlikelilik hali ve TCK'da yer alan düzenlemeler",
+          "Cezanın tanımı, işlevi, özellikleri ve türleri; cezanın belirlenmesi",
+          "Kısa süeli cezalara alternatif tedbirler, erteleme, koşullu salıverme",
+          "Güvenlik tedbirleri",
+          "Cezalandırılabilirliği kaldıran nedenler",
+          "Cezalandırılabilirliği kaldıran nedenler"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Ceza Hukuku Genel Kısım, Nevzat Toroslu-Haluk Toroslu, 21. Baskı, Savaş Yayınevi",
+          "Recommended - Textbook: Türk Ceza Hukukuna Giriş, Nur Centel-Hamide Zafer-Özlem Çakmut, 8. Baskı, Beta Yayınevi"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler, suça etki eden nedenleri inceleyebilir ve ceza hukukunda teşebbüs ve iştirak kurumlarını kategorize eder",
+          "Dersi başarıyla tamamlayan öğrenciler, somut olayda suçların içtimaının söz konusu olup olmayacağını tartışır",
+          "Dersi başarıyla tamamlayan öğrenciler, ceza hukukunun genel ilkeleri ışığında suçun fail veya faillerinin kimler olabileceğini ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler, ceza hukukunun gelişiminde etkili olan okulları analiz eder",
+          "Dersi başarıyla tamamlayan öğrenciler, ceza ve güvenlik tedbirlerinin ne olduğunu, bunların amacını, niteliğini ve türlerini dikkate alarak, uygulanacak müeyyideyi yorumlar"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 203",
+        "fetchedAt": "2026-12-07T16:07:11.667Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 206": {
+    "sections": {"1":"1a563de196","2":"1a563de196"},
+    "variants": {
+      "1a563de196": {
+        "coordinator": "Elvin Evrim Dalkılıç",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"İdari Yargılama Hukuku Vize","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"İdari Yargılama Hukuku Final","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Genel İlkeler",
+          "İdari Yargının Örgütlenişi",
+          "İdari Yargının Görev Alanı",
+          "Uyuşmazlık Mahkemesi, Olumlu ve Olumsuz Görev Uyuşmazlığı",
+          "İdari Dava Türleri",
+          "İptal Davasının Koşulları",
+          "İptal Davasının Sonuçları",
+          "Tam Yargı Davasının Koşulları",
+          "Tam Yargı Davasının Sonuçları",
+          "İdari Yargılama İle İlgili İlkeler",
+          "İdari Yargıda Görev, Yetki ve Taraflar",
+          "Davanın Açılması ve Biçimine İlişkin Koşullar",
+          "Dava Açılmasının Sonuçları",
+          "Yasa Yolları"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: İdare Hukuku, Turgut Tan, Bahar Bayazıt, 2023, 11. Bası, Turhan Kitabevi",
+          "Recommended - Textbook: İdare Hukuku Cilt 2, İdari Yargılama Hukuku, Gözübüyük Şeref- Tan Turgut, 2022, 10. Bası, Turhan Kitabevi",
+          "Recommended - Textbook: İdari Yargılama Hukuku, Ender Ethem Atay, 2021, Seçkin",
+          "Recommended - Textbook: Türk İdari Yargılama Hukuku, Akyılmaz-Sezginer-Kaya, 6. Baskı, Ekim 2021, Savaş Yayınevi",
+          "Recommended - Textbook: İdari Yargılama Hukuku, Ali Ulusoy, 2020, 2. Baskı, Yetkin",
+          "Recommended - Textbook: İdari Yargılama Hukuku, Gürsel Kaplan, 2020, 7. Baskı, Ekin"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler yasal düzenlemeleri ve mahkeme kararlarını yorumlayarak idari yargının görev alanını belirler",
+          "Dersi başarıyla tamamlayan öğrenciler içtihatları ve yasal düzenlemeleri irdeleyerek somut olaylarda dava açma şartlarının varlığını tespit eder.",
+          "Dersi başarıyla tamamlayan öğrenciler iptal nedenlerini yorumlayarak dava konusu bir işlemin hukuka uygunluğu konusunda yargıya varır",
+          "Dersi başarıyla tamamlayan öğrenciler içtihatlarla kabul edilmiş olan idarenin sorumluluğu nedenlerini tespit ederek somut örneklerde idarenin tazminat sorumluluğu olup olmadığını saptar",
+          "Dersi başarıyla tamamlayan öğrenciler idari yargıya hâkim olan temel ilkelerden yararlanarak Anayasa Mahkemesi ve Danıştay kararlarını analiz eder"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 205",
+        "fetchedAt": "2026-12-07T16:07:12.072Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 210": {
+    "sections": {"1":"eb73d3acd0","2":"eb73d3acd0","3":"eb73d3acd0"},
+    "variants": {
+      "eb73d3acd0": {
+        "coordinator": "Nazlı Nilay Dayanç Kuzeyli",
+        "assessments": [
+          {"type":"Presentations","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Giriş- Hukukun tanımı ve amacı",
+          "Toplumsal yaşamı düzenleyen kurallar olarak hukuk kurallarının özellikleri",
+          "Yaptırım kavramı ve türleri",
+          "Hukuk sistemleri",
+          "Hukukun kaynakları",
+          "Hukukun uygulanması",
+          "Hak kavramı, çeşitleri ve hakların korunması",
+          "Hukuki işlem",
+          "Hukuki işlemin unsurları",
+          "Ehliyet ve kişilik kavramları",
+          "Sorumluluk kavramı ve sorumluluk türleri",
+          "Borç kavramı: Borcun kaynakları, borçların hüküm ve sonuçları, borçların sona ermesi",
+          "Vergi Hukuku: Temel kavramlar, vergilendirme süreci",
+          "Türk Vergi Sistemi - Gelir Vergisi, Kurumlar Vergisi, Katma Değer Vergisi, Dijital Hizmet Vergisi, Veraset ve İntikal Vergisi, Emlak Vergisi, Motorlu Taşıtlar Vergisi"
+        ],
+        "textbooks": [
+          "Required - Textbook: Law: A Very Short Introduction, Raymond Wacks, Oxford University Press",
+          "Required - Textbook: Hukukun Temel Kavramları, Kemal Gözler, 2024, Ekin Yayınevi",
+          "Recommended - Reading: Hukuka Giriş, Kemal Gözler, 2024, Ekin Yayınevi"
+        ],
+        "outcomes": [
+          "Bu dersi başarıyla geçen öğrenci, hukuk kurallarını toplumsal yaşamı düzenleyen diğer sosyal kurallardan ayırt edip hukuk kurallarının kendi içindeki hiyerarşik düzenini değerlendirebilir",
+          "Bu dersin tüm gereklerini yerine getiren öğrenci, hukukta kişi kavramını kavrayarak kişilerin haklarını nasıl kullanabileceğini ve bunun sınırlarını ortaya koyabilir",
+          "Bu dersin tüm içeriğini özümseyen öğrenci, mevcut bir uyuşmazlığın nasıl çözüleceği hakkında fikir yürütüp uyuşmazlığın çözümü sonrası çözümün icrasının nasıl gerçekleştirileceği hakkında değerlendirme yapabilir",
+          "Bu dersi başarıyla tamamlayan öğrenci, uluslararası hukukun kaynakları ve özneleri hakkında fikir yürütüp uluslararası hukukun devletin yargılama yetkisine getirdiği sınırları kavrayabilir",
+          "Bu dersi başarıyla tamamlayan öğrenci, devletin kamu gücüne dayanarak yaptığı işlemleri niteleyip bu işlemlere karşı başvurulacak yolları tespit edebilir ve devletin cezalandırma yetkisinin temel sınırlarını ortaya koyabilir"
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:12.465Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 211": {
+    "sections": {"1":"5cd16cce45"},
+    "variants": {
+      "5cd16cce45": {
+        "coordinator": "Çağrı Gürkanlı",
+        "assessments": [
+          {"type":"In-class participation","label":"Based on engagement and attendance","count":1,"weight":10},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Hand-written","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "The Nature of Law I - The Concept of Legal Validity",
+          "The Nature of Law II - Legal Positivism and Sovereignty",
+          "The Nature of Law III - Legal Rules and Social Rules",
+          "The Nature of Law IV - Natural Law Theories and Adjudicaiton",
+          "The Nature of Law V - The Problem of Legal Interpretation",
+          "Class discussion - Presentations",
+          "Contemporary Legal Systems I - Functions of Law and the Separation between Public - Private Law",
+          "Contemporary Legal Systems II - Constitutional Law",
+          "Contemporary Legal Systems III - Rights",
+          "Contemporary Legal Systems IV - State Theories and International Law",
+          "Contemporary Legal Systems V - Persons, Property and Contracts",
+          "Contemporary Legal Systems VI - Sanction and Punishment",
+          "Revision"
+        ],
+        "textbooks": ["Required - Reading: Course Reader, will include each week's mandatory reading"],
+        "outcomes": [
+          "A student who completes this course successfully acknowledges the rule of law, by differentiating legal rules and social rules",
+          "A student who completed this course successfully analyzes general rules of law under the legal context by categorizing Private and Public Law",
+          "A student who fulfills all requirements of this course critically conceptualizes the relationship between law and legal rules in terms of jurisprudence by considering statutes and provisions",
+          "A student who completes this course successfully categorizes legal principles and statutes which have effect and bear consequences legally",
+          "A student who completes this course successfully embeds legal systems into Turkish legal context by identifying rules and principles in the context of history of law and practices"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:12.864Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 302": {
+    "sections": {"1":"5171aa3f85","2":"5171aa3f85"},
+    "variants": {
+      "5171aa3f85": {
+        "coordinator": "Çağrı Mardin",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Ön inceleme, tahkikat, İspat ve İlgili Kavramlar, İspat Hakkı ve Sınırları",
+          "Kesin Deliller; Senet, Yemin, Kesin Hüküm",
+          "Takdiri Deliller; Tanık, Bilirkişi, Keşif; Uzman Görüşü; Delil Sözleşmesi",
+          "Yargılama ve Hüküm, Dava Arkadaşlığı",
+          "Davaya Müdahale, Davanın İhbarı, Ön Sorun ve Bekletici Sorun, Davanın Geri Alınması, Pratik Çalışma",
+          "Davaların Birleştirilmesi ve Ayrılması, Dosyanın İşlemden Kaldırılması, Dava Konusunun Devri, Islah, Davaya Son Veren Taraf İşlemleri, Pratik Çalışma",
+          "Vize Haftası",
+          "Bahar Tatili",
+          "Geçici Hukuki Korumalar",
+          "Kanun Yolları- İstinaf",
+          "Kanun Yolları- Temyiz",
+          "Kesin Hüküm, Yargılamanın İadesi",
+          "Yargılama Giderleri, Adli Yardım, Basit Yargılama Usulü, Çekişmesiz Yargı",
+          "Tahkim, Arabuluculuk, Pratik Çalışma"
+        ],
+        "textbooks": [
+          "Required - Textbook: 6100 sayılı Hukuk Muhakemeleri Kanunu ve İlgili Mevzuat, Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema/Hanağası, Emel, 12. Baskı 2025, Yetkin Yayınevi",
+          "Recommended - Textbook: Medeni Usul Hukuku Pratik Çalışmalar, Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema/Hanağası, Emel, 22. Baskı, 2024, Yetkin Yayınevi",
+          "Recommended - Textbook: Medeni Usul Hukuku Ders Kitabı, Atalı, Murat/Ermenek, İbrahim/Erdoğan, Ersin, 8. Baskı, 2025, Yetkin Yayınevi",
+          "Recommended - Textbook: Medeni Usul Hukuku, Budak, Ali Cem/Karaaslan, Varol, 8. Baskı, 2024, Filiz Kitabevi",
+          "Recommended - Textbook: Medeni Usul Hukuku, Görgün, Şanal/Börü, Levent/Kodakoğlu, Mehmet, 14. Baskı, 2025, Yetkin Yayınevi",
+          "Recommended - Textbook: Medeni Usul Hukuku Ders Kitabı, Kuru, Baki/Aydın, Burak, 8. Baskı, 2023, Yetkin Yayınevi",
+          "Recommended - Textbook: Medeni Usul Hukuku Ders Kitabı, Pekcanıtez, Hakan/Atalay, Oğuz/Özekes, Muhammet, 13. Bası, 2025, On İki Levha Yayınları",
+          "Recommended - Textbook: Medeni Usul Hukuku Dersleri, Tanrıver, Süha, 1. Baskı, 2025, Filiz Kitabevi"
+        ],
+        "outcomes": [
+          "• Dersi başarıyla tamamlayan öğrenciler, davacının talebine, davalının savunmaya ilişkin delillerinin ne olduğunu tespit edip, uyuşmazlık konusu bir vakıanın nasıl ispatlanabileceğini, ispatlanamazsa bu rizikoya kimin katlanacağını ortaya koyabilir",
+          "Dersi başarıyla tamamlayan öğrenciler, ara kararlar, nihai kararlar ve kanun yolu kavramlarına hakim olup, istinaf ve temyizde yapılacak denetimin kapsamını ortaya koyabilirler",
+          "Dersi başarıyla tamamlayan öğrenciler, kesin hüküm kavramının anlamının ve etkilerinin neler olduğunu belirleyip, ayrıca, kesin hükmün hangi usuli sebeplere veya maddi hukuk sebeplerine dayanılarak ortadan nasıl kaldırılabileceği hakkında fikir yürütebilirler",
+          "Dersi başarıyla tamamlayan öğrenciler, ulaşılmak istenen nihai hukuki himayenin gerçekleştirilmesine kadar olası hak kaybına engel olmak için hangi geçici hukuki himaye tedbirine başvurulabileceğini ve bunların şartlarının neler olduğunu tespit edebilirler",
+          "Dersi başarıyla tamamlayan öğrenciler, uzmanlık mahkemelerinin görev ve yargılama usulleri ile çekişmesiz yargının konusuna giren hususları tespit eder"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 301",
+        "fetchedAt": "2026-12-07T16:07:13.263Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 306": {
+    "sections": {"1":"4d86ab9883","2":"4d86ab9883"},
+    "variants": {
+      "4d86ab9883": {
+        "coordinator": "Şemsi Barış Özçelik",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":60}
+        ],
+        "fzText": "Final sınavına girebilmek için, arasınavdan 40 üzerinden en az 10 puan alınması gerekir.",
+        "weekly": [
+          "Mülkiyetin çeşitleri, paylı mülkiyet, elbirliği mülkiyeti",
+          "Taşınmaz mülkiyetinin konusu, kazanılması, tescille kazanma",
+          "Tescilden önce kazanma halleri, miras, mahkeme kararı, cebri icra, işgal, kamulaştırma, diğer kazanma yolları, yeni arazi oluşumu",
+          "Olağan zamanaşımı, olağanüstü zamanaşımı",
+          "Taşınmaz mülkiyetinin kaybı, taşınmaz mülkiyetinin kapsamı, yatay kapsamı, dikey kapsamı, madde itibariyle kapsamı, yapılar",
+          "Haksız yapı, üst hakkı, mecralar, taşkın yapı, dikili bitkiler, kaynaklar",
+          "Taşınmaz mülkiyetinin kısıtlamaları, hukuki işlemden doğan kısıtlamalar, kanundan doğan kamu hukuku kısıtlamaları",
+          "Özel hukuk kısıtlamaları, Taşınmaz malikinin sorumluluğu",
+          "Kat mülkiyeti",
+          "Kat mülkiyeti ve taşınır mülkiyeti",
+          "Sınırlı ayni hakların çeşitleri, özellikleri, sıra, irtifak hakları, eşyaya bağlı irtifaklar",
+          "Kişiye bağlı irtifaklar, intifa hakkı, oturma hakkı, düzensiz irtifaklar, üst hakkı, kaynak hakkı",
+          "Taşınmaz yükü, taşınmaz rehni",
+          "Taşınmaz rehni, taşınır rehni"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Eşya Hukuku, Oğuzman/Seliçi/Oktay Özdemir, 2014/17, Filiz Kitabevi",
+          "Recommended - Textbook: Eşya Hukuku, A. Lale Sirmen, 2014/2, Yetkin Yayınları",
+          "Recommended - Textbook: Mülkiyet Hukuku, Fikret Eren, 2014/3, Yetkin Yayınları",
+          "Recommended - Textbook: Taşınır Eşya Hukuku, Rona Serozan, 2014/3, Filiz Kitabevi",
+          "Recommended - Textbook: Eşya Hukuku, Aybay/Hatemi, 2014/4, Vedat Kitapçılık",
+          "Recommended - Textbook: Eşya Hukuku, Şeref Ertaş, 2014/11, Fakülteler Kitabevi",
+          "Recommended - Textbook: Eşya Hukuku Dersleri, Hasan Erman, 2014/5, Der Yayınları",
+          "Recommended - Textbook: Eşya Hukuku, Esener/Güven, 2012/5, Yetkin Yayınları"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler mülkiyet hakkının kişiye sağladığı yetkileri kavrayarak, paylı mülkiyet ve elbirliği mülkiyetinin kendine özgü niteliklerini ayırt eder",
+          "Dersi başarıyla tamamlayan öğrenciler taşınır ve taşınmaz mülkiyetinin kazanılmasını ve kaybını anlayarak mülkiyet hakkının kapsamını tespit eder",
+          "Dersi başarıyla tamamlayan öğrenciler kat mülkiyeti kavramını analiz ederek mevzuatın kat malikleri için öngördüğü yetki ve yükümlülükleri değerlendirir",
+          "Dersi başarıyla tamamlayan öğrenciler sınırlı ayni hakları sınıflandırarak kuruluşu ve hükümlerini ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler taşınmaz mülkiyetinin kanundan ve hukuki işlemden doğan kısıtlamalarını kavrayarak taşınmaz malikinin sorumluluğunu analiz eder"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 305",
+        "fetchedAt": "2026-12-07T16:07:13.665Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 308": {
+    "sections": {"1":"363c9e652c","2":"363c9e652c"},
+    "variants": {
+      "363c9e652c": {
+        "coordinator": "Çağlar Manavgat",
+        "assessments": [
+          {"type":"Midterm: Written","label":"Ara Sınav","count":1,"weight":40},
+          {"type":"Final:written","label":"Final Sınavı","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Ortaklık Kavramı ve Unsurları Ortaklık Kavramının Benzer Kavramlarla Karşılaştırılması Ortaklıkların Sınıflandırılması",
+          "Ortaklık Türleri Adi Ortaklık",
+          "Adi Ortaklık, Ticaret Ortaklıklarının Genel Hükümleri",
+          "Ticaret Ortaklıklarının Genel Hükümleri",
+          "Ticaret Ortaklıklarının Genel Hükümleri",
+          "Şahıs Şirketi Niteliğindeki Ticaret Ortaklıkları",
+          "Şahıs Şirketi Niteliğindeki Ticaret Ortaklıkları, Anonim Ortaklık",
+          "Anonim Ortaklık",
+          "Anonim Ortaklık",
+          "Anonim Ortaklık",
+          "Anonim Ortaklık",
+          "Anonim Ortaklık",
+          "Limited Ortaklık",
+          "Limited Ortaklık, Bağlı İşletmeler (Şirketler Topluluğu)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Ortaklıklar Hukuku I, Reha Poroy/ Ünal Tekinalp/ Ersin Çamoğlu, 2025 (16. Baskı), Vedat Kitapçılık",
+          "Recommended - Textbook: Ortaklıklar Hukuku II, Reha Poroy/ Ünal Tekinalp/ Ersin Çamoğlu, 2023 (15. Baskı), Vedat Kitapçılık",
+          "Recommended - Textbook: Anonim Şirketler Hukuku Cilt:1 Temel Kavram ve İlkeler, Kuruluş, Yönetim Kurulu, İsmail Kırca/ Feyzan Şehirali Çelik/ Çağlar Manavgat, 2013 (1. Baskı), Bankacılık ve Ticaret Hukuku Enstitüsü Yayınları (Yalnızca belirli konuları kapsamaktadır.)",
+          "Recommended - Textbook: Şirketler Hukuku Genel Esaslar, Hasan Pulaşlı, 2024 (9. Baskı), Adalet Yayınevi",
+          "Recommended - Textbook: Ortaklıklar Hukuku, Mehmet Bahtiyar, 2025 (18. Baskı), Beta Yayınları",
+          "Recommended - Textbook: Şirketler Hukuku Genel Esaslar, Rıza Ayhan/ Hayrettin Çağlar/ Mehmet Özdamar, 2025 (6. Baskı), Yetkin Yayınları",
+          "Recommended - Textbook: Ortaklıklar Hukuku Ders Kitabı, Oruç Hami Şener, 2026 (6. Baskı), Filiz",
+          "Recommended - Textbook: Şirketler Hukuku Cilt I: Giriş, Adi Şirket, Ticaret Şirketleri: Genel Hükümler ve Şahıs Şirketleri, Abuzer Kendigelen / İsmail Kırca, 2021 (1. Baskı), On İki Levha Yayıncılık (Yalnızca belirli konuları kapsamaktadır.)",
+          "Recommended - Textbook: Şirketler Hukuku Cilt III: Sermayesi Paylara Bölünmüş [Paylı] Komandit Şirket ile Limited Şirket, Abuzer Kendigelen/ İsmail Kırca, 2022 (1. Baskı), On İki Levha Yayıncılık (Yalnızca belirli konuları kapsamaktadır.)"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler dernek, vakıf gibi özel hukuk tüzel kişilerinden farklı kılan özellikleri dikkate alarak ticaret ortaklıklarını bunlardan ayırt eder",
+          "Dersi başarıyla tamamlayan öğrenciler adi ortaklık ilişkisinin ortaklıklar hukukunun temelini oluşturduğunu kavrayarak adi ortaklığın kuruluşu, iç ve dış ilişkileri ile sona ermesine ilişkin kurallar hakkında yargıya varır",
+          "Dersi başarıyla tamamlayan öğrenciler şahıs ve sermaye ortaklıkları arasındaki belli başlı farklılıkları tespit ederek şahıs ve sermaye şirketi ortaklarının sorumluluklarının kapsamını ortaya koyar",
+          "Dersi başarıyla tamamlayan öğrenciler ticaret ortaklıklarının kuruluşu, organsal yapısı, ortaklar ve menfaat sahipleriyle ilişkilerine dair hukukî yapıyı ortaya koyarak buna ilişkin sorunlara çözüm üretir",
+          "Dersi başarıyla tamamlayan öğrenciler kanuni dayanaklar ve temel prensipleri dikkate alarak kollektif, komandit, anonim ve limited ortaklıkların organsal yapılarını ve işleyiş esaslarını analiz eder"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 307",
+        "fetchedAt": "2026-12-07T16:07:14.063Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 313": {
+    "sections": {"1":"5b82255168","2":"5b82255168"},
+    "variants": {
+      "5b82255168": {
+        "coordinator": "Bilgin Tiryakioğlu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm - Essay/Written","count":1,"weight":40},
+          {"type":"Final","label":"Final - Essay/Written","count":1,"weight":60}
+        ],
+        "fzText": "Derslerin en az %60'ine devam etmiş olmak",
+        "weekly": [
+          "Hukuka Giriş: Hukuk kavramı ve farklı anlamları – Hukuk ve adalet – Hukuk kurallarının özellikleri ve diğer toplumsal kurallardan farkı – Kıta Avrupası Hukuk sisteminin bir parçası olarak Türk hukuk sistemi – Türk hukukunun kaynakları ve normlar hiyerarşisi.",
+          "Hukuka Giriş: Özel hukuk ve kamu hukuku ayrımı – Hukukta yaptırım türleri – Hukuk kurallarının çeşitleri: emredici / tamamlayıcı / yorumlayıcı hukuk kuralları – Hukuk kurallarının uygulanması: yer bakımından / zaman bakımından / sözü bakımından / özü bakımından.",
+          "Medeni Hukuk ve Kişiler Hukuku: Hak kavramı ve çeşitleri – Kişi kavramı, gerçek ve tüzel kişiler – Kişiliğin başlangıcı ve sona ermesi – Hak ve fiil ehliyeti – Kişiliğin korunması.",
+          "Medeni Hukuk ve Borçlar Hukuku: Hakların kazanılması ve kullanılması – Özel olarak mülkiyet hakkı ve bunun sınırları – Hukuki olaylar – Hukuki işlem kavramı ve çeşitleri.",
+          "Borçlar Hukuku: Borç kavramı ve borcun kaynakları – Sözleşme özgürlüğü ve şekil serbestisi – Sözleşmelerin Geçerliliği – Genel işlem şartları – Sözleşme yapma zorunluluğu – Sözleşme türlerine örnekler.",
+          "Borçlar Hukuku: Borç ilişkisinin hükümleri – Borcun ifası – Borcun ifa edilmemesinin sonuçları.",
+          "Tüketici Hukuku: Tüketici ve tüketici işlemi kavramları – Tüketicinin korunması gerekliliği – Haksız şartlar – Bazı önemli konular ve örnekleri: satıştan kaçınma yasağı / ağırlaştırıcı koşullar getirme yasağı / ısmarlanmamış mallar / ayıplı mal ve hizmet / cayma hakkı / abonelik sözleşmeleri.",
+          "Ticaret Hukuku: Ticari işletme, ticari iş, tacir kavramları – Gerçek ve tüzel kişi tacirler – Tacir olmanın sonuçları.",
+          "Ticaret Hukuku: Ticaret unvanı, işletme adı ve marka – Ticari defterler – tacir yardımcıları.",
+          "Ticaret Hukuku ve Rekabet Hukuku: Haksız rekabet – Rekabet hukukuna genel giriş ve haksız rekabetten farkı. – Fikri ve sınai mülkiyet hukukuna genel giriş.",
+          "Fikri ve Sınai Mülkiyet Hukuku: Fikri haklar ve sınai mülkiyet hakları ayrımı – Fikri hakların ve sınai mülkiyet haklarının kurulması ve korunmasına genel bakış.",
+          "Şirketler Hukuku: Giriş ve temel kavramlar – Adi ortaklık: özellikleri / kuruluşu / ortaklar arasındaki ilişkiler / idare ve temsil / sona erme ve tasfiye – Anonim ortaklık: özellikleri / kuruluşu / organları / idare ve temsili / sona ermesi ve tasfiyesi.",
+          "Şirketler Hukuku: Limited şirket: özellikleri / kuruluşu / organları / idare ve temsili / sona ermesi ve tasfiyesi – Şirketlerin birleşmesi ve devralınmasına genel bakış.",
+          "Kıymetli Evrak Hukuku: Kıymetli evrak kavramı – Kıymetli evrak türleri – Genel itibariyle kambiyo senetleri."
+        ],
+        "textbooks": [
+          "Required - Textbook: Hukuka Giriş, Kemal Gözler, 2023, 20. Baskı, Ekin Yayınevi",
+          "Required - Textbook: Medeni Hukuk: Giriş / Kaynaklar/ Temel Kavramlar, M. Kemal Oğuzman / Nami Barlas, 2025, 31. Baskı, On İki Levha Yayıncılık",
+          "Required - Textbook: Borçlar Hukuku, Genel Hükümler / Özel Borç İlişkileri, Turgut Akıntürk / Derya Ateş, 2026, Beta Yayıncılık",
+          "Required - Textbook: Medeni Hukuk, Turgut Akıntürk / Derya Ateş, 2026, 29. Baskı, Beta Yayıncılık",
+          "Recommended - Textbook: Medeni Hukuk’un Temel Kavramları, Bilge Öztan / Damla Gürpınar, 2025, Yetkin Yayınları",
+          "Recommended - Textbook: Medeni Hukuk - Temel Bilgiler, Ahmet Kılıçoğlu, 2023, 9. Baskı, Turhan Kitabevi",
+          "Recommended - Textbook: Bankacılar İçin Şirketler Hukuku Bilgisi, Tuğrul Ansay / Aynur Yongalık, 2018, 22. Baskı, Banka ve Ticaret Hukuku Araştırma Enstitüsü"
+        ],
+        "outcomes": [
+          "Bu dersi başarıyla tamamlayan öğrenci, hukuk kurallarını toplumsal yaşamı düzenleyen diğer sosyal kurallardan ayırt edip hukuk kurallarının kendi içindeki hiyerarşik düzenini değerlendirebilir",
+          "Bu dersi başarıyla tamamlayan öğrenci hukukta kişi ve ehliyet kavramlarını kavrayarak kişilerin haklarını nasıl kullanabileceğini ve bunun sınırlarını ortaya koyabilir",
+          "Bu dersi başarıyla tamamlayan öğrenci sözleşmelerin geçerlilik şartlarını kavrayarak geçerli bir sözleşme kurulmasının temel sonuçları hakkında değerlendirme yapabilir",
+          "Bu dersi başarıyla tamamlayan öğrenci ifanın modalitelerini kavrayarak borcun hiç ya da gereği gibi ifa edilmemesinden doğan çeşitli sonuçlardan hangilerinin gerçekleştiği hakkında akıl yürütebilir",
+          "Bu dersi başarıyla tamamlayan öğrenci ticaret, tüketici, rekabet ve fikri mülkiyet hukukuna dair temel kavramları tanıyabilir ve ana özelliklerini ortaya koyabilir",
+          "Bu dersi başarıyla tamamlayan öğrenci adi, anonim ve limited şirketlerin kuruluşu, işleyişi ve sona ermesine dair temel prensipleri kavrar, bunları birbirinden ayırt edebilir ve kıymetli evrak türlerini ve bunların düzenlenmesinin sonuçlarını ortaya koyabilir"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:14.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 315": {
+    "sections": {"1":"6fde272a71"},
+    "variants": {
+      "6fde272a71": {
+        "coordinator": "Elvin Evrim Dalkılıç",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "İDARE VE İDARE HUKUKU - İdare Kavramı - İdare Hukuku",
+          "İDARİ TEŞKİLAT - İdari Teşkilata Hakim Olan İlkeler - İdari Teşkilat",
+          "İDARİ TEŞKİLAT - İdari Teşkilata Hakim Olan İlkeler - İdari Teşkilat",
+          "İDARİ İŞLEMLER - İdari İşlem Kavramı - Bireysel İşlemler - Düzenleyici İşlemler - İdari Sözleşmeler",
+          "İDARİ İŞLEMLER - İdari İşlem Kavramı - Bireysel İşlemler - Düzenleyici İşlemler - İdari Sözleşmeler",
+          "İDARENİN FAALİYETLERİ - Kamu Hizmeti - Kolluk",
+          "İDARENİN FAALİYETLERİ - Kamu Hizmeti - Kolluk",
+          "İDARENİN HAREKET ARAÇLARI - Kamu Görevlileri - Kamu Malları",
+          "İDARENİN SORUMLULUĞU",
+          "İDARENİN SORUMLULUĞU",
+          "İDARENİN DENETLENMESİ - Yargı Dışı Yollarla Denetim - Yargısal Denetim",
+          "İDARENİN DENETLENMESİ - Yargı Dışı Yollarla Denetim - Yargısal Denetim",
+          "İDARENİN DENETLENMESİ - Yargı Dışı Yollarla Denetim - Yargısal Denetim",
+          "Genel Değerlendirme"
+        ],
+        "textbooks": ["Recommended - Textbook: İdare Hukukuna Giriş, Kemal Gözler/Gürsel Kaplan, Ağustos 2025 / Güncellenmiş 31. Baskı, Ekin Yayınevi"],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler idare hukukunun kaynaklarını belirleyerek düzenlemelerin hukuka uygunluğunu tartışır",
+          "Dersi başarıyla tamamlayan öğrenciler kurum ve kuruluşların tabi oldukları mevzuat uyarınca idari teşkilat içerisindeki yerlerini belirleyerek aralarındaki görev ve yetki ilişkilerini yorumlar",
+          "Dersi başarıyla tamamlayan öğrenciler kanuni dayanaklardan hareketle idari faaliyetleri tasnif ederek tabi oldukları hukuki rejimi tespit eder",
+          "Dersi başarıyla tamamlayan öğrenciler idari yargıda açılabilen davaları sınıflandırarak temel özelliklerini karşılaştırır"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:14.866Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 358": {
+    "sections": {"1":"7f0f4d5b6b","2":"7f0f4d5b6b"},
+    "variants": {
+      "7f0f4d5b6b": {
+        "coordinator": "Haluk Toroslu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Ceza hukukunun özel kısmının genel kavramları",
+          "Kişilere Karşı Suçlar",
+          "Yaşama Karşı Suçlar",
+          "Yaşama Karşı Suçlar",
+          "Vücut Dokunulmazlığına Karşı Suçlar",
+          "Vücut Dokunulmazlığına Karşı Suçlar",
+          "Vücut Dokunulmazlığına Karşı Suçlar",
+          "İşkence ve Eziyet",
+          "Cinsel Dokunulmazlığa Karşı Suçlar",
+          "Özgürlüğe Karşı Suçlar",
+          "Şeref Varlığına Karşı Suçlar",
+          "Malvarlığına Karşı Suçlar",
+          "Malvarlığına Karşı Suçlar",
+          "Malvarlığına Karşı Suçlar"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler, ceza hukuku genel hükümler dersinde edindikleri analitik inceleme yöntemlerini ceza hukuku özel hükümlerde yer alan suç tiplerine uygular",
+          "Dersi başarıyla tamamlayan öğrenciler ceza hukukunda süregelen hukuki varlık ve amaç-değer tartışmasını gözeterek cezaların sınıflandırılmasında suçun hukuki konusunu tanımlar.",
+          "Dersi başarıyla tamamlayan öğrenciler Türk Ceza Kanunu’nun özel hükümlerinin sistematiğini bilerek insanlık, insan yaşamı, vücut dokunulmazlığı gibi hukuki varlık veya menfaatler arasındaki bağlantıyı değerlendirir",
+          "Dersi başarıyla tamamlayan öğrenciler cinsel özgürlük ve cinsel dokunulmazlık kavramları arasındaki farkı dikkate alarak 5237 Sayılı Türk Ceza Kanununda düzenlenen cinsel saldırı ve cinsel taciz suç fiillerinin hukuki konusunu tartışır",
+          "Dersi başarıyla tamamlayan öğrenciler hukuki düzenin bütünlüğünü gözeterek malvarlığına karşı işlenen suçların maddi konusunu ve hukuki konusunu açıklar"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 204",
+        "fetchedAt": "2026-12-07T16:07:15.265Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 366": {
+    "sections": {"1":"9d87337b0b"},
+    "variants": {
+      "9d87337b0b": {
+        "coordinator": "Elif Küzeci Erol",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":50},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"In-class participation","label":"Individual work","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to sociology of law (field of study, topics of discussion, methodology, related disciplines)",
+          "Law, society and the state",
+          "Classical sociological theories (Durkheim, Marx, Weber)",
+          "Classical theories of the sociology of law (Duguit, Ehrlich, Timasheff)",
+          "Contemporary theories and critical approaches",
+          "Law, obedience and power",
+          "Law and social control (Foucault)",
+          "The transformative effects of law",
+          "Court decisions in the context of law and society-I",
+          "Court decisions in the context of law and society-II",
+          "Law, society and technology I (code and/as law)",
+          "Law, society and technology II (new regulatory structures)",
+          "Law, society and technology III (assessing the impact of AI in a socio-legal context)",
+          "Case studies"
+        ],
+        "textbooks": [
+          "Required - Textbook: Hukuk Sosyolojisi, Umut Koloş, Yasemin Işıktaç, 2022, Sümer Kitabevi",
+          "Required - Reading: Sayısal Fil: Bilişim Teknolojileri, Hukuk ve Devlet Kesişiminde Bir İnceleme, Elif Küzeci , 2022, İnkılap",
+          "Recommended - Textbook: Hukuk Sosyolojisine Giriş, Mehmet Tevfik Özcan, 2021, Oniki Levha",
+          "Recommended - Reading: Code V.2, Lawrence Lessig, 2006 , Basic Books",
+          "Recommended - Reading: What Is \"Sociology of Law\"?, N. S. Timasheff, Vol. 43, No. 2 (Sep., 1937), pp. 225-235, American Journal of Sociology",
+          "Recommended - Reading: Sosyoloji- Başlangıç Okumaları, Ed. Anthony Giddens, çev. Günseli Altaylar, 2020, Say",
+          "Recommended - Reading: Hapishanenin Doğuşu , Michel Foucault (çev. Mehmet Ali Kılıçbay) , 2019 , İmge"
+        ],
+        "outcomes": [
+          "Students who successfully complete the course will be able to critically discuss and analyze the main concepts of sociology of law.",
+          "Students who successfully complete the course will be able to apply sociological methods to the study of legal phenomena.",
+          "Students who successfully complete the course will be able to examine the role of law in regulating the social impact of information technologies.",
+          "Students who successfully complete the course will be able to analyze the transformative effects of law",
+          "Students who successfully complete the course will be able to evaluate current legal issues from an interdisciplinary perspective."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:15.662Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 375": {
+    "sections": {"1":"1433ea69ac"},
+    "variants": {
+      "1433ea69ac": {
+        "coordinator": "Ece Göztepe Çelebi",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Monarşi / Cumhuriyet ayrımı. Monarşinin iki farklı görünümü: i- Mutlak Monarşi; ii- Meşrutî Monarşi. Geçmişte ve günümüzde çeşitli örnekler. Osmanlı İmparatorluğunun durumu. Osmanlı İmparatorluğu Anayasal gelişmelerinde bir başlangıç noktası: 1808 tarihli “Sened-i İttifak”.",
+          "1839 Tanzimat Fermanı, 1856 Islahat Fermanı. Osmanlı İmparatorluğunda ilk Anayasa yapımına doğru giden yolda önemli bir akım: “Genç Osmanlılar”. 1876 Anayasasının II. Abdülhamit tarafından ilânı. 1876 Anayasasında öngörülen Yasama Organı: Meclis-i Umumi. Yasama oganının, biri \"Meclis-i Mebusan\" ve diğeri \"Meclis-i Ayan\" olma üzere çift meclisten oluşması. Abdülhamit tarafından ilânı. 1876 Anayasasında öngörülen Yasama Organı (Meclis-i Umumi). Yasama oganının, biri \"Meclis-i Mebusan\" ve diğeri \"Meclis-i Ayan\" olma üzere çift meclisten oluşması.",
+          "Meclis-i Mebusan ve Meclis-i Ayan'ın yetkileri. Meclis-i Umumi'nin Kanun yapma yetkisinde sınırlı bir güce sahip oluşu. Padişahın mutlak veto yetkisi. Meclis-i Mebusan'ın denetim işlevinin de sınırlı oluşu. Hükûmetin kuruluşunda ve göreve devamında yasama organının bir yetkisinin olmaması. 1876 Anayasasında \"temel hak ve özgürlükler\" ve Anayasanın 113. maddesi. 1878 yılında Parlamentonun 30 yıl sürecek bir tatile sokulması.",
+          "II. Abdülhamit'in 1908 yılında II. Meşrutiyeti ilanı ile birlikte tekrar parlamentolu yaşama geri dönülmesi. 31 Mart (13 Nisan) olayları. Hareket Ordusunun bu ayaklanmayı kanlı bir biçimde bastırması. Meclis-i Mebusan ve Meclis-i Ayan'ın birlikte, Padişah II. Abdülhamit'in görevinin sona erdiğine karar vermesi. 1909 yılında Anayasada yapılan çok önemli değişiklerle birlikte bir parlamenter sistemin benimsenmiş olması. Ancak, İttihat ve Terakkî Partisi diktatörlüğünün başlaması.",
+          "Osmanlı İmparatorluğunun, sürpriz bir biçimde I. Dünya Savaşı içinde yer alması. Savaştan Almanlarla birlikte yenik çıkış. Mondros Bırakışması. 1919 seçimleri ile yeni Meclis-i Mebusan'ın oluşumu. 16 Mart 1920 tarihinde İngilizlerin İstanbul'u işgali ve 18 Mart 1920'de Meclisi Mebusan'ın kendi varlığına son verişi. 23 Nisan 1920'de Ankara'da olağanüstü yetkilerle Büyük Millet Meclisi'nin toplanması.",
+          "Meclis Hükûmeti sisteminin uygulanışı. Yürütme Kurulunun oluşturuluşu. Halkçılık programı ve BMM Beyannamesi. Firariler Hakkında Kanun ile İstiklâl Mahkemelerinin kuruluşu. 1921 Anayasasının hazırlanışı. Bu Anayasanın getirdiği sistem. Mecliste farklı grupların varlığı ve bunların temelde \"Birinci Grup\" ve \"İkinci Grup\" olarak adlandırılabilmesi. Meclisin 1-2 Kasım 1922'de aldığı bir kararla Saltanat'a son verişi. 1 Nisan 1923 tarihinde Birinci Büyük Mİllet Meclisinin seçimlerin yenilenmesine karar verişi.",
+          "II. Büyük Millet Meclisi dönemi. Lozan Barış Antlaşmasının kabulü, Ankara'nın Başkent olması. 29 Ekim 1923 tarihinde yapılan bir Anayasa değişikliği ile Cumhuriyetin ilânı. 1921 Anayasasında, 29 Ekim 1923 değişikliği sonrasında Bakanlar Kurulunun oluşum süreci. 1924 yılında yeni bir Anayasa yapılması. 1924 Anayasasının getirdiği kendine özgü hükûmet sistemi (kısmen Meclis Hükûmeti, kısmen Parlamenter Sistem özellikleri).",
+          "1924 Anayasasının geçirdiği değişiklikler. 1924 Anayasasında devletin temel kuruluşu. 1924 Anayasasında temel hak ve özgürlükler. Anayasada benimsenen \"Tabiî Hukuk\" anlayışı. Özgürlüklerin güvencelerinin belirlenmemiş oluşu ve ayrıntılarının düzenlenmesinin kanun koyucunun takdirine bırakılması.",
+          "1924-1925'te ve 1930'da çok partili yaşam denemeleri ve 1945 yılı sonunda kalıcı biçimde çok partili yaşama geçiş. 14 Mayıs 1950 seçimleriyle iktidarın el dağiştirmesi. Yaşanan önemli siyasal olaylar ve 27 Mayıs 1960 tarihinde gerçekleşen askerî müdahale.",
+          "Millî Birlik Komitesi dönemi ve bir Kurucu Meclis oluşturularak 1961 Anayasasının hazırlanışı. 15 Ekim 1961 tarihinde yapılan seçimlerle, yeniden demokratik sisteme dönülmesi ve siyasetin normalleşmeye başlaması. Koalisyon hükûmetleri. 22 Şubat 1962'de ve 21 Mayıs 1963'te darbe girişimleri.",
+          "1961 Anayasasının temel özellikleri. 1961 Anayasasında çift meclisli TBMM. Asimetrik çift meclis yapılanması. Meclislerin yetkileri. 1961 Anayasasında yürütme organı. Cumhurbaşkanının seçimi ve yetkileri. Bakanlar Kurulunun oluşumu.",
+          "1961 Anayasasında yargı erki. Yüksek mahkemelerin doğrudan Anayasada öngörülmesi. Çok önemli bir yenilik: Anayasa Mahkemesi. 1961 Anayasasında temel hak ve özgürlükler. Düzenlenişleri ve sınırlandırılmaları rejimi.",
+          "12 Mart 1971 tarihli muhtıra ve sonrasında Anayasada yapılan değişiklikler. 1980 yılında Cumhurbaşkanı seçiminde yaşanan kriz. 12 Eylül müdahalesi ve Millî Güvenlik Konseyi dönemi. 1982 Anayasasının hazırlanışı.",
+          "Çok partili sisteme geri dönüş ve siyasetin normalleşmesi. Anayasada 1987 yılında yapılan değişiklikler. Bugüne uzanan yolda yaşanan bazı siyasal krizler. 2017 yılında 6771 sayılı Kanunla yapılan değişiklikler."
+        ],
+        "textbooks": ["Recommended - Textbook: Osmanlı Türk Anayasal Gelişmeleri, Prof. Dr. Bülent Tanör, Tekrar Basım, İstanbul 2017, Yapı-Kredi Yayınları"],
+        "outcomes": [
+          "Devlet biçimlerinin tasnifi ve açıklanması",
+          "Osmanlı dönemi anayasal gelişmelerinin açıklanması",
+          "Milli mücadele dönemi ve 1921 Anayasası",
+          "Cumhuriyet dönemi anayasalarının yapılma biçimleri ve içerikleri",
+          "1982 Anayasası’nın özellikleri ve bugüne kadar yaşanan siyasal/hukuki krizlerin elen alınması"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 104",
+        "fetchedAt": "2026-12-07T16:07:16.066Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 396": {
+    "sections": {"1":"c530b52e72"},
+    "variants": {
+      "c530b52e72": {
+        "coordinator": "Zülfiye Yılmaz Yamaç",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":50},
+          {"type":"Case study","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1. Dersin içeriğinin ve kaynaklarının tanıtılması, Derse Giriş: Maddi ve Şekli Eşitlik Kavramları Bağlamında Eşitlik İlkesi: Tarihsel-Hukuksal Çerçeve ve Eşitlik Mücadelelerinin Katkısı",
+          "2. Doğrudan-Dolaylı- Kurumsallaşmış Ayrımcılık Pratikleri ve Ayrımcılık Yasağı: Anayasa ve Uluslararası Hukuk Gözünden Yasağın Kapsamı",
+          "3. Hukukun Cinsiyeti Var mıdır? Cinsiyetli bir Hukukta Eşitlik Mümkün mü?: (Anayasa ve Uluslararası Hukuk Belgelerinde Cinsiyetli Yaklaşımın İzini Sürmek) -Feminist ve Queer Anlatıların Hukuk Davalarının Yönünü Değiştirmesi Mümkün mü?: Stratejik Davalara Bir Yöntem Önerisi",
+          "4. Medeni Hukuk Alanında Toplumsal Cinsiyet Eşitliği: Türk Medeni Kanunu Uygulamaları- Anayasa Mahkemesi Kararları ( (Örnek vakalar ders öncesi duyurulacaktır)",
+          "5. Ceza Hukuku Alanında Toplumsal Cinsiyet Eşitliği Sorunsalı: Faillik-Mağdurluk Statülerine Hukukun Yaklaşımı ve Türk Hukuku (Örnek vakalar ders öncesi duyurulacaktır)",
+          "6. Uluslararası Başvuru Mekanizmaları: CEDAW, GREVIO, AIHM (Örnek Vakalar-Kararlar) ve Devletlerin Uluslararası Hukuk Sorumluluklarının Kapsamı • ECtHR, OPUZ v. TURKEY, (App. no. 33401/02), 9 Haziran 2009 • CEDAW, S.L. v. Bulgaria (10 Eylül 2019) + S.H./Bosna Hersek Kararı 16 Temmuz 2020",
+          "7.Uluslararası Denetim Mekanizmaları Önünde Toplumsal Cinsiyet Temelli Suçlar: Tecavüz fiili, insanlığa karşı suç olarak kabul edilmeli midir? A) Bir Başlangıç: Kadic v. Karadzic Davası (Alien Tort Claims Act- 1995) B) Birleşmiş Milletler İşkenceye Karşı Komite’nin(CAT) A. Bosna- Hersek Kararı (2 Ağustos 2019) C) Uluslararası Ceza Mahkemesi Önünde Ntaganda (Kongo), Al Hassan (Mali) Davaları D) İkinci Dünya Savaşında Rahatlatıcı Kadınlar ve bir alternatif onarım mekanizması olarak Tokyo Kadın Mahkemesi",
+          "8. İç Hukuk: Toplumsal Cinsiyet Temelli Şiddete Karşı Başvuru Mekanizmaları: 6284 sayılı Yasa Kapsamında Koruyucu ve Önleyici Tedbirler ve AYM'nin sorunlu yaklaşımı • AYM, S.M. Kararı, B.No: 2016/6038 , 20/6/2019 . AYM Norm Denetimi Kararı: E.2019/2, K.T.11/06/2020, R.G.11/09/2020",
+          "9.Uluslararası Başvuru Mekanizmaları Önünde Cinsiyet Kimliği ve Cinsel Yönelim Temelli Ayrımcılık Pratikleri •Guide on the case-law of the European Convention on Human Rights: Rights of LGBTI persons (https://www.echr.coe.int/Documents/Guide_LGBTI_rights_ENG.pdf",
+          "10. Algoritmik Yanlılık: Yapay Zeka ve Bilişim Sistemlerinin Gündelik Yaşam ve Hukukta Ayrımcılığı Yeniden Üretmesi",
+          "11. İş Yerinde Eşitlik ve Hukuk &Ekonomi İlişkisi: Güvencesiz İş Dünyasında Whistleblowing (Hakikati Fısıldama), Mobbing, Çok uluslu şirketlerin insan hakları v. insan hakları sorumluluğu Türkan Aydoğmuş Başvurusu (AYM-2022) Hulusi Özkan Başvurusu (2018) CASE OF HALET v. LUXEMBOURG (ECHR-2021) WIWA V. ROYAL DUTCH SHELL (Esther Kiobel ve Ogoni Davası) Burwell v. Hobby Lobby and Birth Control (2014)",
+          "12. İnanç Hürriyeti ve Eşitlik: Forum Internum-Forum Externum Tartışmaları: Ulusal Hukuk ve Uluslararası Hukuk Temelinde Bir Değerlendirme (Vaka İncemeleri- Ulusal&Uluslararası Başvuru Mekanizmaları) Kamusal Alanda Başörtüsü Yasağına İlişkin İki Mekanizma, İki Yaklaşım: • ECtHR, S.A.S. v. France (2014) / BELCACEMI ET OUSSAR v. Belgium (2017) • BM İnsan Hakları Komitesi (CCPR), Sonia Yaker /France, (2018",
+          "13. Ayrımcılığın Farklı Görünümleri Sağlık alanında ayrımcılık ( vaka incelemesi) Nöroçeşitli bireylere karşı ayrımcılık (vaka incelemesi) İklim Krizi nedeniyle Mültecilik ve gelecek nesillere karşı ayrımcılık (Teitiota v. New Zealand- BM İnsan Hakları Komitesi, 7 Ocak 2020 kararı) Okuma: Niels Petersen, Equality, Climate Change and Future Generations, European Journal of International Law, 2025;, chaf046, https://doi.org/10.1093/ejil/chaf046",
+          "14. Türk Hukukunda Ayrımcılık Pratiklerine Karşı Başvuru Mekanizmaları: Bireysel Başvuru, Kamu Denetçiliği, Türkiye İnsan Hakları ve Eşitlik Kurumu’nun rolü"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Uluslararası İnsan Hakları Hukuku ve Anayasa Hukuku Işığında Eşitlik Ilkesi ve Ayrımcılık Yasağı, Ulaş Karan, 2017, Oniki Levha Yayıncılık",
+          "Recommended - Reading: Equality and Non-Discrimination under International Law (Vol II),, Stephanie Farrior (Ed.) , 2016 , Routledge",
+          "Required - Reading: Hafta 3: Zorunlu Okuma: Feminist Bir Devlet Kuramına Doğru, Çev. Türkan Yöney, Sabir Yücesoy, Catharine A. Mackinnon, 2. Baskı, 2015., Metis Yayınları,",
+          "Required - Reading: Hafta 3: \"Constitutional Identity Theory and Gender: The Missing Referent”,, Helen Irving, 2017, Sydney Law School, Legal Studies Research Paper No. 17/56, 2017.",
+          "Recommended - Reading: Hafta 3: Feminist Perspektiften Hukuk, Ülker Yükselbaba, 2016, C. LXXIV, S. 1. , İÜHFD",
+          "Recommended - Reading: Hafta 3: Gender Regulations (Undoing Gender kitabı içinde) , Judith Butler , 2004 , Routledge",
+          "Required - Reading: Hafta 4: Türk Aile Hukukunda Toplumsal Cinsiyet Rolleri , Ayşe Seda Gülseven , 2017-132, TBB Yayınları",
+          "Required - Reading: Hafta 5: Türk Ceza Hukukunda Kadın, Türkan Sancar, 2019, Savaş Yayınevi",
+          "Required - Reading: Hafta 6: Substantive Equality in the European Court of Human Rights, Charilaos Nikolaidis, 2015, Routledge",
+          "Required - Reading: Hafta 11: İş Kanununda Eşitlik İlkesi ve Ayrımcılık Yasağı, Kübra Doğan Yenisey , 2006, Çalışma ve Toplum Dergisi",
+          "Recommended - Reading: Hafta 10: Creating Capabilities, Martha Nussbaum, 2011, Belknap Press of Harvard University Press",
+          "Recommended - Reading: Human rights and future people: Possibilities of argumentation, Marcus Düwell & Gerhard Bos, 2016, Journal of Human Rights, 15:2, 231-250, DOI: 10.1080/14754835.2015.1118341.",
+          "Required - Reading: Kesişimsellik: Postmodern Feminist Bir Yaklaşım, Gürkan Çapar, 2019, Hukuk Kuramı",
+          "Recommended - Reading: Avrupa İnsan Hakları Mahkemesi İçtihatlarında Ayrımcılık Yasağı Bağlamında Şüpheli Temeller..., Sevgi Erarslan, 2022, Terazi Hukuk Dergisi",
+          "Recommended - Reading: DÜNYADAN VE TÜRKİYE’DEN ÖRNEKLERLE CAM TAVAN SENDROMU, Neslihan Derin, 2020, Birey ve Toplum Sosyal Bilimler Dergisi",
+          "Recommended - Reading: AB (WHISTLEBLOWING) YÖNERGESİ VE İŞÇİNİN KORUNMASI, Mustafa Alp, 2021, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler eşitlik hukukunun güncel tartışmalarına dair bir perspektife sahip olacaktır.",
+          "Dersi başarıyla tamamlayan öğrenciler Türkiye uygulamasını uluslararası hukuk ile karşılaştırmalı olarak değerlendirme yetkinliği kazanacaktır.",
+          "Dersi başarıyla tamamlayan öğrenciler eşitlik-ayrımcılık kavramlarını ilişkin teorik düzlemde ve aynı zamanda vaka incelemeleri dolayısıyla pratik düzlemde derinlikli bilgi sahibi olacaktır.",
+          "Dersi başarıyla tamamlayan öğrenciler hazırlayacakları ödev ile dersin konularına ilişkin kendi hukuki perspektiflerini geliştirebilecektir",
+          "Dersi başarıyla tamamlayan öğrenciler, hukuk eğitimleri boyunca ve ardından uygulamada eşitlik hukukunu hayata geçirmek üzere var olan hukuki araçların bilgisine sahip olacaktır"
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": "LAW 104",
+        "fetchedAt": "2026-12-07T16:07:16.466Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 400": {
+    "sections": {"1":"e1e998dcab"},
+    "variants": {
+      "e1e998dcab": {"coordinator":"Çağrı Gürkanlı","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":60,"prerequisiteText":null,"fetchedAt":"2026-12-07T16:07:16.861Z"}
+    },
+    "fetched": ["1"]
+  },
+  "LAW 402": {
+    "sections": {"1":"41450a567d"},
+    "variants": {
+      "41450a567d": {
+        "coordinator": "Çağlar Manavgat",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": "Final sınavına girebilmek için derslerin %60'ına devam edilmesi gerekmektedir.",
+        "weekly": [
+          "Riziko ve Sigorta Kavramı Sigorta Hukuku ve Hukuk Sistemi içerisindeki Yeri Sorumluluk Hukuku ve Sigorta",
+          "Sigortanın Türleri Sigorta Hukukunda Temel Kavramlar ve Sigorta Türlerine Göre Taşıdıkları Anlamlar",
+          "Sigorta Hukukunun Kaynakları",
+          "Sigorta Hukukunun Kaynakları Sigorta Sözleşmesi , Kuruluşu, Sigorta Poliçesi ve Muvakkat Sigorta İlmühaberi",
+          "Sigorta Sözleşmesinde Sigortacının Borçları",
+          "Sigorta Sözleşmesinde Sigorta Ettirenin Borçları",
+          "Sigorta Sözleşmesinde Sigorta Ettirenin Külfetleri (Mükellefiyetleri)",
+          "Sigorta Sözleşmesinde Sigorta Ettirenin Külfetleri (Mükellefiyetleri) Sigorta Sözleşmesinin Sona Ermesi ve Zamanaşımı",
+          "Mal Sigortalarına Hâkim Olan İlkeler",
+          "Mal Sigortası Türleri",
+          "Sorumluluk Sigortaları",
+          "Can Sigortaları",
+          "Sigorta Denetim Hukuku (Sigorta Kuruluşları, Özel Düzenlemeler)",
+          "Sigorta Denetim Hukuku (Sigorta Aracıları)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Sigorta Hukuku, Emine Yazıcıoğlu/ Zehra Şeker Öğüz, 2020 (3. Baskı), Filiz Kitabevi",
+          "Recommended - Textbook: Sigorta Hukuku, Genel Hükümler - Bazı Sigorta Türleri, Ali Bozer, 2009 (2. Baskı), Banka ve Ticaret Hukuku Araştırma Enstitüsü Yayınları",
+          "Recommended - Textbook: Sigorta Hukuku, İnci Kaner Deniz, 2020 (4. Baskı), Filiz Kitabevi",
+          "Recommended - Textbook: Risk - Sigorta - Risk Yönetimi, Özel Sigorta Hukukuna Giriş, Yaşar Karayalçın, 1984 (1. Baskı), Banka ve Ticaret Hukuku Araştırma Enstitüsü",
+          "Recommended - Textbook: Türkiye’de Hususi Sigorta Hukuku, Sigorta Müessesesi - Sigorta Sözleşmesi, Rayegân Kender , 2017 (16. Baskı), On İki Levha Yayıncılık",
+          "Recommended - Textbook: TTK Şerhi, Altıncı Kitap: Sigorta Hukuku, Cilt I ve Cilt II, Samim Ünan, 2016 (Her iki Cilt de 1. Baskı), On İki Levha Yayıncılık",
+          "Recommended - Textbook: Hukuki Açıdan Kredi Hayat Sigortası, Aynur Yongalık , 2002 (1. Baskı), Banka ve Ticaret Hukuku Araştırma Enstitüsü",
+          "Recommended - Textbook: Çevre Sorumluluk Sigortası, Aynur Yongalık, 1998 (1. Baskı), Banka ve Ticaret Hukuku Araştırma Enstitüsü"
+        ],
+        "outcomes": [
+          "Farklı sigorta türlerinin ayırt edici özelliklerinin olay bazında tespit edilmesi",
+          "Sigorta sözleşmelerinin unsurlarının, geçerlilik şekillerinin, konu ve kapsamlarına ilişkin hukuka aykırı belirlemelerin kurgu olaylarda tespit edilmesi, Kanun uyarınca olması gerekenlerin gerekçeli biçimde ifade edilmesi",
+          "Zarar, mal, sorumluluk sigortası gibi farklı sigorta türlerinin alt başlıklarının kategorize edilmesi, kapsamlarının belirlenmesi, gerekli hesaplamaların yapılması",
+          "Can, hayat, kaza, hastalık ve sağlık sigortalarının uygulama alanlarının, kapsamlarının ve taraflara sağladıkları haklar ile yükledikleri yükümlülüklerin kurgu olaylar bazında tespiti ve değerlendirmesi"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 202",
+        "fetchedAt": "2026-12-07T16:07:17.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 405": {
+    "sections": {"1":"8f9a90e985"},
+    "variants": {
+      "8f9a90e985": {
+        "coordinator": "Betül Durmuş Koca",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":60},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction - What Are Human Rights?",
+          "Historical Development and Contemporary Challenges",
+          "United Nations Human Rights Mechanisms",
+          "Regional Protection – Europe",
+          "Regional Protection – Americas & Africa",
+          "Interpretive Principles and Doctrines",
+          "Bringing Cases Before Human Rights Courts: Jurisdiction and Admissibility",
+          "Right to Life, Prohibition of Torture and Enforced Disappearances",
+          "Freedom of Expression and Freedom of Assembly",
+          "Right to Equality and Non-discrimination",
+          "Rights of Minorities and Indigenous Peoples",
+          "Migration, Asylum and Movement",
+          "Children’s Rights and Rights of Persons with Disabilities",
+          "Critiques & Recap of the Course"
+        ],
+        "textbooks": [
+          "Required - Reading: Treaties, judicial decisions, scholarly work and other materials to be assigned by the instructor",
+          "Recommended - Textbook: International Human Rights Law, Daniel Moeckli, Sangeeta Shah, and Sandesh Sivakumaran (eds), 2022, Oxford University Press",
+          "Recommended - Textbook: International Human Rights Law and Practice , Ilias Bantekas and Lutz Oette, 2024, Cambridge University Press",
+          "Recommended - Textbook: The Routledge Handbook of International Human Rights Law, Scott Sheeran and Sir Nigel Rodley (eds), 2016, Routledge",
+          "Recommended - Textbook: The Oxford Handbook of International Human Rights Law , Dinah Shelton (ed), 2013, Oxford University Press"
+        ],
+        "outcomes": [
+          "Describe the key historical developments in international human rights law and appraise their outcomes",
+          "Identify the main human rights mechanisms at the United Nations and regional levels and differentiate their scope of application, authority and effectiveness",
+          "Understand and apply the interpretive principles, doctrines and procedural rules of human rights adjudication to case scenarios",
+          "Locate the key treaties, declarations and judicial decisions on selected human rights issues and analyse them",
+          "Evaluate the weaknesses and strengths of current application of international human rights law"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 303",
+        "fetchedAt": "2026-12-07T16:07:17.668Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 406": {
+    "sections": {"1":"055f0b1af8"},
+    "variants": {
+      "055f0b1af8": {
+        "coordinator": "Gülüm Özçelik",
+        "assessments": [
+          {"type":"Written examination","label":"Midterm","count":1,"weight":40},
+          {"type":"Final","label":"Final","count":1,"weight":60}
+        ],
+        "fzText": "The minimum attendance requirement is 10 out of 14 (complete) two-hour lectures (i.e. just above 70%) in order for a student to be admitted to the final exam. A knowledge of the fundamentals of the law of contract and procedure is a requirement. A knowledge of private international law is a considerable advantage to any student.",
+        "weekly": [
+          "Introduction",
+          "The sources",
+          "The arbitration agreement",
+          "The effects of the arbitration agreement",
+          "Starting an arbitration",
+          "The constitution of the arbitral tribunal",
+          "Exercise",
+          "Arbitral jurisdiction",
+          "Provisional measures",
+          "The taking of the evidence",
+          "The taking of the evidence",
+          "The award",
+          "Recognition and enforcement of foreign arbitral awards",
+          "Standard arbitration rules: the ICC Rules of Arbitration (2021) and the UNCITRAL Rules of Arbitration (2010)"
+        ],
+        "textbooks": [
+          "Required - Lecture Notes: Notes by Paolo Michele Patocchi",
+          "Required - Lecture Notes: Legal Materials uploaded on Moodle",
+          "Required - Lecture Notes: Any further documents handed out by Dr. Patocchi during the course"
+        ],
+        "outcomes": [
+          "On successful completion of the course students will be able to demonstrate knowledge of the concepts and principles of the law of international arbitration.",
+          "On successful completion of the course students will be able to identify the inter-relationship between arbitration rules, national laws and international treaties",
+          "On successful completion of the course students will be able to draft arbitration agreements in accordance with standard practice and the applicable law.",
+          "On successful completion of the course students will be able to apply basic concepts and principles of the law of arbitration in real life situations.",
+          "On successful completion of the course students will be able to assess international regime of arbitral jurisdiction, provisional measures, the taking of the evidence and recognition and enforcement of arbitral awards"
+        ],
+        "ectsWorkloadTotal": 111,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:18.065Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 407": {
+    "sections": {"1":"4a5cc1e5bd"},
+    "variants": {
+      "4a5cc1e5bd": {
+        "coordinator": "Alara Efsun Yazıcıoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": "Midterm grade should not be lower than 25.",
+        "weekly": [
+          "\"Vergi\"nin tanımı ve farklı vergi türleri",
+          "Vergi hukukunun temel prensipleri",
+          "Vergi hukukunun kaynakları ve yorum",
+          "Vergilendirme yetkisinin uluslararası alanda sınırları",
+          "Vergi ödevi (mükellef ve sorumlu kavramları)",
+          "Vergilendirme işlemleri",
+          "Vergilendirme işlemleri (devam)",
+          "Vergi borcunun sona ermesi",
+          "Vergi suç ve cezaları",
+          "Vergi uyuşmazlıklarında çözüm yolları",
+          "Gelir vergisi",
+          "Kurumlar vergisi",
+          "Katma değer vergisi",
+          "Emlâk vergisi"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Vergi Hukuku , Nami Çağan, Ahmet Kumrulu, Mualla Öncel, Cenker Göker, 2025, 34. Baskı, Turhan Kitabevi",
+          "Recommended - Textbook: Vergi Hukuku, Selim Kaneti, Esra Ekmekci Çalıcıoğlu, Gülsen Güneş, Mahmut Kaşıkçı, 2023, 3. Bası, Filiz Kitabevi",
+          "Recommended - Textbook: Comparative Tax Law, Victor Thuronyi, Kim Brooks, Borbala Kolozs, 2016, 2nd edition, Wolters Kluwer"
+        ],
+        "outcomes": [
+          "Bu dersi başarıyla tamamlayan öğrenciler vergi hukukunun temel alanları ile ilgili kavramsal bilgi ve anlayış çerçevesinde somut vergi problemleri ile bu alanlar arasında ilişki kurabilirler",
+          "Bu dersi başarıyla tamamlayan öğrenciler vergi mevzuatını, vergi hukuku ilişkilerine uygulayabilirler",
+          "Bu dersi başarıyla tamamlayan öğrenciler vergilendirme ile ilgili uygulamada ortaya çıkabilen problemlere, vergi hukukunun genel ve teorik esaslarına uygun çözümler getirebilirler",
+          "Bu dersi başarıyla tamamlayan öğrenciler gelir, harcama, servet ve servet transferleri üzerinden alınan vergileri, bu vergilerin temel özelliklerini de değerlendirerek kaynağı itibariyle birbirlerinden ayırt edebilirler",
+          "Bu dersi başarıyla tamamlayan öğrenciler mevcut vergi mevzuatını, olması gereken hukuk bakımından değerlendirerek, eleştirebilirler"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "LAW 206",
+        "fetchedAt": "2026-12-07T16:07:18.470Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 408": {
+    "sections": {"1":"892c43a069"},
+    "variants": {
+      "892c43a069": {
+        "coordinator": "Osman Berat Gürzumar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60}
+        ],
+        "fzText": "The total of two midterm grades must be at least 10. The minimum attendance requirement ıs % 70.",
+        "weekly": [
+          "Rekabet hukukunun amacı, temel kavramlar, kapsam ve yetki konuları, disiplinin bütününe ilk bakış (Gönenç Gürkaynak)",
+          "Rekabet hukukunun amacı çerçevesinde hakim durumun kötüye kullanılması yasağının yeri, yasağın genel norm özelliği ve bunun sonuçları (Osman Gürzumar)",
+          "Anlaşmalar ve rekabet hukukunda ispat özellikleri (Gönenç Gürkaynak)",
+          "Hakim durumun kötüye kullanılması ile ilgili temel kavramlar, normatif düzenleme - Kararlar ve öğreti çerçevesinde karşılaştırma ve örnekler (Osman Gürzumar)",
+          "Uyumlu eylem, uyumlu eylem karinesi ve teşebbüs birliği kararları (Gönenç Gürkaynak)",
+          "Hakim durum kriterleri - Kararlar ve öğreti çerçevesinde karşılaştırma ve örnekler (Osman Gürzumar)",
+          "Yoğunlaşmaların kontrolü (Gönenç Gürkaynak)",
+          "Rekabet hukuku ve fikri mülkiyet hukuku çerçevesinde hakim durumun kötüye kullanılması yasağının anlamı - Kararlar ve öğreti çerçevesinde karşılaştırma ve örnekler (Osman Gürzumar)",
+          "Münhasır sözleşmeler, karmaşık ihlaller ve örnek sözleşme koşulları (Gönenç Gürkaynak)",
+          "Karar incelemesi ve tartışma (Osman Gürzumar)",
+          "Örnek Rekabet Kurulu kararı üzerinde olay çalışması I (4. madde) (Gönenç Gürkaynak)",
+          "Karar incelemesi ve tartışma (Osman Gürzumar)",
+          "Örnek Rekabet Kurulu kararı üzerinde olay çalışması II (7. madde) (Gönenç Gürkaynak)",
+          "Karar incelemesi ve tartışma (Osman Gürzumar)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. Rekabet hukukunun amacı, temel kavramları, kapsam ve yetki konularının açıklanması, disiplinin bütünü hakkında bilgi verilmesi.",
+          "2. Rekabet hukukunda yasaklanan davranışların ayrıntılı olarak incelenmesi; Anlaşmalar, uyumlu eylemlerin açıklanması.",
+          "3. Rekabet hukukunda yasaklanan davranışların ayrıntılı olarak incelenmesi; hakim durumun kötüye kullanılması, birleşme ve devralmaların açıklanması.",
+          "4. Rekabet hukukunda ispat özelliklerinin açıklanması, rekabet hukuku ile fikri mülkiyet hukuku arasındaki ilişkinin belirtilmesi.",
+          "5. Konu ile ilgili Rekabet Kurulu ve mahkeme kararlarına yer verilerek teorik bilgilerin somut olaya uygulanması."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 103 and LAW 202 and LAW 206",
+        "fetchedAt": "2026-12-07T16:07:18.864Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 409": {
+    "sections": {"1":"bd160af35d"},
+    "variants": {
+      "bd160af35d": {
+        "coordinator": "Ayşe Dicle Ergin",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":14,"weight":15},
+          {"type":"Quiz","label":"","count":4,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": "Final sınavına girmek için derslerin % 70'ine devam edilmesi gereklidir.",
+        "weekly": [
+          "Fikri mülkiyet hukukuna giriş: temel kavramlar, temel ilkeler, fikri mülkiyet hukuku aktörleri, tarihçe, fikri mülkiyet hukukunun diğer hukuk dalları ile ilişkisii",
+          "Telif hakları: eser kavramı, eser türleri, eser sahibi, eser sahipliği karineleri",
+          "Telif hakları: eser sahibinin hakları; istisna ve sınırlamalar",
+          "Telif hakları: bağlantılı haklar, meslek birlikleri ve eser dışı koruma konuları",
+          "Telif hakları: telif haklarına tecavüz, hukuk ve ceza davaları",
+          "Marka hukuku: marka olabilecek işaretler, mutlak ret nedenleri-nispi ret nedenleri",
+          "Marka hukuku: Markanın tescili, marka hakkının kapsamı",
+          "Marka hukuku: tecavüz, hükümsüzlük ve iptal",
+          "Patent ve faydalı model hukuku: Patent kavramı, koruma şartları, patent verilemeyecek konu ve buluşlar, tescil",
+          "Patent hukuku: hak sahipliği, korumanın kapsamı, sınırları",
+          "Patent hukuku: patent hakkına tecavüz, patent hakkının sona ermesi (hükümsüzlük)",
+          "Tasarım hukuku: tasarım, ürün, tasarımın koşulları (ayırt edicilik-yenilik)",
+          "Tasarım hukuku: koruma kapsamı, tecavüz, sona erme",
+          "Coğrafi işaretler, geleneksel ürün adları/yeni bitki çeşitleri: koruma koşulları, tescil, hakkın kapsamı ve sona ermesi"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Fikri Mülkiyet Hukukunda Uzman Arabuluculuk, Oğuz Arzu/Yılmaztekin Hasan Kadir/Üner Ezel, , 2020, Adalet Bakanlığı",
+          "Recommended - Textbook: Fikri Mülkiyet Hukuku, Suluk Cahit/Karasu Rauf/Nal Temel,, 2021, Seçkin Yayıncılık"
+        ],
+        "outcomes": [
+          "Fikri mülkiyet haklarının sahiplerine tanıdığı hakların olay bazında belirlenmesi",
+          "Fikri mülkiyet haklarının haksız rekabet hukuku ve rekabet hukuku ile ilişkisinin teorik olarak ve kurgu olay çözümlemeleri suretiyle ifade edilmesi",
+          "Fikri mülkiyet haklarının uluslararası düzeyde korumaya kavuşturulması için izlenebilecek yöntemlerin, ilgili yasal metinler ile uluslararası sözleşmelere atıf yapılması suretiyle açıklanması",
+          "Rüçhan hakkı, zorunlu lisans, paralel ithalat, tükenme ilkesi gibi bu alanda uygulanan ortak ilkelerin şartları, uygulamada yaşanan sorunlar ile hukuki sonuçlarının olay bazında ya da metin halinde açıklanması ve tartışılması",
+          "Telif hakkı, patent, faydalı model, marka ve tasarım hakkının korunmasının şekil ve esas yönden şartları hakkında temel bilgiler edinerek, tescil süreçlerinin, tescili takiben kazanılan korumanın kapsamının ve hak ihlali halinde hak sahibinin haiz olduğu taleplerin, Yargıtay ve Avrupa Birliği Adalet Divanı kararlarının analitik biçimde incelenmesi suretiyle somut olaylara uygulamalarının değerlendirilmesi ve bu konulara ilişkin problemler hakkında danışmanlık verilebilmesi",
+          "Coğrafi işaretler, entegre devre topografyaları ve bitki çeşitleri hakkında temel bilgilere sahip olunarak bu birikimin pratiğe aktarılması",
+          "Fikri mülkiyet haklarının ihlali halinde hak sahiplerinin taleplerinin, açılabilecek hukuk ve ceza davalarının olay bazında tespiti ve uygulamasının ifade edilmesi"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 306",
+        "fetchedAt": "2026-12-07T16:07:19.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 410": {
+    "sections": {"1":"7fec2d977f","2":"7fec2d977f"},
+    "variants": {
+      "7fec2d977f": {
+        "coordinator": "Çağrı Mardin",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "İcra Hukuku Hakkında Genel Bilgiler",
+          "Şikayet, İcra harç ve giderleri, Tebligat, Süreler, Tatil ve talik halleri, Genel haciz yolu ile takip talebi, Ödeme emri",
+          "İtiraz, İtirazın iptali davası, İtirazın kaldırılması yolu, Menfi tespit ve İstirdat davaları, Takibin iptali ve ertelenmesi, Mal beyanı",
+          "Haciz, Hacze iştirak, İstihkak prosedürü",
+          "Borcun taksitle ödenmesi, Satış",
+          "İhalenin feshi, Paraların paylaştırılması",
+          "Borç ödemeden aciz vesikası",
+          "Kambiyo senetlerine özgü haciz yolu ile takip, Kiralanan taşınmazların tahliyesi",
+          "İlamlı icra",
+          "Rehnin paraya çevrilmesi yolu ile takip",
+          "İhtiyati haciz",
+          "İflasa ilişkin genel bilgiler, İflas yolları, İflasın ertelenmesi, Konkordato hakkında genel bilgiler, türleri, şartları, hüküm ve sonuçları, Sermaye şirketleri ve kooperatiflerin uzlaşma yolu ile yeniden yapılandırılması",
+          "Tasarrufun İptali Davası",
+          "İcra ve İflas Suçları"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: İcra ve İflas Hukuku , Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema/Hanağası, Emel, 2024 11. Baskı, Yetkin Yayınevi",
+          "Required - Textbook: 2004 Sayılı İcra ve İflas Kanunu ve İlgili Mevzuat, Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema/Hanağası, Emel, 2024 11. Baskı, Yetkin Yayınları",
+          "Recommended - Textbook: İcra ve İflas Hukuku Pratik Çalışmalar , Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema, 2024 20. Baskı, Yetkin Yayınevi"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenciler, kural olarak güç kullanma tekeline sahip olan devletin, mahkeme kararlarını nasıl uygulayacağını ortaya koyabilirler",
+          "Dersi başarıyla tamamlayan öğrenciler, para ve teminat alacakları için ellerinde bir mahkeme kararı olmasa bile, ilamsız takip yoluna nasıl başvurulacağını tespit edebilirler",
+          "Dersi başarıyla tamamlayan öğrenciler, bir alacağı elde etmek için borçluya ait hangi mal ve haklara el konulabileceğini, haczin konusuna göre bu el koymanın şeklinin nasıl olacağını analiz edip, icra dairesince yapılan kanuna aykırı bir işleme karşı gidilebilecek yolları belirleyebilirler",
+          "Dersi başarıyla tamamlayan öğrenciler , iflas yoluna gidilmesinin şartları, bu konuda izlenmesi gereken usulü, müflis ve alacaklılara etkileri konusunda yargıya varır",
+          "Dersi başarıyla tamamlayan öğrenciler, bozulan ekonomik durumlarını düzeltmek veya olası bir iflastan korunmak için nasıl bir yol izlenmesi gerektiğini, bu bağlamda konkordato ve benzeri kurumların nasıl kullanılabileceğini kavrayabilirler"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 301",
+        "fetchedAt": "2026-12-07T16:07:19.666Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 412": {
+    "sections": {"1":"3d290b645d"},
+    "variants": {
+      "3d290b645d": {
+        "coordinator": "Çağrı Mardin",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Midterm","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Dönem boyunca yapılacak olan derslerin %50' sine devam etmiş olmak",
+        "weekly": [
+          "İş Hukukunun konusu ve amacı",
+          "İş Hukukunun kaynakları ve kaynaklar arasında hiyerarşi",
+          "İş hukukunun temel kavramları işçi, işveren, işyeri, alt işverenlik",
+          "İş kanunları ve kapsamı",
+          "İş akdi ve türleri",
+          "İşyeri ve iş sözleşmesinin devri",
+          "İş sözleşmesinden doğan borçlar/İşçinin Borçları",
+          "İş sözleşmesinden doğan borçlar/İşverenin Borçları",
+          "İş sözleşmesinin sona ermesi/Fesih dışındaki sona erme halleri",
+          "İş sözleşmesinin süreli feshi",
+          "İş güvencesi",
+          "İş sözleşmesinin haklı nedenle feshi",
+          "İş sözleşmesinin sona ermesinin sonuçları",
+          "İşin düzenlenmesi"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: İş Hukuku Ders Kitabı, Hamdi Mollamahmutoğlu / Muhittin Astarlı / Ulaş Baysal, 2005, Lykeion Yayınları",
+          "Recommended - Textbook: İş Hukuku Dersleri, Nuri Çelik/ Nurşen Caniklioğlu/ Talat Canbolat/ Ercüment Özkaraca, 2023, Beta Yayınları",
+          "Recommended - Textbook: Bireysel İş Hukuku, Ömer EKMEKÇİ/ Esra YİĞİT, 2025, On İki Levha Yayıncılık",
+          "Recommended - Textbook: İş Hukuku, Öner Eyrenci, Savaş Taşkent, Devrim Ulucan, Esra Baskan, 2024, Beta Basım Yayın"
+        ],
+        "outcomes": [
+          "Dersi başarıyla tamamlayan öğrenci, bireysel iş hukukunun temel kavramlarını ve iş akdinin unsurlarını dikkate alarak iş sözleşmesi türlerini ayırt eder",
+          "Dersi başarıyla tamamlayan öğrenci, sözleşme teorisini esas alarak iş akdi kurma özgürlüğünü ve sınırlarını tartışır",
+          "Dersi başarıyla tamamlayan öğrenci, tarafların iş akdinden doğan borçlarını ve bu borçlara bağlanan hukuki sonuçları tespit ederek iş akdinin sona erme sebeplerini tasnif eder.",
+          "Dersi başarıyla tamamlayan öğrenci, işçilerin korunması amacını ve bu doğrultudaki emredici hükümleri esas alarak çalışma düzeninin nasıl olması gerektiğine ilişkin yargıya varır.",
+          "Dersi başarıyla tamamlayan öğrenci, yasal düzenlemeleri dikkate alarak iş sağlığı ve güvenliğinin sağlanması için iş akdinin taraflarına, devlete ve sendikalara düşen yükümlülükleri analiz eder"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 202",
+        "fetchedAt": "2026-12-07T16:07:20.065Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 423": {
+    "sections": {"1":"ce20c6d8ff"},
+    "variants": {
+      "ce20c6d8ff": {
+        "coordinator": "Çağlar Manavgat",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Genel Görünüm – Temel Kavramlar",
+          "Yasal Çerçeve – Düzenleyici Otorite",
+          "Borsa – BİST",
+          "Halka Açık Anonim Ortaklıklar- Kolaylıklar-Yükümlülükler",
+          "Esas Sermaye – Kayıtlı Sermaye",
+          "Halka Açık Anonim Ortaklık Ortağının Korunması",
+          "Kurumsal Yönetim",
+          "Borsa İşlem Kuralları – Takas ve Saklama",
+          "Kaydi Sistem",
+          "Sermaye Piyasası Araçları",
+          "Sermaye Piyasası Faaliyetleri",
+          "Sermaye Piyasası Kurumları",
+          "Sermaye Piyasasında Denetim ve Önlemler",
+          "Sermaye Piyasasında Cezai Sorumluluk"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Hukuki Bakımdan Halka Açık Anonim Ortaklıklar ve Halka Arz, Çağlar MANAVGAT, 2016 (1. Baskı), Banka ve Ticaret Hukuku Enstitüsü",
+          "Recommended - Textbook: 6362 Sayılı Sermaye Piyasası Kanunu'nun Sistematik Analizi, Nusret ÇETİN/ Hatice Ebru TÖREMİŞ/ Zeynep CANTİMUR, 2014 (1. Baskı), Yetkin Yayıncılık",
+          "Recommended - Textbook: Sermaye Piyasası Hukuku, Burak ADIGÜZEL, 2025 (6. Baskı), Adalet Yayınevi",
+          "Recommended - Textbook: Sermaye Piyasası Hukukuna Giriş, Mehmet Bahtiyar, 2019 (1. Baskı), Beta Yayıncılık",
+          "Recommended - Textbook: Sermaye Piyasası Hukuku, Tekin MEMİŞ/ Gökçen TURAN, 2025 (8. Baskı), Seçkin Yayıncılık"
+        ],
+        "outcomes": [
+          "Sermaye piyasasının işleyiş mekanizmasının, temel kavramlar ve kurumsal yapının temel özelliklerinin anlaşılması",
+          "Halka arz kavramının sermaye piyasası hukuku ve genel hükümler bakımından özelliklerinin ortaya konması, işleyişinin anlaşılması",
+          "Borsanın ve sermaye piyasası kurumlarının hukuki yapısının, ekonomik işlevlerinin anlaşılması",
+          "Sermaye piyasası araçlarının özelliklerinin, hukukî ve ekonomik özelliklerinin anlaşılması",
+          "Sermaye piyasasında hukuki ve cezai sorumluluğun çerçevesinin anlaşılması, genel hükümlerle bağlantısının kurulması"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 308",
+        "fetchedAt": "2026-12-07T16:07:20.468Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 465": {
+    "sections": {"1":"75d5fc402b"},
+    "variants": {
+      "75d5fc402b": {
+        "coordinator": "Bilgin Tiryakioğlu",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Arasınavdan (%40) %30 başarı gösteren öğrenciler (12 puan alanlar), final sınavına girebilirler. Devam koşulu %70 tir.",
+        "weekly": [
+          "Yabancı yatırım kavramı ve doğrudan yatırım-dolaylı yatırımlar ayrımı",
+          "Uyuşmazlık çözüm yöntemleri: Tahkim, karakteristik özellikeri, uluslararası tahkim",
+          "Enerji yatırımların aktörleri: Ev sahibi devlet, kaynak devlet ve yabancı yatırımcı, özellikle çok uluslu şirketler",
+          "Enerji yatırımların korunması için uluslararası örgütler nezdinde gerçekleştirilen çalışmalar",
+          "Enerji yatırımlarının tabi olacağı muamelenin kaynakları: Ev sahibi devletin milli yatırım mevzuatı, milletlerarası anlaşmalar ve ekonomik kalkınma sözleşmeler",
+          "Ev sahibi devletlerin enerji yatırımlarına ilişkin mevuzatının karakteristik özellikleri",
+          "Enerji yatırımları ile ilgili çok taraflı uluslararası sözleşmeler:Energy Charter Treaty",
+          "iki taraflı yatırım sözleşmelerinin enerji yatırımları üzerindeki etkileri ve enerji yatırımından kaynaklanan uyuşmazlıkların karakterisitik özellikleri",
+          "vize sınavları",
+          "Ev sahibi devlet ile yatırımcı arasında yapılan enerjiye ilişkinyatırım sözleşmelerinde yer alan (ekonomik kalkınma sözleşmelerinin), hukuk seçimi ve tahkim kaydı ile ilgili hükümlerin etkileri",
+          "Türkiye'ye karşı enerji yatırımlarından kaynaklanan uyuşmazlıkların uluslararası tahkim kuruluşları önünde görülmesi",
+          "Enerji yatırımlarımda kamulaştırma kavramı ve yatırımlara ev sahibi devletin verdigi zararlar nedeniyle tazminat, kamulaştırma karşılığı ödenecek olan tazminatın uluslararası standartları",
+          "Energy Charter Treaty uyarınca uyşumazlıkların çözümü",
+          "Enerji Yatırım uyuşmazlıklarının çözümünde ICSID tahkimi"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Doğrudan Yabancı Yatırımların Uluslararası Hukukta Korunması, , Bilgin Tiryakioğlu",
+          "Recommended - Reading: Yatırımlar ve Uluslararası Tahkim Arasındaki İlişki: ICSID Tahkimi , Bilgin Tiryakioğlu , Uluslararası Ekonomi ve Dış Ticaret Politikaları Dergisi,"
+        ],
+        "outcomes": [
+          "1- Enerji yatırımlarından kayankalanan uyşumazlıkların özellikleri, bu özelliklerin uyuşmazlığın çözümü üzerindeki etkileri öğretilir. Yapılan pratik çalışmalarla bu sorunların somut olayda teşhis edilmesi yönünde pratik beceri kazandırılır.",
+          "2- Enerji yatırımlarından kaynaklanan uyuşmazlıklarının milletlerarası tahkim yoluyla çözümüne esas olan ilkeler ve konuya ilişkin tahkim prosedürü öğretilir ve yapılan pratik çalışmalarla çözüm yöntemi ve karar verme sürecinin işleyişi hakkında pratik beceri kazandırılır.",
+          "3- Türkiye'ye karşı açılmış bulunan enerji yatırım uyuşmazlıklarına ilişkin tahkim davaları analiz edilerek, gelecekte ortaya çıkacak olan uyuşmazlıkların çözümüne ilişkin olarak analiz yapma yeteneği geliştirilir."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "LAW 206",
+        "fetchedAt": "2026-12-07T16:07:20.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 482": {
+    "sections": {"1":"03642946fb"},
+    "variants": {
+      "03642946fb": {
+        "coordinator": "Gülüm Özçelik",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Presentations","label":"","count":1,"weight":15},
+          {"type":"Research essay","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Students who take 10 points (min.) from the midterm AND who has presented his/her research paper AND has submitted it by May 13th AND have attended 60% of the courses shall be qualified for the final exam",
+        "weekly": [
+          "Terminology and main concepts: Migration, internal/external migration, legal and irregular migration, migrant, refugee, statelessness, international protection, temporary protection, subsidiary protection",
+          "Sources of Migration Law: National legislation, international sources, international customary law, general principles of law and fundamental rights",
+          "Legal migration: Admission of aliens in the country and their integration",
+          "Irregular migration, international protection, subsidiary protection, temporary protection: The 1951 Geneva Convention on the status of refugees; and the UNHCR. The concept of refugee, The status of refugee, the non-refoulement principle and implementation of the Convention in Turkey",
+          "Women, children and other marginalised migrant groups in international law and the Global Compact for Safe, Orderly and Regular Migration",
+          "Framework of the European Policies on Migration and Asylum: Origins, evolution and basic rules- From Maastricht to Lisbon",
+          "Entry and Visa Regimes in the EU- The Schengen Borders and Visas",
+          "Legal Migration and Integration in the EU (I): Labor migration, the Blue Card Directive",
+          "Legal Migration and Integration in the EU (II): Family Unification, common rules for students and researchers, long-term residence, integration",
+          "Regime Applicable to Turkish migrants in the EU member states: Additional Protocol of 1970 to the Agreement of 1963 Establishing an Association between the European Economic Community and Turkey (Ankara Agreement), by the Decisions of 2/76, 1/80, 3/80 of the Association Council",
+          "The Common European Asylum System and the Dublin system (I)",
+          "The Common European Asylum System and the Dublin system (II): Comparison of EU rules with Turkish Legislation",
+          "Irregular Migration and Return: Return Directive, Asylum, Migration and Integration Fund and the Readmission Agreements in general",
+          "The Readmission agreement between the EU and Turkey, visa liberalisation process, EU Facility for Refugees in Turkey"
+        ],
+        "textbooks": [
+          "Required - Textbook: EU Justice and Home Affairs Law: Volume I: EU Immigration and Asylum Law, Steve Peers, 2016, Oxford",
+          "Required - Textbook: International Migration Law, Vincent Chetail, 2019, Oxford",
+          "Required - Web Link: • A copy of the Lisbon Treaty and relevant secondary EU legislation",
+          "Recommended - Reading: Foundations of international migration law, Brian Opeskin, Richard Perruchoud, Jillyanne Redpath-Cross, 2012, Cambridge",
+          "Recommended - Reading: EU Immigration and Asylum Law- A Commentary, K. Hailbronner /D. Thym , 2016"
+        ],
+        "outcomes": [
+          "On completion of this course students will be able to demonstrate a foundational knowledge of concepts of migrant, refugee, international protection and sources of migration law",
+          "On completion of this course students will be able to demonstrate an understanding of key international documents on legal and irregular migration and the UN Global Compact for Safe, Orderly and Regular Migration",
+          "On completion of this course students will be able to provide an in-depth knowledge on the rights of legal and irregular migrant arising from EU law",
+          "On completion of this course students will be able to understand the status and rights of Turkish migrants in the EU under the Ankara Agreement and the decisions of the Association Council",
+          "On completion of this course students will be able to to demonstrate an in-depth knowledge on the Readmission agreement between the EU and Turkey, the visa liberalisation process and the EU facility for Refugees in Turkey."
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:21.288Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 514": {
+    "sections": {"1":"8d707b3ea0"},
+    "variants": {
+      "8d707b3ea0": {
+        "coordinator": "Elif Küzeci Erol",
+        "assessments": [
+          {"type":"Final","label":"Written Final Exam","count":1,"weight":30},
+          {"type":"Presentations","label":"Oral Presantations","count":2,"weight":30},
+          {"type":"Midterm:Take-home","label":"","count":1,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Privacy, Data Protection, and Surveillance",
+          "Historical Development of the Right to Data Protection",
+          "Global, Regional and National Trends in the Right to Data Protection and Privacy",
+          "The EU General Data Protection Regulation",
+          "The Right to Data Protection in Türkiye",
+          "The Security–Freedom Dilemma in the Context of Data Protection",
+          "Key Actors in Data Protection: Individuals, Governments, and Corporations",
+          "Cross-Border Data Transfers",
+          "The Right to Be Forgotten",
+          "Algorithmic Decision-Making: Artificial Intelligence and Data Protection",
+          "Protection of Health, Biometric, and Genetic Data",
+          "Data Protection in the Workplace",
+          "Neurotechnology and data protection",
+          "The Future of Data Protection Law"
+        ],
+        "textbooks": [
+          "Required - Textbook: Kişisel Verilerin Korunması, Elif Küzeci , 2021 , Oniki Levha",
+          "Recommended - Textbook: The EU General Data Protection Regulation (GDPR)- A Commentary, eds. C. Kuner, L.A. Bygrave, C. Docksey, 2020, Oxford University Press",
+          "Recommended - Reading: Gözetleme Kapitalizmi Çağı, Shoshana Zuboff, 2021, Okuyan Us Yayınları"
+        ],
+        "outcomes": [
+          "By the end of this course, students will be able to; understand the theoretical and legal foundations of the right to data protection as a fundamental human right, grounded in both the EU Charter of Fundamental Rights and the Turkish Constitution.",
+          "Critically evaluate the ethical, legal, and human rights implications of data processing, particularly in the context of surveillance, privacy, and emerging technologies",
+          "Analyze and compare the core principles and regulatory structures of the General Data Protection Regulation (GDPR) and Turkish Data Protection Law (KVKK), identifying key points of convergence and divergence.",
+          "Examine the roles of key actors in data protection—including individuals, governments, companies, and regulatory authorities such as the Turkish Data Protection Authority, the ECJ, the ECtHR, and the Turkish Constitutional Court—and assess their impact through landmark decisions.",
+          "Explore the relationship between data protection and other rights and freedoms, especially the right to privacy, freedom of expression, and the principle of proportionality",
+          "Engage in interdisciplinary discussions at the intersection of law, technology, and society, addressing the influence of technological advancements on legal norms.",
+          "Assess the implications of algorithmic decision-making and AI on data protection and broader fundamental rights",
+          "Interpret and apply rules regarding the processing of special categories of personal data, including health, biometric, and genetic data, in a comparative framework.",
+          "Discuss thematic and emerging challenges, such as the right to be forgotten, data protection in the workplace, and children’s data, evaluating legal and practical responses across jurisdictions.",
+          "Anticipate and analyze future developments in data protection law, drawing from comparative case studies and regulatory trends"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:21.682Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 518": {
+    "sections": {"1":"c5ae75c637"},
+    "variants": {
+      "c5ae75c637": {
+        "coordinator": "Elif Gökşen Köstem",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [
+          "Upon successful completion of the course, students will be able to explain the fundamental concepts and general principles of international criminal law.",
+          "Upon successful completion of the course, students will be able to identify the most current problems of international criminal and evaluate the current debates about these acute problems.",
+          "Upon successful completion of the course, students will be able to differentiate the core crimes and carry advance discussions their identification and application.",
+          "Upon successful completion of the course, students will be able to discuss the relationship between business companies and human rights violations and the effective tool that are under development.",
+          "Upon successful completion of the course, students will be able to understand and develop legal arguments about related crimes such as terrorism and also about new debates on environmental crimes",
+          "Upon successful completion of the course, students will be able to understand and develop legal arguments about the role of technology and AI as a new method of warfare and as a new prosecution and investigation strategy."
+        ],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:22.070Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 519": {
+    "sections": {"1":"88cb1559c6"},
+    "variants": {
+      "88cb1559c6": {
+        "coordinator": "Çağrı Gürkanlı",
+        "assessments": [
+          {"type":"Project","label":"Essay Project","count":1,"weight":50},
+          {"type":"Presentations","label":"In-class presentation for the Essay Project","count":1,"weight":20},
+          {"type":"Performance","label":"Group Tutorials","count":1,"weight":15},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":15}
+        ],
+        "fzText": "There is no requirement",
+        "weekly": [
+          "Introduction: The Problem of the Nature of Law",
+          "19th Century Legal Positivism and Law's Reason-giving",
+          "Modern Legal Positivism and Legal Normativity",
+          "Natural Law Theories and Legal Realism",
+          "Dworkin’s Anti-positivism: Legal Normativity and Morality",
+          "Hart-Dworkin Debate: The Problem of Law’s Social Guidance and Normativity",
+          "Group Tutorials About Law's Social Guidance and Normativity",
+          "Determining the Limits of Legitimate Dissent: The Obligation to Obey the Law and Philosophical Anarchism",
+          "Determining the Limits of Legitimate Dissent: The Autonomy of the Individual and Civil Disobedience",
+          "How to Regulate Free Speech?: The Argument from Truth",
+          "How to Regulate Free Speech?: The Argument from Autonomy",
+          "Who Should Have the Last Word in a Democracy?: Political Constitutionalism",
+          "Who Should Have the Last Word in a Democracy?: Legal Constitutionalism",
+          "Law, Politics and AI: The Rule of Law in the 21st Century"
+        ],
+        "textbooks": ["Required - Reading: The readings for this course will be provided on the Moodle page.","Recommended - Reading: Jurisprudence: Theory and Context, Brian Bix, 10th edition, 2026, Sweet & Maxwell"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:22.467Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 590": {
+    "sections": {"1":"202dd7b4ec"},
+    "variants": {
+      "202dd7b4ec": {
+        "coordinator": "Elif Gökşen Köstem",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":100}
+        ],
+        "fzText": "NA",
+        "weekly": [
+          "Seminer konusu ve danışman belirlenmesi",
+          "Seminer konusu ve danışman belirlenmesi",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları"
+        ],
+        "textbooks": [],
+        "outcomes": ["Çalışma konusuyla ilgili derinlemesine bilgi sahibi olur ve konuyla ilgili gelişmeleri takip eder.","Çalışma konusuna ilişkin bilgi ve görüşlerini yazılı ve sözlü olarak sunabilir."],
+        "ectsWorkloadTotal": 90,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:22.869Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 599": {
+    "sections": {"1":"5300cd715b"},
+    "variants": {
+      "5300cd715b": {
+        "coordinator": "Elif Gökşen Köstem",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence- Including Presentation","count":1,"weight":20}
+        ],
+        "fzText": "NA",
+        "weekly": [
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma"
+        ],
+        "textbooks": [],
+        "outcomes": ["Tez konusuyla ilgili derinlemesine bilgi sahibi olur ve konuyla ilgili gelişmeleri takip eder.","Tez konusuna ilişkin bilgi ve görüşlerini yazılı ve sözlü olarak sunabilir."],
+        "ectsWorkloadTotal": 2070,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:23.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 637": {
+    "sections": {"1":"50f61768bc"},
+    "variants": {
+      "50f61768bc": {
+        "coordinator": "Çağlar Manavgat",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Presentations","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Kuramsal Çerçeve",
+          "Öz Sermaye Finansmanı 1. Sermaye Artırımı 2. Halka Arz",
+          "Öz Sermaye Finansmanı 1. Sermaye Benzeri Borç Alınması 2. Sermaye Taahhüdüne Mahsuben Borç Alınması 3. Tahsisli Satış - Private Equity",
+          "Borçlanma Yoluyla Finansman 1. Banka Kredisi 2. Çoklu Kredi Verenlerden Kredi Alınması a. Trust b. Sendikasyon Kredisi 3. Münferit Kredi Alınması",
+          "Borçlanma Yoluyla Finansman 1. Borç Devri a. Yenileme b. Alacağın Devri c. Kambiyo Senedi Düzenlenmesi 2. Borçlanma Aracı İhracı 3. Varlığa Dayalı Borçlanma 4. Mülkiyetin Saklı Tutulduğu Finansman Yöntemleri 5. Özel Borçlanma Yöntemleri a. Proje Finansmanı b. Grup İçi Borçlanma c. Faizsiz Borçlanmaya Dayalı Finansman 6. Karma Yöntemler",
+          "Sermaye – Borç İlişkisi 1. Pay Sahiplerinin Durumu a. Hakları b. İşlevleri 2. Borç Verenlerin Durumu a. Hakları b. Yönetim Üzerindeki Etkileri c. Kurumsal Yönetim İşlevleri",
+          "Yasal Sermaye 1. Kavram 2. İşlevleri 3. Sermayenin Korunması a. Nakdi Sermayenin Ödenmesi b. İtibari Değer – Prim c. İtibari Değerin Altında Pay İhraç Edilememesi d. Aynî Sermaye Getirilmesi 4. Sermayenin İadesi Yasağı a. Kâr Dağıtımı b. Payların Geri Alınması c. Sermayenin Azaltılması d. Ortakların ve Yöneticilerin Borçlanma Sınırlamaları 5. Yasal Sermaye Kuralının Alternatifleri",
+          "Alacaklıların Korunması 1. Sözleşmesel Koruma a. Ortaklığın Faaliyetlerinin Sınırlanması i. Kâr Dağıtımı ii. Yeniden Yapılanma İşlemleri iii. Varlık Satışı/Kiralanması iv. Kontrol Değişikliği Kayıtları v. Negatif Teminat Kayıtları b. Bilgi Alma Kayıtları c. Muacceliyet Kayıtları d. Tetikleme Kayıtları e. Garanti Sözleşmesi Alacaklıların Korunması 1. Sözleşmesel Koruma a. Ortaklığın Faaliyetlerinin Sınırlanması i. Kâr Dağıtımı ii. Yeniden Yapılanma İşlemleri iii. Varlık Satışı/Kiralanması iv. Kontrol Değişikliği Kayıtları v. Negatif Teminat Kayıtları b. Bilgi Alma Kayıtları c. Muacceliyet Kayıtları d. Tetikleme Kayıtları e. Garanti Sözleşmesi f. Kredi Sigortası g. Türev İşlemler ve Temerrüt Swapları h. Talep Hakkının Sona Bırakılması",
+          "Alacaklıların Korunması 2. Aynî Koruma a. Aynî Teminatlar b. Mülkiyetin Devri ve Geri Alınması Anlaşmaları 3. Finansal Teminatlarla Koruma 4. Teminatların Özel Paraya Çevrilme Yöntemleri 5. Yasal Koruma Araçları a. Borçlanma Aracı Sahipleri Kurulu b. Derecelendirme c. Takip ve İflas Hukuku Kuralları",
+          "Kurumsal Yönetim İlkelerinin Finansman Yöntemlerine Yaklaşımı",
+          "Sunuş",
+          "Sunuş",
+          "Sunuş",
+          "Sunuş"
+        ],
+        "textbooks": [
+          "Recommended - Reading: Anonim Şirketler Hukuku C.1, Ankara ., Kırca/Şehirali Çelik/Manavgat,, 2013, Bankave Ticaret Hukuku Enstitüsü",
+          "Recommended - Reading: Corporate Finance Law, 3rd Ed., Alifer/Payne,, Oxdord, New York, 2020.",
+          "Recommended - Reading: Principles of Corporate Finance Law, , Ferran/ Howel/ Steffek,, 3rd Ed. Oxford, 2023.",
+          "Recommended - Reading: The Law of Corporate Finance: General Principles and EU Law, , Berlin, Heidelberg, 2009."
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:23.670Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 689": {
+    "sections": {"1":"47de58a6c0"},
+    "variants": {
+      "47de58a6c0": {
+        "coordinator": "Elif Gökşen Köstem",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":100}
+        ],
+        "fzText": "NA",
+        "weekly": [
+          "Seminer konusu ve danışman belirlenmesi",
+          "Seminer konusu ve danışman belirlenmesi",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer konusu üzerinde bireysel çalışma",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları",
+          "Seminer sunumları"
+        ],
+        "textbooks": [],
+        "outcomes": ["Çalışma konusuyla ilgili derinlemesine bilgi sahibi olur ve konuyla ilgili gelişmeleri takip eder.","Çalışma konusuna ilişkin bilgi ve görüşlerini yazılı ve sözlü olarak sunabilir."],
+        "ectsWorkloadTotal": 180,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:24.071Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 699": {
+    "sections": {"1":"6bcdf16e9d"},
+    "variants": {
+      "6bcdf16e9d": {
+        "coordinator": "Elif Gökşen Köstem",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": "NA",
+        "weekly": [
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma",
+          "Tez konusu üzerinde bireysel çalışma"
+        ],
+        "textbooks": [],
+        "outcomes": ["Tez konusuyla ilgili derinlemesine bilgi ve özgün fikirlere sahip olur.","Tez konusuna ilişkin bilgi ve görüşlerini yazılı ve sözlü olarak sunabilir."],
+        "ectsWorkloadTotal": 5220,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:24.469Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

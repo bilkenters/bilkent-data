@@ -635,6 +635,47 @@
     },
     "fetched": ["1"]
   },
+  "CHEM 493": {
+    "sections": {"1":"2956fdec1d"},
+    "variants": {
+      "2956fdec1d": {
+        "coordinator": "Emrah Özensoy",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Report 1","count":1,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Report 2","count":1,"weight":30},
+          {"type":"Presentations","label":"Oral Presentation","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Project topic proposal",
+          "Meeting with the course coordinator for finalizing proposal topic",
+          "Research progress",
+          "Research progress/Coordinator Meeting",
+          "Research progress",
+          "Research progress/Coordinator Meeting",
+          "Research progress",
+          "Research progress/Coordinator Meeting",
+          "Research progress/Written feedback on midterm report",
+          "Research progress/Coordinator Meeting",
+          "Research progress",
+          "Research progress/Coordinator Meeting",
+          "Research progress/ Written feedback on final report",
+          "Final version of the report is submitted"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "to gain hands-on experience on instrumental and experimental techniques used in chemistry and science.",
+          "to use the techniques, skills, and modern scientific tools necessary for scientific practice.",
+          "to analyze and evaluate research outputs and interpret data.",
+          "to compare and contrast scientific methodology"
+        ],
+        "ectsWorkloadTotal": 195,
+        "prerequisiteText": "CHEM 324 and CHEM 342",
+        "fetchedAt": "2026-12-07T16:06:36.075Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "CHEM 507": {
     "sections": {"1":"3847257521"},
     "variants": {

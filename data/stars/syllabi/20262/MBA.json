@@ -1,0 +1,314 @@
+{
+  "MBA 522": {
+    "sections": {"1":"c9e690bc21"},
+    "variants": {
+      "c9e690bc21": {
+        "coordinator": "Kürşat Aydoğan",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Term project","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"Assigned throughout the semester","count":1,"weight":10},
+          {"type":"Quiz","label":"Given every two weeks on average","count":1,"weight":20}
+        ],
+        "fzText": "Attendance is required. Students who fail to attend 5 or more days of lecture will not qualify for the final exam.",
+        "weekly": [
+          "Introduction, Corporation, Financial Manager, Corporate Governance",
+          "The concept of present value Bond valuation",
+          "Stock Valuation",
+          "Risk, return and portfolio theory",
+          "Asset pricing",
+          "Efficient Markets Hypothesis",
+          "MIDTERM EXAM",
+          "Investment Decision of the Firm",
+          "Topics in Capital Budgeting",
+          "Financing Decision of the Firm, Investment Banking and Debt Financing",
+          "Financial Leverage",
+          "Financial Leverage cont'd",
+          "Financing and Valuation Payout Policy",
+          "Options"
+        ],
+        "textbooks": ["Required - Textbook: Principles of Corporate Finance, Brealey, Richard A., Stewart C. Myers, Franklin Allen, and Alex Adams, 2025/15, McGraw-Hill"],
+        "outcomes": [
+          "the student will be able Students will be able to identify time value of money concepts and solve related problems and apply them to valuation of financial assets and companies.",
+          "Students will be able to define and measure risk and rate of return, and employ these concepts in fundamental issues of corporate finance, such as investment, financing and management of assets.",
+          "Students will be able to analyze investment decision of the firm through evaluation of projects, using concepts of valuation and risk.",
+          "Students will be able to examine the financing decision of the firm by figuring out risk and expected return on the firm’s capital structure."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MBA 511",
+        "fetchedAt": "2026-12-07T16:07:31.667Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 532": {
+    "sections": {"1":"a60ec5d5ea"},
+    "variants": {
+      "a60ec5d5ea": {
+        "coordinator": "Onur Osmanoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":25},
+          {"type":"In-class participation","label":"Individual or Group Work","count":1,"weight":20},
+          {"type":"Project","label":"Project","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":1,"weight":0}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Marketing strategies and plans",
+          "Marketing Research",
+          "Understanding Customers",
+          "Segmentation, Targeting and Positioning",
+          "Team Presentation Part I",
+          "Product & Branding (Creating Value I)",
+          "Pricing (Creating Value II)",
+          "Place (Delivering Value)",
+          "Promotion (Communicating & Co-Creating Value I)",
+          "Promotion (Communicating & Co-Creating Value II)",
+          "Global Marketing",
+          "Socially Responsible Marketing",
+          "Team Presentation Part II & Wrap-Up"
+        ],
+        "textbooks": ["Required - Textbook: A Framework for Marketing Management, 6th Edition (Global Edition), , Philip Kotler and Kevin Lane Keller, 2016, Pearson","Required - Reading: A set of articles,"],
+        "outcomes": [
+          "Students will be able to explain the role of marketing within the organization, the elements of marketing strategy and implementation, and the use of marketing strategy for competitive advantage, global business and marketing environment.",
+          "Students will be able to explore/investigate and analyze marketing situations (customer, market, competitors, stakeholders, the firm and its environment), problems and strategies to identify opportunities and threats to the organization.",
+          "Students will be able to identify and assess alternative courses of action to resolve marketing problems and arrive at decisions.",
+          "Students will be able to design a coherent marketing plan to attain competitive advantage.",
+          "Students will be able to recognize the ethical, societal, and environmental dimensions of marketing practices.",
+          "Students will be able to see the marketing problems from a global as well as a local perspective.",
+          "Students will be able to communicate marketing analyses effectively in writing and oral forms.",
+          "Students will be able to work effectively and respectfully in teams to conduct marketing analysis and reach decisions."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:32.079Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 561": {
+    "sections": {"1":"0bc5148cad"},
+    "variants": {
+      "0bc5148cad": {
+        "coordinator": "Zahide Karakitapoğlu Aygün",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":25},
+          {"type":"Term project","label":"Team project","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and course overview",
+          "Managing individuals",
+          "Managing teams",
+          "Case study",
+          "Managing motivation",
+          "Managing performance",
+          "Case study",
+          "Midterm",
+          "Managing organizational culture",
+          "Case study",
+          "Simulation",
+          "Leadership",
+          "Case study",
+          "Team Project Presentations Semester wrap-up"
+        ],
+        "textbooks": ["Required - Reading: Weekly assigned readings"],
+        "outcomes": [
+          "Describe the key role of management as an organizational function.",
+          "Identify and discuss factors that lead to effective and successful management of a. individuals in organizations, b. teams and groups in organizations, c. organizational processes such as communication and learning, d. organizational structuring and design, e. leading organizations.",
+          "Assess contextual factors in and around organizations that influence managerial process.",
+          "Use the knowledge and skills gained in this course to reflect and act on managerial dynamics in their own work settings.",
+          "Produce written reports in English and deliver an oral presentation suited for a professional audience.",
+          "Assess organizational scenarios in terms of ethical and diversity related issues.",
+          "Better function in team settings and exhibit leadership qualities.",
+          "Show an awareness of and commitment to respect for diversity of others and equality"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:07:32.487Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 591": {
+    "sections": {"1":"c3d507be37"},
+    "variants": {
+      "c3d507be37": {
+        "coordinator": "Örsan Örge",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm exam","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Quiz","label":"In-class assignments","count":1,"weight":10},
+          {"type":"Project","label":"Project","count":1,"weight":15},
+          {"type":"In-class participation","label":"Partipation","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Overview",
+          "Business Model / Macroenvironment Analysis",
+          "Industry and Sector Analysis",
+          "Resources and Capabilities",
+          "Resources and Capabilities",
+          "Business Strategy Options",
+          "Midterm",
+          "Platform Businesses / Blue Ocean",
+          "Corporate Strategy",
+          "Corporate Strategy",
+          "Mergers and Acquisitions",
+          "Mergers and Acquisitions",
+          "Evaluating Strategy",
+          "Implementing Strategy"
+        ],
+        "textbooks": ["Required - Textbook: Exploring Strategy: Texts and Cases, Whittington, et al. , 2025"],
+        "outcomes": [
+          "Consideration of the business enterprise as a total system in a global environment.",
+          "Analysis and evaluation of the problems, opportunities, and ethical responsibilities which face the chief executive of a business firm.",
+          "Emphasis will be on the formulation and implementation of various strategies.",
+          "Extensive use of the technique of case problem analysis."
+        ],
+        "ectsWorkloadTotal": 193,
+        "prerequisiteText": "MBA 503 and MBA 522 and MBA 532 and MBA 542",
+        "fetchedAt": "2026-12-07T16:07:32.869Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 592": {
+    "sections": {"1":"efce825fb8"},
+    "variants": {
+      "efce825fb8": {
+        "coordinator": "Zahide Karakitapoğlu Aygün",
+        "assessments": [
+          {"type":"Homework","label":"Group Forming","count":1,"weight":2},
+          {"type":"Paper Proposal","label":"Proposal","count":2,"weight":11},
+          {"type":"Report on Field Work","label":"First Contact with Client","count":1,"weight":2},
+          {"type":"Weekly Reports","label":"Weekly Reports","count":5,"weight":5},
+          {"type":"Oral presentation","label":"Progress Presentation","count":1,"weight":20},
+          {"type":"Term project","label":"Project","count":1,"weight":40},
+          {"type":"Presentations","label":"Presention of Everything","count":1,"weight":5},
+          {"type":"Short essay","label":"Integrated Essay","count":1,"weight":5},
+          {"type":"Papers(s)/Reports","label":"Peer Evaluation","count":1,"weight":5},
+          {"type":"Homework","label":"Retention Test","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Meeting with the coordinator and the assistant. The projects and participating organizations will be announced. Students will choose their team members.",
+          "Organizations describe their projects teams will meet with their academic advisors and will start preparing their proposals.on which student teams will bid.",
+          "Organizations describe their projects teams will meet with their academic advisors and will start preparing their proposals.on which student teams will bid.",
+          "Organizations will meet with the teams and the academic advisor to discuss and evaluate the proposals.",
+          "Progress report preparation and weekly report",
+          "Progress report preparation and weekly report",
+          "Progress report preparation and weekly report",
+          "Progress report presentations to the organizations.",
+          "Final report preparation and weekly report",
+          "Final report preparation and weekly report",
+          "Final report preparation and weekly report",
+          "Final report preparation and weekly report",
+          "Final report preparation and weekly report",
+          "Final report presentations to the organizations."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to define and demonstrate business knowledge and concepts in the relevant areas.",
+          "Students will be able to use the right analytical tools and technology for research and analysis.",
+          "Students will be able to have an integrative perspective on the business functions related with the project.",
+          "Students will be able to improve their oral and written presentation skills.",
+          "Students will be able to improve their teamwork skills."
+        ],
+        "ectsWorkloadTotal": 196,
+        "prerequisiteText": "MBA 503 and MBA 522 and MBA 532 and MBA 542",
+        "fetchedAt": "2026-12-07T16:07:33.270Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 602": {
+    "sections": {"1":"1fab6f20a4"},
+    "variants": {
+      "1fab6f20a4": {
+        "coordinator": "Zahide Karakitapoğlu Aygün",
+        "assessments": [
+          {"type":"Project","label":"Project","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Overview of business and management issues, and relevant approaches for solutions.",
+          "Discussions of formulation of issues.",
+          "Discussion of possible solution approaches.",
+          "Discussion of benchmarking and business research approaches to acquire peer knowledge and competencies.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Mid-semester presentation.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Review of in-progress work.",
+          "Project final report presentation."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will learn how to analyze competition, category, company, customers and consumers in specific marketplace situations.",
+          "Students will learn how to create strategies that maximize competitive advantages in gaining economic profit, market share, etc.",
+          "Students will learn how to formulate plans to implement those strategies",
+          "Students will gain experience as you fine-tune verbal and written presentation skills."
+        ],
+        "ectsWorkloadTotal": 90,
+        "prerequisiteText": "MBA 503 and MBA 522 and MBA 532 and MBA 542",
+        "fetchedAt": "2026-12-07T16:07:33.666Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MBA 643": {
+    "sections": {"1":"d84c115ec0"},
+    "variants": {
+      "d84c115ec0": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm exam","count":1,"weight":35},
+          {"type":"Quiz","label":"Regular Quiz","count":5,"weight":25},
+          {"type":"Homework","label":"Homework","count":2,"weight":15},
+          {"type":"Final","label":"Final Project","count":1,"weight":20},
+          {"type":"In-class participation","label":"participation","count":1,"weight":5},
+          {"type":"Quiz","label":"Bonus Quiz","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course introduction and overview",
+          "Introduction to Python, data exploration",
+          "Data exploration and visualization",
+          "Linear regression",
+          "Linear regression",
+          "Case Study: Pair Trading Arbitrage with Cryptocurrencies",
+          "Time series forecasting Case Study: “ Pair Trading Arbitrage with Cryptocurrencies”",
+          "Logistic regression Case Study: “ Predicting Product Returns in E-commerce”",
+          "K nearest neighbors classification",
+          "Classification and association rules",
+          "Case Study: “ TSG Hoffenheim: Football in the Age of Analytics”",
+          "Cluster analysis",
+          "Text analytics",
+          "Project presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to analyze datasets to uncover insights and identify trends using Python and business analytics techniques.",
+          "Students will be able to develop effective data visualizations to communicate findings clearly and persuasively.",
+          "Students will be able to apply machine learning methods, such as regression, clustering, and classification, to solve real-world business problems.",
+          "Students will be able to formulate and solve optimization problems to support data-driven decision-making.",
+          "Students will be able to synthesize predictive and prescriptive analytics techniques to recommend optimal actions in various business scenarios."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MBA 553",
+        "fetchedAt": "2026-12-07T16:07:34.071Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

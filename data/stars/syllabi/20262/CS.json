@@ -125,6 +125,94 @@
     },
     "fetched": ["1","2","4","6"]
   },
+  "CS 121": {
+    "sections": {"1":"ff194ee6a1","2":"ff194ee6a1","3":"ff194ee6a1","4":"ff194ee6a1","5":"ff194ee6a1","6":"ff194ee6a1","7":"ff194ee6a1","8":"ff194ee6a1","9":"ff194ee6a1"},
+    "variants": {
+      "ff194ee6a1": {
+        "coordinator": "Rabia Üşenmez",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Midterm, Excel","count":1,"weight":20},
+          {"type":"Midterm:Practical (skills)","label":"Midterm, Word","count":1,"weight":20},
+          {"type":"Lab work","label":"","count":10,"weight":20},
+          {"type":"Homework","label":"Excel and Word Homeworks","count":2,"weight":10},
+          {"type":"Final","label":"Python","count":1,"weight":30}
+        ],
+        "fzText": "No Requirement",
+        "weekly": [
+          "Introducing the course Type Text Applying styles and set grammar and spelling options Select and insert text Check Spelling and Grammar Insert synonyms use format painter apply advanced font settings create document footers save document as pdf insert symbols",
+          "Find and replace text Insert and modify footnotes Add sources Insert citations and bibliographies format bulleted and numbered list paragraph indents Modify line and paragraph spacing Set line and page break options and modify styles set margins creating custom headers and footers",
+          "Insert text and pictures from files set tab options create tables apply table styles format text in table cells format tables modify themes and create columns apply borders and shading paragraphs and pages Insert SmartaArt Format SmartArt",
+          "MSExcel: Create and Save Workbooks Enter Data and Merge and Center titles Construct Addition, Subtraction, Multiplication and Division formulas Insert SUM function Insert Footers and Adjust Page Settings Dİsplay formulas and print worksheet format numbers",
+          "Use a Relative Cell Reference Use an Absolute Cell Reference Use a Mixed Cell Reference Insert a Function Use the SUM Function Use the AVERAGE Functions Use the MIN and MAX Functions",
+          "Use COUNT function use TODAY function use NOW function use IF function",
+          "Select an Adjacent Range Select a Nonadjacent Range Create a Clustered Column Chart Create a Bar Chart Change a Chart Type Create a Line Chart Create a Pie Chart Format the Chart Area Format the Plot Area Format a Data Series Format the Gridlines",
+          "Freeze Rows and Columns Display and Change Page Breaks Set and Clear a Print Area Print Titles Sort and Filter Data Conditional Formating",
+          "PYTHON PROGRAMMING The Difficulty and Promise of Programming Starting to program (Go over an example program) Learning the parts of a program (Modules, Statements and Expressions, Whitespace, Comments, Tokens) Naming objects, Python Naming Rules Variables, Variable Creation and Assignment",
+          "PYTHON PROGRAMMING -Number Types (Integers, Floating-point numbers) Other Built-In Types (Boolean, String, List, Dictionary) Arithmetic Operators Order of Operations (Precedence) Assignment Operators The math Module Developing an algorithm",
+          "PYTHON PROGRAMMING String Type Indexing and Slicing String Functions Concatenation and repetition operator",
+          "PYTHON PROGRAMMINGProgram Control: Selection with the if Statement Importance of Indentation If-Else Statements If-Elif-Else Statements Relational Operators (<, >, ==, !=,<=, >=) Boolean Operators (and, or, not) Precedence Solving Examples with If-Elif-Else",
+          "PYTHON PROGRAMMING Iteration using the for Statement Using range to Generate a Number Sequence Solving Examples with the for Statement Understanding What an Algorithm is Algorithm Features Algorithm versus a Program Program Features Implementing Good Program Design (Working on an Example)",
+          "PYTHON REVIEW"
+        ],
+        "textbooks": ["Required - Textbook: MyLab IT for Office 2019: Skills for Success Series + Technology in Action, 16e, Alan Evans , Kendall Martin , Mary Anne Poatsy , 2019,16th edition, Pearson"],
+        "outcomes": [
+          "Create Word documents for office use.",
+          "Develop formulas to simplify calculations using worksheets",
+          "Create simple graphs and charts using worksheets",
+          "Practice sort filter operations",
+          "Enabling logical and computational thinking through a programming language",
+          "Able to use conditional statements and iteration in Python"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:06:39.270Z"
+      }
+    },
+    "fetched": ["1","2","4","5"]
+  },
+  "CS 125": {
+    "sections": {"1":"1e0da46659","2":"1e0da46659","3":"1e0da46659","4":"1e0da46659","5":"1e0da46659","6":"1e0da46659","7":"1e0da46659"},
+    "variants": {
+      "1e0da46659": {
+        "coordinator": "Lori Russell Dağ",
+        "assessments": [
+          {"type":"Lab work","label":"Lab Performance","count":1,"weight":15},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":5},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40}
+        ],
+        "fzText": "Students will receive an FZ grade unless they have a grade of of 20% or higher on the midterm exam.",
+        "weekly": [
+          "Programming and Python Basics. Jupyter and IPython.",
+          "Variables, Data Types, Input/Output",
+          "Expressions, Built In Functions",
+          "Relational Expressions and Conditional Statements",
+          "Iteration - for loops and ranges",
+          "Structured Types - lists",
+          "Structured Types - tuples, dictionaries.",
+          "Numpy Module",
+          "Pandas Module - Series and DataFrames",
+          "Pandas Module - data sets, importing and exporting. with files (.csv,.xlsx)",
+          "Pandas Module - manipulating data",
+          "Visualization with Matplotlib",
+          "Visualization with Matplotlib",
+          "Review and Exercises"
+        ],
+        "textbooks": ["Required - Textbook: Python Data Science Handbook, Jake VanderPlas, 2016, O'Reilly","Required - Textbook: Automate the Boring Stuff with Python, Al Sweigart"],
+        "outcomes": [
+          "Design, implement and test small to medium sized Python programs.",
+          "Use built-in Python functionality to solve programming problems.",
+          "Find and import data into Python programs.",
+          "Analyse data sets using open-source tools such as numpy, pandas.",
+          "Visualize data with plots, bar charts, histograms using matplotlib."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-07T16:06:38.869Z"
+      }
+    },
+    "fetched": ["1","2","4"]
+  },
   "CS 154": {
     "sections": {"1":"38d3e6bbf5"},
     "variants": {
