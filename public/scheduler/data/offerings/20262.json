@@ -11858,7 +11858,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":20,"total":20,"available":20},
+          "quota": {"assigned":25,"total":30,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
