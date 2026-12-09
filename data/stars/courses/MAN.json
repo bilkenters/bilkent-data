@@ -4449,19 +4449,9 @@
   },
   "MAN 592": {
     "name": "Management and Organization Studies",
-    "description": "This course aims to familiarize students with research on management and organization. While seminal papers in the field are introduced, major theories about the effective management of people and organizations will be covered during classes. Topics include individual and team dynamics in organizations, leadership, motivation, decision-making, organizational design, innovation and competitive strategy. After the course, students will have a broader understanding of the major perspectives, theories and methods eminent in the research related to management and organizations. As the major topics are reviewed, students will discover their particular interest to conduct their research projects for their graduation theses.",
-    "prerequisite": "GE 510 and (MAN 610 or GE 512)",
-    "prerequisiteTree": {
-      "and": [
-        {"course":"GE 510"},
-        {
-          "or": [
-            {"course":"MAN 610"},
-            {"course":"GE 512"}
-          ]
-        }
-      ]
-    },
+    "description": "Management and organization theories; individual and team dynamics; leadership; motivation; decision-making; organizational design; innovation; competitive strategy; critical review of management research; research proposal development.",
+    "prerequisite": null,
+    "prerequisiteTree": null,
     "credits": 3,
     "ects": 5,
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
@@ -4469,7 +4459,7 @@
     "history": [
       ["20232","1",["12034"],10,3.32,3.32]
     ],
-    "fetchedAt": "2026-09-25T20:48:47.077Z"
+    "fetchedAt": "2026-12-09T16:49:44.373Z"
   },
   "MAN 593": {
     "name": "Research Paper I",
