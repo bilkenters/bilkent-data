@@ -678,6 +678,345 @@
       }
     }
   },
+  "ARCH": {
+    "ARCH 202": {
+      "name": "Architectural Design Studio II",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 2,
+      "labHours": 8,
+      "averageGpa": 2.89,
+      "letterGrade": "B",
+      "gpaSampleSize": 239,
+      "gpaSemesters": 4,
+      "sections": {
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","35":"N/A","42":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","35":"LL","42":"LL","49":"LL","56":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 231": {
+      "name": "Statics and Strength of Materials",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.19,
+      "letterGrade": "C+",
+      "gpaSampleSize": 294,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Valentina Beatini",
+          "instructors": [
+            {"id":"14403","name":"Valentina Beatini"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Valentina Beatini",
+          "instructors": [
+            {"id":"14403","name":"Valentina Beatini"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 252": {
+      "name": "Construction and Materials",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 2,
+      "averageGpa": 2.31,
+      "letterGrade": "C+",
+      "gpaSampleSize": 309,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","15":"N/A","22":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","15":"LL","22":"LL","36":"DY","43":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"18":"N/A","25":"N/A","39":"N/A","46":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","39":"LL","46":"LL","50":"DY","57":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 302": {
+      "name": "Architectural Design Studio IV",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 2,
+      "labHours": 8,
+      "averageGpa": 2.93,
+      "letterGrade": "B",
+      "gpaSampleSize": 219,
+      "gpaSemesters": 4,
+      "sections": {
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","35":"N/A","42":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","35":"LL","42":"LL","49":"LL","56":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 332": {
+      "name": "Structural Design II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.3,
+      "letterGrade": "C+",
+      "gpaSampleSize": 277,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Aysu Berk Haznedaroğlu",
+          "instructors": [
+            {"id":"9928","name":"Aysu Berk Haznedaroğlu"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.17,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 147
+        },
+        "2": {
+          "instructor": "Aysu Berk Haznedaroğlu",
+          "instructors": [
+            {"id":"9928","name":"Aysu Berk Haznedaroğlu"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.17,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 147
+        }
+      }
+    },
+    "ARCH 342": {
+      "name": "Environmental Technologies and Artificial Intelligence Based Analysis",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.5,
+      "letterGrade": "B-",
+      "gpaSampleSize": 302,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Özge Selen Duran",
+          "instructors": [
+            {"id":"11252","name":"Özge Selen Duran"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.46,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 60
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 402": {
+      "name": "Architectural Design Studio VI",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 2,
+      "labHours": 8,
+      "averageGpa": 3.05,
+      "letterGrade": "B+",
+      "gpaSampleSize": 245,
+      "gpaSemesters": 4,
+      "sections": {
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","35":"N/A","42":"N/A","49":"N/A","56":"N/A"},
+          "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","35":"LL","42":"LL","49":"LL","56":"LL"},
+          "quota": {"assigned":60,"total":60,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 411": {
+      "name": "Conservation of Historical Environments",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.72,
+      "letterGrade": "B",
+      "gpaSampleSize": 320,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Ayşe Henry",
+          "instructors": [
+            {"id":"11541","name":"Ayşe Henry"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.73,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 236
+        }
+      }
+    },
+    "ARCH 418": {
+      "name": "Professional Practice",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.82,
+      "letterGrade": "B",
+      "gpaSampleSize": 310,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Özge Selen Duran",
+          "instructors": [
+            {"id":"11252","name":"Özge Selen Duran"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.83,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 310
+        }
+      }
+    },
+    "ARCH 465": {
+      "name": "Contemporary Architecture and Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.16,
+      "letterGrade": "B+",
+      "gpaSampleSize": 183,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Giorgio Gasco",
+          "instructors": [
+            {"id":"6752","name":"Giorgio Gasco"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.16,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 183
+        }
+      }
+    },
+    "ARCH 515": {
+      "name": "Topics in Architectural Technology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.4,
+      "letterGrade": "A-",
+      "gpaSampleSize": 20,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Carolina Belen Espinoza Sanhueza",
+          "instructors": [
+            {"id":"14405","name":"Carolina Belen Espinoza Sanhueza"}
+          ],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 550": {
+      "name": "Current Issues in Architectural Design",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 2,
+      "averageGpa": 3.81,
+      "letterGrade": "A",
+      "gpaSampleSize": 30,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Giorgio Gasco",
+          "instructors": [
+            {"id":"6752","name":"Giorgio Gasco"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","39":"N/A","46":"N/A"},
+          "kinds": {"18":"LL","25":"LL","39":"DY","46":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.81,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 30
+        }
+      }
+    }
+  },
   "CHEM": {
     "CHEM 101": {
       "name": "Principles of Chemistry I",
@@ -2082,18 +2421,13 @@
           "instructorGpaSampleSize": 657
         },
         "2": {
-          "instructor": "Deniz Erbil",
-          "instructors": [
-            {"id":"12762","name":"Deniz Erbil"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.88,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 657
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
           "instructor": "Deniz Erbil",
@@ -2110,8 +2444,10 @@
           "instructorGpaSampleSize": 657
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Çavlan Başarır",
+          "instructors": [
+            {"id":"6891","name":"Çavlan Başarır"}
+          ],
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
@@ -2119,17 +2455,24 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Deniz Erbil",
+          "instructors": [
+            {"id":"12762","name":"Deniz Erbil"}
+          ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.88,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 657
         },
         "6": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Çavlan Başarır",
+          "instructors": [
+            {"id":"6891","name":"Çavlan Başarır"}
+          ],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
@@ -3010,7 +3353,7 @@
           "instructors": [
             {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "schedule": {"4":"N/A","11":"N/A","36":"B-Z01","43":"B-Z01"},
           "kinds": {"4":"LL","11":"LL","36":"DY","43":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -3023,7 +3366,7 @@
           "instructors": [
             {"id":"5332","name":"Rabia Üşenmez"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "schedule": {"15":"B-Z01","22":"B-Z01","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"LL","59":"LL"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -3036,7 +3379,7 @@
           "instructors": [
             {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"N/A","10":"N/A","35":"B-Z01","42":"B-Z01"},
           "kinds": {"3":"LL","10":"LL","35":"DY","42":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -3047,7 +3390,7 @@
         "4": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "schedule": {"0":"B-Z08","7":"B-Z08","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"LL","44":"LL"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -3055,7 +3398,7 @@
         "5": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"B-Z08","21":"B-Z08","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"LL","58":"LL"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -3065,7 +3408,7 @@
           "instructors": [
             {"id":"12618","name":"Ayışığı Başak Sevdik Çallı"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"N/A","24":"N/A","49":"B-Z08","56":"B-Z08"},
           "kinds": {"17":"LL","24":"LL","49":"DY","56":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -3078,7 +3421,7 @@
           "instructors": [
             {"id":"5332","name":"Rabia Üşenmez"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "schedule": {"1":"B-Z01","8":"B-Z01","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"LL","45":"LL"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
@@ -3825,11 +4168,13 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"14":"EE-03","21":"EE-03","51":"EE-03","58":"EE-03"},
-          "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "instructor": "Nail Akar",
+          "instructors": [
+            {"id":"360","name":"Nail Akar"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6711,7 +7056,7 @@
           "instructors": [
             {"id":"2724","name":"Orhan Arıkan"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "schedule": {"4":"EE-412","11":"EE-412","36":"EE-412","43":"EE-412"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -7247,9 +7592,9 @@
           "instructors": [
             {"id":"2724","name":"Orhan Arıkan"}
           ],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
-          "spare": [18],
-          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "schedule": {"2":"EE-412","9":"EE-412","39":"EE-412","46":"EE-412"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -7618,14 +7963,356 @@
           "instructors": [
             {"id":"6729","name":"Tolga Mete Duman"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.35,
           "instructorLetterGrade": "A-",
           "instructorGpaSampleSize": 41
+        }
+      }
+    }
+  },
+  "ELIT": {
+    "ELIT 164": {
+      "name": "Concepts in Literary Studies",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.7,
+      "letterGrade": "B",
+      "gpaSampleSize": 400,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Sarah Gray Lesley",
+          "instructors": [
+            {"id":"14396","name":"Sarah Gray Lesley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Sarah Gray Lesley",
+          "instructors": [
+            {"id":"14396","name":"Sarah Gray Lesley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 230": {
+      "name": "Fiction and Narrative",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.68,
+      "letterGrade": "B",
+      "gpaSampleSize": 309,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Mehmet Yıldız",
+          "instructors": [
+            {"id":"13963","name":"Mehmet Yıldız"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 246": {
+      "name": "Drama and Performance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.78,
+      "letterGrade": "B",
+      "gpaSampleSize": 288,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Madeleine Erica Read",
+          "instructors": [
+            {"id":"14053","name":"Madeleine Erica Read"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.89,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 70
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 256": {
+      "name": "Civil War, Restoration, Revolution",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.78,
+      "letterGrade": "B",
+      "gpaSampleSize": 271,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Jonathan Coleman Williams",
+          "instructors": [
+            {"id":"11863","name":"Jonathan Coleman Williams"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.92,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 95
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 366": {
+      "name": "Victorian Literature",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.72,
+      "letterGrade": "B",
+      "gpaSampleSize": 268,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ceylan Köşker",
+          "instructors": [
+            {"id":"11544","name":"Ceylan Köşker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.94,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 169
+        },
+        "2": {
+          "instructor": "Ceylan Köşker",
+          "instructors": [
+            {"id":"11544","name":"Ceylan Köşker"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.94,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 169
+        }
+      }
+    },
+    "ELIT 378": {
+      "name": "Literature and the Global City",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.19,
+      "letterGrade": "B+",
+      "gpaSampleSize": 126,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Timothy Sean Wright",
+          "instructors": [
+            {"id":"11862","name":"Timothy Sean Wright"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.19,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 126
+        }
+      }
+    },
+    "ELIT 386": {
+      "name": "Transformations: Novels between Genres, Genders, and Species",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.38,
+      "letterGrade": "A-",
+      "gpaSampleSize": 52,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Timothy Sean Wright",
+          "instructors": [
+            {"id":"11862","name":"Timothy Sean Wright"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.38,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 52
+        }
+      }
+    },
+    "ELIT 392": {
+      "name": "Literary Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.75,
+      "letterGrade": "B",
+      "gpaSampleSize": 260,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Attila Viragh",
+          "instructors": [
+            {"id":"12969","name":"Attila Viragh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.09,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 170
+        },
+        "2": {
+          "instructor": "Attila Viragh",
+          "instructors": [
+            {"id":"12969","name":"Attila Viragh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.09,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 170
+        }
+      }
+    },
+    "ELIT 410": {
+      "name": "Ecocriticism and the Victorians",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.95,
+      "letterGrade": "B",
+      "gpaSampleSize": 16,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Ayşe Çelikkol",
+          "instructors": [
+            {"id":"8720","name":"Ayşe Çelikkol"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 478": {
+      "name": "Post-War Literature",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.2,
+      "letterGrade": "B+",
+      "gpaSampleSize": 216,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Apala Das",
+          "instructors": [
+            {"id":"13687","name":"Apala Das"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.32,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 92
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ELIT 490": {
+      "name": "Senior Project",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.32,
+      "letterGrade": "B+",
+      "gpaSampleSize": 240,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "William Norman Coker, Ayşe Çelikkol, Ceylan Köşker, Timothy Sean Wright, Jonathan Coleman Williams, Attila Viragh, Apala Das, Mehmet Yıldız, Madeleine Erica Read, Sarah Gray Lesley",
+          "instructors": [
+            {"id":"8281","name":"William Norman Coker"},
+            {"id":"8720","name":"Ayşe Çelikkol"},
+            {"id":"11544","name":"Ceylan Köşker"},
+            {"id":"11862","name":"Timothy Sean Wright"},
+            {"id":"11863","name":"Jonathan Coleman Williams"},
+            {"id":"12969","name":"Attila Viragh"},
+            {"id":"13687","name":"Apala Das"},
+            {"id":"13963","name":"Mehmet Yıldız"},
+            {"id":"14053","name":"Madeleine Erica Read"},
+            {"id":"14396","name":"Sarah Gray Lesley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":55,"total":55,"available":55},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     }
@@ -9901,6 +10588,748 @@
       }
     }
   },
+  "HCIV": {
+    "HCIV 101": {
+      "name": "History of Civilization I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.08,
+      "letterGrade": "B+",
+      "gpaSampleSize": 2664,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HCIV 102": {
+      "name": "History of Civilization II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.22,
+      "letterGrade": "B+",
+      "gpaSampleSize": 2682,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "12": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
+  "HIST": {
+    "HIST 200": {
+      "name": "History of Turkey",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.55,
+      "letterGrade": "A-",
+      "gpaSampleSize": 9837,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "12": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "13": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "14": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "15": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "16": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "17": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "18": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "19": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 205": {
+      "name": "An Introduction to the History of the Ottoman Empire",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.32,
+      "letterGrade": "B+",
+      "gpaSampleSize": 808,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 209": {
+      "name": "History of Turkey",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.56,
+      "letterGrade": "A-",
+      "gpaSampleSize": 368,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 402": {
+      "name": "Ottoman Turkish and Paleography II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 3.52,
+      "letterGrade": "A-",
+      "gpaSampleSize": 54,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 412": {
+      "name": "Ottoman History: 1600-1914",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.33,
+      "letterGrade": "A-",
+      "gpaSampleSize": 132,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Berke Torunoğlu",
+          "instructors": [
+            {"id":"12603","name":"Berke Torunoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.41,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 25
+        }
+      }
+    },
+    "HIST 414": {
+      "name": "Byzantine History II: 1025-1453",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.22,
+      "letterGrade": "B+",
+      "gpaSampleSize": 77,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Luca Zavagno",
+          "instructors": [
+            {"id":"11055","name":"Luca Zavagno"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.11,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 53
+        }
+      }
+    },
+    "HIST 418": {
+      "name": "Modern Europe (1453-1914)",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.32,
+      "letterGrade": "B+",
+      "gpaSampleSize": 130,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Filip Malesevic",
+          "instructors": [
+            {"id":"13762","name":"Filip Malesevic"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.85,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 58
+        }
+      }
+    },
+    "HIST 432": {
+      "name": "History of the United States from the Reconstruction",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.66,
+      "letterGrade": "A-",
+      "gpaSampleSize": 131,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Kenneth Weisbrode",
+          "instructors": [
+            {"id":"9050","name":"Kenneth Weisbrode"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.66,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 107
+        }
+      }
+    },
+    "HIST 490": {
+      "name": "Field Related Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 502": {
+      "name": "Ottoman Paleography II",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 22,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 508": {
+      "name": "Methodology in History II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.66,
+      "letterGrade": "A-",
+      "gpaSampleSize": 61,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Owen Robert Miller",
+          "instructors": [
+            {"id":"11879","name":"Owen Robert Miller"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 509": {
+      "name": "Latin Palaeography for Medieval and Early Modern European History",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.59,
+      "letterGrade": "A-",
+      "gpaSampleSize": 17,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "David Thornton",
+          "instructors": [
+            {"id":"4270","name":"David Thornton"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 524": {
+      "name": "US in the Vietnam Era: A Cultural History",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.8,
+      "letterGrade": "A",
+      "gpaSampleSize": 8,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Owen Robert Miller",
+          "instructors": [
+            {"id":"11879","name":"Owen Robert Miller"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 526": {
+      "name": "Advanced Ottoman Diplomatics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 15,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 549": {
+      "name": "Rebellions and Revolutions in Early Modern History",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Mehmet Ali Çelik",
+          "instructors": [
+            {"id":"13792","name":"Mehmet Ali Çelik"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 579": {
+      "name": "Modernization of the Ottoman Empire:1800-1923",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.92,
+      "letterGrade": "A",
+      "gpaSampleSize": 12,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Berke Torunoğlu",
+          "instructors": [
+            {"id":"12603","name":"Berke Torunoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 71,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 622": {
+      "name": "Politics of Turkish Historiography: Texts and Contexts",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "İlker Aytürk",
+          "instructors": [
+            {"id":"6396","name":"İlker Aytürk"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 654": {
+      "name": "Reformation Studies",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Filip Malesevic",
+          "instructors": [
+            {"id":"13762","name":"Filip Malesevic"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 692": {
+      "name": "Pre-Thesis Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 693": {
+      "name": "Pre-Thesis Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 179,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "HIST 713": {
+      "name": "History of European Integration",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Kenneth Weisbrode",
+          "instructors": [
+            {"id":"9050","name":"Kenneth Weisbrode"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
   "HUM": {
     "HUM 111": {
       "name": "Cultures Civilizations and Ideas I",
@@ -11396,7 +12825,9 @@
           "instructors": [
             {"id":"10443","name":"Özlem Karsu"}
           ],
-          "schedule": {},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.7,
@@ -11408,7 +12839,9 @@
           "instructors": [
             {"id":"10443","name":"Özlem Karsu"}
           ],
-          "schedule": {},
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.7,
@@ -11799,8 +13232,10 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Ayşenur Karagöz",
+          "instructors": [
+            {"id":"14126","name":"Ayşenur Karagöz"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -11819,8 +13254,10 @@
       "gpaSemesters": 8,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Ayşenur Karagöz",
+          "instructors": [
+            {"id":"14126","name":"Ayşenur Karagöz"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -12084,9 +13521,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","17":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","17":"DR","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12098,9 +13535,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","24":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","24":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12112,9 +13549,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","38":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","38":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12126,9 +13563,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","45":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","45":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12140,9 +13577,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","18":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","18":"DR","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12154,9 +13591,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","25":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","25":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12168,9 +13605,9 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","39":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","39":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
@@ -12182,14 +13619,42 @@
           "instructors": [
             {"id":"5568","name":"Hatice Pınar Bilgin"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"N/A","21":"N/A","46":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","21":"DY","46":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":18,"total":20,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.38,
           "instructorLetterGrade": "B-",
           "instructorGpaSampleSize": 685
+        },
+        "9": {
+          "instructor": "Eliza Gheorghe",
+          "instructors": [
+            {"id":"11881","name":"Eliza Gheorghe"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","25":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","25":"DR","52":"DY","59":"DY"},
+          "quota": {"assigned":20,"total":22,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.06,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 155
+        },
+        "10": {
+          "instructor": "Eliza Gheorghe",
+          "instructors": [
+            {"id":"11881","name":"Eliza Gheorghe"}
+          ],
+          "schedule": {"15":"N/A","18":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","18":"DR","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":20,"total":24,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.06,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 155
         }
       }
     },
@@ -12803,7 +14268,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":0,"total":40,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12823,7 +14290,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":0,"total":40,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12872,7 +14341,9 @@
           "instructors": [
             {"id":"13788","name":"Çağla Demir"}
           ],
-          "schedule": {},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":0,"total":40,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.54,
@@ -12944,7 +14415,7 @@
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":0,"total":20,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -15088,30 +16559,30 @@
           "instructorGpaSampleSize": 813
         },
         "2": {
-          "instructor": "A. Bülent Özgüler",
+          "instructor": "Özlem Tuğfe Demir",
           "instructors": [
-            {"id":"68","name":"A. Bülent Özgüler"}
+            {"id":"14129","name":"Özlem Tuğfe Demir"}
           ],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.49,
+          "instructorGpa": 2.43,
           "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 813
+          "instructorGpaSampleSize": 48
         },
         "3": {
-          "instructor": "Özlem Tuğfe Demir",
+          "instructor": "A. Bülent Özgüler",
           "instructors": [
-            {"id":"14129","name":"Özlem Tuğfe Demir"}
+            {"id":"68","name":"A. Bülent Özgüler"}
           ],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.43,
+          "instructorGpa": 2.49,
           "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 48
+          "instructorGpaSampleSize": 813
         }
       }
     },
@@ -19040,7 +20511,7 @@
           "instructors": [
             {"id":"11888","name":"Burcu Ayşen Ürgen"}
           ],
-          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "schedule": {"16":"SC-106","23":"SC-106","53":"SC-106","60":"SC-106"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
@@ -19064,7 +20535,7 @@
           "instructors": [
             {"id":"14080","name":"Grant Navid Doering"}
           ],
-          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "schedule": {"0":"SC-106","7":"SC-106","37":"SC-106","44":"SC-106"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -19156,7 +20627,7 @@
           "instructors": [
             {"id":"14519","name":"Elif Oymagil Sezginer"}
           ],
-          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "schedule": {"2":"SC-106","9":"SC-106","39":"SC-106","46":"SC-106"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -19198,7 +20669,7 @@
           "instructors": [
             {"id":"14080","name":"Grant Navid Doering"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"14":"SC-106","21":"SC-106","51":"SC-106","58":"SC-106"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -19218,7 +20689,7 @@
           "instructors": [
             {"id":"14519","name":"Elif Oymagil Sezginer"}
           ],
-          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "schedule": {"2":"SC-106","9":"SC-106","39":"SC-106","46":"SC-106"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
@@ -19240,6 +20711,412 @@
           ],
           "schedule": {},
           "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    }
+  },
+  "PHIL": {
+    "PHIL 101": {
+      "name": "Introduction to Logic",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.33,
+      "letterGrade": "B-",
+      "gpaSampleSize": 627,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 102": {
+      "name": "Ancient Philosophy",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.87,
+      "letterGrade": "B",
+      "gpaSampleSize": 155,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 104": {
+      "name": "Introduction to Philosophy II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.01,
+      "letterGrade": "B+",
+      "gpaSampleSize": 223,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 202": {
+      "name": "Ethics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.11,
+      "letterGrade": "B+",
+      "gpaSampleSize": 137,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 204": {
+      "name": "Empiricists",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.12,
+      "letterGrade": "B+",
+      "gpaSampleSize": 97,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 243": {
+      "name": "Social and Political Philosophy I",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.98,
+      "letterGrade": "B",
+      "gpaSampleSize": 2748,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 244": {
+      "name": "Social and Political Philosophy II",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.07,
+      "letterGrade": "B+",
+      "gpaSampleSize": 2556,
+      "gpaSemesters": 15,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 299": {
+      "name": "Summer Training I",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Daniel Mark Wolt",
+          "instructors": [
+            {"id":"12219","name":"Daniel Mark Wolt"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 301": {
+      "name": "Political Philosophy",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.99,
+      "letterGrade": "B",
+      "gpaSampleSize": 98,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 302": {
+      "name": "Social and Legal Philosophy",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.97,
+      "letterGrade": "B",
+      "gpaSampleSize": 71,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 304": {
+      "name": "History and Philosophy of Science",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.2,
+      "letterGrade": "B+",
+      "gpaSampleSize": 371,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 306": {
+      "name": "Philosophy of Language",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.54,
+      "letterGrade": "B-",
+      "gpaSampleSize": 106,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 308": {
+      "name": "Philosophy of Mind",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.94,
+      "letterGrade": "B",
+      "gpaSampleSize": 509,
+      "gpaSemesters": 9,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 399": {
+      "name": "Summer Training II",
+      "credits": 0,
+      "ects": 7,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Daniel Mark Wolt",
+          "instructors": [
+            {"id":"12219","name":"Daniel Mark Wolt"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 403": {
+      "name": "Senior Thesis I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.49,
+      "letterGrade": "A-",
+      "gpaSampleSize": 52,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Yehezkel Berkovski",
+          "instructors": [
+            {"id":"7077","name":"Yehezkel Berkovski"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.49,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 52
+        }
+      }
+    },
+    "PHIL 404": {
+      "name": "Senior Thesis II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.14,
+      "letterGrade": "B+",
+      "gpaSampleSize": 62,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Yehezkel Berkovski",
+          "instructors": [
+            {"id":"7077","name":"Yehezkel Berkovski"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.14,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 62
+        }
+      }
+    },
+    "PHIL 534": {
+      "name": "Social and Legal Philosophy",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.82,
+      "letterGrade": "A",
+      "gpaSampleSize": 27,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 591": {
+      "name": "Thesis Seminar I",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 2,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 599": {
+      "name": "M.A.Dissertation",
+      "credits": 0,
+      "ects": 71,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 691": {
+      "name": "Thesis Seminar II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 2,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
