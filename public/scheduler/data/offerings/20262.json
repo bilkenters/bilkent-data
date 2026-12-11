@@ -6695,7 +6695,7 @@
           "instructors": [
             {"id":"109","name":"Ergin Atalar"}
           ],
-          "schedule": {"0":"N/A","7":"N/A","14":"N/A","18":"N/A","21":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "schedule": {"0":"EE-LAB103","7":"EE-LAB103","14":"EE-LAB103","18":"N/A","21":"EE-LAB103","25":"N/A","50":"N/A","57":"N/A"},
           "spare": [18],
           "kinds": {"0":"LL","7":"LL","14":"LL","18":"DY","21":"LL","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6709,7 +6709,7 @@
           "instructors": [
             {"id":"109","name":"Ergin Atalar"}
           ],
-          "schedule": {"1":"N/A","3":"N/A","8":"N/A","10":"N/A","17":"N/A","24":"N/A","38":"N/A","45":"N/A"},
+          "schedule": {"1":"N/A","3":"EE-LAB103","8":"N/A","10":"EE-LAB103","17":"EE-LAB103","24":"EE-LAB103","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","3":"LL","8":"DY","10":"LL","17":"LL","24":"LL","38":"DY","45":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6723,7 +6723,7 @@
           "instructors": [
             {"id":"9754","name":"Süleyman Serdar Kozat"}
           ],
-          "schedule": {"2":"N/A","3":"N/A","9":"N/A","10":"N/A","16":"N/A","23":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"2":"EE-LAB103","3":"N/A","9":"EE-LAB103","10":"N/A","16":"EE-LAB103","23":"EE-LAB103","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"2":"LL","3":"DY","9":"LL","10":"DY","16":"LL","23":"LL","35":"DY","42":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6750,7 +6750,7 @@
           "instructors": [
             {"id":"1078","name":"Ömer Morgül"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","38":"N/A","43":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","38":"EE-LAB101","43":"N/A","45":"EE-LAB101","52":"EE-LAB101","59":"EE-LAB101"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","38":"LL","43":"DY","45":"LL","52":"LL","59":"LL"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6764,7 +6764,7 @@
           "instructors": [
             {"id":"1078","name":"Ömer Morgül"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","14":"N/A","17":"N/A","21":"N/A","24":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"3":"EE-LAB101","10":"EE-LAB101","14":"N/A","17":"EE-LAB101","21":"N/A","24":"EE-LAB101","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"3":"LL","10":"LL","14":"DY","17":"LL","21":"DY","24":"LL","51":"DY","58":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6778,7 +6778,7 @@
           "instructors": [
             {"id":"241","name":"Levent Onural"}
           ],
-          "schedule": {"16":"N/A","23":"N/A","35":"N/A","42":"N/A","49":"N/A","53":"N/A","56":"N/A","60":"N/A"},
+          "schedule": {"16":"N/A","23":"N/A","35":"EE-LAB101","42":"EE-LAB101","49":"EE-LAB101","53":"N/A","56":"EE-LAB101","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","35":"LL","42":"LL","49":"LL","53":"DY","56":"LL","60":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6805,7 +6805,7 @@
           "instructors": [
             {"id":"13761","name":"Melih Baştopçu"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","39":"N/A","43":"N/A","46":"N/A","53":"N/A","60":"N/A"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","39":"EE-LAB101","43":"N/A","46":"EE-LAB101","53":"EE-LAB101","60":"EE-LAB101"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","39":"LL","43":"DY","46":"LL","53":"LL","60":"LL"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6832,7 +6832,7 @@
           "instructors": [
             {"id":"12140","name":"Aykut Koç"}
           ],
-          "schedule": {"0":"N/A","1":"N/A","7":"N/A","8":"N/A","15":"N/A","22":"N/A","37":"N/A","44":"N/A"},
+          "schedule": {"0":"N/A","1":"EE-LAB103","7":"N/A","8":"EE-LAB103","15":"EE-LAB103","22":"EE-LAB103","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","1":"LL","7":"DY","8":"LL","15":"LL","22":"LL","37":"DY","44":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6846,7 +6846,7 @@
           "instructors": [
             {"id":"14279","name":"Recep Can Yavaş"}
           ],
-          "schedule": {"18":"N/A","25":"N/A","38":"N/A","45":"N/A","50":"N/A","52":"N/A","57":"N/A","59":"N/A"},
+          "schedule": {"18":"N/A","25":"N/A","38":"EE-LAB103","45":"EE-LAB103","50":"N/A","52":"EE-LAB103","57":"N/A","59":"EE-LAB103"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","38":"LL","45":"LL","50":"DY","52":"LL","57":"DY","59":"LL"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6857,7 +6857,7 @@
           "instructors": [
             {"id":"12140","name":"Aykut Koç"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","14":"N/A","18":"N/A","21":"N/A","25":"N/A","51":"N/A","58":"N/A"},
+          "schedule": {"4":"EE-LAB103","11":"EE-LAB103","14":"N/A","18":"EE-LAB103","21":"N/A","25":"EE-LAB103","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"4":"LL","11":"LL","14":"DY","18":"LL","21":"DY","25":"LL","51":"DY","58":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -6902,7 +6902,7 @@
           "instructors": [
             {"id":"83","name":"Abdullah Atalar"}
           ],
-          "schedule": {"0":"N/A","2":"N/A","7":"N/A","9":"N/A","16":"N/A","23":"N/A","37":"N/A","44":"N/A"},
+          "schedule": {"0":"EE-517","2":"EE-LAB101","7":"EE-517","9":"EE-LAB101","16":"EE-LAB101","23":"EE-LAB101","37":"EE-517","44":"EE-517"},
           "spare": [0],
           "kinds": {"0":"DY","2":"LL","7":"DY","9":"LL","16":"LL","23":"LL","37":"DY","44":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
@@ -6916,7 +6916,7 @@
           "instructors": [
             {"id":"83","name":"Abdullah Atalar"}
           ],
-          "schedule": {"1":"N/A","3":"N/A","8":"N/A","10":"N/A","15":"N/A","22":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"1":"EE-LAB101","3":"EE-517","8":"EE-LAB101","10":"EE-517","15":"EE-LAB101","22":"EE-LAB101","35":"EE-517","42":"EE-517"},
           "spare": [3],
           "kinds": {"1":"LL","3":"DY","8":"LL","10":"DY","15":"LL","22":"LL","35":"DY","42":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
@@ -7691,7 +7691,7 @@
           "instructors": [
             {"id":"7305","name":"Sinan Gezici"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"EE-412","24":"EE-412","49":"EE-412","56":"EE-412"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
@@ -14590,8 +14590,8 @@
           "instructors": [
             {"id":"13778","name":"Onur Tümtürk"}
           ],
-          "schedule": {"39":"N/A","46":"N/A","53":"N/A","60":"N/A"},
-          "kinds": {"39":"DY","46":"DY","53":"LL","60":"LL"},
+          "schedule": {"36":"N/A","43":"N/A","50":"N/A","57":"N/A"},
+          "kinds": {"36":"DY","43":"DY","50":"LL","57":"LL"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -15355,6 +15355,26 @@
         }
       }
     },
+    "LAW 448": {
+      "name": "Moot Court II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 21,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "LAW 465": {
       "name": "Settlement of Energy Investment Disputes (in Turkish)",
       "credits": 3,
@@ -15796,17 +15816,17 @@
           "instructorGpaSampleSize": 289
         },
         "7": {
-          "instructor": "Konstantinos Maronikolakis",
+          "instructor": "Okan Tekman",
           "instructors": [
-            {"id":"13730","name":"Konstantinos Maronikolakis"}
+            {"id":"2385","name":"Okan Tekman"}
           ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":58,"total":58,"available":58},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.15,
-          "instructorLetterGrade": "C+",
-          "instructorGpaSampleSize": 189
+          "instructorGpa": 2.54,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 1017
         },
         "8": {
           "instructor": "Konstantinos Maronikolakis",
@@ -20452,6 +20472,31 @@
     }
   },
   "MSN": {
+    "MSN 518": {
+      "name": "Nanoscience and Nanotechnology II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 1,
+      "averageGpa": 3.64,
+      "letterGrade": "A-",
+      "gpaSampleSize": 113,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Aykut Erbaş",
+          "instructors": [
+            {"id":"11928","name":"Aykut Erbaş"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.64,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 113
+        }
+      }
+    },
     "MSN 551": {
       "name": "Introduction to Micro and Nanofabrication",
       "credits": 3,
@@ -20471,7 +20516,7 @@
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.68,
           "instructorLetterGrade": "A",
@@ -20485,7 +20530,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.68,
           "instructorLetterGrade": "A",
@@ -20907,10 +20952,8 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Simon Drummond Wigley",
-          "instructors": [
-            {"id":"4946","name":"Simon Drummond Wigley"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -20995,6 +21038,24 @@
         }
       }
     },
+    "PHIL 402": {
+      "name": "Aesthetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "John Woods",
+          "instructors": [
+            {"id":"10148","name":"John Woods"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "PHIL 403": {
       "name": "Senior Thesis I",
       "credits": 3,
@@ -21042,6 +21103,82 @@
           "instructorGpa": 3.14,
           "instructorLetterGrade": "B+",
           "instructorGpaSampleSize": 62
+        }
+      }
+    },
+    "PHIL 417": {
+      "name": "Philosophy of Artificial Intelligence",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Istvan Albert Aranyosi",
+          "instructors": [
+            {"id":"7772","name":"Istvan Albert Aranyosi"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 502": {
+      "name": "Research Preparation in Philosophy II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.85,
+      "letterGrade": "A",
+      "gpaSampleSize": 42,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "John Woods",
+          "instructors": [
+            {"id":"10148","name":"John Woods"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 527": {
+      "name": "Philosophy of Artificial Intelligence",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Istvan Albert Aranyosi",
+          "instructors": [
+            {"id":"7772","name":"Istvan Albert Aranyosi"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 532": {
+      "name": "Aesthetics",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "John Woods",
+          "instructors": [
+            {"id":"10148","name":"John Woods"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -21117,6 +21254,24 @@
           ],
           "schedule": {},
           "quota": {"assigned":10,"total":10,"available":10},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PHIL 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 203,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -21890,6 +22045,672 @@
           "instructorGpa": 2.67,
           "instructorLetterGrade": "B",
           "instructorGpaSampleSize": 170
+        }
+      }
+    },
+    "PSYC 206": {
+      "name": "Research Methods in Psychological Science II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.3,
+      "letterGrade": "B+",
+      "gpaSampleSize": 463,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Nilsu Atılgan",
+          "instructors": [
+            {"id":"14098","name":"Nilsu Atılgan"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":40,"total":45,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":40,"total":45,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 220": {
+      "name": "Brain and Behavior",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.47,
+      "letterGrade": "B-",
+      "gpaSampleSize": 705,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Michelle Marie Adams",
+          "instructors": [
+            {"id":"8594","name":"Michelle Marie Adams"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":50,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Michelle Marie Adams",
+          "instructors": [
+            {"id":"8594","name":"Michelle Marie Adams"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":50,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 230": {
+      "name": "Social Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.73,
+      "letterGrade": "B",
+      "gpaSampleSize": 899,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Ezgi Sakman",
+          "instructors": [
+            {"id":"10669","name":"Ezgi Sakman"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":40,"total":65,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.73,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 899
+        }
+      }
+    },
+    "PSYC 240": {
+      "name": "Developmental Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.65,
+      "letterGrade": "B-",
+      "gpaSampleSize": 649,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":50,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.73,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 426
+        },
+        "2": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":50,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.73,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 426
+        }
+      }
+    },
+    "PSYC 310": {
+      "name": "Perception, Attention, and Action",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.76,
+      "letterGrade": "B",
+      "gpaSampleSize": 515,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Hüseyin Boyacı",
+          "instructors": [
+            {"id":"4940","name":"Hüseyin Boyacı"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":60,"total":65,"available":60},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.81,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 142
+        }
+      }
+    },
+    "PSYC 340": {
+      "name": "Learning and Memory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.59,
+      "letterGrade": "B-",
+      "gpaSampleSize": 497,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Demet Özer",
+          "instructors": [
+            {"id":"13783","name":"Demet Özer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 350": {
+      "name": "Advanced Cognitive and Social Development",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.71,
+      "letterGrade": "B",
+      "gpaSampleSize": 527,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Hande Ilgaz",
+          "instructors": [
+            {"id":"10152","name":"Hande Ilgaz"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.76,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 395
+        }
+      }
+    },
+    "PSYC 360": {
+      "name": "Individual Differences and Personality",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.62,
+      "letterGrade": "B-",
+      "gpaSampleSize": 431,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Ezgi Sakman",
+          "instructors": [
+            {"id":"10669","name":"Ezgi Sakman"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 431
+        }
+      }
+    },
+    "PSYC 391": {
+      "name": "Directed Research in Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.98,
+      "letterGrade": "A",
+      "gpaSampleSize": 104,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Zahide Pamir Karatok",
+          "instructors": [
+            {"id":"13155","name":"Zahide Pamir Karatok"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.99,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 22
+        }
+      }
+    },
+    "PSYC 399": {
+      "name": "Summer Training",
+      "credits": 0,
+      "ects": 10,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Emine Ulaşan Özgüle",
+          "instructors": [
+            {"id":"10216","name":"Emine Ulaşan Özgüle"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 410": {
+      "name": "Neuropsychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.87,
+      "letterGrade": "B",
+      "gpaSampleSize": 220,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Ausaf Ahmed Farooqui",
+          "instructors": [
+            {"id":"12220","name":"Ausaf Ahmed Farooqui"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.87,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 220
+        }
+      }
+    },
+    "PSYC 421": {
+      "name": "Selected Topics in Social Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 430": {
+      "name": "Clinical Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.89,
+      "letterGrade": "B",
+      "gpaSampleSize": 504,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 431": {
+      "name": "Psychological Testing and Measurement",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.83,
+      "letterGrade": "B",
+      "gpaSampleSize": 361,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 433": {
+      "name": "Abnormal Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.64,
+      "letterGrade": "B-",
+      "gpaSampleSize": 535,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 434": {
+      "name": "Child and Adolescent Psychopathology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.3,
+      "letterGrade": "B+",
+      "gpaSampleSize": 368,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 437": {
+      "name": "Program Evaluation",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.12,
+      "letterGrade": "B+",
+      "gpaSampleSize": 32,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 439": {
+      "name": "Visual Neuroscience",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.81,
+      "letterGrade": "B",
+      "gpaSampleSize": 68,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Ronny Rosner",
+          "instructors": [
+            {"id":"13948","name":"Ronny Rosner"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.32,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 24
+        }
+      }
+    },
+    "PSYC 443": {
+      "name": "Animal Behavior",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.68,
+      "letterGrade": "B",
+      "gpaSampleSize": 59,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Kaan Kerman",
+          "instructors": [
+            {"id":"12260","name":"Kaan Kerman"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":65,"total":65,"available":65},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.68,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 59
+        }
+      }
+    },
+    "PSYC 449": {
+      "name": "Clinical Interview Skills and Techniques",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.59,
+      "letterGrade": "A-",
+      "gpaSampleSize": 237,
+      "gpaSemesters": 8,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 498": {
+      "name": "Senior Project I",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "averageGpa": 3.83,
+      "letterGrade": "A",
+      "gpaSampleSize": 437,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Kaan Kerman, Demet Özer, Nilsu Atılgan",
+          "instructors": [
+            {"id":"12260","name":"Kaan Kerman"},
+            {"id":"13783","name":"Demet Özer"},
+            {"id":"14098","name":"Nilsu Atılgan"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 499": {
+      "name": "Senior Project II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "averageGpa": 3.89,
+      "letterGrade": "A",
+      "gpaSampleSize": 434,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Kaan Kerman, Demet Özer, Nilsu Atılgan",
+          "instructors": [
+            {"id":"12260","name":"Kaan Kerman"},
+            {"id":"13783","name":"Demet Özer"},
+            {"id":"14098","name":"Nilsu Atılgan"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 501": {
+      "name": "Advanced Cognitive Psychology",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.75,
+      "letterGrade": "A",
+      "gpaSampleSize": 57,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Tuğba Uzer Yıldız",
+          "instructors": [
+            {"id":"14116","name":"Tuğba Uzer Yıldız"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 591": {
+      "name": "Pro-Thesis Seminar I",
+      "credits": 0,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 67,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 612": {
+      "name": "Advanced Quantitative Data Analysis",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.75,
+      "letterGrade": "A",
+      "gpaSampleSize": 14,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Murat Kezer",
+          "instructors": [
+            {"id":"14452","name":"Murat Kezer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 673": {
+      "name": "Advanced Training in Psychological Research II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.98,
+      "letterGrade": "A",
+      "gpaSampleSize": 18,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 691": {
+      "name": "Pro-Thesis Seminar II",
+      "credits": 0,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "PSYC 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 195,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Seçil Gönültaş Şahin",
+          "instructors": [
+            {"id":"12872","name":"Seçil Gönültaş Şahin"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     }
