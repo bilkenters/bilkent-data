@@ -34,10 +34,25 @@
         "fetchedAt": "2026-11-30T16:05:29.201Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2","3","4","6"]
   },
   "MATH 102": {
-    "sections": {"1":"4b28c05c60","2":"4b28c05c60","3":"4b28c05c60","4":"4b28c05c60","5":"4b28c05c60","6":"4b28c05c60","7":"4b28c05c60","8":"4b28c05c60","9":"4b28c05c60","10":"4b28c05c60","11":"4b28c05c60"},
+    "sections": {
+      "1": "4b28c05c60",
+      "2": "4b28c05c60",
+      "3": "4b28c05c60",
+      "4": "4b28c05c60",
+      "5": "4b28c05c60",
+      "6": "4b28c05c60",
+      "7": "4b28c05c60",
+      "8": "4b28c05c60",
+      "9": "4b28c05c60",
+      "10": "4b28c05c60",
+      "11": "4b28c05c60",
+      "12": "4b28c05c60",
+      "13": "4b28c05c60",
+      "14": "4b28c05c60"
+    },
     "variants": {
       "4b28c05c60": {
         "coordinator": "Muhammet Yasir Kızmaz",
@@ -72,10 +87,10 @@
         "fetchedAt": "2026-11-30T16:05:29.586Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2","5","6","8","9","10","11"]
   },
   "MATH 103": {
-    "sections": {"1":"79d9edea56"},
+    "sections": {"1":"79d9edea56","2":"79d9edea56","3":"79d9edea56","4":"79d9edea56","5":"79d9edea56"},
     "variants": {
       "79d9edea56": {
         "coordinator": "Arzu Sibel İkinci",
@@ -115,6 +130,50 @@
         "fetchedAt": "2026-12-07T16:07:26.471Z"
       }
     },
+    "fetched": ["1","2","3"]
+  },
+  "MATH 104": {
+    "sections": {"1":"c006610122","2":"c006610122","3":"c006610122"},
+    "variants": {
+      "c006610122": {
+        "coordinator": "Güliz Bolat",
+        "assessments": [
+          {"type":"Homework","label":"Homework","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":35}
+        ],
+        "fzText": "To collect at least a total of 12 points from two midterm exams, and not to exceed 12 hours of absence after add/drop deadline",
+        "weekly": [
+          "PERSONAL FINANCE, Percentages, Simple Interest",
+          "Compound Interest, Annuities, Methods of Saving and Investments",
+          "Cars, Home Ownership, Credit Cards",
+          "MEASUREMENT, The metric system, Measuring Area and Volume",
+          "Measuring Weight and Temperature",
+          "GEOMETRY, Points, Lines, Planes, Angles, Triangles, Polygons, Perimeter and Tesselations",
+          "Area and Circumference, Volume and Surface Area, Right Triangle Trigonometry",
+          "PROBABILITY THEORY The Fundamental Counting Principle, Permutations, Combinatinations",
+          "Fundamentals of Probability, Events Involving Not and Or, Odds Events Involving And, Conditional Probability",
+          "STATISTICS Sampling, Frequency Distributions",
+          "Measures of Central Tendency, Measures of Dispersion",
+          "Normal Distribution, Correlation",
+          "GRAPH THEORY, Graphs, Paths and Circuits, Euler Paths",
+          "Euler Circuits, Hamilton Paths, Hamilton Circuits"
+        ],
+        "textbooks": ["Required - Textbook: Thinking Mathematically, Robert Blitzer, 7th edition, Pearson"],
+        "outcomes": [
+          "Apply conversion rules between fractions, decimals and percents",
+          "Solve problems involving simple, compound interests, annuities, methods of saving and investments, loans, mortgage and credit cards",
+          "Analyse the Metric and English systems' length, area, volume, weight and temperature measurements",
+          "Interpret probabilities as relative frequencies of simple games such as coins, cards, dice, and roulette wheels",
+          "Organize data for the descriptive statistics and visual presentations",
+          "Examine graphs, mathematical structures used to model pairwise relations between objects, in terms of Euler's Theorem, Hamilton Paths and Circuits",
+          "Solve problems about triangles, polygons, tesselations, three-dimensional figures, and right triangle trigonometry, in terms of their angles, perimeters, areas, volumes and surface areas"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:05.135Z"
+      }
+    },
     "fetched": ["1"]
   },
   "MATH 105": {
@@ -149,6 +208,42 @@
         "ectsWorkloadTotal": 196.8,
         "prerequisiteText": null,
         "fetchedAt": "2026-11-30T16:05:29.987Z"
+      }
+    },
+    "fetched": ["1","3","5"]
+  },
+  "MATH 106": {
+    "sections": {"1":"9b0696b147","2":"9b0696b147","3":"9b0696b147","4":"9b0696b147","5":"9b0696b147"},
+    "variants": {
+      "9b0696b147": {
+        "coordinator": "Kamer Rodoplu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":41},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":41},
+          {"type":"Quiz","label":"","count":6,"weight":18}
+        ],
+        "fzText": "If the sum of scores for the midterm exam, and six quizzes is less than 15 (out of 59) then you will receive an FZ grade.",
+        "weekly": [
+          "Antiderivatives (3.8) - Introduction to Differential Equations (3.9).",
+          "Introduction to Area (4.1) - The Definite Integral (4.2).",
+          "The Definite Integral Cont'd (4.2) - The First Fundamental Theorem of Calculus (4.3).",
+          "The Second Fundamental Theorem of Calculus and the Method of Substitution (4.4) - The Mean Value Theorem for Integrals and the Use of Symmetry (4.5).",
+          "Area of a Plane Region (5.1) - Inverse Functions and Their Derivatives (6.2). - The Natural Logarithm Function (6.1).",
+          "The Natural Logarithm Function (6.1) [Cont'd]- The Natural Exponential Function (6.3).",
+          "General Exponential and Logarithmic Functions ( 6.4) - Exponential Growth and Decay (6.5) - Inverse Trigonometric Functions ( 6.8).",
+          "Inverse Trigonometric Functions ( 6.8) [Cont'd] - Indeterminate Forms of Type 0/0 (8.1).",
+          "Other Indeterminate Forms (8.2) - Basic Integration Rules (7.1) - Integration by Parts (7.2) .",
+          "Integration by Parts (7.2) [Cont'd] - Trigonometric Integrals (7.3) - Rationalizing Substitutions (7.4).",
+          "Rationalizing Substitutions (7.4) [Cont'd] - Partial Fractions (7.5) - Partial Derivatives (12.2).",
+          "Partial Derivatives (12.2) [Cont'd] - The Chain Rule (12.6) - Maxima and Minima (12.8).",
+          "Maxima and Minima (12.8) [Cont'd] - The Method of Lagrange Multipliers (12.9).",
+          "The Method of Lagrange Multipliers (12.9) [Cont'd] - Review."
+        ],
+        "textbooks": ["Recommended - Textbook: Calculus (9th Ed.), D. Varberg, E. Purcell, S. Rigdon, 2014, Pearson Education Int."],
+        "outcomes": ["Apply knowledge of mathematics","Be able to critically assess proposed solutions to a problem","Communicate effectively in writing","Contribute effectively in problem solving dialog and teamwork"],
+        "ectsWorkloadTotal": 196.8,
+        "prerequisiteText": "MATH 105",
+        "fetchedAt": "2026-12-14T21:31:05.570Z"
       }
     },
     "fetched": ["1"]
@@ -240,7 +335,7 @@
         "fetchedAt": "2026-11-30T16:05:30.388Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2","6"]
   },
   "MATH 214": {
     "sections": {"1":"49d619232a"},
@@ -385,6 +480,55 @@
         "fetchedAt": "2026-11-30T16:05:31.192Z"
       }
     },
+    "fetched": ["1","2","3"]
+  },
+  "MATH 227": {
+    "sections": {"1":"c16c87f5dc","2":"c16c87f5dc"},
+    "variants": {
+      "c16c87f5dc": {
+        "coordinator": "Rose Eleanor Lopez",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40},
+          {"type":"Quiz","label":"","count":5,"weight":20},
+          {"type":"Homework","label":"","count":7,"weight":5}
+        ],
+        "fzText": "If your midterm exam score is less than 25 (out of 100) you will receive an FZ grade.",
+        "weekly": [
+          "Systems of linear equations. Required textbook section 1.1.",
+          "Gaussian and Gauss-Jordan elimination 1.2, Matrices 1.3.",
+          "Elementary matrices, inversion of matrices by row operations, 1.4, 1.5. Existence and uniqueness of solutions 1.6, 1.7.",
+          "Applications of Linear Systems",
+          "Determinants, their algebraic properties, their evaluation by row reduction and by cofactor expansion 2.1, 2.2.",
+          "Cramer's rule 2.3, Linear Transformations 1.8.",
+          "Real vector spaces, 4.1.",
+          "Subspaces, spanning, linear independence, basis, dimension, 4.2, 4.3, 4.4.",
+          "Coordinates, Basis, Dimension, Change of basis, 4.5, 4.6, 4.7.",
+          "Row Space, Column Space, Rank, Nullity 4.8, 4.9, Eigenvalues and eigenvectors, 5.1.",
+          "Diagonalization, 5.2.",
+          "Inner product spaces, 6.1, 6.2.",
+          "Gram-Schmidt process, 6.3.",
+          "Review."
+        ],
+        "textbooks": [
+          "Required - Textbook: Elementary Linear Algebra, Howard Anton, Anton Rorres, 2019, 12th edition, John Wiley & Sons Inc.",
+          "Recommended - Textbook: Elementary Linear Algebra , Bernard Kolman, 2014 / 9th edition, Prentice-Hall",
+          "Recommended - Textbook: Introduction to Linear Algebra, Gilbert Strang, 1993, Wellesley-Cambridge Press",
+          "Recommended - Textbook: Differential Equations and Linear Algebra, Stephen W. Goode, 2000, Prentice-Hall"
+        ],
+        "outcomes": [
+          "Solve systems of linear equations",
+          "Calculate detreminants by using row reductions and apply to Cramer's Rule",
+          "Describe lines and planes in 3-space",
+          "Describe linear transformations and find the row space, column space, null space, and calculate rank and nullity",
+          "Calculate eigenvalues and eigenspaces",
+          "Discuss vector spaces, linear independence, basis and dimension"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "MATH 106",
+        "fetchedAt": "2026-12-14T21:31:05.939Z"
+      }
+    },
     "fetched": ["1"]
   },
   "MATH 230": {
@@ -429,7 +573,7 @@
         "fetchedAt": "2026-11-30T16:05:31.582Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "MATH 240": {
     "sections": {"1":"0d51901135","2":"0d51901135"},
@@ -471,7 +615,7 @@
         "fetchedAt": "2026-11-30T16:05:31.999Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "MATH 241": {
     "sections": {"1":"bb974f64b7"},
@@ -571,7 +715,7 @@
         "fetchedAt": "2026-11-30T16:05:32.783Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "MATH 250": {
     "sections": {"1":"1410c82e10"},
@@ -704,7 +848,7 @@
         "fetchedAt": "2026-11-30T16:05:33.594Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "MATH 260": {
     "sections": {"1":"ada0dfd79c","2":"ada0dfd79c","3":"ada0dfd79c"},
@@ -745,6 +889,95 @@
         "ectsWorkloadTotal": 152.5,
         "prerequisiteText": "MATH 230 or MATH 250 or MATH 255",
         "fetchedAt": "2026-11-30T16:05:33.987Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MATH 262": {
+    "sections": {"1":"fd45679b07"},
+    "variants": {
+      "fd45679b07": {
+        "coordinator": "İnci Apaydın",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Single MT Exam","count":1,"weight":40},
+          {"type":"Midterm:Essay/written","label":"MT2-Not used","count":1,"weight":0},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Quiz","label":"Average of best 2 quizes","count":1,"weight":4},
+          {"type":"Homework","label":"Average of best 10 homeworks","count":1,"weight":16}
+        ],
+        "fzText": "Students must attend to MIDTERM (grade should be at least 10) examination",
+        "weekly": [
+          "Organization and Description of Data.",
+          "Basic Probability.",
+          "Conditional Probability and Independence.",
+          "Random variables and discrete probability distributions (Bernoulli, Binomial, Hypergeometric and Poisson)",
+          "Continuous Random Variables. The Normal Distribution. The Normal Approximation to the Binomial.",
+          "Sampling Distributions. The Central Limit Theorem.",
+          "Point and Interval Estimation of a Population Mean.",
+          "Testing hypotheses about a population mean. Inferences about a Population Proportion.",
+          "Small-Sample Inferences for Normal Populations (Student's t Distribution).",
+          "Inferences about a Population Mean (small sample size).",
+          "Inferences about the Standard Deviation (The Chi-square distribution).",
+          "Comparing Two Treatments - Mean, proportion and variance (F distribution).",
+          "Linear Regression (Simple & Multiple). The Method of Least Squares.",
+          "Analysis of Categorical Data. Goodness of Fit test & Contingency Tables"
+        ],
+        "textbooks": ["Required - Textbook: Statistics: Principles and Methods , Richard A. Johnson &Gouri K. Bhattacharyya, Sixth Edition, Wiley"],
+        "outcomes": [
+          "Produce and interpret graphical representations of data",
+          "Demonstrate knowledge of the basic concepts of probability and random variables",
+          "Infer properties of a population from a sample",
+          "Demonstrate the ability to do statistical tets",
+          "Demonstrate the ability to do linear regression analysis"
+        ],
+        "ectsWorkloadTotal": 153.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:06.345Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 264": {
+    "sections": {"1":"ea38ee30eb","2":"ea38ee30eb","3":"ea38ee30eb","4":"ea38ee30eb"},
+    "variants": {
+      "ea38ee30eb": {
+        "coordinator": "İnci Apaydın",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":40},
+          {"type":"Homework","label":"Average of best 10 Homeworks (Connect)","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40},
+          {"type":"Performance","label":"BONUS-Average of 10 Smartbook assignments (Connect). 40% Attendance required.","count":1,"weight":5}
+        ],
+        "fzText": "Students must attend to MIDTERM (grade should be at least 10) examination",
+        "weekly": [
+          "Chapter 1 -- INTRODUCTION: Types of Statistics, Types of Variables, Levels of Measurement",
+          "Chapter 2 -- DESCRIBING DATA GRAPHICALLY: Constructing Frequency Tables, Graphic Presentation of Qualitative Data, Constructing Frequency Distributions, Graphical Presentation of a Distribution",
+          "Chapter 3 -- DESCRIBING DATA NUMERICALLY: Measures of Location, Measures of Dispersion",
+          "Chapter 4 -- DESCRIBING DATA by DISPLAYING: Measures of Position, Box Plots, Skewness, Describing Relationship between Two Variables, Contingency Tables",
+          "Chapter 5 -- PROBABILITY: Assigning Probabilities, Rules of Addition, Rules of Multiplication: Special, General, Contingency Tables and Tree Diagrams, Bayes’ Theorem, Principles of Counting",
+          "Chapter 5 -- continued",
+          "Chapter 6 -- DISCRETE PROBABILITY DISTRIBUTIONS: Random Variables, Expected Value, Bernoulli trials, Binomial & Hypergeometric distributions",
+          "MIDTERM",
+          "Chapter 7 -- CONTINUOUS PROBABILITY DISTRIBUTIONS: Normal & Standard Normal Distribution",
+          "Chapter 8 -- SAMPLING AND THE CENTRAL LIMIT THEOREM: Sampling Distribution of the Sample Mean, Central Limit Theorem, Standard Error of the Mean and Sampling Distribution of the Sample Proportion",
+          "Chapter 9 -- CONFIDENCE INTERVALS: Point Estimate, Confidence Intervals, Appropriate Sample Size, Finite-Population Correction Factor",
+          "Chapter 9 -- continued",
+          "Chapter 10 -- ONE-SAMPLE HYPOTHESIS TESTS: Six-Steps, Type I and Type II Errors, One- and Two-Tailed Tests, p-Value and Power of the Test",
+          "Chapter 10 -- continued"
+        ],
+        "textbooks": ["Required - Textbook: Statistical Techniques in Business and Economics, LIND/MARCHAL/WATHEN, 2026 Release, (McGraw-Hill) --"],
+        "outcomes": [
+          "Summarize and analyze the data",
+          "Make inferences on social sciences",
+          "Use mathematical expressions appropriately in statistical analysis",
+          "Use McGraw-Hill CONNECT (Online learning and assessment system)",
+          "Perform statistical summary and analysis",
+          "Use class participation",
+          "Recognize and conclude the facts of the statistics"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:06.740Z"
       }
     },
     "fetched": ["1"]
@@ -1041,6 +1274,280 @@
     },
     "fetched": ["1"]
   },
+  "MATH 492": {
+    "sections": {"1":"6c185a6c33"},
+    "variants": {
+      "6c185a6c33": {
+        "coordinator": "Syed Waqar Ali Shah",
+        "assessments": [
+          {"type":"Homework","label":"weekly homework assignments","count":1,"weight":0}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Time to choose the topics and the adviser, by direct contact and discussions",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Mathematical editing TeX tutorial; independent study closely monitored by the advisers",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the preparation for the oral presentation; holding the oral presentation of the project",
+          "Finishing the written project",
+          "Finishing the written project"
+        ],
+        "textbooks": ["Recommended - Textbook: Guide to LaTeX. 4th edition, H. Kopka, P.W. Daly, 2004, Addison-Wesley"],
+        "outcomes": [
+          "Organize study, plan projects, collaborate on projects, critically assess proofs, interpret, review, assess information from relevant sources, communicate orally, demonstrate professional and ethical values, engage in life-long learning",
+          "Prepare presentations and communicate orally",
+          "Use professional mathematical typesetting, organize material in writing, adhere to ethical values"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:07.138Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 504": {
+    "sections": {"1":"10ac165047"},
+    "variants": {
+      "10ac165047": {
+        "coordinator": "Aleksander Degtyarev",
+        "assessments": [
+          {"type":"Homework","label":"","count":5,"weight":40},
+          {"type":"Midterm:Take-home","label":"","count":2,"weight":40},
+          {"type":"Final:Take-home","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Regular attendance.",
+        "weekly": [
+          "Cauchy-Pompeiu formula and inhomogeneous Cauchy-Riemann equations.",
+          "Approximation by rational functions and Runge theorem.",
+          "Mittag-Leffler theorem, simply connected plane regions.",
+          "Infinite products.",
+          "Weierstrass factorization theorem.",
+          "Jensen formula, Blaschke products, and entire functions.",
+          "Gamma function.",
+          "Riemann zeta function.",
+          "Continuity to boundary of conformal maps, Caratheodory and Lindelöf theorems.",
+          "Analytic continuation.",
+          "Continuation along curves and monodromy theorem.",
+          "Riemann surfaces of elementary functions.",
+          "Hilbert spaces of holomorphic functions.",
+          "Bergman kernel and projection"
+        ],
+        "textbooks": ["Recommended - Textbook: Complex Made Simple, D. C. Ullrich, 2008, 1st, American Mathematical Society"],
+        "outcomes": [
+          "Outline methods of approximating holomorphic functions by polynomials",
+          "Construct holomorphic and meromorphic functions with prescribed zeroes or poles",
+          "Formulate applications of special functions to other parts of mathematics",
+          "Determine forms of Riemann surfaces of elementary functions",
+          "Select suitable Hilbert spaces of holomorphic functions for specific purposes"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:07.539Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 509": {
+    "sections": {"1":"3bb963d7f4"},
+    "variants": {
+      "3bb963d7f4": {
+        "coordinator": "Hakkı Turgay Kaptanoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"","count":5,"weight":10},
+          {"type":"Oral presentation","label":"","count":1,"weight":20}
+        ],
+        "fzText": "25% from midterm exam and homework, plus at least 75% attendance",
+        "weekly": [
+          "Review of Functional Analysis",
+          "Spectral Theory for Bounded Linear Operators",
+          "Banach Algebras",
+          "Spectral Theory in Banach Algebras",
+          "Commutative Banach Algebras",
+          "C*-Algebras",
+          "Commutative C*-Algebras",
+          "States and the GNS Construction",
+          "Spectral Theorems",
+          "Normal Operators and Spectral Measures",
+          "Compact Operators",
+          "Riesz Theory of Compact Operators",
+          "Fredholm Theory",
+          "Applications"
+        ],
+        "textbooks": [
+          "Required - Textbook: A Short Course on Spectral Theory, W. B. Arveson, 2002, Springer Verlag",
+          "Recommended - Textbook: A Course in Functional Analysis, J.B. Conway, 1990/2e, Springer Verlag",
+          "Recommended - Textbook: Introductory Functional Analysis with Applications, E. Kreyszig, 1989, Wiley"
+        ],
+        "outcomes": [
+          "Appraise and to use relevant knowledge in operator theory and to solve problems independently",
+          "Interpret, review, and assess relevant information in operator theory, able to apply general theory to particular cases",
+          "Acquire knowledge independently, to present advanced mathematics, to demonstrate ethical values"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:07.932Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 524": {
+    "sections": {"1":"6aad367faf"},
+    "variants": {
+      "6aad367faf": {
+        "coordinator": "Cihan Bahran",
+        "assessments": [
+          {"type":"Quiz","label":"6 quizzes","count":6,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Presentations","label":"oral presentationand written report","count":1,"weight":10}
+        ],
+        "fzText": "Competence in some routine parts of Midterm questions.",
+        "weekly": [
+          "Review of rings: Natural occurence as endomorphisms of abelian groups. Z is initial in Ring.",
+          "Modules as ring actions. Left and right modules. Submodules, quotient modules, isomorphism theorems.",
+          "Direct sum decompositions. Short exact sequences, splitting.",
+          "Algebras over a commutative ring. k is initial in k-Alg.",
+          "Simple modules. Schur's lemma. Modules of finite length and Jordan-Hölder Theorem.",
+          "Noetherian and Artinian modules/rings/algebras.",
+          "Semisimple modules/algebras.",
+          "Artin-Wedderburn classification.",
+          "Jacobson radical. Hopkins-Levitzki theorem.",
+          "Local rings/algebras. Idempotents. Indecomposable and strongly indecomposable modules.",
+          "Krull-Schmidt Theorem",
+          "Modules over finite-dimensional algebras over a field. The group algebra kG is semisimple when the char(k) does not divide |G| (Maschke), and local when |G| is a power of char(k) (\"anti-Maschke\")",
+          "Absolutely simple modules. Splitting fields.",
+          "Presentations/review."
+        ],
+        "textbooks": [],
+        "outcomes": ["Apply commutative ring theory to theory of field extensions","Apply Galois theory to abstract and concrete problems in theory of field extensions","Solve problems in theory of Artinian rings"],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:08.338Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 564": {
+    "sections": {"1":"5a536ab881"},
+    "variants": {
+      "5a536ab881": {
+        "coordinator": "Naci Saldı",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"","count":4,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "A general introduction to learning",
+          "Concentration inequalities",
+          "Realizable probably approximately correct (PAC) learning",
+          "Agnostic probably approximately correct (PAC) learning",
+          "Empirical risk minimization",
+          "Rademacher averages",
+          "Vapnik–Chervonenkis theory",
+          "Binary classification",
+          "Binary classification",
+          "Regression with quadratic loss",
+          "Applications: empirical vector quantization",
+          "Applications: empirical vector quantization",
+          "Applications: dimensionality reduction in Hilbert spaces",
+          "Applications: dimensionality reduction in Hilbert spaces"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Understanding Machine Learning, Shai Shalev-Shwartz and Shai Ben-David, 2014, Cambridge University Press",
+          "Recommended - Lecture Notes: Statistical Learning Theory, Bruce Hajek and Maxim Raginsky, 2021"
+        ],
+        "outcomes": [
+          "Understand basic problems in statistical learning theory.",
+          "Apply concentration inequalities to problems in statistical learning theory.",
+          "Understand the probably approximately correct learning framework and empirical risk minimization.",
+          "Demonstrate the knowledge of Vapnik–Chervonenkis theory.",
+          "Apply Vapnik–Chervonenkis theory to binary classification.",
+          "Understand fundamentals of regression with quadratic loss.",
+          "Demonstrate the ability to apply statistical learning framework to the problems in signal processing, information theory, and control theory."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:08.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 597": {
+    "sections": {"1":"ecd6894bb9"},
+    "variants": {
+      "ecd6894bb9": {
+        "coordinator": "Azer Kerimov",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Giving a seminar on the research topic",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area",
+          "Attending at the group seminar in the research area"
+        ],
+        "textbooks": [],
+        "outcomes": ["Present research findings"],
+        "ectsWorkloadTotal": 33,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:09.136Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 598": {
+    "sections": {"1":"0faa5a8d94"},
+    "variants": {
+      "0faa5a8d94": {
+        "coordinator": "Azer Kerimov",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area, and giving a seminar on the thesis topic",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area",
+          "Attending at the group seminars in the research area"
+        ],
+        "textbooks": [],
+        "outcomes": ["Present research findings"],
+        "ectsWorkloadTotal": 33,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:09.534Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MATH 599": {
     "sections": {"1":"86911c8ea4"},
     "variants": {
@@ -1078,6 +1585,47 @@
         "ectsWorkloadTotal": 2132,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:07:30.872Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 612": {
+    "sections": {"1":"b877079a04"},
+    "variants": {
+      "b877079a04": {
+        "coordinator": "Aleksander Degtyarev",
+        "assessments": [
+          {"type":"Midterm:Take-home","label":"","count":2,"weight":60},
+          {"type":"Final:Open-book","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Homotopy and homotopy equivalence; the homotopy nature of important geometric problems",
+          "The homotopy groups $\\pi_n$ (a brief introduction)",
+          "Grassmannians and Stiefel manifolds; computation of some important homotopy groups.",
+          "CW-complexes (a brief introduction)",
+          "Homology and cohomology (a brief introduction)",
+          "Obstruction theory; the first obstruction: its invariance and significance.",
+          "Vector bundles: vector bundles, principal and associated bundles, additional structures as structure group reduction, examples.",
+          "Vector bundles (continued): classifying spaces and homotopy theoretical reduction of the classification problem; independent sections; sections of various associated bundles",
+          "Stiefel--Whitney, Chern, and Pontrjagin classes; the Euler class. Definition by means of the first obstruction; simplest properties; alternative definitions.",
+          "Rings of characteristic classes as cohomology rings of the classifying spaces; the computation. Cartan's formula. The splitting principle and applications.",
+          "Characteristic classes and manifolds: the Poincaré--Hopf theorem, inverse Hopf homomorphisms, characteristic numbers and cobordisms, Thom theorem.",
+          "Characteristic classes and manifolds (continued)",
+          "An introduction to Schubert calculus; the intersection rings of Grassmannians; applications to classical algebraic geometry",
+          "Thom isomorphism and Steenrod squares; the topological Riemann--Roch theorem; applications"
+        ],
+        "textbooks": ["Required - Lecture Notes: Notes taken in class, Alex Degtyarev"],
+        "outcomes": [
+          "Summarize the necessary facts and techniques from arithmetic, algebra, point-set topology, and classical geometry",
+          "Integrate fiber bundle techniques into classical geometric problems (e.g., smoothness, cobordisms).",
+          "Compute characteristic classes of particular (combinations of) fiber bundles",
+          "Apply Schubert calculus to enumerative algebraic geometry"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:09.935Z"
       }
     },
     "fetched": ["1"]

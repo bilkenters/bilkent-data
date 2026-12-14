@@ -155,6 +155,51 @@
     },
     "fetched": ["1"]
   },
+  "THR 110": {
+    "sections": {"1":"9a4da42340","2":"9a4da42340","3":"9a4da42340","4":"9a4da42340","5":"9a4da42340","6":"9a4da42340","7":"9a4da42340","8":"9a4da42340"},
+    "variants": {
+      "9a4da42340": {
+        "coordinator": "Emine Banu Paksoy",
+        "assessments": [
+          {"type":"Midterm","label":"Written","count":1,"weight":35},
+          {"type":"Quiz","label":"Written","count":4,"weight":12},
+          {"type":"Final","label":"Written","count":1,"weight":40},
+          {"type":"Homework","label":"Theatre Review","count":1,"weight":13}
+        ],
+        "fzText": "Attendance and participation. In order to qualify to take the final exam, you must have maintained an adequate participation and attendance record and completed all course requirements. Attendance to class is mandatory. You are expected to attend all of the classes regularly and be absent only when you have an urgent and necessary excuse. After 9 hours of absence, you will not be allowed to take the final exam and will receive an FZ grade.",
+        "weekly": [
+          "Introduction to the Community. Review syllabus. Drama and the Theatre, The Origins of Theatre.",
+          "Ancient Greek Theatre. Greek Tragedy.",
+          "Ancient Greek Theatre. Greek Comedy.",
+          "Roman Theatre, Roman Stage.",
+          "European Medieval Theatre.",
+          "The European Renaissance: Theatre Experience in Renaissance Part I: English Drama and Shakespeare",
+          "Midterm.",
+          "Theatre Experience in Renaissance Part II: Commedia dell'Arte and Italian Theatre",
+          "French Theatre, 1630 - 1700. Neoclassicism. Moliere.",
+          "The Enlightenment. German Theatre and Drama. Romanticism and Melodrama, 1800 – 1880.",
+          "Modern Theatre (1880 -1945) – Realism and Naturalism. Henrik Ibsen, Anton Chekhov, August Strindberg",
+          "Avant-Garde and Modernism in Theatre - Epic Theatre - Bertolt Brecht .",
+          "American Psychological Realism. Arthur Miller, Tennessee Williams",
+          "Absurd Theatre. Samuel Beckett, Eugène Ionesco, Edward Albee. Theatre in the 1960s and 70s."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: History of Theatre, Oscar G. Brockett, Franklin J. Hildy, 10th Edition, Pearson",
+          "Required - Textbook: The Norton Anthology of Drama, J. Ellen Gainor (Editor), Stanton B. Garner Jr. (Editor), Martin Puchner (Editor) , Second Edition",
+          "Required - Textbook: The Essential Theatre, Oscar G. Brockett, Robert J. Ball, John Fleming Andrew Carlson, Eleventh Edition",
+          "Required - Reading: Theatre Plays (Plays will be announced by the instructor)"
+        ],
+        "outcomes": [
+          "Explain different periods, genres, and styles of drama from the origin of performance to the Renaissance",
+          "Explain different periods, genres, and styles of drama from the origin of performance to the Renaissance"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:46.334Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "THR 112": {
     "sections": {"1":"5927d719e7"},
     "variants": {
@@ -443,6 +488,84 @@
         "ectsWorkloadTotal": 155,
         "prerequisiteText": "THR 331",
         "fetchedAt": "2026-11-30T16:06:02.784Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "THR 333": {
+    "sections": {"1":"d2e3a7827a"},
+    "variants": {
+      "d2e3a7827a": {
+        "coordinator": "Jason Edward Hale",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":0},
+          {"type":"In-class participation","label":"","count":1,"weight":50},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":0},
+          {"type":"Project","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction - Syllabus. Camera framing. Assign director/actors teams. Tape actors monologues with long shot, medium shot, and close-up or extreme close-up frames",
+          "Re-tape monlogues- Choose specific location, directors create story board and work with DP. Tape with various frames",
+          "Review playback of monologues- Learn to solicit non-judgemmental feedback structure- Assign two person seated film scenes (comedy or drama).",
+          "Tape scenes- Lab- directors and actors collaboration process",
+          "Tape scenes, directors and actors collaboration process- New assignment - Two person intimate scene",
+          "Review playback of two person seated film scenes. Actors and directors solicit non-judgemmental feedback",
+          "Tape scenes, Lab-directors and actors collaboration process",
+          "Tape scenes, Lab-directors and actors process, New assignment- Indoor Police drama, multiple characters",
+          "Tape scenes, Lab-directors and actors collaboration process",
+          "Review playback of two person intimate scene, Actors and directors solicit non-judgemmental feedback, new assignment TV Sitcom",
+          "Tape scenes, Lab-directors and actors collaboration process",
+          "Review playback of TV sitcom, Actors and directors solicit non-judgemmental feedback, Final assignment- interior horror scene or exterior police chase",
+          "Tape scenes, Lab-directors and actors collaboration process",
+          "Final review/playback of scenes. Self-Evaluation due and students must show evidence of maintaining a journal"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Aquire the fundamental skills of acting for the camera",
+          "Reconcile the acting and technical requirements used in film and tv acting",
+          "Aquire the skills to interpret and prepare scenes for on camera acting",
+          "Collaborate with director, director of photography and other film and tv crew members"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:46.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "THR 339": {
+    "sections": {"1":"351fa281a1"},
+    "variants": {
+      "351fa281a1": {
+        "coordinator": "Jason Edward Hale",
+        "assessments": [
+          {"type":"Project","label":"Playwriting Sequence","count":1,"weight":60},
+          {"type":"In-class participation","label":"Attendance and In-class Participation","count":1,"weight":25},
+          {"type":"Studio work","label":"WRITING ASSIGNMENTS & IN-CLASS EXERCISES (10), PITCHING (5)","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the Community Review the Syllabus Appreciating short plays and films as a storyteller • Conflict: The essential ingredient of drama • Playwriting versus Screenwriting. • Theatre versus poetry and music • Collaboration between your many selves • Passion o The Importance of Endings: Personal vision and theme DUE NEXT WEEK 1. Write 3 ideas for your short play. Up to one single-spaced page total. Bring 2 copies to class. These can take the form of rough ideas, a conceptual line, a premise or a brief synopsis. Have fun --- stay loose. 2. Reading Assignment: Dunne, read the pages on character building, pgs 3-15",
+          "o View short films and plays. o Discussion of short play ideas. o Choosing which idea to pursue. Is this a short play or full length? Screenplay or a play? Or a short story o The Process of Storytelling: From idea to premise to synopsis to play. DUE NEXT WEEK 1. Playwriting Sequence: Further develop one or two of your ideas or come up with new ones. Turn in a premise for each idea, maximum 75 words. REMINDER: Always double-space the playwriting sequence assignments that you turn into us and keep them separate from any additional writing assignment(s). Please bring two copies of each writing assignment, one for yourself to take notes and one for me. 2. Reading Assignment : Dunne - pgs 15-22",
+          "Discussion of the reading and writing assignments. Looking at character, point of view Workshop Premises DUE NEXT WEEK Playwriting Sequence: Write the synopsis - one page maximum - half a page minimum. Write the conflict of your short play in two, three sentences. Please be specific. Extra Credit: Read a complete play similar in tone to your proposed project. Write a minimum of one single-spaced page describing what you learned from that read that you might apply to your own work. Be specific.",
+          "Discussion of the reading and writing assignments. Looking at Structure o On Endings: The key elements of theme. o Cultivating personal vision. Workshop synopses. DUE NEXT WEEK Reading Assignment: Handouts will be given. Playwriting Sequence: Describe your characters and locations in two pages.",
+          "Discussion of the reading and writing assignments. o Key elements of scenework and dialogue. o Key elements of play form and format: Playwriting language deciphered. Workshop characters and locations. DUE NEXT WEEK Writing Sequence: Turn in the final synopses of your play Reading will be assigned",
+          "Discussion of the reading and writing assignments. Workshop synopsis. DUE NEXT WEEK Reading Assignment : Playwriting Sequence : Submit the first five pages of your play.",
+          "Discussion of the reading. Workshop first five pages of plays. DUE NEXT WEEK Reading Assignment: Writing Assignment: Work on your plays.",
+          "Discussion of the reading. Workshop first five pages of plays. DUE NEXT WEEK No reading assignment. Writing Assignment : Submit the first draft your play.",
+          "Workshop plays. DUE NEXT WEEK Reading Assignment: Writing Assignment: Continue work on your play",
+          "Discussion of the reading • Workshop plays. DUE NEXT WEEK Reading Assignment : Write a pitch for your play.",
+          "Exercise on pitching your play. DUE NEXT WEEK Prepare questions for the Writer.",
+          "Guest Speaker Workshop with the guest speaker DUE NEXT WEEK Reading Assignment : Handouts",
+          "Workshop DUE NEXT WEEK Finish revising your short plays, the final form of your play is due next week. Work on your pitch. Submit the final form of your short play to me before the end of class.",
+          "Pitching your short play."
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:47.136Z"
       }
     },
     "fetched": ["1"]

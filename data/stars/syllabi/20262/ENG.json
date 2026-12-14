@@ -1,0 +1,296 @@
+{
+  "ENG 101": {
+    "sections": {"1":"26d13ef016"},
+    "variants": {
+      "26d13ef016": {
+        "coordinator": "John Paul Alff",
+        "assessments": [
+          {"type":"Essay","label":"Writing Task 1","count":1,"weight":10},
+          {"type":"Essay","label":"Writing Task 2","count":1,"weight":20},
+          {"type":"Essay","label":"Writing Task 3","count":1,"weight":25},
+          {"type":"Oral presentation","label":"Oral Task 1","count":1,"weight":8},
+          {"type":"Oral presentation","label":"Oral Task 2","count":1,"weight":7},
+          {"type":"Short essay","label":"Self-progress Reflection Task","count":1,"weight":5},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "90% Attendance and 30 points out of 75 available before final exam",
+        "weekly": [
+          "Introduction to the course + Diagnostic reading and writing task + Student learning outcomes activity",
+          "Analysis and discussion of readings for Written Task 1 + Input and practice on Written Task 1",
+          "Analysis and discussion of readings for Written Task 1 + Input on writing introductions + Written Task 1",
+          "Tutorials on Written Task + Input on outlining an academic essay + Input on organizing academic essay + Input and practice on writing body paragraphs + Analysis and discussion of readings for Written Task 2",
+          "Input on writing conclusion paragraphs + Brainstorming and outlining + Written Task 2",
+          "Tutorials on Written Tasks + Input on in-text and end-text citations and essay format + Analysis and discussion of readings for Written Task 3 + Input on Oral Task 1",
+          "Tutorials & Feedback on Written Tasks + Written Task 3 + Input on writing a clear and well developed argument + Oral Task 1",
+          "Analysis and discussion of readings for Written Task 4 + Input on academic register + Input on clarity, concision and readability + Input on providing effective text based evidence + Oral Task 1",
+          "Written Task 4 + Analysis and discussion of readings for Single-Draft Essay",
+          "Analysis and discussion of readings for Single-Draft Essay",
+          "Analysis and discussion of readings for Single-Draft Essay + Input on logical fallacies + Input on common language mistakes and editing",
+          "Single-Draft Essay + Input on Oral Task 2",
+          "Oral Task 2",
+          "Oral Task 2 + Revisiting student learning outcomes + Recap on the course topics, critical reading and academic essay writing"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can critically analyse and evaluate academic texts to understand and record both their meaning and potential value",
+          "Can critically analyse and evaluate spoken input to understand and record both their meaning and potential value",
+          "Can develop well-reasoned written arguments that are supported by valid and reliable evidence",
+          "Can develop well-reasoned spoken arguments that are supported by valid and reliable evidence",
+          "Can write focused, coherent, thesis driven academic essays",
+          "Can incorporate citation skilfully and accurately, and distinguish between own and others' voice",
+          "Can effectively communicate with others orally in the form of formal presentations and discussions/debates",
+          "Can use the language accurately and appropriately"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:00.337Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ENG 102": {
+    "sections": {"1":"ba09a54458"},
+    "variants": {
+      "ba09a54458": {
+        "coordinator": "Robert McNamara Loomis",
+        "assessments": [
+          {"type":"Essay","label":"Academic Essay","count":1,"weight":20},
+          {"type":"Oral presentation","label":"Oral Presentation","count":1,"weight":20},
+          {"type":"Portfolio","label":"Portfolio","count":1,"weight":20},
+          {"type":"Research essay","label":"Research Paper","count":1,"weight":25},
+          {"type":"Interviews","label":"End of Course Interview","count":1,"weight":15}
+        ],
+        "fzText": "90% attendance/ No final exam",
+        "weekly": [
+          "Introduction to the course and its requirements: Syllabus/14-week plan/Assessment +Introduction to the course & setting expectations + Introducing course topic Library Visits",
+          "1. Text discussion and analysis- Getting the students to discuss the course topic based on the ideas indicated in the texts. 2. Revision of Academic Writing Skills Library Visits",
+          "Analysis and discussion of texts for the Academic Essay Research Skills: Can carry out autonomous, focused research in order to identify potential sources PORTFOLIO",
+          "Analysis and discussion of texts for project/Project (essay) + Report (Research Paper) Topic Selection and narrowing down the topic. Research Skills: Can carry out autonomous, focused research in order to identify potential sources PORTFOLIO",
+          "In-class Academic Essay writing + Oral task skills input",
+          "Research skills input + Oral Presentation Skills Input + Essay Tutorials (outside the class)/PORTFOLIO",
+          "Research skills input + Oral Presentation Skills Input + Oral Presentation pre-task (unassessed) + Essay Tutorials (outside the class)/PORTFOLIO",
+          "Essay tutorials/Text analysis and Discussion/Research Paper input and practice / Academic Writing Language Workshop RESEARCH PAPER PROPOSAL PRESENTATION",
+          "Text analysis and Discussion/ Research Paper input and practice continued/ Academic Writing Language Workshop RESEARCH PAPER PROPOSAL PRESENTATION",
+          "Text analysis and Discussion / Research Paper input and practice continued/ Academic Writing Language Workshop /Research paper outline tutorials/ RESEARCH PAPER PROPOSAL PRESENTATION/ PORTFOLIO",
+          "Text analysis and Discussion/ Research Paper input and practice continued/ Academic Writing Language Workshop/ PORTFOLIO",
+          "Text analysis and Discussion / Research Paper input and practice continued/ Academic Writing Language Workshop/PORTFOLIO",
+          "Text analysis and Discussion for the report / Research Paper input and practice continued/ Academic Writing Language Workshop",
+          "End of Course Interview/ RESEARCH PAPER FINAL DRAFT"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can carry out autonomous, focused research in order to identify potential sources",
+          "Can critically analyse and evaluate academic texts to understand and record both their meaning and potential value",
+          "Can critically analyse and evaluate spoken input to understand and record both their meaning and potential value",
+          "Can develop well-reasoned written arguments that are supported by valid and reliable evidence",
+          "Can develop well-reasoned spoken arguments that are supported by valid and reliable evidence",
+          "Can write focused, coherent, thesis driven academic essays",
+          "Can write focused, coherent, thesis driven research paper",
+          "Can incorporate citation skilfully and accurately, and distinguish between their own and others' voice",
+          "Can effectively communicate with others orally in the form of formal presentations and discussions/debates",
+          "Can use the language accurately and appropriately"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "ELS 101 or ENG 101 or ENG 103",
+        "fetchedAt": "2026-12-14T21:30:00.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ENG 118": {
+    "sections": {"1":"c808d88ed5"},
+    "variants": {
+      "c808d88ed5": {
+        "coordinator": "Lorna Yeşilkaya",
+        "assessments": [
+          {"type":"Portfolio","label":"Writing Grammar Portfolio","count":1,"weight":25},
+          {"type":"Performance","label":"Active Vocabulary Use","count":2,"weight":20},
+          {"type":"Verbal Presentation","label":"Presentation","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":25}
+        ],
+        "fzText": "80% attendance 35 points out of 75 points available before final exam",
+        "weekly": [
+          "Introduction to the course & expectations. Word order & verb patterns (sentence constituents, transitive-intransitive verbs, complement)",
+          "Passive Constructions: Passives in reported speech / Passive –ing forms / Passive infinitives",
+          "Passive Voice (cont’d): Causatives / Commands and Promises",
+          "Subordinating Conjunctions Finite adverbial clauses",
+          "Non-finite Clauses",
+          "Noun Modification (modifiers in noun phrases, adjective clauses, relative pronoun choice)",
+          "Noun Modification (cont'd): Defining and non-defining relative clauses and phrases (omission, reduction)",
+          "Gerunds and infinitives",
+          "Gerunds and infinitives (cont'd)",
+          "Unreal forms of past (wish/if only)",
+          "Emphatic structures and inversion. The subjunctive",
+          "Grammar presentations in pairs",
+          "Grammar presentations in pairs",
+          "Grammar presentations in pairs"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Advanced Learners' Grammar , Mark Foley & Diane Hall , 2010/10th Edition, Pearson/Longman",
+          "Recommended - Textbook: Real Grammar , Susan Conrad & Douglas Biber , 2009, Pearson/Longman"
+        ],
+        "outcomes": [
+          "Can identify sentence constituents and word order in complex sentences",
+          "Can use sentence constituents accurately in complex sentences",
+          "Can identify, analyse and correct errors related to sentence constituents and word order in self-produced prose",
+          "Can use appropriate meta-language to talk about the form and function of the structures covered in this course",
+          "Can edit their written work using the grammar knowledge they acquired during the course",
+          "Can effectively explain the form and function of sentence constituents orally",
+          "Can identify semantic, morphological, etymological features of vocabulary items that correspond to high B2 to C1 level of CEFR",
+          "Can use vocabulary at high B2 to C1 level of CEFR in a way that displays an awareness of abstract versus concrete/literal meaning"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ENG 117",
+        "fetchedAt": "2026-12-14T21:30:01.140Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ENG 206": {
+    "sections": {"1":"cddb5eb6c1"},
+    "variants": {
+      "cddb5eb6c1": {
+        "coordinator": "Hümeyra Başol Çetin",
+        "assessments": [
+          {"type":"Project","label":"Business Plan","count":1,"weight":15},
+          {"type":"Papers(s)/Reports","label":"Sales Letter","count":1,"weight":10},
+          {"type":"Oral presentation","label":"Sales Presentation","count":1,"weight":15},
+          {"type":"Papers(s)/Reports","label":"Refusal Letter","count":1,"weight":15},
+          {"type":"Oral presentation","label":"Team Negotiation","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "80% Attendance and 30 points out of 75 available before final exam",
+        "weekly": [
+          "Introduction to Business Communication",
+          "Case analysis, teamwork on key principles",
+          "Introduction to first scenario. Collaborative idea generation. Business document formats. Fundamentals of writing a Business Plan.",
+          "Production of Business Plan.",
+          "Strategies of persuasion.",
+          "Production of Sales Presentation.",
+          "Strategies of delivering Sales Presentations.",
+          "Conducting Sales Presentations.",
+          "Poster Presentations.",
+          "Strategies of refusing.",
+          "Production of Refusal Letter.",
+          "Scenario 2 introduced. Strategies of negotiation and managing team collaboration.",
+          "Conducting Team Negotiations: instructor and peer feedback.",
+          "Conducting Team Negotiations. Review."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can critically analyse and evaluate various business scenarios to identify and apply communication strategies",
+          "Can develop and use written language and communication skills necessary for effective business communication in a BELF (Business English as Lingua Franca)",
+          "Can dramatise effective oral language and communication skills through the use of BELF",
+          "Can produce effective business proposals to analyse, describe, and propose a new ideaa/product",
+          "Can write effective business letters to describe an justify the marketing of an idea/product",
+          "Can hold effective business presentations to sell an idea/product",
+          "Can write effective business letters to explain and justify the reasons behind a refusal",
+          "Can analyse and describe a business environment",
+          "Can write a business report in which they define, identify, label and list problems, reporting these through integrating data"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ENG 102",
+        "fetchedAt": "2026-12-14T21:30:01.535Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ENG 312": {
+    "sections": {"1":"7278e6e799"},
+    "variants": {
+      "7278e6e799": {
+        "coordinator": "Yan Trefor Overfield Shaw",
+        "assessments": [
+          {"type":"In-class participation","label":"Story Craft Discussions","count":1,"weight":10},
+          {"type":"Portfolio","label":"Sketchbook","count":1,"weight":15},
+          {"type":"Project","label":"Short Story","count":1,"weight":30},
+          {"type":"Oral presentation","label":"Workshops","count":1,"weight":20},
+          {"type":"Short essay","label":"Peer Feedback","count":1,"weight":10},
+          {"type":"Essay","label":"Writer Reflection","count":1,"weight":15}
+        ],
+        "fzText": "No final exam",
+        "weekly": [
+          "Course overview + Input on creativity and the elements of fiction",
+          "Story Craft Discussions + writing exercises + Sketchbook #1 - Detail",
+          "Story Craft Discussions + writing exercises",
+          "Story Craft Discussions + writing exercises + Sketchbook #2 - Dialogue",
+          "Story Craft Discussions + writing exercises",
+          "Story Craft Discussions + writing exercises + Story Draft due",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises",
+          "Workshops + Peer Feedback + writing exercises + Sketchbook #3 + Final Story",
+          "Writer Reflection"
+        ],
+        "textbooks": ["Required - Reading: Assorted classic and modern short stories"],
+        "outcomes": [
+          "Appreciate and evaluate short fiction with a focus on elements of craft and genre",
+          "Communicate about creative writing and processes clearly and appropriately for diverse audiences",
+          "Explore and develop an artistic process that is creative, productive, and personally meaningful",
+          "Use a range of techniques, tools, and resources appropriately to generate, develop, and refine creative ideas",
+          "Explore and develop a personal and effective writerly voice and literary style in English",
+          "Provide insightful and encouraging feedback on creative writing and processes",
+          "Craft enjoyable short fiction and creative writing that moves, educates, and inspires its readers",
+          "Use digital tools to polish and format writing and information appropriately and professionally",
+          "Develop awareness of professional practices, networks, and opportunities in creative writing"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ENG 102 or ENG 118",
+        "fetchedAt": "2026-12-14T21:30:01.932Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ENG 401": {
+    "sections": {"1":"b09bd51b04"},
+    "variants": {
+      "b09bd51b04": {
+        "coordinator": "Semra Kunt Akbaş",
+        "assessments": [
+          {"type":"Presentations","label":"Project Proposal Presentation","count":1,"weight":20},
+          {"type":"Project","label":"Written Project Proposal","count":1,"weight":15},
+          {"type":"Presentations","label":"Final Report Presentation","count":1,"weight":25},
+          {"type":"Interviews","label":"Interviewee","count":1,"weight":5},
+          {"type":"Interviews","label":"Interviewer","count":1,"weight":5},
+          {"type":"Final:Essay/written","label":"Written Final Report","count":1,"weight":30}
+        ],
+        "fzText": "n.a.",
+        "weekly": [
+          "Introduction to the course & setting expectations; input on choosing a topic for the project; decision making process (for topic selection) starts",
+          "Input on report (proposal) components; decision making process (for topic selection) continues",
+          "Input on IEEE referencing style; constructing tables and graphics; formatting of the report (proposal)",
+          "Effective communication skills: avoiding noise, concision, clarity; input on presentation skills",
+          "Report (proposal) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Report (proposal) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Report (proposal) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Input on project (final report) components; writing the abstract - summarizing information, clarity of language",
+          "Formatting of the project (final report); preparing table of contents, list of figures/tables; writing effective headings and sub-headings.",
+          "Input on interview strategies; technical language workshop (concision, precision, etc.)",
+          "Project (final report) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Project (final report) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Project (final report) presentations; instructor/peer feedback on content, language, style (of presentations)",
+          "Project (final report) presentations; instructor/peer feedback on content, language, style (of presentations)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can conduct focused research about an engineering related topic",
+          "Can apply basic conventions of technical writing according to IEEE style to document and refer to outside sources and visual information (charts, figures, graphs, tables, diagrams etc.).",
+          "Can produce a technical project proposal by participating in the writing process of planning, drafting, revising and editing",
+          "Can produce a technical report by participating in the writing process of planning, drafting, revising and editing",
+          "Can produce technical proposals and reports considering rhetorical concerns (audience, purpose, tone, organisation, development, coherence)",
+          "Can prepare and deliver technical report presentations incorporating research and using visuals.",
+          "Can produce accurate, fluent, relevant and focused impromtu speech.",
+          "Can use technical language and vocabulary in written and oral production."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "ENG 102 or ENG 104",
+        "fetchedAt": "2026-12-14T21:30:02.336Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

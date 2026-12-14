@@ -1,0 +1,209 @@
+{
+  "TEFL 504": {
+    "sections": {"1":"f9e0176047"},
+    "variants": {
+      "f9e0176047": {"coordinator":"Ufuk Balaman","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:31:43.133Z"}
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 508": {
+    "sections": {"1":"af2fab5a0e"},
+    "variants": {
+      "af2fab5a0e": {"coordinator":"Mehmet Sak","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:31:43.532Z"}
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 513": {
+    "sections": {"1":"0acc0afe9d"},
+    "variants": {
+      "0acc0afe9d": {"coordinator":"Duygu Fatma Şafak","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:31:43.932Z"}
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 520": {
+    "sections": {"1":"0acc0afe9d"},
+    "variants": {
+      "0acc0afe9d": {"coordinator":"Duygu Fatma Şafak","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:31:44.334Z"}
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 532": {
+    "sections": {"1":"904f6bab66"},
+    "variants": {
+      "904f6bab66": {
+        "coordinator": "Mehmet Sak",
+        "assessments": [
+          {"type":"Learning Portfolio","label":"Learner Portfolio A","count":1,"weight":25},
+          {"type":"Midterm:Take-home","label":"","count":1,"weight":15},
+          {"type":"Oral presentation","label":"Interactive Seminar","count":1,"weight":15},
+          {"type":"Learning Portfolio","label":"Learner Portfolio B","count":1,"weight":25},
+          {"type":"Final:Take-home","label":"","count":1,"weight":20}
+        ],
+        "fzText": "To be eligible for the Final Assessment, students must complete all required coursework and take the mid-semester assessment, with a minimum cumulative score of 55 points. They are also expected to maintain at least 90% attendance throughout the semester, and consistently comply with the university’s academic integrity standards.",
+        "weekly": [
+          "Introduction to QR Philosophical Assumptions",
+          "Designing a Qualitative Study/Revisiting Case Study",
+          "Qualitative Approaches to Inquiry I: Ethnography",
+          "Qualitative Approaches to Inquiry II: Phenomenology",
+          "Qualitative Approaches to Inquiry III: Grounded Theory",
+          "Qualitative Approaches to Inquiry IV: Qualitative Content Analysis",
+          "First-cycle & Second-cycle Coding + Mid-term Assessment",
+          "Data Collection & Analysis I : Interviews/Focus-Group Interviews",
+          "Data Collection & Analysis II: Think-Aloud Protocols",
+          "Data Collection & Analysis III: Observation & Field Notes",
+          "Data Collection & Analysis IV: Stimulated Recall",
+          "Data Collection & Analysis V: Diaries and Journals",
+          "Data Collection & Analysis VI: Analyzing visual media + QDA Software",
+          "Matters Arising"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. analyze the aims, principles, and philosophical assumptions and frameworks shaping qualitative research",
+          "2. situate qualitative approaches within the broader applied linguistics research landscape of applied linguistics, contrasting them with quantitative and mixed-methods designs",
+          "3. differentiate and evaluate qualitative methodologies in relation to their suitability for specific research contexts and questions",
+          "4. design and justify qualitative data collection procedures appropriate to specific research questions, demonstrating responsiveness to participants and ethical considerations through applied tasks.",
+          "5. select and justify qualitative data analysis strategies commonly used in applied linguistics, applying them to sample data emphasizing interpretation and ensuring trustworthiness.",
+          "6. critically appraise published qualitative studies using methodological and theoretical lenses",
+          "7. engage collaboratively in applied research tasks (design, analysis, evaluation) through individual and group activities",
+          "8. communicate methodological reasoning effectively in oral and written academic formats"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:44.740Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 550": {
+    "sections": {"1":"4e28801373"},
+    "variants": {
+      "4e28801373": {
+        "coordinator": "Duygu Fatma Şafak",
+        "assessments": [
+          {"type":"Portfolio","label":"Learning Portfolio Tasks","count":1,"weight":80},
+          {"type":"Final","label":"Presentation","count":1,"weight":20}
+        ],
+        "fzText": "To be eligible for the Final Assessment, students must complete the required coursework, demonstrate satisfactory progress towards the development of their thesis proposal, and meet the course attendance requirement. Students must attend at least 90% of scheduled course meetings and obtain the minimum cumulative coursework score required by university regulations.",
+        "weekly": [
+          "Introduction",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Independent Study & Sharing Progress",
+          "Preparation for Presentation",
+          "Presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Articulate and contextualize emerging thesis topics through clear descriptions of research focus and significance",
+          "Identify and explain the theoretical framework(s) guiding their studies.",
+          "Provide a reasoned justification of preliminary methodological choices, showing awareness of their strengths and limitations.",
+          "Communicate developing research ideas in academic formats, including structured progress updates, peer discussions, and poster presentations."
+        ],
+        "ectsWorkloadTotal": 62,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:45.139Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 554": {
+    "sections": {"1":"49607ee75e"},
+    "variants": {
+      "49607ee75e": {
+        "coordinator": "Ufuk Balaman",
+        "assessments": [
+          {"type":"Thesis","label":"MA Thesis","count":1,"weight":80},
+          {"type":"Oral Exam","label":"MA Thesis Defense","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development",
+          "Guided Independent Research and Thesis Development"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate up-to-date, in-depth knowledge in a focused area of their disciplinary field of study by integrating relevant theories, research findings, and methodological approaches",
+          "Critically evaluate and synthesize varied perspectives in their disciplinary field of study, demonstrating how their work relates to both established debates and emerging research.",
+          "Identify a significant problem in their disciplinary field of study, formulate clear and well-founded research questions that are relevant to local and/or international contexts, and justify their scholarly and professional significance.",
+          "Design and carry out a well-structured study that makes appropriate use of theoretical frameworks, research methods, and, where relevant, perspectives from related fields.",
+          "Apply strong research skills to collect, analyze, and interpret data, demonstrating clear reasoning, analytical rigor, independent thinking, and effective use of digital and technological tools.",
+          "Situate their research within their disciplinary field of study and explain its potential contributions to theory, policy, pedagogy, and practice.",
+          "Reflect critically on their role as researcher and practitioner, recognizing how personal stance, professional experience, scholarly inquiry, and collaboration academic/professional communities interact with and inform one another",
+          "Produce a clear, well-organized, and academically sound thesis that follows disciplinary discourse, stylistic conventions, institutional formatting requirements, and academic English standards",
+          "Communicate their research process, findings, and conclusions with clarity and coherence, ensuring alignment across thesis sections, and using ICT effectively in both written and oral academic formats, tailored to academic and professional audiences.",
+          "Uphold ethical and professional standards throughout the research process, including proper referencing of relevant studies, data collection and analysis, citation practices, and adherence to institutional formatting and submission requirements for the thesis."
+        ],
+        "ectsWorkloadTotal": 1645,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:45.540Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "TEFL 603": {
+    "sections": {"1":"5424431a8c"},
+    "variants": {
+      "5424431a8c": {
+        "coordinator": "Ufuk Balaman",
+        "assessments": [
+          {"type":"Portfolio","label":"Portfolio of Research Production (RP) activities","count":1,"weight":40},
+          {"type":"Portfolio","label":"Portfolio of Research Engagement (RE) activities","count":1,"weight":30},
+          {"type":"Portfolio","label":"Portfolio of Professional Development (PD) activities","count":1,"weight":15},
+          {"type":"Portfolio","label":"Portfolio of Academic Service (AS) activities","count":14,"weight":15}
+        ],
+        "fzText": "To be eligible for the Final Assessment, students must [a] complete all required portfolios, and [b] achieve a minimum cumulative score of 50 points. Students must also maintain regular attendance to the pre-defined activities throughout the semester.",
+        "weekly": [
+          "Research Production (RP): Conference paper presentation (presenter)",
+          "Research Production (RP): Preparing a conference abstract",
+          "Research Production (RP): Lightning talk on your own study",
+          "Research Engagement (RE): Participation in Academic Events",
+          "Research Engagement (RE): Proofreading staff/peer papers including OASIS and Infographics contributions",
+          "Research Engagement (RE): Write an OASIS summary for an article of your selection",
+          "Research Engagement (RE): Prepare TESOL infographics for an article of your selection",
+          "Research Engagement (RE): Write an original, short academic text",
+          "Research Engagement (RE): Short video production about an article of your selection",
+          "Professional Development (PD): Create and complete a professional academic profile",
+          "Professional Development (PD): Open Science Framework (OSF) project setup",
+          "Academic Service (AS): Research assistance in an ongoing project",
+          "Academic Service (AS): Assisting departmental event organizations",
+          "Academic Service (AS): Co-organizing departmental events"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "· critically appraise theories of EFL teacher supervision and evaluation",
+          "· generate solutions to supervision challenges",
+          "· apply knowledge to a simulation",
+          "· use practical skills for effective supervision",
+          "· synthesize theory on instructional supervision",
+          "· synthesize theory on evaluation of EFL teachers",
+          "· evaluating supervision and evaluation practices",
+          "· Identifying and explaining basic concepts in instructional supervision"
+        ],
+        "ectsWorkloadTotal": 152.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:45.937Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

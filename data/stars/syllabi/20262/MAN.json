@@ -1,4 +1,206 @@
 {
+  "MAN 101": {
+    "sections": {"1":"8b3d59e70e","2":"8b3d59e70e"},
+    "variants": {
+      "8b3d59e70e": {
+        "coordinator": "Lale Tomruk Gümüşlüoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam I","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam II","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Reflection papers and quizzes","count":1,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Attendance > 75%",
+        "weekly": [
+          "Course introduction & Historical Perspective on Business",
+          "Economics: The framework for Business",
+          "The World Marketplace: Business Without Borders",
+          "Marketing: Product and Promotion",
+          "Marketing - Price and Place",
+          "Review | Midterm 1",
+          "Operations Management",
+          "Accounting: Decision Making with Numbers",
+          "Accounting: Decision Making with Numbers",
+          "Finance: Acquiring and Using Funds",
+          "Finance: Acquiring and Using Funds",
+          "Review | Midterm 2",
+          "Management, Motivation and Leadership",
+          "Human Resources Management"
+        ],
+        "textbooks": ["Required - Textbook: BUSN: Introduction to Business, Kelly and Williams, CENGAGE Learning"],
+        "outcomes": [
+          "Students will be able to describe the basic functions of business.",
+          "Students will be able to identify the main participants of business and explain the stakeholder theory.",
+          "Students will be able to recognise the importance of ethics and social responsibility for businesses.",
+          "Students will be able to define management and explain its role in the achievement of organisational objectives.",
+          "Students will be able to define operations management (OM) and differentiate between OM in service and manufacturing firms.",
+          "Students will be able to explain the marketing concept and specify its functions.",
+          "Students will be able to explore the main elements of the marketing mix and understand how to develop a successful marketing strategy.",
+          "Students will be able to define accounting and describe the different uses of accounting information and financial statements.",
+          "Students will be able to describe various kinds of money and financial institutions.",
+          "Students will be able to define financial operations and securities markets.",
+          "Students will be able to build a framework of business terminology and start to follow the developments in the theory and practice of business."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:00.740Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 102": {
+    "sections": {"1":"436c417444","2":"436c417444","3":"436c417444","4":"436c417444","5":"436c417444","6":"436c417444","7":"436c417444"},
+    "variants": {
+      "436c417444": {
+        "coordinator": "Tolga Baycan",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Lab work","label":"Lab Activities","count":1,"weight":10},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": "Students who do not score 30 out of 70 on the pre-final activities will be unable to take the final exam and will automatically receive an FZ Grade.",
+        "weekly": [
+          "Creating well-formatted and professional-looking documents by MS Word. Managing workbooks and worksheets. Importance of data readability, ways of formatting the necessary sections of a spreadsheet to represent data.",
+          "Basic and advanced usage of Built-in functions [CountIf(s), AverageIf(s), SumIf(s) etc.] Representing data graphically, customization of charts. Writing formulas to manage data & solve problems. Steps of basic data analysis based on emphasis, organization and grouping (Sorting, Conditional Formatting and Filtering)",
+          "Filtering vs Pivot Tables. Data analysis & interpretation with Pivot Tables & Charts.",
+          "Data analysis & interpretation with simple and advanced LookUp functions. (VLookUp & HLookUp)",
+          "Boolean Operators & Functions (AND/OR/NOT). Composing simple If Statements. Making decisions & predictions by forming NESTED IF statements.",
+          "MS Excel Basic Financial Functions (i.e. Time Value of Money). Usage of PV, FV, RATE, NPER, PMT functions. Making decisions with Multiple Cash Flow analyses and forming an Amortization Table.",
+          "Analyzing and predicting data by different options of the What-If Analysis tool (Ex: Break-Even Analysis by one/two-variable data tables; Calculating exact break-even utilizing Goal Seek and preparing Best/Expected/Worst case scenarios by using Scenario Manager tool)",
+          "Linear Programming by Excel SOLVER add-in. Profit maximization/Cost minimization and optimization problems.",
+          "Data analysis, interpretation and presentation by VBA Macros I (Working with String and Integer type of variables, Input and MsgBox functions; Assigning macro codes to buttons)",
+          "Data analysis, interpretation and presentation by VBA Macros II (Applications with If….Then….Else/Nested If statements and iteration by For Each…..Next statement)",
+          "Data analysis, interpretation and presentation by VBA Macros III (Preparing scenarios, making predictions and decision making by considering building blocks of algorithms)",
+          "PYTHON I - Introduction to Python Environment. Installation & set-up process of Jupyter Notebook. Declaring and using variables. Importing and working with Python modules such as Math, Random & Numpy.",
+          "PYTHON II - Understanding and developing iterative procedures (For and While loops), Boolean functions (AND, OR, NOT), and conditional statements (If, Elif, Else, and Nested If statements).",
+          "PYTHON III - Analyzing and exploring MS Excel and CSV files by performing basic calculations (sum, average, max, min, etc.) and applying filters with the Pandas module."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Next Generation Excel, Isaac Gottlieb, Second Edition, John Wiley & Sons Singapore Pte. Ltd.",
+          "Recommended - Textbook: Succeeding in Business with Microsoft Office Excel 2013: A Problem-Solving Approach, Debra Gross, Frank Akaiwa, Karleen Nordquist, 2013, Cengage Learning",
+          "Recommended - Textbook: VBA for Modelers: Developing Decision Support Systems Using Microsoft® Excel , S. Christian Albright, 2013, Cengage Learning"
+        ],
+        "outcomes": [
+          "Students will be able to effectively use word processing tools in order to create well-formatted and professional-looking documents.",
+          "Students will be able to make meaningful inferences and decisions by analyzing and reporting with the given data.",
+          "Students will be able to retrieve required data from simple and complex tables using functions and tools.",
+          "Students will be able to make predictions and estimations about future cases using tools.",
+          "Students will be able to solve optimization problems with a linear programming approach by using Excel add-ins and practice financial functions for both calculation and decision making.",
+          "Students will be able to apply their understanding of an algorithmic structure by generating and customizing VBA macro codes to conduct automated tasks.",
+          "Students will be able to work with the Python environment and use its instruments (modules) by applying basic programming concepts."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MAN 101",
+        "fetchedAt": "2026-12-14T21:31:01.936Z"
+      }
+    },
+    "fetched": ["1","4"]
+  },
+  "MAN 211": {
+    "sections": {"1":"6f6fedb05a","2":"6f6fedb05a"},
+    "variants": {
+      "6f6fedb05a": {
+        "coordinator": "Gözde Esen",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm #1","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm #2","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":30},
+          {"type":"Homework","label":"Homeworks","count":11,"weight":16},
+          {"type":"Quiz","label":"Quizzes","count":3,"weight":6},
+          {"type":"Essay","label":"Guest Speaker Reflection Paper","count":1,"weight":3}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction & Chapter 1: Accounting in Business: Importance & Aims & Users",
+          "Chapter 1 (cont. ) - Accounting in Business: Principles & Assumptions & The Fundamental Accounting Equation",
+          "Chapter 2 - Accounting for Business Transactions: The Accounting Process and Effects of Transactions",
+          "Chapter 3 - Adjusting Accounts for Financial Statements",
+          "Chapter 3 (cont.) - Adjusting Accounts for Financial Statements: Understanding and Interpreting the Balance Sheet and Income Statement",
+          "Chapter 4 - Account for Merchandising Operations: Purchasing Transactions",
+          "Chapter 4 (cont.) - Account for Merchandising Operations: Sales Transactions & Preparing Multi-step Income Statement",
+          "Chapter 5 - Inventories and Cost of Sales",
+          "Chapter 7 - Current Assets: Accounting for Receivables",
+          "Chapter 8 - Accounting for Long-Term Assets",
+          "Chapter 8 (cont.) - Accounting for Long-Term Assets: Depreciation and the Reporting of Long-Term Assets",
+          "Chapter 9 & 10 - Accounting for Current & Long-Term Liabilities",
+          "Chapter 12 - Cash Flow Statement: Understanding and Interpreting",
+          "Chapter 13 - Financial Statement Analysis"
+        ],
+        "textbooks": ["Required - Textbook: Financial and Managerial Accounting, Wild, 2025, McGraw-Hill (Connect)"],
+        "outcomes": [
+          "Students will be able to list, define and explain the purpose of basic financial statements.",
+          "Students will be able to list and define the most current Generally Accepted Accounting Principles.",
+          "Students will be able to recognize Professional Code ofEthical Standards for accountants in Turkey and on the International Level.",
+          "Students will be able to identify major asset, liability, equity, revenue and expense items and explain how they are accounted for in the financial statments.",
+          "Students will be able to infer, deduce and recognize some assumptions for analyzing business transactions and selecting the appropriate accounts for recording them in the accounting books.",
+          "Students will be able to perform book keeping and prepare basic financial statements; classified balance sheet, income statement and cash flow statement.",
+          "Students will be able to calculate basic financial ratios (current and quick ratios; inventory, accounts receivable and accounts payable turnover ratios; net working capital; gross margin).",
+          "Students will be able to define retained earnings concept.",
+          "Students will be able to recognize some tax issues (corporate tax and Value Added Tax).",
+          "Students will be able to calculate the cost of inventory through inventory costing methods; FIFO, LIFO and Weighted Average methods.",
+          "Students will be able to calculate depreciation expense for property, plant and equipment account."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:01.544Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 213": {
+    "sections": {"1":"dd1a73d3db","2":"dd1a73d3db","3":"dd1a73d3db"},
+    "variants": {
+      "dd1a73d3db": {
+        "coordinator": "Banu Sultanoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introducing Financial Statements",
+          "Generally Accepted Accounting Principles (GAAP) and the Fundamental Accounting Equation",
+          "Bookkeeping System: Journalizing, Adjusting, Posting to T-Accounts in the Accounting Cycle",
+          "Completing the Accounting Cycle and Preparing Financial Statements and Application of Full Accounting Cycle Using Spreadsheets",
+          "Inventory Purchases and Sales of a Merchandising Company Using Perpetual Inventory System",
+          "Cost Of Goods Sold And Financial Statements of Merchandising Corporations",
+          "Reporting And Analyzing Inventory Under IFRS (Calculating the Value of Inventory Based on LCNRV Method and Cost of Goods Sold Through Inventory Costing Methods; Specific Identification Method, FIFO and Weighted Average)",
+          "Inventory Errors and Calculating Inventory Related Financial Ratios",
+          "Reporting Current and Non-Current Assets",
+          "Analyzing Current and Non-Current Assets",
+          "Reporting Current and Long-Term Liabilities",
+          "Analyzing Current and Long-Term Liabilities",
+          "Preparing Cash Flow Statement",
+          "Preparing and Analyzing Cash Flow Statement"
+        ],
+        "textbooks": ["Required - Textbook: Financial Accounting Information for Decisions , John J. Wild., 2021-10th Ed., McGraw Hill (Connect)"],
+        "outcomes": [
+          "List, define and explain the purpose, of basic financial statements",
+          "List and define the most current Generally Accepted Accounting Principles",
+          "Recognize Professional Code of Ethical Standards for accountants in Turkey and at the International Level",
+          "Identify major asset, liability, equity, revenue and expense items and explain how they are accounted for in the financial statements",
+          "Infer, deduce and recognize some assumptions for analyzing business transactions and selecting the appropriate accounts for recording them in the accounting books",
+          "Perform book keeping and prepare basic financial statements; classified balance sheet, income statement and cash flow statement",
+          "Apply the full accounting cycle by using spreadsheets: Enter (journalize) accounting transactions, post to T-accounts, prepare unadjusted and adjusted trial balances, prepare income statement and balance sheet through Excel",
+          "Prepare cash flow statement",
+          "Calculate basic financial ratios (current and quick ratios; inventory, accounts recievable and accounts payable turnover ratios; net working capital; gross margin)",
+          "Define retained earnings concept",
+          "Recognize some tax issues (corporate tax and Value Added Tax)",
+          "Calculate the value of inventory through inventory valuation methods; FIFO and Weighted Average methods",
+          "Calculate depreciation expense for property, plant and equipment account",
+          "Prepare a short business memo"
+        ],
+        "ectsWorkloadTotal": 201,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:03.140Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
   "MAN 525": {
     "sections": {"1":"815cedd39f"},
     "variants": {
@@ -42,6 +244,44 @@
     },
     "fetched": ["1"]
   },
+  "MAN 590": {
+    "sections": {"1":"0ab0fc528d"},
+    "variants": {
+      "0ab0fc528d": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Performance","label":"Attendance, Participation and Presentation","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions"
+        ],
+        "textbooks": ["Recommended - Lecture Notes: Presentation Power Point slides"],
+        "outcomes": [
+          "1.Students will be able to improve ongoing research activities by actively participating in research seminars.",
+          "2.Students will be able to critically evaluate others’ scholarly research.",
+          "3.Students will be able to develop academic research presentation skills."
+        ],
+        "ectsWorkloadTotal": 90,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:02.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MAN 592": {
     "sections": {"1":"d6716e8ae9"},
     "variants": {
@@ -80,6 +320,85 @@
         "ectsWorkloadTotal": 147,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:07:25.268Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 593": {
+    "sections": {"1":"4f7756ba5b"},
+    "variants": {
+      "4f7756ba5b": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Journal Submission","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Literature Review",
+          "Literature Review",
+          "Literature Review",
+          "Literature Review",
+          "Literature Review",
+          "Research Design",
+          "Research Design",
+          "Research Design",
+          "Data Collection and Analysis",
+          "Data Collection and Analysis",
+          "Data Collection and Analysis",
+          "Report/Manuscript Writing",
+          "Report/Manuscript Writing",
+          "Report/Manuscript Writing"
+        ],
+        "textbooks": ["Recommended - Reading: Journal articles"],
+        "outcomes": [
+          "1.Students will be able to develop an understanding and appreciation for academic paper writing process.",
+          "2.Students will be able to submit a manuscript to a quality journal (experience the manuscript submission process)."
+        ],
+        "ectsWorkloadTotal": 90,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:03.532Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 599": {
+    "sections": {"1":"4f1c27b53a"},
+    "variants": {
+      "4f1c27b53a": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress",
+          "Thesis Progress"
+        ],
+        "textbooks": ["Recommended - Reading: Journal articles"],
+        "outcomes": [
+          "1.have extensive knowledge on recent business problems.",
+          "2.define research questions; develop innovative ideas and methods for their solutions.",
+          "3.design and conduct rigorous research; address emerging problems during this process.",
+          "4.have the ability to communicate in oral and written forms effectively.",
+          "5.have awareness of social and environmental consequences of business decisions.",
+          "6.have an understanding of ethical responsibility in all professional activities."
+        ],
+        "ectsWorkloadTotal": 2070,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:03.938Z"
       }
     },
     "fetched": ["1"]
@@ -177,6 +496,88 @@
         "ectsWorkloadTotal": 156,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:07:26.069Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 690": {
+    "sections": {"1":"ab3b1ebad9"},
+    "variants": {
+      "ab3b1ebad9": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Performance","label":"Attendance, participation, presentation","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions",
+          "Student Seminar Presentations and Discussions"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "1. Students will be able to improve ongoing research activities by actively participating in research seminars.",
+          "2.Students will be able to critically evaluate others' scholarly research.",
+          "3.Students will be able to develop academic research presentation skills."
+        ],
+        "ectsWorkloadTotal": 90,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:04.333Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 699": {
+    "sections": {"1":"dbd22b678b"},
+    "variants": {
+      "dbd22b678b": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress",
+          "Dissertation Progress"
+        ],
+        "textbooks": ["Recommended - Reading: Journal articles"],
+        "outcomes": [
+          "1.have advanced knowledge in the specialization area (e.g. Marketing, Finance, Decision Science and Operations Management) and ability to apply this knowledge.",
+          "2.define research problems; have advanced knowledge and skills to conduct a comprehensive study to develop a scientific solution to those research problems.",
+          "3.conduct research independently.",
+          "4.contribute to scientific literature by disseminating research outcomes in prestigious national and international academic journals and conferences.",
+          "5.have awareness of social impact of scientific research and development, and use expertise responsibly and ethically for the well being of the society.",
+          "6.communicate effectively in oral and written forms."
+        ],
+        "ectsWorkloadTotal": 4980,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:04.734Z"
       }
     },
     "fetched": ["1"]

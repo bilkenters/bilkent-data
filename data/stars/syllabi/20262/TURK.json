@@ -1,0 +1,78 @@
+{
+  "TURK 101": {
+    "sections": {"100":"66a3218e71"},
+    "variants": {
+      "66a3218e71": {
+        "coordinator": "Seda Uyanık Tanrıverdi",
+        "assessments": [],
+        "fzText": "İki yazının ve iki ara sınavın her biri için asgari %50 başarı sağlanmalıdır.",
+        "weekly": [
+          "İzlencenin tanıtılması, dersin yükümlülüklerinin açıklanması",
+          "Kitapların incelenmesi ve kültür / sanat etkinliklerinin araştırılması. Web sayfasında yer alan yaratıcı yazmaya yönelik ders içeriğin incelenmesi",
+          "Birinci yazının öğrenci tarafından sisteme yüklenmesi",
+          "Birinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "Birinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "Ara sınav materyallerinin incelenmesi",
+          "Birinci ara sınav",
+          "Birinci ara sınavın değerlendirilmesi",
+          "İkinci yazının sisteme yüklenmesi",
+          "İkinci yazının sisteme yüklenmesi",
+          "İkinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "İkinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "İkinci ara sınav",
+          "İkinci ara sınavın değerlendirilmesi"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Düşünsel/edebî metinlere ve kültür/sanat etkinliklerine yönelik izlenimlerini aktardığı yaratıcı ve özgün metinler üretir.",
+          "Bir eserden ve kültür/sanat etkinliğinden yola çıkarak kendi duygu, görüş ve düşüncelerini belirtir.",
+          "Yaşamı boyunca kullanabileceği, dil bilgisi kurallarına uygun ve etkili yazı yazma becerisini güçlendirir.",
+          "Ele aldığı konuyu belli bir anlatım çerçevesi içerisinde ve bütünlüklü bir şekilde ortaya koyar.",
+          "Okuduğu kitapları ve katıldığı etkinlikleri kendi gözlem gücü ile birleştirerek yorumlar."
+        ],
+        "ectsWorkloadTotal": 102,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:47.537Z"
+      }
+    },
+    "fetched": ["100"]
+  },
+  "TURK 102": {
+    "sections": {"100":"5a27b103d7"},
+    "variants": {
+      "5a27b103d7": {
+        "coordinator": "Seda Uyanık Tanrıverdi",
+        "assessments": [],
+        "fzText": "İki yazının ve iki ara sınavın her biri için asgari %50 başarı sağlanmalıdır.",
+        "weekly": [
+          "İzlencenin tanıtılması, dersin yükümlülüklerinin açıklanması",
+          "Kitap listelerinin gözden geçirilmesi. Web sayfamızda yer alan eleştirel yazı yazmaya yönelik ders içeriğinin incelenmesi",
+          "Birinci yazının öğrenci tarafından sisteme yüklenmesi",
+          "Birinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "Birinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "Ara sınav materyallerinin incelenmesi",
+          "Birinci ara sınav",
+          "Birinci ara sınavın değerlendirilmesi",
+          "İkinci yazının sisteme yüklenmesi",
+          "İkinci yazının sisteme yüklenmesi",
+          "İkinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "İkinci yazıya öğretim görevlisi tarafından geri bildirim sunulması",
+          "İkinci ara sınav",
+          "İkinci ara sınavın değerlendirilmesi"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analitik ve eleştirel bir bakışla eserleri değerlendirir.",
+          "Metin merkezli çözümleme ve yorum yapma becerisini geliştirir.",
+          "Birincil ve ikincil kaynakları ilişkilendirerek tutarlı bir akademik argüman üretir.",
+          "Ele aldığı konuyu belli bir anlatım çerçevesi içerisinde ve bütünlüklü bir şekilde ortaya koyar.",
+          "Yaşamı boyunca kullanabileceği, dil bilgisi kurallarına uygun ve etkili yazı yazma becerisini güçlendirir."
+        ],
+        "ectsWorkloadTotal": 102,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:47.935Z"
+      }
+    },
+    "fetched": ["100"]
+  }
+}

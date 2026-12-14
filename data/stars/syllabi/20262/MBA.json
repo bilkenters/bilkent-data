@@ -266,6 +266,55 @@
     },
     "fetched": ["1"]
   },
+  "MBA 604": {
+    "sections": {"1":"1f56979188"},
+    "variants": {
+      "1f56979188": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Project","label":"Final Project","count":1,"weight":20},
+          {"type":"Homework","label":"","count":3,"weight":15},
+          {"type":"Quiz","label":"","count":5,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Auditing and Assurance: Auditing objectives; assurance services; types of audits; the role of auditing in business; professional ethics, independence, and managerial relevance.",
+          "Corporate Governance, Risk Management, Internal Auditing: Board oversight; audit committees; enterprise risk management; internal versus external auditing; the IIA Three Lines Model.",
+          "Professional and Regulatory Framework of Auditing: International Standards on Auditing (ISAs); auditor responsibilities; professional skepticism and judgement; engagement acceptance; audit quality; ethical and regulatory requirements.",
+          "Internal Control Systems: COSO Internal Control Framework; control objectives; preventive and detective controls; control design and implementation; monitoring; control limitations.",
+          "Audit Risk, Materiality, and Risk Assessment: Inherent, control, and detection risk; materiality; risks of material misstatement; significant risks; risk assessment procedures.",
+          "Audit Planning and Strategy: Understanding the entity and its environment; audit engagement planning; overall audit strategy; audit programs; resource allocation and documentation.",
+          "Audit evidence and procedures: Sufficiency and appropriateness of evidence; inspection, inquiry, confirmation, observation, recalculation, analytical procedures, and auditing sampling.",
+          "Midterm Examination: Assessment of concepts, frameworks, and applications covered in weeks 1-7.",
+          "Auditing Business Processes and Fraud Risks: Revenue, purchases, inventory, payroll, and financial reporting; transaction-cycle risks; key controls; fraud indicators; management override.",
+          "Audit completion, reporting and communication: Evaluation of misstatements and audit findings; audit opinions; key audit matters; management letters; communication with those charged with governance.",
+          "Digital Transformation and IT Auditing: Digital audit environments; IT general controls; automated application controls; ERP Systems; cybersecurity; technology-related risks and assurance.",
+          "Audit Analytics: Continuous Auditing, AI, and Emerging Issues: Data Analytics; exception testing; continuous auditing and monitoring; process mining; AI and machine learning; sustainability assurance; integrated audit case.",
+          "Student Project Presentations I : Group presentations; discussion of organizational risks, controls, audit-related recommendations; peer and instructor feedback.",
+          "Student Project Presentations II and Course Synthesis: Remaining project presentations; integrated discussion of course concepts; managerial implications; course reflections."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Auditing and Assurance Services: An Integrated Approach (18th Global Ed.), Arens,A.S., Elder,R.SJ., Beasley,M.S., & Hogan,C.E., 2024, Pearson",
+          "Recommended - Lecture Notes:",
+          "Recommended - Reading:"
+        ],
+        "outcomes": [
+          "Being able to explain the objectives, scope, and fundamental principles of auditing and assurance services, including ethical requirements, independence, and professional responsibilities.",
+          "Being able to analyze the relationship among corporate governance, enterprise risk management, internal auditing, external auditing, and internal control systems.",
+          "Being able to interpret audit risk, materiality, risk assessment, audit planning decisions, and the relevance and reliability of audit evidence.",
+          "Being able to identify significant risks and control weaknesses in major business processes and recognize fraud indicators, audit findings, and the implications of different audit opinions.",
+          "Being able to evaluate the implications of information technology controls, data analytics, continuous auditing, process mining, and artificial intelligence for audit effectiveness and organizational risk",
+          "Being able to develop and communicate practical, evidence-based recommendations using integrated audit cases or organizational projects."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:10.341Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MBA 643": {
     "sections": {"1":"d84c115ec0"},
     "variants": {

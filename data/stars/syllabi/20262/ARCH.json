@@ -1,0 +1,529 @@
+{
+  "ARCH 202": {
+    "sections": {"5":"2d61d74c60"},
+    "variants": {
+      "2d61d74c60": {
+        "coordinator": "Segah Sak",
+        "assessments": [
+          {"type":"Project","label":"Warm up Project","count":1,"weight":10},
+          {"type":"Project","label":"Pin-up","count":1,"weight":10},
+          {"type":"Project","label":"Prejury","count":1,"weight":15},
+          {"type":"Project","label":"Final Jury","count":1,"weight":45},
+          {"type":"In-class participation","label":"Attendance, participation, research, site analysis & planning","count":1,"weight":20}
+        ],
+        "fzText": "Students need to attend at least %80 of the studio hours; submit Project Part I and attend the Pre Jury.",
+        "weekly": [
+          "Introduction to the studio, Introduction to the warm-up project, Lecture on Urban Concepts, works on the warm-up project (1)",
+          "Works and critiques on the warm up project (1), Project 1 - submission and pin up (group) / Term Project Announcement",
+          "Term project - research and site analysis critiques, Term project - case analysis pin-up (group), site visit",
+          "Term project - research and site analysis critiques, Submission of class model and site analysis pin-up (group)",
+          "Critiques on the site plan & concept design (individual), Critiques on the site plan & concept design (individual)",
+          "Critiques on the site plan & concept design (individual)",
+          "Site plan & concept design pin-up, Critiques of term project / Lecture on Structure and Midterm Assignment",
+          "Critiques of term project",
+          "Midterm submission & discussions",
+          "Critiques of term project",
+          "Pre-Jury 1",
+          "Critiques and further works",
+          "Critiques and further works",
+          "In-class presentations for the final jury, Final discussions and critiques"
+        ],
+        "textbooks": [],
+        "outcomes": ["Analyze urban-level inputs to architectural design","Create solutions to complex architectural problems in urban context","Demonstrate proficiency in architectural representations"],
+        "ectsWorkloadTotal": 260,
+        "prerequisiteText": "ARCH 201",
+        "fetchedAt": "2026-12-14T21:29:25.589Z"
+      }
+    },
+    "fetched": ["5"]
+  },
+  "ARCH 231": {
+    "sections": {"1":"95bf0f7359","2":"95bf0f7359"},
+    "variants": {
+      "95bf0f7359": {
+        "coordinator": "Aysu Berk Haznedaroğlu",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final Exam","label":"","count":1,"weight":40},
+          {"type":"Project / Report","label":"","count":1,"weight":15},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Minimum attendence: 70% of the overall course hours.",
+        "weekly": [
+          "Introduction / Force / Stress",
+          "Loads / Equilibrium / FBD",
+          "Retaining Walls",
+          "Trusses",
+          "Cables",
+          "Arches / Midterm",
+          "Strength of Materials",
+          "Center of Gravity & Centroid",
+          "Moment of Inertia",
+          "Shear and Bending Diagrams",
+          "Bending Stresses",
+          "Shear Stresses",
+          "Revision / Project Evaluation",
+          "Final Evaluations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Statics and Strength of Materials For Architecture and Building Construction, Onouye B. and Kane K., 2013, Prentice Hall",
+          "Reference - Textbook: The Structural Basis of Architecture, Sandaker B.N. , Eggen A.P. , Cruvellier M.R., 2011, Routledge",
+          "Reference - Textbook: Structures, Schodek D.L., 2008, Prentice Hall"
+        ],
+        "outcomes": [
+          "Recognize, define and distinguish the basic terminologies of statics and their applications in building design",
+          "Statically analyze simple column/beam systems under the given loads and interpret the building behavior with respect to these analyses",
+          "Draw shear-moment diagram for simple structural systems and use these diagrams in the related architectural design",
+          "Design a small-scale structural project by calculating the stresses generated under the relevant loading conditions, then construct a model structure to test the behavior."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "MATH 101 or MATH 105",
+        "fetchedAt": "2026-12-14T21:29:26.195Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 252": {
+    "sections": {"1":"7dacea86a4","2":"7dacea86a4"},
+    "variants": {
+      "7dacea86a4": {
+        "coordinator": "Özge Selen Duran",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Final:Open-book","label":"","count":1,"weight":30},
+          {"type":"Lab work","label":"","count":1,"weight":25}
+        ],
+        "fzText": "70% attendance, and submission of midterm drawing assignment.",
+        "weekly": [
+          "Introduction to Construction 252/ Building and the Environment , Site analysis",
+          "Building and the environment",
+          "Building Systems and Structure",
+          "Excavation & Foundation Systems",
+          "Codes & Regulations",
+          "Components and Materials",
+          "Technical Trip",
+          "Floor Systems",
+          "No Class- Spr break",
+          "Wall systems / Midterm Exam",
+          "Stairs & Stairways",
+          "Roof Systems",
+          "Moisture and Thermal Protection",
+          "Fenestration"
+        ],
+        "textbooks": [
+          "Required textbook - Textbook: Building Construction Illustrated, Ching, Francis and Adams, Cassandra, 5th ed., John Wiley & Sons Inc.",
+          "Recommended - Textbook: MATERIALS FOR ARCHITECTS AND BUILDERS, ARTHUR LYONS, 5th ed., Routledge",
+          "Recommended - Textbook: Building Construction: Principals, Materials and Systems, Mehta, Madan, Scarborough, Walter & Armpriest, Diane, 2nd, ISBN-10: 0132148692",
+          "Recommended - Textbook: Concrete Construction Handbook, ed. by Wadell, Joseph and Dobrowolski, Joseph, 2nd ed., McGraw Hill Higher Education"
+        ],
+        "outcomes": ["Analyze, evaluate, and select structural and construction systems","Incorporate material systems & construction into a building design","Communicate assembly and construction through graphic means"],
+        "ectsWorkloadTotal": 191,
+        "prerequisiteText": "ARCH 251",
+        "fetchedAt": "2026-12-14T21:29:25.952Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 302": {
+    "sections": {"5":"e0f6c56ee2"},
+    "variants": {
+      "e0f6c56ee2": {
+        "coordinator": "Özge Selen Duran",
+        "assessments": [
+          {"type":"Performance","label":"In class Attendence, Participation, General Design Studies & Design Development","count":1,"weight":20},
+          {"type":"Presentation II","label":"Detailed Site Plan","count":1,"weight":15},
+          {"type":"Presentations","label":"Building Development Check","count":1,"weight":15},
+          {"type":"Project","label":"PREJURY","count":1,"weight":20},
+          {"type":"Final Juri","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Mandatory attendance 80% of total studio hours. Moreover an active, responsible interaction and a consistent commitment to the class is also expected and it will be evaluated together with your attendance, as another component of the Participation, classwork, presentations and design studies progress grade are all evaluated in %20",
+        "weekly": [
+          "Introduction. Research Work assigned. Independent study and research work on different features of the selected site (Group work)",
+          "Studio Work, Charette and Individual report Presentation",
+          "Guidelines for Site Plan (Group work)",
+          "Studio work. Assignment II due: Detailed Site Plan studies",
+          "Detailed Site Plan Presentation (group work)",
+          "Studio work , Selected Building Development studies and critics Focus on material, environmental and architectural systems ( Indıvıdual work)",
+          "Studio work , Selected Building Development studies and critics Focus on material, environmental and architectural systems",
+          "Studio work , Selected Building Development Presentations",
+          "Studio work , Final Building Development studies and critics Focus on environmental systems (Individual work)",
+          "Studio work , Final Building Development studies and critics Focus on environmental systems (Individual work)",
+          "Studio work , Final Building Development Presentations / Pre Jury",
+          "Studio work + critics on Final Building Design",
+          "Studio work + critics on Final Building Design",
+          "Final Jury"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop a complex architectural framework able to manage many issues including individual architectural interventions, infrastructure strategies, urban planning, brownfield adaptive re-use",
+          "Demonstrate to handle design solutions with multidisciplinary views",
+          "Appreciate the importance of multi-task and multi-scale approaches to organize local architectural solutions to general urban problems"
+        ],
+        "ectsWorkloadTotal": 260,
+        "prerequisiteText": "ARCH 301",
+        "fetchedAt": "2026-12-14T21:29:26.341Z"
+      }
+    },
+    "fetched": ["5"]
+  },
+  "ARCH 332": {
+    "sections": {"1":"45d656a2e6","2":"45d656a2e6"},
+    "variants": {
+      "45d656a2e6": {
+        "coordinator": "Aysu Berk Haznedaroğlu",
+        "assessments": [
+          {"type":"Final","label":"","count":1,"weight":40},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Project","label":"","count":1,"weight":15},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Minimum requirement to qualify for the final exam: 70% of attendance",
+        "weekly": [
+          "Introduction to Reinforced Concrete",
+          "Introduction to Reinforced Concrete",
+          "Reinforced Concrete Axial Members",
+          "Reinforced Concrete Axial Members",
+          "Reinforced Concrete Beams: Flexure",
+          "Reinforced Concrete Beams: Flexure",
+          "Reinforced Concrete Beams: Shear",
+          "Reinforced Concrete Beams: Shear",
+          "Reinforced Concrete Columns under Axial load & Bending",
+          "Reinforced Concrete Columns under Axial load & Bending",
+          "Pre-stressed Concrete Concepts: Pre-tensioning and Post-tensioning",
+          "Earthquake Resistant Design Principles",
+          "Revision",
+          "Jury Week"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Define and describe the properties of reinforced concrete.",
+          "Analyze and design simple reinforced concrete systems",
+          "Define and analyze the structural behavior of post-tensioned and pre-tensioned structural systems",
+          "Distinguish the importance of earthquake design and the application in structural design",
+          "Design and analyze a small-scale RC beam and then construct a model structure to test the behavior."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "ARCH 331",
+        "fetchedAt": "2026-12-14T21:29:26.746Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 342": {
+    "sections": {"1":"54dcc11da9","2":"54dcc11da9"},
+    "variants": {
+      "54dcc11da9": {
+        "coordinator": "Özge Selen Duran",
+        "assessments": [
+          {"type":"In-class attendance","label":"Attendance&Participation","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Report/paper/presentation","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":15},
+          {"type":"Midterm","label":"Midterm Project","count":1,"weight":10},
+          {"type":"Final","label":"Final Project","count":1,"weight":15},
+          {"type":"Final","label":"Final Exam","count":1,"weight":20}
+        ],
+        "fzText": "Minimum 70 % attendance to all Lectures. If the student's attendance is less than 70% or their midterm exam grade is less than a 50/100, the instructor retains the right to decide whether they can take the final exam. All assignments except final project must be submitted prior to exam date.",
+        "weekly": [
+          "Introduction, Passive systems Sustainability & Site Layout Design Strategies",
+          "Passive Environmental Systems Natural & Artificial Light in Architecture",
+          "Lighting Design",
+          "Electrical Services; Electrical systems; supply, generation, distribution, Electrical plans",
+          "Solar Shading; Solar shading and screening; glazing systems",
+          "Passive heating & cooling methods :",
+          "HVAC Systems and Air Quality;",
+          "Air Distribution & Air Quality; Ducting and ceiling systems; Ventilation systems; Indoor Air Quality (IAQ)",
+          "Water Management",
+          "Fire Safety & Planning",
+          "Accessibility",
+          "Waste Management",
+          "Critics",
+          "Presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Sun, Wind & Light: Architectural Design Strategies, G. Z. Brown, Mark DeKay , 3rd ed. 2014, John Wiley & Sons.",
+          "Recommended - Reading: Mechanical and Electrical Equipment for buildings. , Stein, Benjamin and Reynolds, John S. , 8th Ed.,1992. , John Wiley & Sons Inc.",
+          "Recommended - Reading: Architectural Interior Systems: Lighting, Acoustics, Airconditioning, Flynn, Kremers, Arthur, Gary, 3rd Ed.,1992, Van Nostrand Reinhold",
+          "Recommended - Reading: Architectural Design: Integration of structural and environmental systems. , Bovil, Carl, 1991, Van Nostrand Reinhold",
+          "Recommended - Textbook: • Architectural Lighting (2nd Edition): McGraw Hill, Paperback – 2002 by M. David Egan",
+          "Recommended - Textbook: The Architecture of Light. A Textbook of Procedures and Practices for the Architect. , Sage Russell, Publisher Conceptnine (2012)"
+        ],
+        "outcomes": ["Analyze, evaluate, and assess building enviroments","Integration of passive and mechanical system design","Integration of safety, construction, efficiency of environmental system"],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:27.944Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ARCH 402": {
+    "sections": {"5":"c792032f46"},
+    "variants": {
+      "c792032f46": {
+        "coordinator": "Yiğit Acar",
+        "assessments": [
+          {"type":"Project","label":"Interim Review 1","count":1,"weight":15},
+          {"type":"Project","label":"Interim Review 2","count":1,"weight":15},
+          {"type":"Project","label":"Pre-jury","count":1,"weight":20},
+          {"type":"Project","label":"Final Jury","count":1,"weight":45},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Problem Definition",
+          "Problem Definition",
+          "Development of Design Strategies",
+          "Development of Design Strategies",
+          "Review 1: Problem Definition and Design Strategies",
+          "Development of Design Proposals",
+          "Development of Design Proposals",
+          "Development of Design Proposals",
+          "Development of Design Proposals",
+          "Review 2: Design Proposals",
+          "Critiques and Discussions on the Graduation Project",
+          "Critiques and Discussions on the Graduation Project",
+          "Specific Presentations of the Graduation Project for the Final Jury",
+          "Review 3: Detailed Proposals"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze and solve extensive design problems in detail, able to design multifunctional buildings",
+          "Able to produce and present design solutions in detailed production documents and drawings",
+          "Able to work in collaboration with different disciplines",
+          "Produce design solutions with respect to the urban context, integrating the design to the urban environment physically and socially",
+          "Produce sustainable contributions to the built environment"
+        ],
+        "ectsWorkloadTotal": 260,
+        "prerequisiteText": "ARCH 401",
+        "fetchedAt": "2026-12-14T21:29:27.546Z"
+      }
+    },
+    "fetched": ["5"]
+  },
+  "ARCH 411": {
+    "sections": {"1":"24b238966d"},
+    "variants": {
+      "24b238966d": {
+        "coordinator": "Ayşe Henry",
+        "assessments": [
+          {"type":"Short essay","label":"Assignment","count":1,"weight":10},
+          {"type":"Short essay","label":"Assignment","count":1,"weight":10},
+          {"type":"Research essay","label":"Final Paper","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Open-book","label":"Final","count":1,"weight":35},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Absences for 30% or more of classes will automatically result in a failing grade, unless the student presents an acceptable justification for unavoidable situations such as health problems. The students should submit all the assignments and the final paper, and participate in the midterm and final exams in order to pass.",
+        "weekly": [
+          "Introduction",
+          "Conservation of architectural heritage: An introduction to theory, principles and terminology.",
+          "The Charters in a Larger Context and the Concept of Value",
+          "Discussion: Venice Resolutions and Burra Charter",
+          "International organizations and their role",
+          "Heritage Management/ Heritage Interpretation; Assignment 1 Submission",
+          "The concept of \"layers\" and Multi-layered Historical Towns",
+          "Conservation in and for archaeological sites",
+          "Review and Midterm Exam",
+          "Architectural conservation in Turkey: A brief history",
+          "Conservation in Turkey: Legal issues and administrative concerns",
+          "Conservation and urban context from a sociopolitical perspective: Current issues and discussions",
+          "A new life? Issues concerning reuse. Design in conjunction with historic environments: Approaches and discussions; Assignment 2 Submission",
+          "Support, funding and conflicts: a discussion on economics and ethics; Research Paper submission"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify and evaluate the problematic issues in the protection of the historical environment and the critical sides of conservation policies",
+          "Demonstrate knowledge of past and contemporary issues in the theory and practice of restoration",
+          "Demonstrate skills of research and observation through analyses and criticism of different case studies"
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:28.343Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 418": {
+    "sections": {"1":"2833f625fe"},
+    "variants": {
+      "2833f625fe": {
+        "coordinator": "Özge Selen Duran",
+        "assessments": [],
+        "fzText": "Attendance is recorded in every class. Please make sure to sign the provided attendance sheets. It is a Faculty wide policy to fail anybody who misses 20% or more of class hours. In other words students who do not qualify the minimum attendance may have an FZ grade. Minimum requirement to qualify for the final exam has been determined as 70% of attendance throughout the whole semester and a passing grade from mid term exam. In other words students who do not qualify these situations may have an FZ grade.",
+        "weekly": [
+          "Introduction to ARCH 418 Seminar 01 / Roadmap Seminar 02 / Pre-project stages & Project stages",
+          "Discussion 01 _WHO & WHAT / Discussion 02 _HOW & WHEN",
+          "Workshop 1 (1/3) / Guest Lecture 1",
+          "Presentations ASS 1",
+          "Workshop 1 ( 2/3 & 3/3)",
+          "Debates",
+          "Debates / Guest Lecture 2",
+          "Guest Lecture 3 /MIDTERM EXAM",
+          "NO CLASS_",
+          "GEUST LECTURE 4",
+          "GUEST LECTURE 5",
+          "Workshop 02 (1/2) / PORTFOLIO & CV CRITICS",
+          "workshop 02 (2/2) / guest lecture 6",
+          "critics for final project"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate understanding of professional administration of architectural design projects",
+          "Demonstrate understanding of rights and responsibilities of architects and clients",
+          "Able to develop professional contracts",
+          "Show commitment to professional ethics",
+          "Have knowledge about principles, laws, regulations and standards related to the field",
+          "Evaluate current knowledge in the field with a critical and dialectical approach; use existing knowledge, understanding and skills with a professional approach required by the discipline, in the light of ethical principles, professional codes of conduct, criteria, and standards by considering possible social, environmental and ethical consequences according to legislative frameworks"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:28.740Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 465": {
+    "sections": {"1":"532cd19253"},
+    "variants": {
+      "532cd19253": {
+        "coordinator": "Giorgio Gasco",
+        "assessments": [
+          {"type":"Oral presentation","label":"Debate","count":1,"weight":5},
+          {"type":"Homework","label":"Take home assignments","count":3,"weight":30},
+          {"type":"Term project","label":"final assignment","count":1,"weight":35},
+          {"type":"Midterm","label":"In class quiz","count":1,"weight":20},
+          {"type":"Performance","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Aims and contents",
+          "Lecture 01: Ciam and Team X",
+          "Lecture 02: New Monumentality",
+          "Lecture 03: Autonomy of Architecture",
+          "Lecture 04: Post modern narratives",
+          "Lecture 05: Critical Regionalism",
+          "Lecture 06: Architecture of the Digital",
+          "Midterm Exam",
+          "In class discussion. Assignment 01",
+          "Assignment 01 Review",
+          "In class discussion. Assignment 02",
+          "Assignment 02 Review 1",
+          "Assignment 02 Review 2",
+          "Final review"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: A Critical History of Contemporary Architecture. 1960-2010, Haddad Elie and Rifkind David, 2014, Routledge",
+          "Recommended - Textbook: Modern Architecture, Alan Colquhoun, 2002, Oxford History of Art",
+          "Recommended - Textbook: Modern Architecture A Critical History, Kenneth Frampton, 1992, thames & hudson",
+          "Recommended - Reading: Architecture and Modernity, Hilde Heynen, 1999, Cambridge: MIT Press"
+        ],
+        "outcomes": [
+          "Analyze contemporary movements and theories in Western architecture from the turn of the twentieth century to the present",
+          "Demonstrate advanced critical thinking and communication skills examining prevailing theories and debates in architecture",
+          "Evaluate current issues in contemporary architecture recognizing key theories, buildings and architects"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:29.134Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 515": {
+    "sections": {"1":"447d0e66d8"},
+    "variants": {
+      "447d0e66d8": {
+        "coordinator": "Aysu Berk Haznedaroğlu",
+        "assessments": [
+          {"type":"Term Project","label":"","count":1,"weight":35},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Readings and Report Submission","label":"","count":5,"weight":25},
+          {"type":"Oral presentation","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and the overview of the course",
+          "Discussions on scientific databases; discussion on keywords and architectural technology topics",
+          "Recent trends in architectural technology research, identification of key topics, modules assigned; the topics may involve but not limited to the following; artificial lighting and color; green building certification programs; energy efficiency and user comfort; materials and sustainability; acoustical materials; soundscape; archaeoacoustics; sustainable façade design; intelligent facades...",
+          "Presentations and discussions of modules",
+          "Presentations and discussions of modules",
+          "Presentations and discussions of modules",
+          "Presentations and discussions of modules",
+          "Midterm",
+          "Research or review paper proposals",
+          "Research or review paper discussions",
+          "Research or review paper discussions",
+          "Research or review paper discussions",
+          "Final paper critiques",
+          "Final paper critiques"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to identify, critically evaluate and analyze design research problems",
+          "Able to find, use, assess, and document research materials",
+          "Develop design research studies, write proposals and reports"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:29.538Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 550": {
+    "sections": {"1":"37fb9acddf"},
+    "variants": {
+      "37fb9acddf": {
+        "coordinator": "Giorgio Gasco",
+        "assessments": [
+          {"type":"Performance","label":"","count":1,"weight":10},
+          {"type":"Presentations","label":"","count":3,"weight":15},
+          {"type":"Research essay","label":"","count":1,"weight":25},
+          {"type":"Research essay","label":"","count":2,"weight":25},
+          {"type":"Term project","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course and modules",
+          "Urban Exploration: City, Architecture, and Narrativity",
+          "Urban Exploration: City, Architecture, and Narrativity",
+          "Urban Exploration: City, Architecture, and Narrativity",
+          "Urban Exploration: City, Architecture, and Narrativity",
+          "Urban Exploration: City, Architecture, and Narrativity",
+          "Architectural Form and Structure",
+          "Architectural Form and Structure",
+          "Architecture and Memory of Space",
+          "Architecture and Memory of Space",
+          "Architecture and Design Management",
+          "Architecture and Design Management",
+          "Final Discussion",
+          "Epilogue"
+        ],
+        "textbooks": [
+          "Required - Reading: Architecture & Narrativity, Paul Ricoeur, 2016, Ricœur Studies, Vol 7, No 2 (2016), pp. 31-42",
+          "Required - Reading: Investigating urban transformations: GIS, map-elicitation and the role of the state in regeneration, Niamh Moore-Cherry, Veronica Crossa, Geraldine O’Donnell, 2015, Urban Studies, Vol 52, Issue 12, 2015",
+          "Required - Reading: Site-Writing The Architecture of Art Criticism, Jane Rendell, 2010, London: I.B. Tauris & Co",
+          "Required - Reading: Beyond mere illustration, Kamni Gill & others, 2021, Journal of Landscape Architecture, Volume 16, 2021 - Issue 1",
+          "Required - Reading: \"Las Meninas\", in The Order of Things, Michel Foucault, 1994, New York: Vintage Books",
+          "Required - Reading: \"Saint Jerome in his study\", in Species of Spaces and other pieces, Georges Perec, 1994, Penguin Books",
+          "Required - Reading: Arts of urban exploration, David Pinder, 2005, cultural geographies, Vol 12, Issue 4, 2005",
+          "Required - Reading: An attempt at exhausting a place in Paris, Georges Perec, 2010, Wakefield Press"
+        ],
+        "outcomes": [
+          "Able to comprehend the content and dynamics of current discussions on/of architecture",
+          "Demonstrate knowledge about how architectural issues are related to other disciplines' discourses",
+          "Able to analyze and discuss buildings and projects in relation to current issues in architectural discourse",
+          "Able to analyze and form own interpretations and comments on architectural issues, being able to communicate and discuss them"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:29.946Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

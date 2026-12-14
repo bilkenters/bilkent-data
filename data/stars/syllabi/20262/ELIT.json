@@ -1,0 +1,526 @@
+{
+  "ELIT 164": {
+    "sections": {"1":"6ceac7d4f2","2":"6ceac7d4f2"},
+    "variants": {
+      "6ceac7d4f2": {
+        "coordinator": "Jonathan Coleman Williams",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"Essay","label":"Short writing assignment","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm essay","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm exam","count":1,"weight":25},
+          {"type":"Final","label":"Final exam (in-person)","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "no class meetings (Week 1 begins on Thursday, and this is a Monday/Wednesday class)",
+          "Close reading",
+          "Close reading",
+          "Narrative and trauma",
+          "Narrative and trauma",
+          "Representation",
+          "Representation",
+          "Representation",
+          "Spring break",
+          "Culture and civilization",
+          "Culture and civilization",
+          "Culture and civilization",
+          "Culture and civilization",
+          "WEEKS 14-16: Subjectivity, affect, and the post-human"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students should be able to analyze a literary text on their own using critical concepts such as form, subjectivity, gender, etc.",
+          "Students should identify and respond to major debates in theory over topics such as subjectivity and form.",
+          "Students should be able to employ literary tems such as narrative, poetics, rhetoric, etc."
+        ],
+        "ectsWorkloadTotal": 151.8,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:53.539Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 230": {
+    "sections": {"1":"6b7ee23694","2":"6b7ee23694"},
+    "variants": {
+      "6b7ee23694": {
+        "coordinator": "Timothy Sean Wright",
+        "assessments": [
+          {"type":"Midterm","label":"Midtern I in class exam","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm II take home","count":1,"weight":25},
+          {"type":"Final","label":"Final: in classroom exam","count":1,"weight":30},
+          {"type":"In-class participation","label":"participation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course, terms and concepts. The Epistolary mode.",
+          "Week 2: Formal realism in fiction. Daniel Defoe's Robinson Crusoe (extracts)",
+          "Week 3: What is the Gothic? Horace Walpole: The Castle of Otranto (first half)",
+          "Week 4: Finish The Castle of Otranto",
+          "Week 5: Revise 17th and 18thc fictions, prepare for midterm. In-class Midterm exam I",
+          "Week 6: Social realism. Charles Dickens: Great Expectations (chapters 1-4)",
+          "Week 7: Great Expectations (chapters 5-8, additional extracts in class)",
+          "Week 8: multiple narrators: R. L. Stevenson: The Strange Case of Dr Jekyll and Mr Hyde (chapters 1-5)",
+          "Week 9: The Strange Case of Dr Jekyll and Mr Hyde (Chapters 6-10)",
+          "Week 10: Revise 19thc narrative fiction in-class Mid term exam II",
+          "Week 11: Modernist narrative fiction: Virginia Woolf essays and The Mark on the Wall",
+          "Week 12: Virginia Woolf \"Time Passes\" from To the Lighthouse.",
+          "Week 13: Postmodern narrative fiction: Jeanette Winterson The Passion (first 2 parts)",
+          "Week 14: Jeanette Winterson The Passion (last 2 parts)"
+        ],
+        "textbooks": [
+          "Required - Reading: . . . Robinson Crusoe [extracted parts], Daniel Defoe, 1719, [any edition]",
+          "Required - Reading: The Castle of Otranto, Horace Walpole, 1764, [any edition]",
+          "Required - Reading: Great Expectations [extracted parts], Charles Dickens, 1861, [any edition]",
+          "Required - Reading: The Strange Case of Dr Jekyll and Mr Hyde, Robert Louis Stevenson, 1886, [any edition]",
+          "Required - Reading: To the Lighthouse [extracted part], Virginia Woolf, 1927, [any edition]",
+          "Required - Reading: The Passion, Jeanette Winterson, 1987, [any edition]"
+        ],
+        "outcomes": [
+          "Student should be able to reflect on the history of the novel from its origins in the eighteenth century to its development in the twentieth- or twenty-first century.",
+          "display familiarity with the various forms and subgenres that constitute the English novel.",
+          "Students should be able to analyze novels on their own.",
+          "Students should be able to employ terminology such as plot, character, setting, point of view in discussing novels."
+        ],
+        "ectsWorkloadTotal": 142.8,
+        "prerequisiteText": "ELIT 139 or ELIT 164 or ELIT 222",
+        "fetchedAt": "2026-12-14T21:29:54.743Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ELIT 246": {
+    "sections": {"1":"07e928c5c5","2":"07e928c5c5","3":"07e928c5c5"},
+    "variants": {
+      "07e928c5c5": {
+        "coordinator": "Madeleine Erica Read",
+        "assessments": [],
+        "fzText": "To have obtained a weighted average of at least 50% in the evaluations up to that point.",
+        "weekly": [
+          "Course introduction. Introduction to drama from antiquity to the middle ages.",
+          "Theories of the theatre (1). The sixteenth century. Shakepeare. The Merchant of Venice, Act 1.",
+          "The Merchant of Venice, Acts 2-5.",
+          "The Merchant of Venice, the adaptation. The seventeenth century. Webster.",
+          "The Duchess of Malfi, Acts 1-3.",
+          "The Duchess of Malfi, Acts 4-5 and the adaptation.",
+          "Theories of drama (2). The eighteenth century. Sheridan. The Rivals, Act 1.",
+          "The Rivals, Acts 2-4.",
+          "The Rivals, Act 5 and the adaptation.",
+          "The nineteenth century. Shaw. Mrs. Warren's Profession, Acts 1-2.",
+          "Mrs. Warren's Profession, Acts 3-4 and the adaptation.",
+          "The twentieth century. Pinter.",
+          "Betrayal.",
+          "Betrayal, the adaptation."
+        ],
+        "textbooks": ["Required - Reading: Course pack, Andrea Selleri (compiler)","Recommended - Reading: Various documents uploaded on Moodle"],
+        "outcomes": [
+          "Recognize the conventions of drama and be familiar with the history of drama.",
+          "Analyse plays on their own.",
+          "Demonstrate an awareness of varying genres from the beginnings of English drama in the Middle Ages to the Renaissance and the Restoration, up to the latest experiments in performative art.",
+          "Develop techniques for analysing and interpreting works of literary drama",
+          "Recognize the relationship between performance and interpretation."
+        ],
+        "ectsWorkloadTotal": 142.8,
+        "prerequisiteText": "ELIT 139 or ELIT 164",
+        "fetchedAt": "2026-12-14T21:29:55.140Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ELIT 256": {
+    "sections": {"1":"4468b025b1","2":"4468b025b1"},
+    "variants": {
+      "4468b025b1": {
+        "coordinator": "Ivana Bicak",
+        "assessments": [
+          {"type":"Midterm","label":"In-class Midterm","count":1,"weight":20},
+          {"type":"In-class participation","label":"In-class Participation","count":1,"weight":30},
+          {"type":"Final:Take-home","label":"Final Project","count":1,"weight":50}
+        ],
+        "fzText": "In order to submit the final, you are required to have accumulated no more than eight hours of unexcused absences, and you should have earned a combined total of at least 40% on the previous work in the class. If you have not met these requirements, you cannot submit the final and your final course grade will be an FZ.",
+        "weekly": [
+          "Introduction to Civil War and Restoration Literature",
+          "Introduction to Civil War and Restoration Literature",
+          "John Wilmot, Earl of Rochester, ‘Against Constancy’ and ‘The Fall’",
+          "The Libertine",
+          "John Milton, selections from Paradise Lost, 10. 460–577",
+          "John Milton, selections from Paradise Lost, 10. 460–577",
+          "Introduction to Eighteenth-Century Literature",
+          "Nature Wild and Tame",
+          "Worlds of Beauty, Worlds of Crime",
+          "Laurence Sterne, selections from Life and Opinions of Tristram Shandy, Gentleman",
+          "Laurence Sterne, selections from Life and Opinions of Tristram Shandy, Gentleman",
+          "Barry Lyndon",
+          "Stings of Satire",
+          "Stings of Satire"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Understand how literature written between 1640 and 1789 responded to and shaped important historical events from the period.",
+          "Produce fine-grained and provocative close readings of literary texts from the period and situate those readings in relation both to the historical period and to literary criticism that focuses on the period.",
+          "Understand important literary phenomena from the seventeenth and eighteenth centuries, including the Miltonic epic, the rise of the novel, satire, wit, and spiritual biography and autobiography.",
+          "Understand how writers from the seventeenth and eighteenth centuries saw literary language as related to political change.",
+          "Understand the language that critics use to talk about the seventeenth and eighteenth centuries."
+        ],
+        "ectsWorkloadTotal": 142.8,
+        "prerequisiteText": "ELIT 139 or ELIT 164 or ELIT 222",
+        "fetchedAt": "2026-12-14T21:29:56.339Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ELIT 290": {
+    "sections": {"1":"e3fea2010f"},
+    "variants": {
+      "e3fea2010f": {
+        "coordinator": "Jonathan Coleman Williams",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Report about the internship","count":1,"weight":30},
+          {"type":"Report on Field Work","label":"Report on Field Work","count":2,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Written Report","count":3,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "First meeting, requirements of the training",
+          "Practice",
+          "Report writing criteria",
+          "Team and individual work components",
+          "Observation",
+          "Problem solving methods",
+          "On field experience",
+          "Practice",
+          "Mid-internship evaluation",
+          "Weekly report preparation",
+          "Practice",
+          "Contact with the manager",
+          "Self evaluation and refining methods",
+          "Report writing"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will have the ability to apply the knowledge and skills they acquired in coursework to real-life situations.",
+          "Students will have the ability to interact respectfully and productively with their supervisors and all other members of the work environment.",
+          "Students will have the ability to productively participate in real-life learning environments.",
+          "Students will have the ability to independently produce materials appropriate to the professional situation in which they find themselves."
+        ],
+        "ectsWorkloadTotal": 175,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:55.935Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 366": {
+    "sections": {"1":"08355ee368","2":"08355ee368"},
+    "variants": {
+      "08355ee368": {
+        "coordinator": "Ceylan Köşker",
+        "assessments": [
+          {"type":"In-class participation","label":"Attendance and participation 1","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Term project","label":"Research Project","count":1,"weight":25},
+          {"type":"Final:Take-home","label":"","count":1,"weight":35}
+        ],
+        "fzText": "You are expected to have missed no more than eight hours of class to qualify to take the final assignment.",
+        "weekly": [
+          "Week 1: Introduction to the Victorian Period.",
+          "Week 2: Industrialisation and the Condition of England. Thomas Babington Macaulay, ‘A Review of Southey’s Colloquies’ (1830); excerpt from ‘The Children’s Employment Commission: First Report’ (1842-43); Fredrich Engels, excerpt from The Great Towns (1845); Thomas Carlyle, excerpt from Past and Present (1843); Elizabeth Barrett Browning, ‘The Cry of the Children’ (1843); and excepts from Elizabeth Gaskell’s North and South (1855).",
+          "Week 3: The Angel in the House: Coventry Patmore, excerpts from The Angel in the House (1854); John Ruskin, excerpts from Of Queen’s Gardens (1864); Sarah Stickney Ellis, excerpts from The Women of England: Their Social Duties and Domestic Habits (1839); and Elizabeth Gaskell, ‘The Old Nurse’s Story’ (1852).",
+          "Week 4: Saints and Sinners: John Stuart Mill, The Subjection of Women (1869); Christina Rossetti, Goblin Market (1862); and Robert Browning, ‘My Last Duchess’ (1842), ‘Porphyria’s Lover’ (1842), ‘The Laboratory’ (1844).",
+          "Week 5: 'The Great Social Evil': Contagious Diseases Acts of the 1860s; Excerpts from Henry Mayhew’s ‘Prostitution in London’ (1862), Prime Minister William Gladstone and the Prostitutes of London, Anonymous, “The Great Social Evil”, Dante Gabriel Rosetti, ‘Jenny’, Oscar Wilde, ‘The Harlot’s House’.",
+          "Week 6: Midterm Week",
+          "Week 7: Medievalism: Clare Broome Saunders, ‘Guinevere: The Medieval Queen in the Nineteenth Century’, Women Writers and Nineteenth Century Medievalism (New York: Palgrave Macmillan, 2009), 103-132; William Morris, ‘The Defence of Guenevere’ (1858); Violet Fane, ‘Lancelot and Guinevere’ (1872).",
+          "Week 8: The Pre-Raphaelites: William Michael Rossetti, ‘The Pre- Raphaelite Manifesto’ (1895); Dante Gabriel Rossetti, ‘Nuptial Sleep’ (1881), ‘Soul’s Beauty’ (1881), ‘Body’s Beauty’ (1881); and Christina Rossetti, ‘In an Artist’s Studio’ (1896).",
+          "Week 9: Science and Sociology: Charles Darwin, Origin of the Species (1859); Gregory Claeys, ‘The “Survival of the Fittest” and the Origins of Social Darwinism’, Journal of the History of Ideas, 61.2 (2000), 223-240; and H.G. Wells, The Time Machine (1895).",
+          "Week 10: Science and Sociology: H. G. Wells, The Time Machine (1895) continued.",
+          "Week 11: Research Project Workshop",
+          "Week 12: Aestheticism and Decadence: Walter Pater, excerpts from Studies in the History of the Renaissance; Oscar Wilde, ‘The Preface to The Picture of Dorian Gray’, ‘Harlot’s House’, Charles Algernon Swinburne, ‘Hymn to Proserpine’.",
+          "Week 13: The Empire: Excepts from Stuart Laycock’s All The Countries We've Ever Invaded: And The Few We Never Got Round To (2012), Alfred, Lord Tennyson, “Opening of the Indian and Colonial Exhibition by the Queen, 1886”, Selected works from the Ladies’ Realm magazine, 1896-1901",
+          "Week 14: The Empire: Rudyard Kipling, “The White Man’s Burden” (1899), Ernest Crosby, “The Real White Man’s Burden”, H. T. Johnson, “The Black Man’s Burden”"
+        ],
+        "textbooks": ["Required - Reading: Norton Anthology: The Victorian Age","Required - Reading: Course Pack, Ceylan Kosker Bevington"],
+        "outcomes": [
+          "Students will be able to describe effectively the formal and thematic properties of texts typical of the most important genres of Victorian literature, that is, prose fiction, the essay, and poetry.",
+          "Students will be able to evaluate of the dominant genres of Victorian literature.",
+          "Students will learn to situate and evaluate Victorian texts historically and theoretically.",
+          "Students will be able to consider and analyse how theoretical and practical issues shape and are shaped by modes of representation in Victorian texts.",
+          "Students will be able to formulate research questions about Victorian literary history in the light of insights and terminology derived from politics, history, philosophy, and other disciplines."
+        ],
+        "ectsWorkloadTotal": 156.8,
+        "prerequisiteText": "ELIT 227 or ELIT 230 or ELIT 265 or ELIT 270",
+        "fetchedAt": "2026-12-14T21:29:56.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 378": {
+    "sections": {"1":"2981214171"},
+    "variants": {
+      "2981214171": {
+        "coordinator": "Timothy Sean Wright",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm paper","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"Midterm Paper 2","count":1,"weight":25},
+          {"type":"Final:Take-home","label":"Final paper","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation 1","count":1,"weight":7},
+          {"type":"In-class participation","label":"Participation 2","count":1,"weight":7},
+          {"type":"In-class participation","label":"Participation grade","count":1,"weight":6}
+        ],
+        "fzText": "Semester average of 45%",
+        "weekly": [
+          "Swift, ‘Description of a City Shower’",
+          "Italo Calvino, Invisible Cities",
+          "Calvino, Invisible Cities",
+          "Baudelaire, ‘The Flaneur,’ ‘The Swan,’‘À une passante’ Simmel, ‘The Metropolis and Modern Life’",
+          "Gogol, ‘Nevsky Prospect’ Poe, ‘The Man of the Crowd’",
+          "Woolf, stories",
+          "Vladislavic",
+          "Ivan Vladislavic, Portrait with Keys",
+          "Ivan Vladislavic, Portrait with Keys",
+          "Hao Jingfang",
+          "Parasite",
+          "Calvino, Invisible Cities",
+          "Calvino, Invisible Cities",
+          "Calvino, Invisible Cities"
+        ],
+        "textbooks": ["Required - Textbook: Portrait with Keys, Ivan Vladislavic"],
+        "outcomes": [
+          "By the end of the course, students will: Be familiar with some of the key concepts in urban studies – the flaneur, the dérive, the crowd, alienation, slumification, gentrification, atomization, the ‘global city’ – and be able to put them in conversation with city-texts.",
+          "Understand the crucial relationships between the city, literature, and modernity; have basic familiarity with the histories and characteristics of a number of major global cities; and have a sense of how they have been approached by writers.",
+          "Understand the ways in which the city has impacted the development of modern literature in terms of form, theme, and genre",
+          "Be able to produce original, interdisciplinary criticism on urban literature."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:57.131Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 386": {
+    "sections": {"1":"78765eb2e5"},
+    "variants": {
+      "78765eb2e5": {
+        "coordinator": "Timothy Sean Wright",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Presentations","label":"","count":1,"weight":15},
+          {"type":"Final:Take-home","label":"","count":1,"weight":35},
+          {"type":"In-class participation","label":"","count":3,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": ["Intro Cortazar","Woolf, Orlando","Orlando","Orlando","Orlando","Midterm 1","The Vegetarian","The Vegetarian","The Vegetarian","Midterm 2","Zoo City","Zoo City","Zoo City","Zoo City"],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:57.539Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 390": {
+    "sections": {"1":"34e6d08677"},
+    "variants": {
+      "34e6d08677": {
+        "coordinator": "Jonathan Coleman Williams",
+        "assessments": [
+          {"type":"Report on Field Work","label":"report on field work","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Reporting the internship achievements week by week",
+          "Reporting the internship achievements week by week",
+          "Reporting the internship achievements week by week",
+          "Writing a report for the whole internship: duties",
+          "Writing a report for the whole internship: what you'd recommend",
+          "Writing a report for the whole internship: relation to skills acquired in ELIT",
+          "Writing a report for the whole internship: description of tasks",
+          "the report in Turkish",
+          "the report in Turkish",
+          "collecting all the documents",
+          "collecting all the documents",
+          "reflections",
+          "reflections",
+          "reflections"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to apply the knowledge and skills they acquired in coursework to real-life situations.",
+          "Students will be able to interact respectfully and productively with their supervisors and all other members of the work environment.",
+          "Students will be able to productively participate in real-life learning environments.",
+          "Students will be able to independently produce materials appropriate to the professional situation in which they find themselves."
+        ],
+        "ectsWorkloadTotal": 175,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:57.940Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 392": {
+    "sections": {"1":"c0fd655cb9","2":"c0fd655cb9"},
+    "variants": {
+      "c0fd655cb9": {
+        "coordinator": "Attila Viragh",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":33.3},
+          {"type":"Presentations","label":"","count":1,"weight":33.3},
+          {"type":"Final","label":"","count":1,"weight":33.3}
+        ],
+        "fzText": "No more than 10 hours' unjustified absences; a weighted average of at least 45/100 for the assessment up to that point.",
+        "weekly": [
+          "Friedrich Nietzsche",
+          "Existentialism (Martin Heidegger, Jean-Paul Sartre)",
+          "No class",
+          "Sigmund Freud and Psychoanalysis",
+          "Freud, continued",
+          "Critical Theory and Ideology Critique (Karl Marx)",
+          "Critical Theory, continued (Theodore Adorno)",
+          "Critical Theory, continued (Walter Benjamin)",
+          "Michel Foucault: Power, Knowledge, Discourse",
+          "Midterm Exam",
+          "Orientalism and Postcolonialism (Edward Said, Homi Bhabha)",
+          "Gender, Sexuality, and Feminist Theory (Simone de Beauvoir, Betty Friedan)",
+          "Gender, Sexuality, and Feminist Theory (Judith Butler, Hélène Cixous)",
+          "Contemporary Debates: Posthumanism (Donna Haraway) Week 15: Contemporary Debates: Affect Theory and Postcritique (Siann Ngai, Lauren Berlant, Rita Felski)"
+        ],
+        "textbooks": ["Required - Reading: Course pack"],
+        "outcomes": [
+          "Students will: be familiar with some of the central schools of thought and key ideas that have driven twentieth century and contemporary debates on literature",
+          "Students will have gained a critical sense of the presuppositions and principles of literary criticism, and issues of knowledge, meaning, value, tradition, and ideology arising from the practice of reading.",
+          "Student should be able to ‘apply’ theoretical paradigms and concepts to specific literary texts in nuanced and sophisticated ways",
+          "Students should be able to engage in debates around the merits and shortcomings of particular arguments and ideas within the theoretical discourse, as well as in debates between different schools of theory"
+        ],
+        "ectsWorkloadTotal": 145.8,
+        "prerequisiteText": "ELIT 164 or ELIT 222",
+        "fetchedAt": "2026-12-14T21:29:58.337Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 410": {
+    "sections": {"1":"3221de85d7"},
+    "variants": {
+      "3221de85d7": {
+        "coordinator": "Ayşe Çelikkol",
+        "assessments": [
+          {"type":"Project","label":"Creative or critical project","count":1,"weight":15},
+          {"type":"In-class participation","label":"participation","count":1,"weight":15},
+          {"type":"Midterm:Take-home","label":"Midterm essay","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"final exam, in-class","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Schedule for the semester Storytelling, Writing, and the Environment Week 1, Jan 27-31 Carson Week 2, Feb 3-7 Kimmerer Week 3, Feb 10-14 Butler Against Nature Week 4, Feb 17-21 Morton Week 5, Feb 24-28 Tsing, creative assignment due Development Week 6, March 3-7 Foster and Clark; Hopkins Week 7, March 10-14, Monday and Tuesday off (only one hour of class this week) Morris Week 8, March 17-21 Morris Week 9, March 24-28 Rokaya; take-home midterm due on Thursday, March 27 Evolution Week 10, March 31-April 4, Monday and Tuesday off (only one hour of class this week) Hardy Week 11, April 7-11 Darwin; Tennyson Trees Week 12, April 14-18 Tennyson; Dutt Week 13, April 21-25, Wednesday off View documentary: The Hidden Life of Trees Week 14, April 28-2, Thursday and Friday off (only two hours of class this week) TBA Week 15, May 5-9 TBA Week 16, May 12-13 conclusion"
+        ],
+        "textbooks": [
+          "Required - Reading: Course Pack I: Contemporary Ecological Thought and Literature, Carson, Kimmerer, Tsing, Morton, Foster and Clark, Octavia Butler, misc poets",
+          "Required - Reading: Course Pack II: Victorian Ecological Thought and Literature, Darwin, Hardy, Jeffries, Morris, Rokeya, Hopkins, Ruskin, Dutt"
+        ],
+        "outcomes": [
+          "By the end of the course, student will be able to: --effectively summarize the goals and methods of ecocriticism.",
+          "--address in writing the environmental issues to which Victorian literature responded and how.",
+          "--effectively summarize the relevant literary critical articles and chapters we read in class; use and cite them in writing their own critical essays.",
+          "--produce written arguments pertaining to the natural environment and the Victorians.",
+          "--use the relevant resources such as the periodicals database to discuss Victorian engagements of ecology."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:58.738Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ELIT 478": {
+    "sections": {"1":"0a35f5c084","2":"0a35f5c084"},
+    "variants": {
+      "0a35f5c084": {
+        "coordinator": "Apala Das",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Essay (take home with prompt provided)","count":1,"weight":25},
+          {"type":"In-class participation","label":"Participation and Attendance","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"Final Essay (take home with prompt provided)","count":1,"weight":25},
+          {"type":"Short essay","label":"Object Assignment","count":1,"weight":15},
+          {"type":"Presentations","label":"Student Presentations","count":1,"weight":15},
+          {"type":"Quiz","label":"In-class Completion Exercises","count":1,"weight":10}
+        ],
+        "fzText": "Students must have an aggregate of 50% from all the assessments before the final essay. Attendance Policy: More than 8 hours of absence will make students ineligible to take the final assessment.",
+        "weekly": [
+          "Introduction: George Orwell, \"You and the Atom Bomb\" (1945); JFK Commencement Address at American University (1963)",
+          "Ian McEwan, Atonement (2001); Mark Rothko, \"Aubade\" (1944); Philip Larkin, \"Aubade\" (1977)",
+          "Ian McEwan, Atonement (2001); Sylvia Plath, \"Tulips\" (1961)",
+          "Ian McEwan, Atonement (2001); Ursula K. Le Guin, \"The Ones Who Walk Away From Omelas\" (1973)",
+          "Ian McEwan, Atonement (2001); Albert Camus \"The Fact of Absurdity\" (1942)",
+          "Samuel Beckett, Endgame (1957); Peter Howarth, \"Why is it so difficult?\" (2012)",
+          "Samuel Beckett, Endgame (1957); excerpts from Marc Botha's A Theory of Minimalism (2017); JH Prynne \"Moon Poem\"",
+          "Kazuo Ishiguro, An Artist of the Floating World (1986); Zadie Smith, \"The Embassy of Cambodia\" (2013)",
+          "Kazuo Ishiguro, An Artist of the Floating World (1986); Jamaica Kincaid, \"On Seeing England for the First Time\" (1985)",
+          "Kazuo Ishiguro, An Artist of the Floating World (1986); student presentations",
+          "Kazuo Ishiguro, An Artist of the Floating World (1986); student presentations",
+          "student presentations",
+          "student presentations",
+          "student presentations; course recap"
+        ],
+        "textbooks": [
+          "Required - Textbook: An Artist of the Floating World, Kazuo Ishiguro, 1986, Vintage International",
+          "Required - Textbook: Atonement, Ian McEwan, 2001, Penguin Random House",
+          "Required - Reading: Endgame, Samuel Beckett",
+          "Required - Reading: Course Pack"
+        ],
+        "outcomes": [
+          "Students should: Have a clear sense of how the key historical developments during this period in British history, including the emergence of the welfare state, the Windrush generation and multicultural Britain, and Thatcherism, influenced literary production",
+          "Understand the vexed transformation in Britain’s self-conception as it transforms from Empire to welfare state, and how this tension is reflected in literature",
+          "Be familiar with the different aesthetic traditions and thematic concerns of writers from different parts of the British Isles, as well as those ‘voyaging in’ from the former colonies",
+          "Students should be able to employ appropriate critical terminology and draw on relevant critical sources and cultural contexts to support and frame analyses of post-war literature."
+        ],
+        "ectsWorkloadTotal": 142.8,
+        "prerequisiteText": "(ELIT 227 or ELIT 270) and (ELIT 230 or ELIT 265)",
+        "fetchedAt": "2026-12-14T21:29:59.936Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ELIT 490": {
+    "sections": {"1":"fa639ce0f3"},
+    "variants": {
+      "fa639ce0f3": {
+        "coordinator": "Apala Das",
+        "assessments": [
+          {"type":"Project","label":"Final submission","count":1,"weight":70},
+          {"type":"Project","label":"Preparatory work","count":1,"weight":30}
+        ],
+        "fzText": "SUBMISSION OF PREPARATORY WORK AND FIRST AND FINAL DRAFTS ON TIME",
+        "weekly": [
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "READING AND PREPARATION FOR FIRST DRAFT",
+          "FIRST DRAFT DUE",
+          "FEEDBACK ON FIRST DRAFT",
+          "REVISION OF FIRST DRAFT",
+          "FULL DRAFT DUE",
+          "FEEDBACK ON FULL DRAFT",
+          "REVISION OF FULL DRAFT",
+          "FINAL SUBMISSION",
+          "--"
+        ],
+        "textbooks": ["Required - Reading: VARIOUS, VARIOUS"],
+        "outcomes": [
+          "Work independently on an ambitious project (either an academic paper, a creative writing project, a translation project, or a dramatic performance) and respond effectively to feedback from their supervisors.",
+          "Demonstrate an adeptness at making grammatical revisions and large-scale conceptual revisions to a project based on meetings with and feedback from their supervisor.",
+          "Demonstrate the discipline to work on and develop a single project across the course of an entire semester.",
+          "Convince audiences of the importance and exigence of their project, and relate their project to relevant social and cultural contexts.",
+          "Demonstrate skill at preparatory work, such as outlines, research, and bibliographies."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:59.540Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

@@ -39,7 +39,7 @@
         "fetchedAt": "2026-12-07T16:07:07.663Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2","3"]
   },
   "FA 103": {
     "sections": {"1":"6a24d37d9f"},
@@ -192,8 +192,96 @@
     },
     "fetched": ["1","2"]
   },
+  "FA 131": {
+    "sections": {"1":"4ff79bc78d","2":"4ff79bc78d"},
+    "variants": {
+      "4ff79bc78d": {
+        "coordinator": "Alper Küçük",
+        "assessments": [
+          {"type":"Studio work","label":"","count":1,"weight":18},
+          {"type":"Homework","label":"","count":1,"weight":12},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm:Drawing","label":"","count":1,"weight":25},
+          {"type":"Midterm:Drawing","label":"","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "This course does not have a final exam. Both midterms and the quiz average constitute the main scale of assessment. Students who fail (F) both midterms and maintain a failing quiz average (F) at the same time will fail (F) the course.",
+        "weekly": [
+          "Introduction: Objectives, Requirements, Drafting Tools and Materials",
+          "Line & Drawing: Types, Weight and Quality of Lines",
+          "Line & Drawing: Shapes and Patterns",
+          "Introduction to Orthographic & Paraline Projection",
+          "Orthographic & Paraline Projection",
+          "Orthographic & Paraline Projection",
+          "In-class Review",
+          "MIDTERM WEEK + Introduction to digital applications",
+          "Introduction to Perspective Projection: One-point",
+          "Introduction to Perspective Projection: Two-point",
+          "One-point and Two-point Perspectives",
+          "In-class Review",
+          "MIDTERM WEEK +Digital applications",
+          "Final Jury Week: Submissions and Presentations of Basic Design Studios"
+        ],
+        "textbooks": ["Required - Textbook: Architectural Graphics, Francis D.K. Ching, John Wiley & Sons"],
+        "outcomes": [
+          "Use drafting tools and materials correctly in the application of technical drawing techniques",
+          "Demonstrate a command of the major architectural drawing techniques to draw complex abstract forms",
+          "Draw simple solid forms and patterns by using CAD software",
+          "Respond to specific technical drawing tasks within an hour by using the textbook and class notes"
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:02.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "FA 132": {
+    "sections": {"1":"889bc633b2","2":"889bc633b2","3":"889bc633b2","4":"889bc633b2"},
+    "variants": {
+      "889bc633b2": {
+        "coordinator": "Alper Küçük",
+        "assessments": [
+          {"type":"Midterm:Drawing","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm:Drawing","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Studio work","label":"","count":1,"weight":18},
+          {"type":"Homework","label":"","count":1,"weight":12},
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Although this course does not have a final exam, two midterm examinations and the quizzes will be constituting the main scale of the final grade. Attending both midterms and at least 2 out of 3 quizzes is a must. A failing average (F) from the 2 midterms and the quizzes will mean failure of the course.",
+        "weekly": [
+          "Introduction to the course",
+          "Orthographic and Paraline Drawings: Architectural Scale SW1",
+          "Architectural Plan&Section&Elevation SW2",
+          "Architectural Plan&Section&Elevation SW3",
+          "Interior Perpectives: 1-point SW4",
+          "Interior Perpectives: 2-point SW5",
+          "Review + Midterm 1",
+          "No class (Spring Break+Ramazan Holiday)",
+          "Architectural Orthographics: symbols, Elements, Conventions SW 6",
+          "Architectural Orthographics: Stairs SW7",
+          "Architectural Board Presentation Techniques",
+          "Paraline Drawings: Cut-aways & Exploded Views",
+          "3D Expressions: Board Presentation Techniques",
+          "Midterm 2"
+        ],
+        "textbooks": ["Recommended - Textbook: Architectural Graphics, Francis D. K. Ching, Wiley"],
+        "outcomes": [
+          "Demonstrate a command of the major architectural drawing techniques to prepare design presentations",
+          "Apply various rendering techniques in architectural drawings",
+          "Draw plan, section and elevation layouts by using CAD software",
+          "Respond to specific technical drawing tasks within an hour by using the textbook and class notes"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "ADA 131 or FA 131",
+        "fetchedAt": "2026-12-14T21:30:03.943Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
   "FA 171": {
-    "sections": {"1":"daca1d4d66","2":"daca1d4d66","3":"daca1d4d66","4":"daca1d4d66","5":"daca1d4d66","6":"daca1d4d66","7":"daca1d4d66","8":"daca1d4d66","9":"daca1d4d66"},
+    "sections": {"1":"daca1d4d66","2":"daca1d4d66","3":"daca1d4d66","4":"daca1d4d66","5":"daca1d4d66","6":"daca1d4d66","7":"daca1d4d66","8":"daca1d4d66","9":"daca1d4d66","10":"daca1d4d66","11":"daca1d4d66"},
     "variants": {
       "daca1d4d66": {
         "coordinator": "Yasemin Gümüş Ağca",
@@ -233,7 +321,7 @@
         "fetchedAt": "2026-11-30T16:04:59.985Z"
       }
     },
-    "fetched": ["1","2","3","5","8"]
+    "fetched": ["1","2","3","5","8","10"]
   },
   "FA 172": {
     "sections": {"1":"36451e1aff","2":"36451e1aff"},
@@ -361,7 +449,7 @@
     "fetched": ["1"]
   },
   "FA 211": {
-    "sections": {"1":"1e82b0c050","2":"1e82b0c050"},
+    "sections": {"1":"1e82b0c050"},
     "variants": {
       "1e82b0c050": {
         "coordinator": "Beata Zalewska Sladczyk",

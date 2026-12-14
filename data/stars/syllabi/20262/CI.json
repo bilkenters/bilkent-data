@@ -1,0 +1,350 @@
+{
+  "CI 507": {
+    "sections": {"1":"0e1d33f4d5"},
+    "variants": {
+      "0e1d33f4d5": {
+        "coordinator": "Alipaşa Ayas",
+        "assessments": [
+          {"type":"Coursework","label":"Performance-based assessment","count":1,"weight":20},
+          {"type":"Coursework","label":"Quiz 1","count":1,"weight":5},
+          {"type":"Coursework","label":"Quiz 2","count":1,"weight":5},
+          {"type":"Midterm: Take-home","label":"Essay/written","count":1,"weight":20},
+          {"type":"Coursework","label":"Participation","count":1,"weight":10},
+          {"type":"Coursework","label":"Quiz 3","count":1,"weight":5},
+          {"type":"Coursework","label":"Quiz 4","count":1,"weight":5},
+          {"type":"Final: Written/Take-home","label":"Final assessment","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Educational Research: The Nature of ER, Research Problem",
+          "Qualitative and Quantitative Paradigms, Steps in conducting research, Variables & Hypotheses, How to review Literature.",
+          "Sampling, & Instrumentation",
+          "Validity and Reliability in Educational Research",
+          "Data Analysis",
+          "Quantitative research methodologies: Experimental research",
+          "Quantitative research methodologies: Correlational research",
+          "Quantitative research methodologies: Causal-comparative research",
+          "Quantitative research methodologies: Survey research",
+          "Qualitative research: Content analysis Historical Research",
+          "Qualitative research methodologies: Ethnographic research",
+          "Qualitative research methodologies: Case study and Action Research",
+          "Combination of Qual and Quan methodologies: Mixed methods research",
+          "Research Ethics"
+        ],
+        "textbooks": ["Recommended - Textbook: how to design and evaluate research in education, Fraenkel, J. R., & Wallen, N. E. , 2009/7th edition, McGraw-Hill Education"],
+        "outcomes": [
+          "to describe strengths and weaknesses of qualitative and quantitative research methods",
+          "to identify research questions appropriate to research methods selected",
+          "to identify the sampling method to use in given situations",
+          "to identify threats to validity in given situations",
+          "to evaluate the quality of a research study",
+          "to explain key characteristics of an assigned research method to peers through a simulated teaching-learning process, using visuals, handouts, and exercises.",
+          "to assess peers’ understanding of key characteristics of an assigned research method",
+          "to identify the processes involved in collecting and analyzing quantitative and qualitative data",
+          "to prepare guidelines outlining how to conduct ethical research",
+          "to participate critically in all individual, group and class activities",
+          "to explain the uses of and distinction between research methods"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:30.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 509": {
+    "sections": {"1":"92c84df485"},
+    "variants": {
+      "92c84df485": {
+        "coordinator": "Armağan Ateşkan",
+        "assessments": [
+          {"type":"Portfolio","label":"Preliminary proposal","count":1,"weight":80},
+          {"type":"Poster Presentation","label":"Poster Presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "First meeting with supervisor",
+          "Background reading",
+          "Update on progress",
+          "Background reading",
+          "Start preparing a preliminary proposal outline",
+          "Reflecting on progress",
+          "Background reading",
+          "Update on progress",
+          "Preliminary proposal outline (cont'd)",
+          "Update on progress",
+          "Start preparing a poster",
+          "Preliminary proposal outline finalized",
+          "Poster preparation",
+          "Poster presentation: Preliminary proposal"
+        ],
+        "textbooks": [],
+        "outcomes": ["to conceptualize the main components of a research proposal","to synthesize relevant literature","to prepare a preliminary proposal"],
+        "ectsWorkloadTotal": 37,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:30.734Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 518": {
+    "sections": {"1":"9fec6e3cca"},
+    "variants": {
+      "9fec6e3cca": {
+        "coordinator": "Jennie Farber Lane",
+        "assessments": [
+          {"type":"Term project","label":"coursework: Project proposal","count":1,"weight":20},
+          {"type":"Presentations","label":"Coursework: Class session presentation","count":1,"weight":5},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":30},
+          {"type":"Presentations","label":"Presentation: Final project","count":1,"weight":5},
+          {"type":"Presentations","label":"Coursework: Presentations and debates","count":1,"weight":20}
+        ],
+        "fzText": "In order to qualify to take the final exam of the course, students must: 1. Have attended 11 out of the 14 weekly course sessions 2. Have a total of at least half the points allocated to all graded work throughout the course (including mid-term exam)",
+        "weekly": [
+          "Introduction and class overview & Historical overview of cognitive psychology",
+          "Getting attention",
+          "Brain anatomy and physiology and neurons and learning",
+          "Recognizing, organizing, and interpreting",
+          "Neuroimaging and education",
+          "Language and the brain; adolescent brain development",
+          "Midterm and major assignment",
+          "Brain-based teaching strategies",
+          "Brain-based teaching strategies",
+          "Processing in memory",
+          "Memory: Retention and retrieval; the role of affect",
+          "The limbic system; sleep and learning",
+          "Emotions and memory and learning",
+          "Student presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Describe anatomly & physiology of brain",
+          "Describe how brain perceives, interprets, remembers & applies infomation",
+          "Think critically on how the environment (physical & social) and emotions shape brain development and influence learning",
+          "Design instruction using brain-based strategies to enhance memory transfer and executive functions"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:31.141Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 599": {
+    "sections": {"1":"f93935a17c"},
+    "variants": {
+      "f93935a17c": {
+        "coordinator": "Alipaşa Ayas",
+        "assessments": [
+          {"type":"Thesis","label":"MA Thesis","count":1,"weight":80},
+          {"type":"Thesis","label":"MA Thesis Defense","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Revising thesis proposal based on feedback",
+          "Updating Introduction, Review of Literature and Method",
+          "Update on progress",
+          "Preparing data collection tools",
+          "Preparing data collection tools",
+          "Update on data collection",
+          "Update on data collection",
+          "Update on data analysis",
+          "Update on data analysis",
+          "Update on data analysis",
+          "Update on data analysis",
+          "Update on Discussion and Recommendations",
+          "Update on Discussion and Recommendations",
+          "Update on Formatting and Style"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "to prepare data collection tools",
+          "to determine how to collect data",
+          "to determine how to analyse data",
+          "to identify the basic components of each chapter",
+          "to identify the sections of thesis",
+          "to finalize thesis using APA 7th ed.",
+          "to communicate in oral and written form effectively"
+        ],
+        "ectsWorkloadTotal": 1973,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:31.540Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 604": {
+    "sections": {"1":"02b3cad5aa"},
+    "variants": {
+      "02b3cad5aa": {
+        "coordinator": "Armağan Ateşkan",
+        "assessments": [
+          {"type":"Coursework: Assignment 1","label":"Coursework: Assignment 1","count":1,"weight":10},
+          {"type":"Coursework: Assignment 2","label":"Coursework: Assignment 2","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Coursework: Assignment 3","label":"Coursework: Assignment 3","count":1,"weight":10},
+          {"type":"Research Paper","label":"Research Paper","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": "• Have a total of at least half the points allocated to all graded work throughout the course (including mid-term exam)",
+        "weekly": [
+          "• Introduction to educational statistics • Univariate statistics: Location, dispersion, and shape",
+          "• The importance of sum of squares (SOS) • Standardized score world (z-scores) and normal distributions",
+          "• Bivariate relationships, correlation and causality • Simple regression",
+          "• Introduction to hypothesis testing • Sampling distributions • Test statistics • Assignment 1",
+          "• Inferences concerning one or two means • One-way ANOVA",
+          "• Practical significance: Effect sizes and confidence intervals • Power • Assignment 2",
+          "• Midterm examination",
+          "Multiple Regression Analysis β weights versus structural coefficients",
+          "• Hierarchical Multiple Regression",
+          "• Multiway ANOVA • ANOVA via Regression",
+          "• Factor analysis",
+          "• Factor analysis • Assignment 3",
+          "• Confirmatory factor analysis • Structural equation modeling (SEM) • Nonparametric tests",
+          "• Research presentations"
+        ],
+        "textbooks": ["Required - Textbook: Reading statistics and research, Huck, S. W."],
+        "outcomes": [
+          "to distinguish between good and poor research designs",
+          "to describe which specific research questions can be answered by each of a variety of statistical procedures",
+          "to analyze data by using a variety of statistical procedures",
+          "to report and interpret the results of statistical analysis of data"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:31.942Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 608": {
+    "sections": {"1":"3c7d6e4aac"},
+    "variants": {
+      "3c7d6e4aac": {
+        "coordinator": "Armağan Ateşkan",
+        "assessments": [],
+        "fzText": "In order to qualify to take the final exam of the course, students must: 1 Fulfill the attendance requirements as stated in the Course Outline. 2 Have a total of at least half the points allocated to all graded work Throughout the course (including mid-term exam)",
+        "weekly": [
+          "Intro to Course/ Share personal reflection using ICT in education",
+          "Technology and New Forms of Instruction",
+          "Using technology to find educational resources",
+          "Web2.0 Applications",
+          "Using technology for collaboration and distance education Assignment: Create a lesson plan that incorporates the use of technology-produced or technology-enhanced instructional materials",
+          "Free Open Source Software Movement",
+          "Virtualization & Potential Benefits in Education",
+          "Multimedia-applications",
+          "Computer Assisted Assessment tools (Traditional assessment) Assignment: Create a lesson plan that incorporates the use of technology-produced or technology-enhanced instructional materials (including audio and/or video components).",
+          "Computer Assisted Assessment tools (Alternative assessment)",
+          "Simulation/Microworlds/Internet and videoconferencing technology",
+          "Presentation",
+          "Presentation",
+          "Presentation & course summation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Construct inquiry based courses using current educational technologies",
+          "Demonstrate knowledge of contemporary issues related to trends in educational technology",
+          "Use Web2.0, multimedia,LMS and online synchronous software tools"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:32.338Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 690": {
+    "sections": {"1":"7f0a462e5b"},
+    "variants": {
+      "7f0a462e5b": {
+        "coordinator": "Armağan Ateşkan",
+        "assessments": [
+          {"type":"Portfolio","label":"Preliminary proposal","count":1,"weight":10},
+          {"type":"Portfolio","label":"Literature reading and reporting","count":1,"weight":20},
+          {"type":"Portfolio","label":"Defining research research problem and hypothesis","count":1,"weight":10},
+          {"type":"Portfolio","label":"Drafting chapter 1, 2, and 3","count":1,"weight":40},
+          {"type":"Verbal Presentation","label":"Proposal submission and presentation","count":1,"weight":20}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Introduction and aims of the course",
+          "Meeting with the supervisor by weekly and reading and reporting to him/her",
+          "Reading and thinking about possible research topic",
+          "Background reading and reporting to supervisor",
+          "Getting ready for qualifying exam: Reading",
+          "Getting ready for qualifying exam: Reading",
+          "Retting ready for qualifying exam: Reading",
+          "How to prepare a research proposal",
+          "Components of a proposal and how to go about a sound proposal",
+          "Components of a proposal and how to go about a sound proposal",
+          "Research problem and hypothesis; sub questions and hypothesis",
+          "Discussion with supervisor the research proposal",
+          "Presentation and receiving comments on the proposal",
+          "Using comments to improve the proposal and Further reading"
+        ],
+        "textbooks": ["Recommended - Reading: Selecting papers from the area of interest and summarizing/reviewing those, Various, 1990-2023, Different journals and other sources"],
+        "outcomes": [
+          "to conceptualize the main components of a research proposal",
+          "to synthesize relevant literature",
+          "to prepare a preliminary proposal",
+          "to identify the basic components of chapter one",
+          "to identify the basic components of chapter two",
+          "to identify the basic components of chapter three",
+          "to draft a proposal using APA 6th ed"
+        ],
+        "ectsWorkloadTotal": 1204,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:32.753Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CI 699": {
+    "sections": {"1":"ab468cfa70"},
+    "variants": {
+      "ab468cfa70": {
+        "coordinator": "Alipaşa Ayas",
+        "assessments": [
+          {"type":"Thesis","label":"PhD Dissertation","count":1,"weight":80},
+          {"type":"Oral Exam","label":"PhD Dissertation Defense","count":1,"weight":10},
+          {"type":"Meeting","label":"Thesis Monitoring Committes","count":1,"weight":5},
+          {"type":"Exam","label":"PhD Qualification Exam","count":1,"weight":5}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Revising dissertation proposal",
+          "Revising dissertation proposal",
+          "İndependent study: Reviewing the related literature",
+          "Submitting and discussing the literature review and the proposal",
+          "Instruments development for data collection",
+          "Instruments development for data collection",
+          "Working on the data collection tools",
+          "Data collection tools: how to undertake pilot study",
+          "Piloting instruments and improving the quality of instruments for effective and accurate data collection",
+          "Anayzing procedures for data: qualitative-quantitative dimentions",
+          "6 Monthly progress reports for thesis supervisor committee",
+          "Drafting chapters for the thesis",
+          "Improving chapters with the help of supervisor and thesis supervisor committee",
+          "Meeting with supervisor and discussing the improvements"
+        ],
+        "textbooks": ["Recommended - Reading: Reading from the literature , Various, 1990-2015, Different journals and other publications"],
+        "outcomes": [
+          "to define research problems; have advanced knowledge and skills to conduct a comprehensive study to develop a scientific solution to those research problems",
+          "to conduct research independently",
+          "to determine how to analyse data",
+          "to evaluate, analyze, and synthesize ideas and developments in the field",
+          "to communicate effectively in oral and written forms",
+          "to contribute to scientific literature by disseminating research outcomes in prestigious national and international academic journals and conferences",
+          "to finalize thesis using APA 7th ed",
+          "to demonstrate advanced knowledge of educational sciences including recent developments, and apply this knowledge effectively in problem-solving and practice."
+        ],
+        "ectsWorkloadTotal": 4804,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:33.159Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

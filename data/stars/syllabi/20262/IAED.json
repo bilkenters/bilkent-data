@@ -1,0 +1,827 @@
+{
+  "IAED 202": {
+    "sections": {"1":"7e3532731e","2":"7e3532731e","3":"7e3532731e","4":"7e3532731e","5":"7e3532731e","6":"7e3532731e"},
+    "variants": {
+      "7e3532731e": {
+        "coordinator": "Alper Küçük",
+        "assessments": [
+          {"type":"Project","label":"Project 1 Warm-up Project","count":1,"weight":10},
+          {"type":"Midterm:Drawing","label":"Midterm","count":1,"weight":10},
+          {"type":"Project","label":"Project 2 Prejury 1","count":1,"weight":10},
+          {"type":"Project","label":"Project 2 Prejury 2","count":1,"weight":15},
+          {"type":"Studio work","label":"Studiowork-Homework-Critiques-Research","count":1,"weight":20},
+          {"type":"Project","label":"Project 2 Final Jury","count":1,"weight":30},
+          {"type":"Performance","label":"","count":1,"weight":5}
+        ],
+        "fzText": "Students with an attendance below %80, will be subject to receive a “FZ” course grade before the Final Jury date and subject not to be able to submit and present the project in the final jury. Students must submit major submissions to receive a passing grade from the course. If the student does not submit the requirements of the final jury on the scheduled date and/or does not attend the final jury without a doctor’s report, the student will be subject to receive a “FX” or “F” course grade.",
+        "weekly": [
+          "Introduction to IAED 202, assignment of warm-up project, lecture, critiques / project development",
+          "Pin-up of warm-up project, critiques / project development",
+          "Critiques / project development",
+          "Warm-up project submission, colloquium, introduction to final project, research",
+          "Lectures critiques / project development",
+          "Lecture Critiques /Prejury-1",
+          "Prejury-1 and Critiques",
+          "Critiques / project development",
+          "No Class",
+          "Critiques, Midterm",
+          "Critiques / project development",
+          "Critiques / project development",
+          "Prejury 2",
+          "Prejury2 / Prep to Final Jury"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze the characteristics of a given space appropriately",
+          "Develop a design concept related to the given space and function expectations appropriately",
+          "Design a given space according to given design program requirements, spatial layout and circulation successfully",
+          "Demonstrate knowledge of human-environment relationships successfully",
+          "Demonstrate knowledge of building elements successfully",
+          "Communicate and document design ideas clearly with peers and others by using correct interior design terminology and presentation techniques"
+        ],
+        "ectsWorkloadTotal": 253,
+        "prerequisiteText": "IAED 201",
+        "fetchedAt": "2026-12-14T21:30:37.139Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "IAED 221": {
+    "sections": {"1":"7159e76815","2":"7159e76815"},
+    "variants": {
+      "7159e76815": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Midterm:Open-Book","label":"","count":1,"weight":25},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Project","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "70% attendance and at least one of the following assessments: Project, Midterm Exam",
+        "weekly": [
+          "Introduction, principles of anthropometry",
+          "Static anthropometric data",
+          "Workspace design",
+          "Human diversity, universal design",
+          "Universal design, seating",
+          "Seating, analysing a kiosk",
+          "Offices, Midterm",
+          "Bathrooms",
+          "Kitchens",
+          "Project: Case study presentations",
+          "Living rooms, bedrooms; Project: Case study presentations",
+          "Residential Examples",
+          "Quiz: Accidents in the home, auditoriums",
+          "Design jury week"
+        ],
+        "textbooks": ["Required - Textbook: Bodyspace, Stephen Pheasant, 2000, Taylor and Francis","Required - Textbook: Ergonomics of the Home, Etinenne Grandjean, 1973, Taylor and Francis"],
+        "outcomes": [
+          "Apply the accurate, appropriate and related human factors criteria and universal design principles to design problems",
+          "Analyze and evaluate components of the built environment in accordance with human factors criteria and universal design principles",
+          "Design and create products and spaces in accordance with human factors criteria and universal design principles",
+          "Apply appropriate written,visual and verbal communication techniques and technologies in individual and group work"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:35.936Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 244": {
+    "sections": {"1":"099b91f4cc","2":"099b91f4cc","3":"099b91f4cc"},
+    "variants": {
+      "099b91f4cc": {
+        "coordinator": "Nilgün Olguntürk",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Term project","label":"","count":1,"weight":30},
+          {"type":"Participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, Vision and Perception",
+          "Physics of Light",
+          "Lighting objectives, Lighting parameters",
+          "Lighting design principles",
+          "Application examples",
+          "Artificial light sources",
+          "Illuminance calculation",
+          "Spring Break",
+          "Natural light I",
+          "Natural light II",
+          "Colour I",
+          "Colour II",
+          "Term project + Artificial Intelligence",
+          "Term project + Artificial Intelligence"
+        ],
+        "textbooks": ["Required - Textbook: Architectural Lighting, Egan, M.D. and Olgyay, V., 2002/2, McGraw-Hill","Recommended - Textbook: The Design of Lighting, Peter Tregenza & David Loe"],
+        "outcomes": ["Designing a lighting project for an interior space.","Apply theoretical and technical knowledge of artificial and natural lighting to given conditions of interior spaces within one to two hours."],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:38.341Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "IAED 252": {
+    "sections": {"1":"5bdf37efef","2":"5bdf37efef","3":"5bdf37efef"},
+    "variants": {
+      "5bdf37efef": {
+        "coordinator": "Merve Öner",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Performance","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Term project","label":"Term Project - Part I","count":1,"weight":10},
+          {"type":"Term project","label":"Term Project - Part 2","count":1,"weight":20}
+        ],
+        "fzText": "Minimum Requirements to Qualify not to take FZ: 1-The sum of two quizzes average and 60 % of the Midterm out of 100 should be more than 50. 2- You should attend 75 % of class hours (including critique sessions during the term project development and seminar presentations).",
+        "weekly": [
+          "Introduction & Floor Finishing Materials",
+          "Floor Finishing Materials",
+          "Wall Finishing Materials & Quiz",
+          "Ceiling Finishing Materials",
+          "Ceiling Finishings - MATERIAL SEMINAR",
+          "Work to Existing Buildings",
+          "SPRING BREAK - Building Surveying Techniques",
+          "Surveying Techniques - in Class application",
+          "Tp Part I Serveying Tech.",
+          "RAMADAN Holiday - Triangular Method",
+          "Work to Existing Structures Part II; Adaption of Buildings Mezzanine Floor Structures",
+          "Vertical Circulation - Quiz 1b",
+          "Term Project - Part II- Critiques/Staircase & Mezzanine Floor Plan",
+          "Term Project - Part II - Critiques/Material Board & Overall HOLIDAY"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Materials and Components of Interior Architecture, J.Rosemary Riggs, 2010, Pearson",
+          "Recommended - Reading: Building Construction Illustrated. , Ching, Frank., 2000., New York: Van Nostrand Reinhold,",
+          "Recommended - Reading: Construction for Interior Designers., Ashcroft, Roland., 1992., Hong Kong: Longman Scientific and Technical."
+        ],
+        "outcomes": [
+          "Selecting materials for floors, walls, and ceiling finishings for specific functions/concepts.",
+          "Producing proportional sketches and measurement surveying techniques.",
+          "Critical Thinking for an existing Buildings – Adaption of Buildings",
+          "Producing construction drawings of a given building/component, vertical circulation elements and suspended ceilings.",
+          "Demonstrating responsibility for their career by bringing assignments on time. Developing skills for cooperative studies and communication"
+        ],
+        "ectsWorkloadTotal": 154.5,
+        "prerequisiteText": "IAED 251",
+        "fetchedAt": "2026-12-14T21:30:38.737Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IAED 290": {
+    "sections": {"1":"871170d02c"},
+    "variants": {
+      "871170d02c": {
+        "coordinator": "Ekin Bayrak",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Evaluation of company","count":1,"weight":50},
+          {"type":"Report on Field Work","label":"Report","count":1,"weight":40},
+          {"type":"Report on Field Work","label":"Diary","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": ["Determined together with students and the firms they are working at."],
+        "textbooks": [],
+        "outcomes": ["Students can collect information on an on-going basis clearly.","Students are able reflect and analyze on site activities."],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:39.133Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 302": {
+    "sections": {"1":"d70250f1ba","2":"d70250f1ba","3":"d70250f1ba","4":"d70250f1ba","5":"d70250f1ba","6":"d70250f1ba"},
+    "variants": {
+      "d70250f1ba": {
+        "coordinator": "Nuri Cihan Kayaçetin",
+        "assessments": [
+          {"type":"Pre-jury","label":"Project Pre-jury 1","count":1,"weight":15},
+          {"type":"Pre-jury","label":"Project Pre-jury 2","count":1,"weight":20},
+          {"type":"Final","label":"Project Final Jury","count":1,"weight":35},
+          {"type":"Studio work","label":"Studioworks/Homeworks/Tasks","count":1,"weight":15},
+          {"type":"Performance","label":"Participation, critique material, performance","count":1,"weight":5},
+          {"type":"Midterm","label":"In-class design&drawing exam","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course and the project",
+          "Site visit, Research groups",
+          "Analysis of the Building",
+          "Concept Design Formation and Development",
+          "Concept Design Formation and Development",
+          "Design Development, Semester Break",
+          "Design Development",
+          "Design Development",
+          "Design development",
+          "Design development",
+          "Design Finalization",
+          "Design Finalization",
+          "Design Finalization",
+          "Design Finalization, Final Juries"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Having the capability of designing social / public interior spaces and the environmental designs around them together",
+          "Capability of having solutions for the unity of different spaces by three dimensional way of thinking and designing",
+          "Organizing spatial design for humane working and living environments",
+          "Having the capability of detailing and documenting for the productions",
+          "Developing how to show about building constructional systems and components"
+        ],
+        "ectsWorkloadTotal": 255,
+        "prerequisiteText": "IAED 301",
+        "fetchedAt": "2026-12-14T21:30:41.137Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "IAED 322": {
+    "sections": {"1":"47393cd327"},
+    "variants": {
+      "47393cd327": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Term project","label":"Term project and presentations","count":1,"weight":25},
+          {"type":"Quizzes","label":"","count":1,"weight":15},
+          {"type":"Midterm:Open-Book","label":"","count":1,"weight":25},
+          {"type":"Midterm:Open-Book","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Human and environment relationship",
+          "Scope / Overview",
+          "Environmental perception and cognition",
+          "Approaches; Research methods",
+          "Activity patterns; Territoriality",
+          "Examination – part 1; Review",
+          "Personal space",
+          "Crowding + Privacy",
+          "Environmental appraisals and assessments",
+          "Implications for design",
+          "Examination – part 2; Review",
+          "Presentations of project",
+          "Presentations of project",
+          "Review; Project submission"
+        ],
+        "textbooks": [
+          "Required - Reading: History of Environmental Psychology, Rodolfo E. Mardones Barrera, 2025, Springer, pp. 3-15",
+          "Required - Reading: Designs for the Pluriverse, Escobar Arturo, 2018, Duke university press, pp. 25- 48",
+          "Required - Reading: Anthropocene Psychology, Matthew Adams, 2020, Routledge, pp. 17-25",
+          "Required - Reading: Spatializing Culture, Setha Low, 2017, Routledge, pp. 14-23",
+          "Required - Reading: Feminism and the Mastery of Nature, Val Plumwood, 1993, Routledge, pp. 19-40"
+        ],
+        "outcomes": ["Demonstrate knowledge of issues related to environment-behavior studies","Observation of environment-behavior relations in real life settings","Discuss observations"],
+        "ectsWorkloadTotal": 149.8,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:39.929Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 342": {
+    "sections": {"1":"82ffe19714","2":"82ffe19714","3":"82ffe19714"},
+    "variants": {
+      "82ffe19714": {
+        "coordinator": "Yasemin Afacan",
+        "assessments": [
+          {"type":"Presentations","label":"","count":1,"weight":17.5},
+          {"type":"Homework","label":"","count":1,"weight":17.5},
+          {"type":"Project","label":"","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and description of the course",
+          "What is sustainable design?",
+          "Water systems: Cold and hot water supply -Homework",
+          "Toilet and bath design",
+          "Energy conservation: Heating of interiors- Homework Submission",
+          "Indoor environmental quality: Daylighting, ventilating and cooling",
+          "Fire Safety Seminar",
+          "Term Project",
+          "Term Project + Midterm",
+          "Term Project",
+          "TERM PROJECT Crit (Initial ideas + first sketches + conceptual development)",
+          "TERM PROJECT Crit (design + development)",
+          "TERM PROJECT Crit (design + development+detailing)",
+          "TERM PROJECT Crit (design + development+detailing)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop a comprehensive portfolio of design case studies of innovative water use, energy conservation, thermal comfort and indoor air quality systems.",
+          "Discuss and explain sustainable criteria, through which environmentally friendly, healthy and socially inclusive interior environments could be created.",
+          "Design self-sufficient interiors with self-sufficient energy and water use; Analyze, identify and apply design principles of sustainable design and create own sustainable design solutions."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:41.539Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IAED 390": {
+    "sections": {"1":"5d7af57aeb"},
+    "variants": {
+      "5d7af57aeb": {
+        "coordinator": "Ekin Bayrak",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Evaluation of Company","count":1,"weight":50},
+          {"type":"Report on Field Work","label":"Report","count":1,"weight":40},
+          {"type":"Report on Field Work","label":"Diary","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": ["Determined together with students and the firms they are working at."],
+        "textbooks": [],
+        "outcomes": ["Students are able to itemize tasks, duties and activities successfully.","Outline gained experience."],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:41.934Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 396": {
+    "sections": {"1":"5e045d934b"},
+    "variants": {
+      "5e045d934b": {
+        "coordinator": "Murat Özdamar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":17},
+          {"type":"Studio work","label":"Studio Work - Assignments","count":6,"weight":48},
+          {"type":"Term project","label":"Final Project","count":1,"weight":35}
+        ],
+        "fzText": "Students must have attended 80% of the classes. In order to qualify for the final project, the student must have submitted four studio work assignments.",
+        "weekly": [
+          "Introduction to Principles of Camera and Light",
+          "Basics of Photography Phase I",
+          "Basics of Photography Phase II",
+          "White Balance and Color Correction Phase I",
+          "White Balance and Color Correction Phase II",
+          "Design Details and Abstract Compositions Phase I",
+          "Design Details and Abstract Compositions Phase II",
+          "Introduction to Large Format Camera",
+          "Perspective Control and Composition Phase I",
+          "Perspective Control and Composition Phase II",
+          "Contrast and Color Spectrum Phase I",
+          "Contrast and Color Spectrum Phase II",
+          "Night Photography",
+          "Evaluation of Final Project"
+        ],
+        "textbooks": [
+          "Recommended - Book: Robert Smithson: Photo Works, Sobieszek, Robert A, 1993, Univ of New Mexico Pr",
+          "Recommended - Reading: Maria Eichorn, Relocating a Structure: German Pavilion 2022, 59th International Exhibition - La Biennale di Venezia, Verlag der Buchhandlung Walther Konig, 2022, Buchhandlung Walther König, Köln",
+          "Recommended - Textbook: Typologies of Industiral Buildings, Bernd & Hilal Becher, 2024, The MIT Press",
+          "Recommended - Reading: Photo-Fake Conditions of Digital Landscape Representation, Myeong-Jun Lee and Jeong-Hann Pae, 2017, Volume 17, Issue 1, Visual Communication"
+        ],
+        "outcomes": [
+          "Understanding operational system of camera. Gain ability to create sitespecific technical and artistic visuals",
+          "Gaining knowledge about color spectrum and temperature. Learn how to set color adjustments for right color cast and contrast.",
+          "Developing the ability to determine appropriate lighting and visual production methods for design materials.",
+          "Understand and apply perspective control and composition on camera.",
+          "Recall theoretical and technical knowledge for architectural photography and photographing design details."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:42.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 402": {
+    "sections": {"1":"608b25ddba","2":"608b25ddba","3":"608b25ddba","4":"608b25ddba","5":"608b25ddba","6":"608b25ddba"},
+    "variants": {
+      "608b25ddba": {
+        "coordinator": "Cem Dedekargınoğlu",
+        "assessments": [
+          {"type":"Project","label":"Warm-Up","count":1,"weight":10},
+          {"type":"Project","label":"Pre-jury","count":1,"weight":20},
+          {"type":"Project","label":"Final Jury","count":1,"weight":35},
+          {"type":"Presentations","label":"Crits/Research/Design Tasks/HWs/SWs","count":1,"weight":15},
+          {"type":"Midterm","label":"Midterm - Part 1","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm - Part 2","count":1,"weight":5},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "To be eligible for the Final Jury, students must attend and submit the Prejury I, and Prejury II. The project submitted for the final jury must be consistently developed in accordance with the prejury submissions and with the outcome of the research, studiowork, homework, and studio critiques. Students who do not submit their projects for the final jury or fail the final jury will receive a failing grade for the course.",
+        "weekly": [
+          "Introduction, Objectives, Structure of the course, Workshop",
+          "Workshop",
+          "Project Assignment / Initial Ideas / Design Development Critiques",
+          "Lecture / Design Development Critiques",
+          "Lecture / Design Development Critiques",
+          "Design Development Critiques",
+          "Design Development Critiques / Mid-term",
+          "Spring Break / Half-day holiday-no classes",
+          "Design Development Critiques",
+          "Pre-Jury I",
+          "Pre-jury I and Midterm Part II",
+          "Design Development Critiques",
+          "Design Development Critiques / National Sovereignty and Children's Day holiday",
+          "In-class Work"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students are able to analyze environmental issues. Students can incorporate social and cultural issues, while developing their design.",
+          "Students are able to incorporate details and structure into design solutions meaningfully.",
+          "Students are able to solve a complex design problem within a reasonable time frame.",
+          "Students can focus on certain aspects of the design project, research and present them to exchange and discuss findings.",
+          "Students can explain their design proposal and communicate their design ideas clearly. Students successfully can use advanced techniques of innovative and contemporary media."
+        ],
+        "ectsWorkloadTotal": 260,
+        "prerequisiteText": "IAED 401",
+        "fetchedAt": "2026-12-14T21:30:44.342Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "IAED 418": {
+    "sections": {"1":"eae8083fbb","2":"eae8083fbb"},
+    "variants": {
+      "eae8083fbb": {
+        "coordinator": "Murat Özdamar",
+        "assessments": [
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Final: Term project","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"Participation / Critiques","count":1,"weight":5},
+          {"type":"Presentations","label":"","count":1,"weight":10},
+          {"type":"Research on Field Market","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course",
+          "Philosophical framework of the profession. Qualifications for the professional efficiency",
+          "Historical background of the interior architecture. Professional divisions and current legal organizations of interior architecture",
+          "Analysis of professional services, and management for a design project",
+          "Office types, partnerships, and associations. Study on professional and bidding documents, work proposals, contracts, and letters of agreement.",
+          "Interior Architecture in the world",
+          "Pricing considerations. Quantity surveying. Bill of quantities",
+          "Business concerns and firm types",
+          "Project managing, and methods of time estimations",
+          "Project managing, and methods of time estimations / Mid-term",
+          "Office establishments and office managing",
+          "Governmental codes. Legal requirements",
+          "Critiques for final project",
+          "Critiques for final project"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Having the capability of using the administrational information for an interior architectural design project",
+          "Ability of performing commercial components within the business life; client and trade relations",
+          "Examining productivity within Interior Architecture and Environmental Design",
+          "Analyzing skills and ways for getting governmental codes and legal requirements",
+          "Analyzing ethical standards of the profession of “Interior Architecture and Environmental Design”"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:43.135Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 463": {
+    "sections": {"1":"c53fad0a75"},
+    "variants": {
+      "c53fad0a75": {
+        "coordinator": "Pınar Sezginalp",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz I","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz II","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Presentations","label":"Group Presentations","count":1,"weight":10},
+          {"type":"In-class participation","label":"Participation and Performance","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course",
+          "Spaces/Routines of Pre-historic Anatolia + Interiors of the Ancient Greek",
+          "Ancient Greek and Ancient Aegean + Spaces/Routines in Ancient Roman",
+          "Quiz I + Middle Ages",
+          "Group Presentations + Interiors of the Renaissance",
+          "Interiors and Furniture of the 16th Century + Midterm Exam",
+          "Group Presentation #2 + Holiday (Oct. 28)",
+          "Group Presentations + Interiors and Furniture of the 17th and 18th Century",
+          "Interiors and Furniture of the 19th Century + Group Presentations",
+          "Industrial Revolution and the Beginning of the 20th Century + Quiz II",
+          "Interiors and Furniture of the 20th Century I",
+          "Interiors and Furniture of the 20th Century II",
+          "Interiors and Furniture of the 20th Century III",
+          "Interiors and Furniture of the 20th Century IV"
+        ],
+        "textbooks": ["Suggested - Textbook: A Concise History of Furniture, Edward L. Smith, 2000, Thames and Hudson"],
+        "outcomes": [
+          "Define and describe the period of a specific furniture style, movement and designer successfully",
+          "Explain the relation between social context of a specific period and, furniture design and production",
+          "Demonstrate a comprehensive knowledge on a specific designer, methods of design and designs",
+          "Develop a contemporary design based on the knowledge in the historical context."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:43.937Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 481": {
+    "sections": {"1":"c4651b1ff4"},
+    "variants": {
+      "c4651b1ff4": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Sketch problem","label":"Sketch problem","count":1,"weight":10},
+          {"type":"Report on Field Work","label":"Field-trip Presentation","count":1,"weight":15},
+          {"type":"Pre-jury","label":"Term Project Pre-jury","count":1,"weight":15},
+          {"type":"Final","label":"Term Project Final Jury","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation and Attendance","count":1,"weight":10},
+          {"type":"Studio work","label":"Tasks (Studioworks & Homeworks)","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Objectives, structure and implementation of the course Lecture 01- Furniture Design and Documentation Task- HW",
+          "Lecture 02: Design Stories Task - HW Discussion, Introduction to Sketch Problem",
+          "Lecture 03: Furniture for Interiors, Sketch Problem Critiques",
+          "Sketch Problem Submission, Field-Trip Presentation Assignment",
+          "Lecture 04: Product Design & Manufacturing with Selected Works",
+          "Field-Trip Presentations + Peer Evaluations, Introduction to Term Project",
+          "Term Project: Research & Conceptual Studies",
+          "No Class",
+          "Term Project Critiques – Design Development & Tasks",
+          "Term Project Critiques – Design Development & Tasks",
+          "Pre-jury + Peer Evaluation",
+          "Term Project Critiques and Process Diary Crits & Tasks",
+          "Term Project Critiques and Process Diary Crits & Tasks",
+          "Term Project Critiques and Process Diary Crits – Q & A"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Construction and Detailing for Interior Design, Plunkett, Drew, 2015/ 2nd Ed, Laurence King Publishing.",
+          "Recommended - Textbook: Furniture Design, Smardzewski, Jerzy, 2015, Springer (ebook)"
+        ],
+        "outcomes": [
+          "Demonstrate comprehensive understanding of interior systems at different scales within a project.",
+          "Analyze materials pertaining to interior systems and products in terms of properties, available varieties, dimensions, details, maintenance, price, and supply source. Observe relevant production techniques.",
+          "Design in full detail a product which is going to be mass produced: Design in a different concept and scale considering human comfort, ergonomy, sustainability, universality, production techniques and marketing",
+          "Produce working drawings, and develop communication and programming skills to control production process of the designed product"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": "IAED 351",
+        "fetchedAt": "2026-12-14T21:30:44.741Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 502": {
+    "sections": {"1":"3f5a958694"},
+    "variants": {
+      "3f5a958694": {
+        "coordinator": "Yasemin Afacan",
+        "assessments": [
+          {"type":"Research essay","label":"","count":2,"weight":20},
+          {"type":"Oral presentation","label":"","count":2,"weight":25},
+          {"type":"Term project","label":"","count":1,"weight":40},
+          {"type":"In-class attendance","label":"","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Part I: Review existing: Introduction.",
+          "Discussion on the problem. Preliminary definition and tentative breakdown of the problem.",
+          "Evaluation of existing literature studies, intervention studies, reviews, measurement, original qualitative and quantitative research, humanities and arts, social sciences, theoretical/conceptual work, and forum articles.",
+          "Part II: Data gathering: Exploring data gathering methods/techniques/tools.",
+          "Developing conceptual frameworks for the data gathering process. Problem Statement+ Hypotheses + Research Questions Describing the methodology (1 Research essay-10 % + 1 Presentation %15).",
+          "Conducting the methodology.",
+          "Conducting the methodology/ Analyzing data of the conducted methodology.",
+          "Analyzing data of the conducted methodology.",
+          "Part IIIa: Evaluating data: The findings of data from Part II are presented. (1 Research essay- 10 % + 1 Presentation %10).",
+          "Part IIIb: Development of Model/Guidance/Criteria",
+          "Discussing the practical implications of the findings",
+          "Finalizing term project (% 40).",
+          "Finalizing term project (% 40).",
+          "Finalizing term project (% 40)."
+        ],
+        "textbooks": ["Recommended - Textbook: Experimental design and analysis., Seltman, H. J., 2012, Carnegie Mellon University."],
+        "outcomes": [
+          "Develop and apply knowledge of principles and methodology of design research.",
+          "Integrate and critically assess research information within the field of design.",
+          "Conduct literature review, initial field research and write a research report.",
+          "Demonstrate good knowledge of research methods."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "IAED 501",
+        "fetchedAt": "2026-12-14T21:30:45.138Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 543": {
+    "sections": {"1":"8a8f51c485"},
+    "variants": {
+      "8a8f51c485": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Research essay","label":"","count":2,"weight":30},
+          {"type":"Homework","label":"","count":2,"weight":10},
+          {"type":"Presentations","label":"","count":2,"weight":10},
+          {"type":"Term project","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Personality and Environment",
+          "Environmental and Behavior Relationships",
+          "Place Attachment and Identity",
+          "Wayfinding and Spatial Cognition",
+          "Residential Environments",
+          "Educational Environments",
+          "Work Environments",
+          "Virtual Environments",
+          "Urban Environments",
+          "Health Care Environments",
+          "Extreme and Unusual Environments",
+          "Term project",
+          "Term project"
+        ],
+        "textbooks": ["Required - Reading: The Oxford Handbook of Environmental and Conservation Psychology, Edited by Susan D. Clayton , 2012, Oxford University Press"],
+        "outcomes": [
+          "Develop and apply knowledge of significant concepts and theories in environment-behaviour studies.",
+          "Discuss and evaluate critically research reports and scholarly written papers.",
+          "Integrate and critically assess research information within the field of environment-behaviour.",
+          "Conduct literature review and write a research report.",
+          "Demonstrate good knowledge of research methods."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:45.543Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 585": {
+    "sections": {"1":"9a82a9f29c"},
+    "variants": {
+      "9a82a9f29c": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"","count":1,"weight":30},
+          {"type":"Project","label":"","count":1,"weight":40},
+          {"type":"Presentations","label":"","count":3,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Report on Field Work","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Analyzing the problem",
+          "Understanding user needs",
+          "Requirement elicitation methods",
+          "Defining the system",
+          "Refining the system definition",
+          "Midterm",
+          "Requirements in architectural design",
+          "Requirements model concept in product model environment",
+          "Project",
+          "Project",
+          "Project",
+          "Project",
+          "Project"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Identify the requirements model concept in product/space model environment",
+          "Conduct the suitable design process steps in a collaborative environment",
+          "Apply proper design strategies in the early phase of design process"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:45.935Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 599": {
+    "sections": {"1":"92e9acc956"},
+    "variants": {
+      "92e9acc956": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Write and present a Master's Thesis.",
+          "Develop skills in outlining appropriate research methodologies",
+          "Demonstrate the ability to conduct research within the scientific field",
+          "Present findings, discussion and conclusions effectively"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:46.335Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 690": {
+    "sections": {"1":"3f709bba78"},
+    "variants": {
+      "3f709bba78": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Determined together with students and their supervisors, preparation.",
+          "Presentation.",
+          "Determined together with students and their supervisors, evaluation and feedback.",
+          "Determined together with students and their supervisors, evaluation and feedback.",
+          "Determined together with students and their supervisors, evaluation and feedback."
+        ],
+        "textbooks": ["Required - Reading: Introduction to Environmental Design Research, Pultar, Mustafa., 2020"],
+        "outcomes": ["Demonstrate advanced knowledge regarding a topic, and propose original contribuıtion to knowledge through research design.","Present research design and process"],
+        "ectsWorkloadTotal": 36,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:46.741Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IAED 699": {
+    "sections": {"1":"64e205ed41"},
+    "variants": {
+      "64e205ed41": {
+        "coordinator": "Burçak Altay",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors.",
+          "Determined together with students and their supervisors."
+        ],
+        "textbooks": ["Required - Reading: Introduction to Environmental Design Research, Pultar, Mustafa., 2020"],
+        "outcomes": [
+          "Write and present a Ph.D. Dissertation.",
+          "Demonstrate advanced knowledge of research methods, methodology design and research information.",
+          "Develop knowledge and skills in conducting original research",
+          "Write dissertation progress report and present progress to the Thesis Monitoring Committee",
+          "Present discussion and conclusion(s) effectively at the PhD level"
+        ],
+        "ectsWorkloadTotal": 5365,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:47.147Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

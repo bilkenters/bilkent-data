@@ -1291,6 +1291,50 @@
     },
     "fetched": ["1"]
   },
+  "LAW 448": {
+    "sections": {"1":"71e1dfdf95"},
+    "variants": {
+      "71e1dfdf95": {
+        "coordinator": "Elif Küzeci Erol",
+        "assessments": [
+          {"type":"Essay","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Final: Essay/Written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Öğrencilerin Final değerlendirmesine tabi tutulabilmeleri için dönem içindeki etkinliklerden 20 puan toplamaları gereklidir.",
+        "weekly": [
+          "Davalı dosyasına ilişkin kaynakların toplanması",
+          "Davalı dosyasına ilişkin kaynakların toplanması",
+          "Davalı dosyasının hazırlanması",
+          "Davalı dosyasının hazırlanması",
+          "Davalı dosyasının hazırlanması",
+          "Davalı dosyasının son düzeltmelerinin yapılması ve gönderilmesi",
+          "Sözlü sunumların hazırlanması",
+          "Sözlü sunumların hazırlanması",
+          "Sözlü sunumların hazırlanması",
+          "Sözlü sunumların hazırlanması",
+          "Sözlü sunumların hazırlanması",
+          "Ön yarışmada sözlü sunumların gerçekleştirilmesi",
+          "Yarışmada sözlü sunumların gerçekleştirilmesi",
+          "Son değerlendirmeler"
+        ],
+        "textbooks": [
+          "Required - Web Link: CISG",
+          "Recommended - Textbook: Joseph Understanding the CISG,, Lookofsky, Joseph, 2008, 3rd (Worldwide) Edition, Kluwer Law International",
+          "Recommended - Textbook: Commentary on the UN Convention on International Sale of Goods , Schlehtriem, Peter / Schwenzer, Ingeborg, 2010, 3rd Edition, Oxford University Press, New York"
+        ],
+        "outcomes": [
+          "1. Davalı ve davacı dosyalarının değerlendirilip, sözlü savunma hazırlanması",
+          "2. Sözlü savunma tekniklerinin öğrenilmesi",
+          "3. İngilizce yapılacak savunmalarda, İngilizce terminolojiye hakimiyetin geliştirlmesi"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:00.334Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "LAW 465": {
     "sections": {"1":"75d5fc402b"},
     "variants": {

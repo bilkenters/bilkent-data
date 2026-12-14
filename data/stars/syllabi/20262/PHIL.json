@@ -1,0 +1,1089 @@
+{
+  "PHIL 101": {
+    "sections": {"1":"6f6e2d5954"},
+    "variants": {
+      "6f6e2d5954": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Homework","label":"Combined Eval A (ask instructor for details)","count":1,"weight":40},
+          {"type":"Homework","label":"Combined Eval B (ask instructor for details)","count":1,"weight":60}
+        ],
+        "fzText": "Ask your instructor",
+        "weekly": [
+          "Propositions and Arguments",
+          "The Language of Propositional Logic",
+          "Semantics of Propositional Logic",
+          "Uses of Truth Tables",
+          "Logical Form",
+          "Connectives: Translation and Adequacy",
+          "Trees for Propositional Logic",
+          "The Language of Monadic Predicate Logic",
+          "Semantics of Monadic Predicate Logic",
+          "Trees for Monadic Predicate Logic",
+          "Models, Propositions, and Ways the World Could Be",
+          "General Predicate Logic",
+          "Identity; Metatheory",
+          "Other Methods of Proof"
+        ],
+        "textbooks": ["Required - Textbook: First-Order Logic: A Concise Introduction , John Heil, 1994, Wadsworth"],
+        "outcomes": [
+          "Students demonstrate proficiency in critical thinking and competence in basic set theory.",
+          "Students translate English arguments into symbolic form (and vice versa).",
+          "Students identify and assess the validity (and invalidity) of simple deductive arguments by means of Venn diagrams and truth tables.",
+          "Students apply rules of inference to determine the validity of deductive arguments in propositional and predicate logic, via tree proofs within these symbolic formal systems.",
+          "Students demonstrate proficiency in elementary model theory by constructing models (and countermodels) showing validity (respectively, invalidity) of an argument in predicate logic.",
+          "Students analyze, by reading it from its original source, an important technical contribution by a major logician and reformulate it in contemporary terminology and symbolism (while appreciating the contribution in its historical context)"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:15.536Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 102": {
+    "sections": {"1":"d698353bf2"},
+    "variants": {
+      "d698353bf2": {
+        "coordinator": "Mary Katrina Krizan",
+        "assessments": [
+          {"type":"Essay","label":"Writing Assignment 1","count":1,"weight":25},
+          {"type":"Essay","label":"Writing Assignment 2","count":1,"weight":25},
+          {"type":"Homework","label":"Short Responses","count":1,"weight":10},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":15},
+          {"type":"Final","label":"Written Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "NA",
+        "weekly": [
+          "Introduction (Readings, Guthrie, Homer) Presocratics (Melesians AGP 1-14)",
+          "Presocratics Melesians (Readings, AGP21-41, Heraclitus, Parmenides)",
+          "Parmenides, Xenophanes, Intro to Fifth Century (Readings, Euthyphro AGP80-85, 97-114)",
+          "Plato's Euthyphro (Readings, Meno AGP 203-228)",
+          "Plato's Meno (Readings Republic AGP 467-528)",
+          "Plato's Republic (Readings, Republic AGP 467-528)",
+          "Plato's Republic, Parmenides (Readings, Parmenides, AGP 604-613)",
+          "Plato's Apology, Crito (Readings, AGP 115-153)",
+          "Plato's Crito",
+          "Aristotle Intro (Categories AGP 645-662)",
+          "Aristotle, Metaphysics, Physics, (AGP 694-726)",
+          "Aristotle, Metaphysics, Physics (AGP 758-808)",
+          "Aristotle, Nicomachean Ethics AGP (832-891)",
+          "Hellenistic Overview"
+        ],
+        "textbooks": ["Required - Textbook: Readings in Ancient Greek Philosophy: From Thales to Aristotle, Cohen et al. (Editors), 2005, Hackett"],
+        "outcomes": [
+          "Students can identify important Greek thinkers and theories of this period, including Pre-socratic Ionian philosophy, Plato, Aristotle and the Hellenistic Schools",
+          "Students can describe the social, cultural, intellectual and political context in which these philosophies emerged.",
+          "Students can analyze the philosophical theories of important thinkers of the time, and to provide detailed statements and analyses of their argumentation.",
+          "Students can conduct themselves responsibly, meet their professional obligations, and contribute to class discussion.",
+          "Students can compose effective essays which illustrate their ability to recognize and critique the various philosophical theories studied in this class."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:15.934Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 104": {
+    "sections": {"1":"b63a6dfd3f"},
+    "variants": {
+      "b63a6dfd3f": {
+        "coordinator": "Tufan Kıymaz",
+        "assessments": [
+          {"type":"Quiz","label":"6 In-Class Short Quizzes","count":1,"weight":24},
+          {"type":"Homework","label":"2 Self-Evaluations","count":1,"weight":4},
+          {"type":"In-class participation","label":"Participation and 8 Comment Papers","count":1,"weight":22},
+          {"type":"Presentations","label":"Panel Presentation","count":1,"weight":7},
+          {"type":"Oral Exam","label":"Evaluation Meeting","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Term Paper First Draft Peer Review","count":1,"weight":3},
+          {"type":"Term essay","label":"Term Paper Final Draft","count":1,"weight":20}
+        ],
+        "fzText": "Passing grades on all assignments prior to the Final Paper.",
+        "weekly": [
+          "Introduction",
+          "Metaethics 1",
+          "Metaethics 2",
+          "Metaethics 3",
+          "Morality and Human Nature 1",
+          "Morality and Human Nature 2",
+          "Philosophy of well-being",
+          "Hedonism 1",
+          "Hedonism 2",
+          "Virtue Ethics 1",
+          "Virtue Ethics 2",
+          "Virtue Ethics 3",
+          "Applied Ethics 1",
+          "Applied Ethics 2"
+        ],
+        "textbooks": ["Required - Reading: Selected Articles via Moodle"],
+        "outcomes": [
+          "Students can interpret and evaluate the arguments presented in influential texts in moral philosophy and the philosophy of action.",
+          "Students can effectively use structured group work to examine a theoretical problem and evaluate responses to that problem.",
+          "Students can present their ideas in a professional fashion, including correct citations and footnotes.",
+          "Students can engage critically with a text and present a charitable interpretation of it."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:16.337Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 202": {
+    "sections": {"1":"fa662727b0"},
+    "variants": {
+      "fa662727b0": {
+        "coordinator": "Yehezkel Berkovski",
+        "assessments": [
+          {"type":"Midterm:Open-Book","label":"Midterm essay I","count":1,"weight":39},
+          {"type":"Midterm:Open-Book","label":"Midterm essay II","count":1,"weight":39},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":12},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction. Both walked quickly: Chekhov[0], †Strawson[1]. Moral psychology. Heinz's drug: Kohlberg[2], Rawls[3]",
+          "Dogs and tails: *Haidt[4]",
+          "Brains and jokes: Greene[5], †Kagan[6]",
+          "Freedom. From Paris to Tahiti: †Williams[7], *Nagel[8]",
+          "Your money or your life: *Nozick[9], †Frankfurt[10]",
+          "Pour me a cup of coffee: *Feinberg[11]",
+          "It all depends: Wertheimer[12]. Midterm essay I",
+          "Realisms. But is it good: *Moore[13]",
+          "Dehydrated tourists: *Railton[14]",
+          "In all robust seriousness: Enoch[15]",
+          "Debunking. Sailing to Bermuda: *Street[16]",
+          "Oxford over Harvard: *White[17]",
+          "Coin in the head: *White[17]",
+          "Beyond the pre-established harmony: †Enoch[18], FitzPatrick[19]. Midterm essay II"
+        ],
+        "textbooks": ["Required - Reading: Course Reader, YS Berkovski, 2026"],
+        "outcomes": [
+          "Students can identify and explain arguments from a range of key texts in philosophical ethics.",
+          "Students can assess arguments, critically evaluate them and apply them to contemporary ethical problems.",
+          "Students can explain their own views and the views of other philosophers and to argue for them clearly in both written and oral form."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:16.736Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 204": {
+    "sections": {"1":"a29b657f03"},
+    "variants": {
+      "a29b657f03": {
+        "coordinator": "Alireza Fatollahi",
+        "assessments": [
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":15},
+          {"type":"Homework","label":"Weekly Questions on Perusall","count":1,"weight":15},
+          {"type":"Term essay","label":"First Essay","count":1,"weight":20},
+          {"type":"Term essay","label":"Second Essay","count":1,"weight":20},
+          {"type":"Term essay","label":"Third Essay","count":1,"weight":30}
+        ],
+        "fzText": "Please note that the students will be allowed to sit the final exam only if they get at least 59/100 for their midterm exam and at least 59/100 for their essay.",
+        "weekly": ["Introduction, Locke","Locke","Locke","Locke","Berkeley","Berkeley","Berkeley","Hume","Hume","Hume","Hume","Hume","Hume","Hume"],
+        "textbooks": [
+          "Required - Reading: An Essay concerning Human Understanding, Locke, J., 2008, OUP",
+          "Required - Reading: Philosophical Writings, Berkeley, G., 2008, CUP",
+          "Required - Reading: A Treatise of Human Nature, Hume, D., 2000, OUP"
+        ],
+        "outcomes": [
+          "Examine key arguments in the texts in the history of modern philosophy",
+          "Construct and defend one's own arguments",
+          "Identify the main problems in the given text, suggest possible solutions to the problems",
+          "Effectively use class discussions to identify key problems in the given text",
+          "Students can compare and evaluate basic arguments and positions of key authors in empiricist philosophy."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:17.136Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 243": {
+    "sections": {"1":"79059705c6"},
+    "variants": {
+      "79059705c6": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Term essay","label":"Philosophy part: Essays","count":2,"weight":15},
+          {"type":"Short essay","label":"English part: Analytic reading responses","count":5,"weight":25},
+          {"type":"In-class participation","label":"Philosophy part: In-class participation","count":13,"weight":15},
+          {"type":"Presentations","label":"English part: Individual or group oral work","count":3,"weight":25},
+          {"type":"Homework","label":"Philosophy part: Individual or group written work","count":5,"weight":8},
+          {"type":"Final:Essay/written","label":"Philosophy part: Essay-based exam","count":1,"weight":12}
+        ],
+        "fzText": "https://web4.bilkent.edu.tr/phileng/index.php/fz-grades/",
+        "weekly": ["Plato","Plato","Plato","Aristotle","Aristotle","Aristotle","Chosen Text 1","Chosen Text 1","Chosen Text 2","Chosen Text 2","Chosen Text 2","Chosen Text 3","Chosen Text 3","Chosen Text 3"],
+        "textbooks": [
+          "Required - Textbook: The Republic, Plato (translated by G.M.A. Grube, revised by C.D.C. Reeve), 1992, Hackett",
+          "Required - Textbook: Nicomachean Ethics, Aristotle (translated and introduced by D. Ross), 1998, Oxford University Press",
+          "Required - Textbook: The Politics, Aristotle (translated by T.A. Sinclair), 1992, Penguin",
+          "Required - Textbook: Five Dialogues, Plato (translated by G.M.A. Grube), 2002, Hackett",
+          "Required - Textbook: On Duties, Cicero (translated by M. Griffin, edited by M. Atkins), 1991, Cambridge University Press",
+          "Required - Textbook: Machiavelli: Selected Political Writings, Machiavelli (Edited and Translated by David Wootton), 1994, Hackett",
+          "Required - Textbook: Aquinas: Political Writings, Aquinas (edited and translated by R.W. Dyson), 2002, Cambridge University Press",
+          "Required - Textbook: Augustine: Political Writings, Augustine (translated by D. Kries and M.W. Tkacz, edited by E.L. Fortin and D. Kries), 1994, Hackett",
+          "Required - Textbook: The City of Ladies, Christine de Pizan (translated by R. Brown-Grant), Penguin, 2005",
+          "Required - Textbook: On the Nature of Things, Lucretius (translated by M.F. Smith), 2001, Hackett",
+          "Required - Textbook: The Greek Sophists, John Dillon (translated by T. Gergel), 2003, Penguin",
+          "Required - Textbook: On Justice, Power and Human Nature: Selections from The History of the Peloponnesian War, Thucydides (translated by P. Woodruff), 1993, Hackett"
+        ],
+        "outcomes": [
+          "Students can interpret and evaluate the ideas and arguments presented in canonical texts in the history of social and political philosophy.",
+          "Students can write coherent and thesis-driven academic essays, using sophisticated language accurately and appropriately.",
+          "Students can effectively use structured class discussion to examine a theoretical problem and evaluate the responses to that problem that are presented in canonical texts.",
+          "Students can effectively communicate with others orally in the form of discussions/debates/ presentations on a wide range of intellectually engaging topics.",
+          "Students can independently read and interpret challenging texts.",
+          "Students can identify, elucidate and assess the strengths and weaknesses of influential arguments in the history of social and political philosophy."
+        ],
+        "ectsWorkloadTotal": 261,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:17.562Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 244": {
+    "sections": {"1":"731bc2aa24"},
+    "variants": {
+      "731bc2aa24": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Term essay","label":"Philosophy part: Essays","count":2,"weight":15},
+          {"type":"Short essay","label":"English part: Analytical reading responses","count":5,"weight":25},
+          {"type":"In-class participation","label":"Philosophy part: In-class participation","count":13,"weight":15},
+          {"type":"Presentations","label":"English part: Individual or group oral work","count":3,"weight":25},
+          {"type":"Homework","label":"Philosophy part: Individual or group written work","count":7,"weight":8},
+          {"type":"Final:Essay/written","label":"Philosophy part: Essay-based exam","count":1,"weight":12}
+        ],
+        "fzText": "https://web4.bilkent.edu.tr/phileng/index.php/fz-grades/",
+        "weekly": ["Hobbes","Hobbes","Hobbes","Chosen Text 1","Chosen Text 1","Chosen Text 1","Chosen Text 2","Chosen Text 2","J.S. Mill","J.S. Mill","J.S. Mill","Chosen Text 3","Chosen Text 3","Chosen Text 3"],
+        "textbooks": [
+          "Required - Textbook: Leviathan, Thomas Hobbes (edited by C.B. MacPherson), 1981, Penguin",
+          "Required - Textbook: On Liberty, Utilitarianism and Other Essays, J.S. Mill (edited by M. Philp & F. Rosen), 2015, Oxford University Press",
+          "Required - Textbook: Second Treatise of Government, John Locke (edited by C.B. MacPherson), 1980, Hackett",
+          "Required - Textbook: Rousseau's Political Writings, Jean-Jacques Rousseau (edited by A. Ritter, translated and edited by J.C. Bondanella), 1987, Norton",
+          "Required - Textbook: The Portable Karl Marx, Karl Marx (edited by E. Kamenka), 1983, Viking",
+          "Required - Textbook: A Vindication of the Rights of Women, Mary Wollstonecraft (edited by Miriam Brody), 2004, Penguin",
+          "Required - Textbook: Grounding for the Metaphysics of the Morals, Immanuel Kant (translated by James W. Ellington), 1993, Hackett",
+          "Required - Textbook: On the Genealogy of Morals and Ecce Homo, Friedrich Nietzsche (edited by W. Kaufmann), 1989, Vintage",
+          "Required - Textbook: The Vocation Lectures: Science as Vocation and Politics as Vocation, Max Weber (edited by D. Owen and T.B. Strong, translated by R. Livingstone), 2004, Hackett",
+          "Required - Textbook: An Enquiry Concerning the Principles of Morals, David Hume (edited by J.B. Schneewind), 1983, Hackett"
+        ],
+        "outcomes": [
+          "Students can interpret and evaluate the ideas and arguments presented in canonical texts in the history of social and political philosophy.",
+          "Students can write coherent and thesis-driven academic essays, using sophisticated language accurately and appropriately.",
+          "Students can effectively use structured class discussion to examine a theoretical problem and evaluate the responses to that problem that are presented in canonical texts.",
+          "Students can effectively communicate with others orally in the form of discussions/debates/presentations on a wide range of intellectually engaging topics.",
+          "Students can independently read and interpret challenging texts.",
+          "Students can identify, elucidate and assess the strengths and weaknesses of influential arguments in the history of social and political philosophy."
+        ],
+        "ectsWorkloadTotal": 261,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:17.943Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 299": {
+    "sections": {"1":"723dfc09b1"},
+    "variants": {
+      "723dfc09b1": {
+        "coordinator": "Daniel Mark Wolt",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Reports about an internship","count":1,"weight":60},
+          {"type":"Performance","label":"Performance","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Report Writing (Draft)",
+          "Report Writing (Draft)",
+          "Report Writing (Draft)",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Revision (if necessary)",
+          "Report Revision (if necessary)",
+          "Report Revision (if necessary)",
+          "Report Evaluation (if necessary)",
+          "Report Evaluation (if necessary)",
+          "Report Evaluation (if necessary)",
+          "No activity."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze key features of a work environment and present them in a clear fashion. State strategies to handle challenges that may arise in such environments. Also analyze personal attitudes and evaluate their suitability to work environments.",
+          "Students can demonstrate organizational and team work skills as well as the skills necessary to survive in work environments."
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "PHIL 202",
+        "fetchedAt": "2026-12-14T21:31:18.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 301": {
+    "sections": {"1":"a5dd4c622b"},
+    "variants": {
+      "a5dd4c622b": {
+        "coordinator": "Daniel Mark Wolt",
+        "assessments": [
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":15},
+          {"type":"Quiz","label":"Quizes","count":1,"weight":20},
+          {"type":"Term essay","label":"Term Paper","count":1,"weight":40},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "No final exam if the student cannot pass the course even if she/he receives the maximum score in the exam",
+        "weekly": ["Mutual Advantage I","Mutual Advantage II","Mutual Advantage III","Rawls I","Rawls II","Rawls III","Nozick I","Nozick II","Nozick III","Marx I","Marx II","Marx III","Review","Review"],
+        "textbooks": [
+          "Required - Reading: A Theory of Justice, John Rawls, 1971, Havard University Press",
+          "Required - Reading: Anarchy, State and Utopia, Robert Nozick, 1974, Basic Books",
+          "Recommended - Reading: Morals by Agreement, David Gauthier, 1986, Oxford University Press",
+          "Recommended - Reading: The Portable Karl Marx, Marx, 1983, Penguin",
+          "Recommended - Reading: Justice, Gender, and the Family, Susan Okin, 1991, Basic Books"
+        ],
+        "outcomes": [
+          "Students can interpret and evaluate the ideas and arguments presented in influential texts in political philosophy.",
+          "Students can independently read and interpret challenging texts.",
+          "Students can effectively use structured group work to examine a theoretical problem and evaluate responses to that problem.",
+          "Students can identify, clarify and assess the strengths and weaknesses of influential arguments in political philosophy."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:18.736Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 302": {
+    "sections": {"1":"44992a4d2c"},
+    "variants": {
+      "44992a4d2c": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Term essay","label":"Drafted essay","count":1,"weight":20},
+          {"type":"Homework","label":"Weekly response papers and Perusall assignments","count":1,"weight":35},
+          {"type":"In-class participation","label":"Active in-class participation","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Short essay-based exam","count":1,"weight":15}
+        ],
+        "fzText": "To qualify for the final exam, students must achieve at least 44 points from in-term assignments (i.e. from grade components 1-3 above).",
+        "weekly": [
+          "Introduction: The Nuremberg trial and the limits of legal authority",
+          "Natural law vs legal positivism I: What is law? Validity and authority",
+          "Natural law vs legal positivism II: Unjust law and the rule of law",
+          "Natural law vs legal positivism III: Responsibility and authority",
+          "Legal obligation I: The principle of fair play",
+          "Legal obligation II: Consent, coercion, and disobedience",
+          "Rights I: Will theory vs. interest theory",
+          "Rights II: Children's rights",
+          "Harm and liberty I: Harm principle",
+          "Harm and liberty II: Freedom of expression",
+          "Harm and liberty III: Hate speech",
+          "Global justice and international law I: Authority, war, and intervention",
+          "Global justice and international law II: Collective responsibility and responsibility to protect (R2P)",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Readings: Selected Articles will be available on the moodle page for the course weekly",
+          "Recommended - Textbook: The Philosophy of Law: Classic and Contemporary Readings with Commentary, Frederick Schauer and Walter Sinnott-Armstrong (eds.), , 1995, Oxford University Press"
+        ],
+        "outcomes": [
+          "Students can interpret and critically analyze arguments in a philosophical text, present their results in a clearly structured written form. Apply different legal-theoretical approaches to concrete problems in legal and social philosophy.",
+          "Students can identify and critically discuss concepts and arguments in the assigned readings.",
+          "Students can demonstrate their understanding of scholarly texts and contemporary case-materials in legal and social philosophy and communicate the contents clearly to an audience. Students can answer questions on the material.",
+          "Students can describe, compare, and evaluate basic arguments and positions in the different areas of legal and social philosophy."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:19.150Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 304": {
+    "sections": {"1":"161f374f7d"},
+    "variants": {
+      "161f374f7d": {
+        "coordinator": "Cansu Yüksel Yıldız",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":30},
+          {"type":"In-class attendance","label":"","count":1,"weight":0},
+          {"type":"Short essay","label":"In-class, fortnightly writing assessments","count":1,"weight":20}
+        ],
+        "fzText": "Students will be allowed to sit the final exam only if they get a combined grade of at least 59/100 for their midterm exam, quizzes, and homework assignments (that is, when their average grade for these requirements is at least D).",
+        "weekly": [
+          "Science and Philosophy",
+          "Aristotle: The First Scientist",
+          "The Scientific Revolution",
+          "The Problem of Induction",
+          "Falsification, Demarcation, Pseudoscience",
+          "Problems with Falsificationism",
+          "Midterm Exam",
+          "Revolutions and Rationality",
+          "Incommensurability and Relativism",
+          "Theories and Frameworks",
+          "Realism and Anti-Realism",
+          "Holism and Naturalism",
+          "Science and Society",
+          "Science and Gender"
+        ],
+        "textbooks": [
+          "Required - Textbook: Theory and Reality: An Introduction to the Philosophy of Science, 2nd Edition,, P. Godfrey-Smith, 2021, University of Chicago Press",
+          "Required - Textbook: Selected chapters from A Historical Introduction to the Philosophy of Science, 4th Edition, J. Losee, 2001, Oxford University Press",
+          "Required - Primary Readings: Selected chapters from Philosophy of Science: An Historical Anthology, T. McGrew, M. Alspector-Kelly, F. Allhoff, 2009, Blackwell-Wiley",
+          "Recommended - Reading: Short selections from Latour and Woolgar, Keller and Longino"
+        ],
+        "outcomes": [
+          "Examine key arguments presented in texts in the philosophy of science.",
+          "Students can construct and defend their own arguments.",
+          "Identify the key problems in the given text and debate possible solutions to them."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:19.555Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 306": {
+    "sections": {"1":"79ca7f20a9"},
+    "variants": {
+      "79ca7f20a9": {
+        "coordinator": "Jonathan Payton",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":15},
+          {"type":"Essay","label":"Essay 1","count":1,"weight":25},
+          {"type":"Essay","label":"Essay 2","count":1,"weight":30},
+          {"type":"Essay","label":"Essay 3","count":1,"weight":30}
+        ],
+        "fzText": "(1) No more than 8 absences and (2) no less than 55 points from the two midterm exams.",
+        "weekly": [
+          "Introduction: the course, requirements, logic.",
+          "On Sense and Reference, G. Frege",
+          "Naming and Necessity, S. Kripke",
+          "The Causal Theory of Names, G. Evans",
+          "FIRST EXAM (2 hours, open book)",
+          "On Denoting, B. Russell",
+          "Reference and Definite Description, K. Donnellan",
+          "The Meaning of ?Meaning?, H. Putnam",
+          "Frege on Demonstratives, J. Perry",
+          "SECOND EXAM (2 hours, open book)",
+          "Two Dogmas of Empiricism, W.V.O. Quine",
+          "Radical Translation (chapter 2 of Word and Object), W.V.O. Quine",
+          "On The Very Idea of a Conceptual Scheme, D. Davidson",
+          "A Guide to Naturalizing Semantics, B. Loewer"
+        ],
+        "textbooks": ["Required - Reading: Will be provided by email"],
+        "outcomes": [
+          "Students can identify, assess and distinguish philosophical views about language.",
+          "Students can present their philosophical ideas and criticism in a clear fashion.",
+          "Students can assess the soundness of views propounded in philosophical works.",
+          "Students can creatively address and tackle philosophical problems."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:19.936Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 308": {
+    "sections": {"1":"34dcae6c00"},
+    "variants": {
+      "34dcae6c00": {
+        "coordinator": "Tufan Kıymaz",
+        "assessments": [
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":10},
+          {"type":"Homework","label":"Weekly Questions","count":1,"weight":20},
+          {"type":"In-class attendance","label":"In-class attendance","count":1,"weight":10},
+          {"type":"Term essay","label":"Term Paper","count":1,"weight":35},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "30 points out of 70; 70 is the total points of all assignments before the final exam.",
+        "weekly": [
+          "Introduction and warm-up: What is Philosophy of Mind? What is Physical? What is Mental? Is there a mark of the mental?",
+          "Mind as a Distinct Substance/Property: Dualism",
+          "Dualism (cont.)",
+          "Mind as Behavior: Behaviorism",
+          "Mind as the Brain: Identity Theory",
+          "Identity Theory (cont.)",
+          "Midterm Exam",
+          "Mind as a Computing Machine: Machine Functionalism",
+          "Machine Functionalism(cont.)",
+          "Consciousness",
+          "Consciousness (cont.)",
+          "Mental Causation",
+          "Mental Causation (cont.)",
+          "Special Sciences"
+        ],
+        "textbooks": ["Required - Textbook: Philosophy of Mind, Jaegwon Kim, 2010, 3, Westview","Required - Reading: Phil 308 Course Pack, Collection, Will be made available online"],
+        "outcomes": [
+          "Examine key arguments in the texts in philosophy of mind and evaluate them.",
+          "Students can interpret and critically analyze arguments in a philosophical text, present their results in a clearly structured written form. Students can relate crucial arguments in the philosophy of mind to contemporary views in metaphysics, the philosophy of mind and Cognitive Science.",
+          "Present philosophical ideas and criticisms in a clear fashion.",
+          "Identify the key problems in the given text and debate possible solutions to them."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:20.346Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 399": {
+    "sections": {"1":"22af7006b4"},
+    "variants": {
+      "22af7006b4": {
+        "coordinator": "Daniel Mark Wolt",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Reports about an internship","count":1,"weight":60},
+          {"type":"Performance","label":"Performance","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Report Writing (Draft)",
+          "Report Writing (Draft)",
+          "Report Writing (Draft)",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Evaluation",
+          "Report Revision (if necessary)",
+          "Report Revision (if necessary)",
+          "Report Revision (if necessary)",
+          "Report Evaluation (if necessary)",
+          "Report Evaluation (if necessary)",
+          "Report Evaluation (if necessary)",
+          "No activity."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyze key features of a work environment and present them in a clear fashion. State strategies to handle challenges that may arise in such environments. Also analyze personal attitudes and evaluate their suitability to work environments.",
+          "Students can demonstrate organizational and team work skills as well as the skills necessary to survive in work environments."
+        ],
+        "ectsWorkloadTotal": 210,
+        "prerequisiteText": "PHIL 299",
+        "fetchedAt": "2026-12-14T21:31:20.741Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 402": {
+    "sections": {"1":"d1d51d2370"},
+    "variants": {
+      "d1d51d2370": {
+        "coordinator": "John Woods",
+        "assessments": [
+          {"type":"Essay","label":"Essay 1","count":1,"weight":20},
+          {"type":"Essay","label":"Essay 2","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":20},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Essay/written","label":"Final essay","count":1,"weight":20}
+        ],
+        "fzText": "Students do not qualify for the exam if they cannot obtain a grade above 58 .",
+        "weekly": [
+          "Intro",
+          "Art as mimesis: Plato",
+          "Art as mimesis: Aristotle",
+          "Hume",
+          "Kant",
+          "Neo-wittgensteinian theory of art",
+          "Art and representation",
+          "No classes",
+          "Art and photography",
+          "Art and literature: ethical criticism",
+          "Art and censoreship: pornography",
+          "no classes wednesday",
+          "no classes friday",
+          "Women and art"
+        ],
+        "textbooks": ["Required - Textbook: Philosophy of art, Noel Carroll","Recommended - Textbook: Aesthetics and the Philosophy of Art, Olsen and Lamarque, Blackwell"],
+        "outcomes": [
+          "Distinguish, Interpret and evaluate several positions in aesthetics",
+          "Students can construct and defend their own arguments in relation to critically evaluated positions presented in the texts.",
+          "Present philosophical ideas and arguments pertaining to problems in aesthetics in a clear fashion",
+          "Effectively use structured group work to examine a theoretical problem and evaluate responses to that problem.",
+          "Critically address key arguments in aesthetics"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:21.140Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 403": {
+    "sections": {"1":"1ca8d1f47e"},
+    "variants": {
+      "1ca8d1f47e": {
+        "coordinator": "Yehezkel Berkovski",
+        "assessments": [
+          {"type":"Thesis","label":"Research, Proposal & Literature survey","count":1,"weight":100}
+        ],
+        "fzText": "Not applicable",
+        "weekly": [
+          "Research",
+          "Research",
+          "Research",
+          "Research and drafting",
+          "Research and drafting",
+          "Submission 1: Proposal (500-1,000 words)",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Submission 2: Literature Survey (3,000-4,000 words)",
+          "Research and drafting",
+          "Research and drafting",
+          "Submission 3: revised and expanded version of the preceding submission"
+        ],
+        "textbooks": ["Required - Web Link: Senior Thesis Guidelines"],
+        "outcomes": [
+          "Students can identify a suitable philosophical problem, as well as argumentative position, that will form the basis of their thesis.",
+          "Students can effectively use the resources of the library to research their topic.",
+          "Students can differentiate competing lines of argument and assess the strengths and weaknesses of each.",
+          "Students can write lucidly and persuasively, using the correct style."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:21.556Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 404": {
+    "sections": {"1":"945c5f9d66"},
+    "variants": {
+      "945c5f9d66": {
+        "coordinator": "Yehezkel Berkovski",
+        "assessments": [
+          {"type":"Thesis","label":"First and Final draft of complete thesis","count":1,"weight":80}
+        ],
+        "fzText": "Not applicable",
+        "weekly": [
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Submission 1: First Draft of complete thesis",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Research and drafting",
+          "Submission 2: Final Draft of complete thesis",
+          "Submission 3: Submit final version"
+        ],
+        "textbooks": ["Required - Web Link: Senior Thesis Guidelines"],
+        "outcomes": [
+          "Students can effectively use the resources of the library to research their topic.",
+          "Students can differentiate competing lines of argument and assess the strengths and weaknesses of each.",
+          "Students can write lucidly and persuasively, using the correct style.",
+          "Students can clearly and persuasively present and defend the thesis to an audience of their peers."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "PHIL 403",
+        "fetchedAt": "2026-12-14T21:31:21.935Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 417": {
+    "sections": {"1":"397c2da9e1"},
+    "variants": {
+      "397c2da9e1": {
+        "coordinator": "Tufan Kıymaz",
+        "assessments": [
+          {"type":"Short essay","label":"","count":1,"weight":25},
+          {"type":"Term essay","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Intelligence and the Turing Test",
+          "Understanding and the Chinese Room",
+          "Consciousness and AI 1",
+          "Consciousness and AI 2",
+          "Representation and Learning",
+          "Mind and Machine 1",
+          "Mind and Machine 2",
+          "Moral Agency and AI",
+          "Superintelligence and Control",
+          "Bias and Responsibility",
+          "AI and Learning",
+          "Creativity and Personhood",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Reading: The Philosophy of Artificial Intelligence, Margaret A. Boden, 1990, Oxford University Press",
+          "Recommended - Reading: Ethics of Artificial Intelligence, S. Matthew Liao, 2020, Oxford University Press",
+          "Recommended - Reading: Additional readings will be available on Moodle"
+        ],
+        "outcomes": [
+          "Interpret and critically analyze arguments in a philosophical text, present results in a clearly structured written form.",
+          "Present philosophical ideas and criticism in a clear fashion.",
+          "Assess the soundness of views propounded in philosophical works.",
+          "Identify the key problems in the given text and debate possible solutions to them."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:22.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 502": {
+    "sections": {"1":"c97a7eac66"},
+    "variants": {
+      "c97a7eac66": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":30},
+          {"type":"Term essay","label":"","count":1,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Weekly Analysis Papers","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Metaethics I",
+          "Metaethics II",
+          "Metaethics III",
+          "Moral Motivation I",
+          "Moral Motivation II",
+          "Value and Well-being",
+          "Aesthetics",
+          "Normative Ethics I: Consequentialism",
+          "Normative Ethics II: Deontology",
+          "Normative Ethics III: Applications",
+          "Normative Ethics IV: Virtue Ethics",
+          "Political Philosophy I",
+          "Political Philosophy I",
+          "Political Philosophy III"
+        ],
+        "textbooks": ["Required - Textbook: Ethical Theory: An Anthology, Russ Shafer-Landau (ed.), 2012, Blackwell-Wiley"],
+        "outcomes": [
+          "Students can interpret and evaluate the ideas and arguments presented in canonical texts in analytic practical philosophy.",
+          "Students can interpret and evaluate the ideas and arguments presented in canonical texts in analytic practical philosophy",
+          "Students can effectively use structured group work to examine a theoretical problem and evaluate the responses to that problem that are presented in canonical texts in practical analytic philosophy.",
+          "Students can identify, clarify and assess the strengths and weaknesses of influential arguments in canonical texts in practical analytic philosophy."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:22.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 527": {
+    "sections": {"1":"30d4909a01"},
+    "variants": {
+      "30d4909a01": {
+        "coordinator": "Tufan Kıymaz",
+        "assessments": [
+          {"type":"Short essay","label":"","count":1,"weight":25},
+          {"type":"Term essay","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Intelligence and the Turing Test",
+          "Understanding and the Chinese Room",
+          "Consciousness and AI 1",
+          "Consciousness and AI 2",
+          "Representation and Learning",
+          "Mind and Machine 1",
+          "Mind and Machine 2",
+          "Moral Agency and AI",
+          "Superintelligence and Control",
+          "Bias and Responsibility",
+          "AI and Learning",
+          "Creativity and Personhood",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Reading: The Philosophy of Artificial Intelligence, Margaret A. Boden, 1990, Oxford University Press",
+          "Recommended - Reading: Ethics of Artificial Intelligence, S. Matthew Liao, 2020, Oxford University Press",
+          "Recommended - Reading: Additional readings will be available on Moodle"
+        ],
+        "outcomes": [
+          "Interpret and critically analyze arguments in a philosophical text, present results in a clearly structured written form.",
+          "Present philosophical ideas and criticism in a clear fashion.",
+          "Assess the soundness of views propounded in philosophical works.",
+          "Identify the key problems in the given text and debate possible solutions to them."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:23.135Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 532": {
+    "sections": {"1":"47660ffb3c"},
+    "variants": {
+      "47660ffb3c": {
+        "coordinator": "James Kinkaid III",
+        "assessments": [
+          {"type":"Essay","label":"Essay 1","count":1,"weight":20},
+          {"type":"Essay","label":"Essay 2","count":1,"weight":20},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Oral presentation","label":"Presentation","count":1,"weight":20},
+          {"type":"Essay/written","label":"Final Essay","count":1,"weight":20}
+        ],
+        "fzText": "Students do not qualify for the exam if they cannot obtain a grade above 58 .",
+        "weekly": [
+          "Intro",
+          "Mimesis: Plato",
+          "Mimesis: Aristotle",
+          "Kant",
+          "Hume",
+          "Neo-wittgensteinian theory of art",
+          "Art and representation",
+          "Writing week",
+          "Art and photography",
+          "Art and literature: ethical criticism",
+          "Art and censoreship: pornography",
+          "Women and art",
+          "Presentations",
+          "Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Philosophy of Art, Noel Carroll","Recommended - Reading: Aesthetics and the Philosophy of Art, Olsen and Lamarque"],
+        "outcomes": [
+          "Distinguish, Interpret and evaluate several positions in aesthetics",
+          "Students can construct and defend their own arguments in relation to critically evaluated positions presented in the texts.",
+          "Present philosophical ideas and arguments pertaining to problems in aesthetics in a clear fashion",
+          "Effectively use structured group work to examine a theoretical problem and evaluate responses to that problem.",
+          "Critically address key arguments in aesthetics"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:23.537Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 534": {
+    "sections": {"1":"5e656370ca"},
+    "variants": {
+      "5e656370ca": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Term essay","label":"Drafted essay","count":1,"weight":30},
+          {"type":"Homework","label":"Weekly response papers and Perusall assignments","count":1,"weight":35},
+          {"type":"In-class participation","label":"Active in-class participation","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Short essay-based exam","count":1,"weight":0}
+        ],
+        "fzText": "A student is assigned an FZ grade if they cannot obtain a grade of 59 or above.",
+        "weekly": [
+          "Introduction: The Nuremberg trial and the limits of legal authority",
+          "Natural law vs legal positivism I: What is law? Validity and authority",
+          "Natural law vs legal positivism II: Unjust law and the rule of law",
+          "Natural law vs legal positivism III: Responsibility and authority",
+          "Legal obligation I: The principle of fair play",
+          "Legal obligation II: Consent, coercion, and disobedience",
+          "Rights I: Will theory vs. interest theory",
+          "Rights II: Children's rights",
+          "Harm and liberty I: Harm principle",
+          "Harm and liberty II: Freedom of expression",
+          "Harm and liberty III: Hate speech",
+          "Global justice and international law I: Authority, war, and intervention",
+          "Global justice and international law II: Collective responsibility and responsibility to protect (R2P)",
+          "Review"
+        ],
+        "textbooks": [
+          "Required - Reading: Selected Articles will be available on the moodle page for the course weekly",
+          "Recommended - Textbook: The Philosophy of Law: Classic and Contemporary Readings with Commentary, Schauer, Frederick, and Walter Sinnott-Armstrong (eds.), 1995, Oxford University Press"
+        ],
+        "outcomes": [
+          "Interpret and critically analyze arguments in a philosophical text, present their results in a clearly structured written form.",
+          "Assess the soundness of views propounded in philosophical works.",
+          "Present philosophical ideas and criticism in a clear and well-organized fashion.",
+          "Identify the key problems in the given text and debate possible solutions to them.",
+          "Identify and critically discuss concepts and arguments in the assigned readings, develop reading comprehension.",
+          "Demonstrate knowledge of key positions in the different areas of legal and social philosophy."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:23.939Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 591": {
+    "sections": {"1":"12eb5f4c89"},
+    "variants": {
+      "12eb5f4c89": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Oral presentation","label":"Presentation of Thesis Proposal","count":1,"weight":15},
+          {"type":"Thesis","label":"Research & Drafting of Thesis Proposal","count":1,"weight":15},
+          {"type":"In-class participation","label":"Weekly Seminars","count":1,"weight":70}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Revision & Submission of Thesis Proposal"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students can carry out independent research on a philosophical problem or debate.",
+          "Students can revise their research proposal based on feedback from peers and advisors.",
+          "Students can present in a clear and persuasive manner.",
+          "Students can provide constructive criticism on the work of their peers."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:24.334Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 599": {
+    "sections": {"1":"8e80df07c6"},
+    "variants": {
+      "8e80df07c6": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis",
+          "Preparation of M.A. Thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students can carry out independent research on a philosophical problem or debate.",
+          "Students can provide a sustained defense of an original line of argument.",
+          "Students can revise the content of their thesis based on feedback from peers and advisors.",
+          "Students can write lucidly and persuasively, using the correct style."
+        ],
+        "ectsWorkloadTotal": 2129,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:24.731Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 691": {
+    "sections": {"1":"60019e9cb7"},
+    "variants": {
+      "60019e9cb7": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Oral presentation","label":"Presentation of Thesis Proposal","count":1,"weight":15},
+          {"type":"Thesis","label":"Research & Drafting of Thesis Proposal","count":1,"weight":15},
+          {"type":"In-class participation","label":"Weekly Seminars","count":1,"weight":70}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Research seminar",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal",
+          "Presentation of Thesis Proposal"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students can carry out independent research on a philosophical problem or debate.",
+          "Students can revise their research proposal based on feedback from peers and advisors.",
+          "Students can present in a clear and persuasive manner.",
+          "Students can provide constructive criticism on the work of their peers."
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:25.139Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHIL 699": {
+    "sections": {"1":"78fe49a095"},
+    "variants": {
+      "78fe49a095": {
+        "coordinator": "Simon Drummond Wigley",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis",
+          "Preparation of Ph.D. Thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students can carry out independent research on a philosophical problem or debate.",
+          "Students can provide a sustained defense of an original line of argument..",
+          "Students can revise the content of their thesis based on feedback from peers and advisors.",
+          "Students can write lucidly and persuasively, using the correct style."
+        ],
+        "ectsWorkloadTotal": 6090,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:25.535Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

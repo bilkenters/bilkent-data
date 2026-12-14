@@ -915,9 +915,9 @@
     "fetched": ["1"]
   },
   "IE 463": {
-    "sections": {"1":"6dc7ffcb0b"},
+    "sections": {"1":"d5d319466c"},
     "variants": {
-      "6dc7ffcb0b": {
+      "d5d319466c": {
         "coordinator": "M. Selim Aktürk",
         "assessments": [
           {"type":"Homework","label":"","count":4,"weight":10},
@@ -928,7 +928,7 @@
           {"type":"Final:Essay/written","label":"","count":1,"weight":30},
           {"type":"In-class participation","label":"","count":1,"weight":10}
         ],
-        "fzText": "To be eligible to take the final exam, one needs to collect at least 20% out of a total of 60%.",
+        "fzText": "To be eligible to take the final exam, one needs to collect 24% out of a total of 60%, and attend at least 40% of the lectures",
         "weekly": [
           "Introduction",
           "Scheduling examples",
@@ -949,7 +949,7 @@
         "outcomes": ["Learn exact and approximate scheduling techniques","Overview of scheduling applications in production and service systems","Discuss the current trends and future directions"],
         "ectsWorkloadTotal": 157,
         "prerequisiteText": "IE 303 and IE 375",
-        "fetchedAt": "2026-11-30T16:05:17.585Z"
+        "fetchedAt": "2026-12-14T21:33:45.139Z"
       }
     },
     "fetched": ["1"]

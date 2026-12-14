@@ -1,0 +1,1058 @@
+{
+  "HART 117": {
+    "sections": {"1":"0879272af3","2":"0879272af3"},
+    "variants": {
+      "0879272af3": {
+        "coordinator": "Anais Lamesa",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":10},
+          {"type":"Oral presentation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Students must have attended at least 80% of all the lectures to qualify for the Final Exam.",
+        "weekly": [
+          "Introduction to the course: preview of the themes to be covered. The basic terminology. What is ‘art’? Why study art history?",
+          "What about prehistoric ‘art’? Prehistoric art in Europe and Anatolia: Forms and meanings of cave paintings and megalithic architecture in the light of social cultural changes - Chapter1",
+          "What about prehistoric ‘art’? Prehistoric art in Europe and Anatolia: Forms and meanings of cave paintings and megalithic architecture in the light of social cultural changes - Chapter1.",
+          "The Art of the Ancient Near East: Art as the mirror of prestige and power - Chapter2.",
+          "The Art of the Ancient Near East: Art as the mirror of prestige and power - Chapter2.",
+          "The Art of Ancient Egypt: Pictorial and architectural conventions and their changes during the Middle and New Kingdom - Chapter3.",
+          "The Art of Ancient Egypt: Pictorial and architectural conventions and their changes during the Middle and New Kingdom - Chapter3.",
+          "MIDTERM TEST (The date and time of the exam will be announced in due course) & Art of Ancient Greece and the Aegean World: Phenomena of the Bronze Age cultures, beginnings of the Greek civilization and the development of art and architecture between the Classical and Hellenistic Period - Chapter5",
+          "Art of Ancient Greece and the Aegean World: Phenomena of the Bronze Age cultures, beginnings of the Greek civilization and the development of art and architecture between the Classical and Hellenistic Period-Chapter5.",
+          "Art of Ancient Greece and the Aegean World: Phenomena of the Bronze Age cultures, beginnings of the Greek civilization and the development of art and architecture between the Classical and Hellenistic Period-Chapter5.",
+          "Etruscan and Roman Art as the celebration of the human existence, building program of Roman government, portraiture and techniques - Chapter6.",
+          "Etruscan and Roman Art as the celebration of the human existence, building program of Roman government, portraiture and techniques - Chapter6.",
+          "Late Antiquity and Byzantine World. Transformation of the Roman Art and Architecture, illuminated manuscripts, icons and iconoclasm-Chapter7.",
+          "Gothic Art and Architecture: Origins, characteristics and developments in France, England and Germanic Islands-Chapter11."
+        ],
+        "textbooks": [
+          "Required - Textbook: Art, A Brief History, M. Stokstad and M. Cothren , 6th edition, Prentice Hall / Pearson",
+          "Recommended - Textbook: A World History of Art, Hugh Honour and John Fleming, Fourth Edition, Fleming-Honour Ltd.",
+          "Recommended - Textbook: Gardner's Art Through the Ages, Fred Kleiner et al., Tenth Edition, Harcourt Brace College Publishers"
+        ],
+        "outcomes": [
+          "Develop a visual repertoire of works of art and architecture from the Ancient Near East, Egypt, Greece, Rome, the Byzantine Empire, the Islamic world, India, China, and Japan.",
+          "Compare and contrast art and architectural works in a systematic way.",
+          "Grasp broad issues in art and architectural history."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:15.939Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "HART 120": {
+    "sections": {"1":"f9cfe1ca7e"},
+    "variants": {
+      "f9cfe1ca7e": {
+        "coordinator": "Thomas Zimmermann",
+        "assessments": [
+          {"type":"Quizzes","label":"","count":1,"weight":10},
+          {"type":"Short essay","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":25}
+        ],
+        "fzText": "75% attendance, minimum C- from all completed other assignments",
+        "weekly": [
+          "Introduction to course goals and evaluation method; review of syllabus and course material. Fundamental question: WHO ARE WE, AND HOW DID WE GET HERE?",
+          "Darwin's ghosts - evolutionary thought before Darwin; 19th century revolutions and revelations; 20th century and beyond: The Hand of Man; genes in the space age.",
+          "Defining hominines (bipedalism, manual dexterity, behaviour) African environmental conditions at 6mya",
+          "Earliest hominines (Sahelanthropus, Orrorin and Ardipithecus) impact on current thought about early hominine evolution.",
+          "The gracile Australopithecine genera",
+          "3 million years ago – Climate and Transition; gracile extinctions; emergence of genus Homo",
+          "Homo ergaster and Homo erectus: the emergence of the modern body form",
+          "Review and mid-term",
+          "Homo ergaster and Homo erectus: the first human radiation Multiregional continuity and Population and/or Genetic Replacement models.",
+          "Emergence of Homo sapiens (Homo heidelbergensis [Archaic Homo sapiens] Homo neanderthalensis) gradualism and hybridization",
+          "Homo neanderthalensis, Denisova hominins, and their relationship with modern humans",
+          "Homo sapiens: the emergence of modern anatomy and of modern behaviour",
+          "\"The biggest mistake in the history of humankind\" - homo sapiens, the end of the Pleistocene, and the beginning of famine and epidemics",
+          "Where do we go from here? Humankind, the anthropocene, or: is Covid19 here to stay?"
+        ],
+        "textbooks": ["Required - Web Link: CARTA symposia, 2010-2019"],
+        "outcomes": [
+          "Demonstrate a general understanding of the principles and mechanisms of evolution as a theorem.",
+          "Develop an understanding of the evolution of human physical and cognitive abilities, technical skills, artistic expression and imagination.",
+          "Master the ability to Summarize and synthesize the information provided in readings, lectures, and through assigned work."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:15.536Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 126": {
+    "sections": {"1":"bd12366dfb"},
+    "variants": {
+      "bd12366dfb": {
+        "coordinator": "Anais Lamesa",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Survey Report","count":1,"weight":30},
+          {"type":"Portfolio","label":"Pencil drawings and photographs","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":20},
+          {"type":"Final","label":"Written exam","count":1,"weight":30}
+        ],
+        "fzText": "A minimum ‘D’ Grade in the Mid-term Exam and/or 80% attendance of the scheduled classes.",
+        "weekly": [
+          "Course Introduction",
+          "The history of archaeological fieldwork - how we ended up here",
+          "What is an archaeological site?",
+          "Archaeological survey - archaeology without digging 1: remote sensing",
+          "Archaeological survey - archaeology without digging 2: Field survey",
+          "Archaeological survey - archaeology without digging 3: data processing and interpretation",
+          "MIDTERM: Archaeological survey write-up",
+          "Excavation - the practicalities of running and recording an excavation",
+          "Manual recording of archaeological sites 1",
+          "Manual recording of archaeological sites 2",
+          "Recording three-dimensional space - surveying in the 21st century",
+          "The photographic site record, on the ground and from the air",
+          "After the excavation / survey - processing what is found",
+          "Final presentations"
+        ],
+        "textbooks": ["Recommended - Textbook: Field Archaology: An INtroduction, Peter Drewett, 2011/second, Routledge"],
+        "outcomes": [
+          "Identify surveying and planning tools, equipments, and methods used in the documentation of archaeological field work.",
+          "Master the correct and efficient implementation of the tools, equipments and methods used in the documentation of archaeological field work.",
+          "Prepare survey drawings and plans that comply with field standards by utilizing the tools, equipments and methods introduced in the course."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:16.352Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 219": {
+    "sections": {"1":"9c5426c7ec"},
+    "variants": {
+      "9c5426c7ec": {
+        "coordinator": "Thomas Zimmermann",
+        "assessments": [
+          {"type":"Essay","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Homework","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":1,"weight":15}
+        ],
+        "fzText": "A student who misses more than 9 hours (that means 20% of the whole teaching load) will automatically fail that course regardless of any exam results!",
+        "weekly": [
+          "Introduction – discussion of syllabus – Deconstructing the “Anatolia is a bridge from East to West”-paradigm",
+          "History of exploration – adventurous travellers, Ottoman pioneers, early Republican scholars, contemporary researchers",
+          "The Walking Dead I – early genus homo in Western Asia",
+          "The Walking Dead II – surveying Middle and Upper Palaeolithic findspots in Turkey",
+          "The Epipalaeolithic/ Early Holocene transition – The Revolution is called off: different life- and foodways in the Near East around 10.000 BC",
+          "Circling the Square – the early Holocene in Southeast Turkey: Göbekli Tepe, Karahan Tepe, Hallan Çemi, Gre Filla and their contemporaries",
+          "Squaring the Circle – later Pre-Pottery Neolithic sites in Upper Mesopotamia (Çayönü, Nevalı Çori, Cafer Höyük and their peers)",
+          "MIDTERM I",
+          "Go West! The earlier and later Neolithic in Central and Western Turkey (Boncuklu Höyük, Çatalhöyük and their contemporaries)",
+          "The Later Neolithic/ Chalcolithic in Central and Western Turkey: Mobile-sedentary oscillation, and Cannibal Corpse(s) at Gedikkaya",
+          "The Waking Dread – Late Chalcolithic Upper Mesopotamia, Anatolia and the Black Sea littoral – Migrants, Warfare, Metals, and Human Sacrifice",
+          "The Rise of Merchandise I: The Early Bronze Age in Western Turkey and the Aegean",
+          "The Rise of Merchandise II: Early Bronze Age Central Anatolia and the Great Caravan Route",
+          "The Rise of Merchandise III – Crisis and Collapse? Late 3rd millennium developments in Ancient Turkey"
+        ],
+        "textbooks": [
+          "Required - Textbook: Ancient Turkey, Sagona, A. & Zimansky, P., 2009, Routledge",
+          "Recommended - Textbook: The Oxford Handbook of Ancient Anatolia, Steadman, R.S. & McMahon, G. , 2011, Oxford University Press",
+          "Required - Reading: Various readings shared as pdf's"
+        ],
+        "outcomes": [
+          "Examine the material culture of ancient Anatolia, from the point of view of history and archaeology.",
+          "Utilize material evidence to address questions in Anatolian history and archaeology.",
+          "Critically evaluate and synthesize the information from class lectures and weekly readings in written assignments and exams.",
+          "Critically evaluate and synthesize information given in class lectures and in the assigned scholarly articles in written and oral assessments."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:16.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 221": {
+    "sections": {"1":"f6fe801a10"},
+    "variants": {
+      "f6fe801a10": {
+        "coordinator": "Emma Louise Baysal",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Presentations","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Final","label":"","count":1,"weight":35}
+        ],
+        "fzText": "Students must have attended at least 80% of all the lectures to qualify for the Final Exam.",
+        "weekly": [
+          "1a Introduction: What is archaeology? 1b History of Archaeology I: A playground for the wealthy. 1c History of Archaeology II: Archaeology, colonialism and nationalism.",
+          "2a History of Archaeology III: Archaeology and history - Deciphering languages. 2b Modern Archaeology as science I: Digging up the past. 2c Modern Archaeology as science II: The world around us - survey, landscape archaeology, remote sensing.",
+          "3a Modern Archaeology as science III: How old are the things we find? Dating in Archaeology. 3b Modern Archaeology as science IV: interpreting the past, the path from data to model. 3c Lucy and the beginning of the human story.",
+          "4a Java Man: enigmatic ancestors. 4b Altamira: the discovery of ancient creativity. 4c The cold case of Ötzi, a 5300-year-old homicide victim. Quiz 1",
+          "5a The Amesbury archer: discovering the people of famous places. 5b Crystallized in the past: the Hallstatt salt mines. 5c Bog Bodies: Northern European human sacrifices.",
+          "6a Sutton Hoo: unexpected treasures. 6b Richard III: the king in a parking lot. 6c Göbeklitepe: redefining our ideas about the prehistoric past.",
+          "Midterm",
+          "8a Çatalhöyük: peopling an empty landscape. 8b At the gates of Troy. 8c Hattusa, an imperial capital.",
+          "9a Ulu Burun, a mirror into ancient maritime trade. 9b At the court of the Mycenaean kings. 9c Knossos between legend and reality.",
+          "Quiz 2, presentations group 1",
+          "11a Antikythera: astonishing ancient technology. 11b Under the ashes: Pompeii and the Vesuvian eruption of 79 CE. 11c The Pyramids of Egypt: unravelling an ancient landscape.",
+          "12a The Amarna letters and the First Age of Diplomacy. 12b Tutankhamon: the most famous discovery ever? 12c The Nineveh reliefs and Assyrian politics of fear.",
+          "13a The Emperor’s eternal guards. 13b Templo Major: Aztecs, colonists and the ‘discovery’ of new worlds. 13c Custer’s ‘Last Stand’: mythmaking, indigenous peoples and setting the record straight.",
+          "Presentations group 2"
+        ],
+        "textbooks": ["Required - Textbook: The Story of Archaeology , J.Pollard, 2007"],
+        "outcomes": [
+          "Explain how archaeology has changed our understanding of the past.",
+          "Discuss research advances in archaeological techniques and knowledge about the past.",
+          "Assess the value of archaeology in social terms."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:17.147Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 225": {
+    "sections": {"1":"d438e15e75"},
+    "variants": {
+      "d438e15e75": {
+        "coordinator": "Benjamin Titus Irvine",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Essay","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": "80% attendance is required to pass the course, with a maximum of 8 hours of absence. Note that in accordance with standard university practice, any student who misses more than 20% of the scheduled classes without a good reason will automatically receive a FZ (Fail) Grade and be unable to take the final written exam. I encourage you to talk to me beforehand if you believe you have an excuse for missing the classes.",
+        "weekly": [
+          "Introduction to the Course",
+          "Introduction to Cultural Anthropology",
+          "Research Methods in Anthropology",
+          "Core concepts: Culture",
+          "Core Concepts: Race and Ethnicity",
+          "Religion and Rituals",
+          "Kinship, Family, Social Organization",
+          "Gender and Sexuality",
+          "Midterm Exam and also Language and Communication",
+          "Politics, Power, Violence",
+          "Politics, Power, Violence contd.",
+          "Economic Systems and Exchange",
+          "Applied Anthropology: Cultural Heritage",
+          "Anarchist Archaeology"
+        ],
+        "textbooks": ["Required - Textbook: Cultural Anthropology: The Human Challenge, Haviland, W. A., Prins, H. E. L., McBride, B., and Walrath, D., 2017/15th Ed., Cengage Learning","Required - Reading: TBA in class"],
+        "outcomes": [
+          "Summarize the contents of a scholarly article, evaluating the key points of its argumentation.",
+          "Apply techniques of anthropological analysis to present an original example of culture change in Turkey, based on interviews etc.",
+          "Demonstrate mastery of terms, concepts, and ethnographic examples, and their broader anthropological significance."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:17.536Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 232": {
+    "sections": {"1":"8b5f72f7fb"},
+    "variants": {
+      "8b5f72f7fb": {
+        "coordinator": "Scott Allen Kennedy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Athenaze, lessons 10-14","count":1,"weight":20},
+          {"type":"Quizzes","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Athenaze, lessons 15-20","count":1,"weight":25},
+          {"type":"In-class participation","label":"Active participation is required (being able to answer questions, etc)","count":1,"weight":20},
+          {"type":"Homeworks","label":"","count":1,"weight":15}
+        ],
+        "fzText": "At least 75% attendance and 25% grades accumulated during the semester.",
+        "weekly": [
+          "Athenaze, lesson 10",
+          "Athenaze, lesson 10 cont'd; lesson 11",
+          "Athenaze, lesson 12",
+          "Athenaze, lesson 13",
+          "Athenaze, lesson 13 cont'd; lesson 14",
+          "Athenaze, lesson 14 cont'd",
+          "Athenaze, lesson 15",
+          "Athenaze, lesson 15 cont'd; lesson 16",
+          "Athenaze, lesson 16 cont'd; mid-term (Friday, 3 April)",
+          "Athenaze, lesson 17",
+          "Athenaze, lesson 17 cont'd; lesson 18",
+          "Athenaze, lesson 18 cont'd; lesson 19",
+          "Athenaze, lesson 19 cont'd",
+          "Athenaze, lesson 20"
+        ],
+        "textbooks": [
+          "Required - Textbook: Athenaze, book 1, Maurice Balme & Gilbert Lawall, 2003, Oxford University Press",
+          "Required - Textbook: Athenaze, book II, Maurice Balme & Gilbert Lawall, 2003, Oxford University Press",
+          "Recommended - Textbook: Oxford Grammar of Classical Greek, James Morwood, 2001, Oxford University Press",
+          "Recommended - Textbook: Pocket Oxford Classical Greek Dictionary, James Morwood & John Taylor, 2002, Oxford University Press"
+        ],
+        "outcomes": [
+          "Can analyze a Greek text in order to demonstrate mastery of the intricacies of Ancient Greek syntax.",
+          "Can recognize the vocabulary and grammar of Ancient Greek and can translate texts.",
+          "Takes a proactive part in the learning process by analyzing the grammar and syntax of Ancient Greek.",
+          "On midterm and final examinations, can recognize the vocabulary and grammar of Ancient Greek and can translate texts."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "HART 231",
+        "fetchedAt": "2026-12-14T21:30:17.932Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 240": {
+    "sections": {"1":"88d2019355"},
+    "variants": {
+      "88d2019355": {
+        "coordinator": "Nebahat İlgi Gerçek",
+        "assessments": [
+          {"type":"In-class attendance and participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "At least 80% attendance and 25% grades accumulated during the semester.",
+        "weekly": [
+          "I-stem nouns of the Third Declension, Ablatives of Means, Accompaniment, Manner XIV",
+          "Numerals and third declension adjectives (Wheelock's Latin Caput XV-XVI)",
+          "The relative pronoun (WL XVII)",
+          "First and second conjugations: present system passive; ablative of agent (WL XVIII)",
+          "Perfect passive system; interrogative pronouns and adjectives (WL XIX)",
+          "Fourth declension; ablatives of place from which and separation (WL XX); Third and fourth conjugations: present system passive (WL XXI)",
+          "Fifth declension; ablative of place where and summary of ablative uses (WL XXII)",
+          "Review and MIDTERM",
+          "Participles (WL XXIII)",
+          "Ablative absolute; passive peripherastic; dative of agent (WL XXIV)",
+          "Infinitives; indirect statement (WL XXV)",
+          "Comparison of adjectives; ablative of comparison; irregular comparison of adjectives (WL XXVI)",
+          "Subjunctive mood; present subjunctive; Jussive and purpose clauses (WL XXVII)",
+          "Imperfect subjunctive; present and imperfect subjunctive of sum and possum; result clauses (WL XVIII)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Wheelock's Latin 7th Edition , Frederic M. Wheelock & Richard A. LaFleur, 7th Edition/ 2011, USA",
+          "Required - Textbook: Workbook for Wheelock's Latin 3rd Revised Edition, Paul T. Comeau and Richard A. LaFleur, 2000, Harper Collins"
+        ],
+        "outcomes": ["Recognize the etymology of vocabulary items.","Demonstrate knowledge of the elements of Latin taught in class.","Analyze word formation and the use of vocabulary in the Latin language."],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "HART 239",
+        "fetchedAt": "2026-12-14T21:30:18.332Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 307": {
+    "sections": {"1":"a99551ee99"},
+    "variants": {
+      "a99551ee99": {
+        "coordinator": "Roland Ralph Redfern Smith",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":30},
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"Case study","label":"Case Study","count":1,"weight":5},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":5},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":20},
+          {"type":"In-class participation","label":"In-class participation","count":14,"weight":10}
+        ],
+        "fzText": "The student must have attended at least 80% of the course (9 hours of class may be missed).",
+        "weekly": [
+          "4 and 7/2/19: Introduction",
+          "11 and 14/2/19: Technique of Fresco. Aegean Wall Painting (1)",
+          "18 and 21/2/19: Aegean Wall Painting (2)",
+          "25 and 28/2/19: Wall Painting in Greece",
+          "4 and 7/3/19: Technique of Mosaics. Mosaics in the Archaic and Classical Period in Greece",
+          "11 and 14/3/19: Frescoes in the Hellenistic Period in the Royal Tombs of Vergina (Macedonia) (1)",
+          "18/3/19: Frescoes in the Hellenistic Period in the Royal Tombs of Vergina (Macedonia) (2)",
+          "25/3/19: The Mosaics of the Hellenistic Period of Pella (Macedonia); 28/3/19: MIDTERM",
+          "1 and 4/4/19: The Mosaics of Anatolia",
+          "8 and 11/4/19: The Frescoes and the Mosaics in the Roman villas (Pompeii and Herculanum) (1)",
+          "15, 18 and 25/4/19: The Frescoes and the Mosaics in the Roman villas (Pompeii and Herculanum) (2)",
+          "29/4/19 and 2/5/19: The Painting of Sculptures and Terracottas",
+          "6 and 9/5/19: The Evolution of the Frescoes and Paintings through the Ages",
+          "3 and 16/5/19: Conclusion and Review"
+        ],
+        "textbooks": [
+          "Required - Reading (selected chapters): Ancient mosaics, R. Ling, 1998., Princeton University Press,",
+          "Recommended - Reading (selected chapters): Mosaics of the Greek and Roman world, K. M. D. Dunbabin, 1999, Cambridge University Press, New York",
+          "Required - Reading (selected chapters): Aegean Wall Painting. A tribute to mark Cameron, L. Morgan (ed.), Studies 13, 2005, British School at Athens",
+          "Recommended - Reading (selected chapters): Greek and Roman methods of painting, A. P. Laurie, 2014, Cambridge University Press",
+          "Required - Reading (selected chapters): Roman painting, R. Ling, 1991, Cambridge University Press",
+          "Required - Reading (selected chapters): The Splendor of Roman Wall Painting , U. Pappalardo, 2009, The J. Paul Getty Museum, Los Angeles",
+          "Required - Reading (selected chapters): Tanagras: figurines for life and eternity , V. Jeammet , 2010. , Fundación Bancaja, Valencia"
+        ],
+        "outcomes": [
+          "Apply information learned in lectures and readings to specific questions with a critical approach.",
+          "Analyze the specific case in terms of information learned from lectures and readings.",
+          "Demonstrate mastery of information presented in lectures and readings."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:18.734Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 325": {
+    "sections": {"1":"5790cbcc52"},
+    "variants": {
+      "5790cbcc52": {
+        "coordinator": "Nebahat İlgi Gerçek",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"Term project","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "To qualify for the final exam, the student must attend at least 80% of the class hours (no more than 8 class hours may be missed).",
+        "weekly": [
+          "Lecture 1. Introduction to the course. Lecture 2. Hittite scholarship, chronology, and sources",
+          "Lecture 1. Who were the Hittites? Lecture 2. Anatolian landscapes and Late Bronze Age societies",
+          "Lecture 1. Hittite political geography. Lecture 2. Before the Hittite Kingdom – the Early Bronze Age",
+          "Lecture 1. The Old Assyrian Trade period. Lecture 2. The trade center of Kültepe/Kanesh",
+          "Lecture 1. Other major Middle Bronze Age centers. Lecture 2. The dawn of the Hittite State",
+          "Lecture 1. The Land of Thousand Gods: religion, magic and ritual between archaeology and texts, ca 2500-1200 BCE. Lecture 2. Hittite cult festivals.",
+          "Lecture 1. Imperial beginnings. Lecture 2. Language and multilingualism in Late Bronze Age Anatolia.",
+          "Lecture 1. Introduction to essay writing. Lecture 2. Midterm exam",
+          "Lecture 1. Hattusa, an imperial capital. Lecture 2. Hittite administration",
+          "Lecture 1. Late Bronze Age ceramics: production, empire and identity . Lecture 2. Major Hittite centers",
+          "Lecture 1. At center stage: the Hittite Empire and international diplomacy. Lecture 2. Late Bronze Age metallurgy",
+          "Lecture 1. The role of women in Hittite society. Lecture 2. Monuments in stone: royal ideology and propaganda in the Hittite world",
+          "Lecture 1. A clash of kings: the Tarhuntassa affair. Lecture 2. The Sea People: Collapse and transformation",
+          "Lecture 1. Continuing Hittite legacies: the Kingdom of Carchemish in the Early/Middle Iron Age. Lecture 2. Phrygia and Tabal"
+        ],
+        "textbooks": [
+          "Required - Textbook: Insights into Hittite History and Archaeology , H. Genz and D.-P. Mielke (eds.), 2011, Peeters",
+          "Required - Reading: selected readings",
+          "Recommended - Textbook: The Kingdom of the Hittites, Bryce, T., 2006, Oxford University Press",
+          "Recommended - Textbook: Hittites: An Anatolian Empire / Hititler: Bir Anadolu İmparatorluğu, Alparslan, M.D & Alparslan M., 2012, Yapı Kredi Yayınları",
+          "Recommended - Textbook: Hattusha Guide: A Day in the Hittite Capital, Seeher, J., 2005, Ege Yayınları",
+          "Recommended - Textbook: Hititler ve Hitit İmparatorluğu 1000 Tanrılı Halk/Die Hethiter und Ihr Reich Das Volk Der 1000Götter, Jacob, W., 2002, Kunst - und Ausstellungshalle"
+        ],
+        "outcomes": [
+          "Develop a visual repertoire and analytical competence in Hittite material culture, including architecture, ceramics, small finds, and art.",
+          "Master and appropriately use key terminology and concepts in Hittite archaeology and history, including those derived from ancient textual sources.",
+          "Demonstrate an understanding of the main phases and trajectory of Hittite history, from its Middle Bronze Age foundations through the Late Bronze Age and into the post-Hittite Iron Age.",
+          "Assess major archaeological and historical issues relevant to the Hittite world within the broader context of Anatolian archaeology.",
+          "Demonstrate skills in bibliographical research and critical evaluation of archaeological and historical data related to the Hittites."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:19.137Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 354": {
+    "sections": {"1":"fe454bcdb1"},
+    "variants": {
+      "fe454bcdb1": {
+        "coordinator": "Nebahat İlgi Gerçek",
+        "assessments": [
+          {"type":"In-class attendance","label":"In-class attendance and particiaption","count":1,"weight":10},
+          {"type":"Homework","label":"Weekly homewrok","count":12,"weight":10},
+          {"type":"Quiz","label":"Quizzes","count":6,"weight":20},
+          {"type":"Midterm","label":"Midterm exam","count":1,"weight":30},
+          {"type":"Final","label":"Final exam","count":1,"weight":30}
+        ],
+        "fzText": "At least 80% attendance and 25% grades accumulated during the semester.",
+        "weekly": [
+          "A Grammar of Akkadian (GA) Lesson 16",
+          "GA Lesson 17",
+          "GA Lesson 18",
+          "GA Lesson 19",
+          "GA Lesson 20–21",
+          "GA Lesson 22",
+          "Review and Midterm",
+          "GA Lesson 23",
+          "GA Lesson 24",
+          "GA Lesson 25",
+          "GA Lesson 26",
+          "GA Lesson 27–28",
+          "GA Lesson 29",
+          "GA Lesson 30"
+        ],
+        "textbooks": ["Required - Textbook: A Grammar of Akkadian, John Huehnergard, 2011/3rd edition, Brill/Eisenbrauns"],
+        "outcomes": [
+          "Demonstrate familiarity with the research tools of the field, such as grammars, dictionaries, sign-lists, and online databases",
+          "Demonstrate ability to read and transliterate cuneiform",
+          "Demonstrate ability to translate passages in Akkadian into English",
+          "Demonstrate ability to recognize Akkadian vocabulary and grammar on quizzes and exams"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "HART 357",
+        "fetchedAt": "2026-12-14T21:30:19.534Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 373": {
+    "sections": {"1":"0b3324267c"},
+    "variants": {
+      "0b3324267c": {
+        "coordinator": "Nebahat İlgi Gerçek",
+        "assessments": [
+          {"type":"In-class attendance and participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "At least 80% attendance and 25% grades accumulated during the semester",
+        "weekly": [
+          "EH Lesson 7",
+          "EH Lesson 7",
+          "EH Lesson 8",
+          "EH Lesson 8",
+          "EH Lesson 9",
+          "EH Lesson 10",
+          "Readings from selected Hittite texts",
+          "Review and MIDTERM",
+          "Readings from selected Hittite texts",
+          "Readings from selected Hittite texts",
+          "Readings from selected Hittite texts",
+          "Readings from selected Hittite texts",
+          "Readings from selected Hittite texts",
+          "Readings from selected Hittite texts"
+        ],
+        "textbooks": [
+          "Required - Textbook: Elements of Hittite, Theo van den Hout, 2011, Cambridge University Press",
+          "Required - Textbook: Hethitisches Zeichenlexicon, Christel Rüster and Erich Neu, 1989, Harrassowitz Verlag"
+        ],
+        "outcomes": [
+          "Demonstrate ability to read and transliterate Hittite cuneiform.",
+          "Demonstrate ability to read and translate Hittite texts into English.",
+          "Demonstrate familiarity with the research tools of the field, such as grammars, dictionaries, sign-lists, and online databases.",
+          "Demonstrate ability to recognize Hittite vocabulary and grammar on quizzes and exams."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "HART 372",
+        "fetchedAt": "2026-12-14T21:30:19.943Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 400": {
+    "sections": {"1":"8740f9f930"},
+    "variants": {
+      "8740f9f930": {
+        "coordinator": "Thomas Zimmermann",
+        "assessments": [
+          {"type":"Outline and Bibliography","label":"","count":1,"weight":10},
+          {"type":"Verbal Presentation","label":"","count":1,"weight":40},
+          {"type":"Term project","label":"Written report","count":1,"weight":40},
+          {"type":"Poster","label":"","count":1,"weight":10}
+        ],
+        "fzText": "No final exam; jury presentation",
+        "weekly": [
+          "Course introduction topic distribution",
+          "independant study",
+          "Independent study",
+          "Deadline for bibliography and outline",
+          "independant study",
+          "Independent study",
+          "Deadline for 1st draft of paper",
+          "Independent study",
+          "independant study",
+          "Deadline for final draft of paper",
+          "independant study",
+          "Deadline for poster submission",
+          "revisions",
+          "Final presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Report on the progress of ongoing research through written, oral, and bibliographic formats.",
+          "Critically evaluate the progress of research, incorporating feedback and self-assessment.",
+          "Integrate completed research into a coherent project suitable for academic and public presentation.",
+          "Synthesize and present the completed research project effectively for public display."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:20.336Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 426": {
+    "sections": {"1":"903c1e687c"},
+    "variants": {
+      "903c1e687c": {
+        "coordinator": "Benjamin Titus Irvine",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Oral presentation","label":"","count":1,"weight":40},
+          {"type":"Final","label":"","count":1,"weight":50}
+        ],
+        "fzText": "80% attendance is required to pass the course, with a maximum of 8 hours of absence. Any student who misses more than 20% of the scheduled classes without a good reason will automatically receive a FZ (Fail) Grade.",
+        "weekly": [
+          "Introduction to the course",
+          "Science in Archaeology",
+          "Isotopes – palaeoenvironment reconstruction",
+          "Isotopes - diet",
+          "Isotopes - mobility",
+          "Dating",
+          "aDNA",
+          "Organic residue analysis",
+          "Oral Presentations",
+          "Proteomics",
+          "Enamel peptide analysis",
+          "ZooMS",
+          "Use-wear analysis",
+          "Soil and sediment micromorphology"
+        ],
+        "textbooks": [],
+        "outcomes": ["Demonstrate mastery of scientific dating and analysis techniques in archaeological research.","Demonstrate knowledge of crucial intellectual and technological innovations in World Archaeology"],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:20.734Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 434": {
+    "sections": {"1":"128529800a"},
+    "variants": {
+      "128529800a": {
+        "coordinator": "Rüzgar Massa",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":35},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Oral Exam","label":"","count":1,"weight":35}
+        ],
+        "fzText": "85% attendance",
+        "weekly": [
+          "Course introduction, description of evaluation methods.",
+          "Defining Landscape Archaeology.",
+          "Climate, environment and society: an interacting triad.",
+          "Collapse, resilience and adaptation to environmental and climatic changes.",
+          "The Anthropocene, or “How did we get here?”",
+          "The urban-rural divide…a landscape-oriented approach.",
+          "Activist archaeology, or “Can archaeology help with the mess we created?”",
+          "Midterm examination.",
+          "Landscape and function: extraction, production, settlement and ritual.",
+          "Travelling, trading, and waging war: analyzing movement through ancient landscapes.",
+          "A landscape phenomenology of sensescapes, emotionscapes and ritualscapes.",
+          "Reconstructing past climates.",
+          "The ABC of palaeoenvironmental studies.",
+          "Remote sensing in landscape archaeology."
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:21.133Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 440": {
+    "sections": {"1":"8a40cabf54"},
+    "variants": {
+      "8a40cabf54": {
+        "coordinator": "Roland Ralph Redfern Smith",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"Quizes","count":3,"weight":20},
+          {"type":"Presentations","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Attendance: 80% minimum.",
+        "weekly": [
+          "1. Introduction: history and archaeology",
+          "Sardis and Persepolis: Lydians and Persians",
+          "3. Achaemenid Pasargadae and Bosutun",
+          "4. Achaemenid Susa and Persepolis",
+          "5. Archaic Lycia",
+          "6. Xanthos, Harpy Tomb",
+          "7. Xanthos, Inscribed Pillar",
+          "8. Persians in Anatolia: Tatarlı & Daskyleion",
+          "9. Persians & local lords in Hellespontine Phrygia: Granicus & Çan",
+          "10. Xanthos: Nereid Monument",
+          "11. Lycia: Limyra, Trysa, Payava",
+          "12. Caria: Uzunyuva (Milas)",
+          "13. Caria: Mausoleum at Halikarnassos",
+          "14. Sidon: Four sarcophagi"
+        ],
+        "textbooks": [
+          "Recommended - Reading: The Lydians and Their World, N. Cahill, 2010",
+          "Recommended - Reading: City Reliefs of Lycia , Childs, W.A.P. , 1978",
+          "Recommended - Reading: Art in the Hellenistic Age , Pollitt, J.J. , 1986",
+          "Recommended - Reading: The marble reliefs from the Julio-Claudian Sebasteion, Smith, R.R.R., 2013"
+        ],
+        "outcomes": [
+          "Discuss information presented in the lectures and readings.",
+          "Present in well-organized fashion an analysis of scholarly articles.",
+          "Analyze a research problem in the light of information learned from lectures, presentations, and readings.",
+          "Apply information learned in lectures and readings to specific questions, using a critical approach."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:21.541Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 501": {
+    "sections": {"1":"1ed7c40781"},
+    "variants": {
+      "1ed7c40781": {
+        "coordinator": "Emma Louise Baysal",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":15},
+          {"type":"Presentations","label":"","count":2,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Poster Presentation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Students are required to attend 80% of classes.",
+        "weekly": [
+          "Introduction – what is archaeological theory and why should we care?",
+          "In the beginning, the making of archaeology",
+          "A brief history of the three big paradigms",
+          "What does this mean on the ground?",
+          "The history of archaeological practice in Türkiye",
+          "Archaeological science in a post-processual world",
+          "Çatalhöyük – the experimental cauldron for postprocessualism",
+          "Midterm",
+          "Agency, biography, entanglements and networks",
+          "Sensorial worlds and materiality",
+          "The archaeology of identity",
+          "The posthuman turn",
+          "Decolonial archaeology and the post-colonial world",
+          "Archaeology and the media age, negotiating narratives of the past"
+        ],
+        "textbooks": [
+          "Required - Textbook: A history of archaeological thought, Trigger, B., 1989, CUP",
+          "Required - Textbook: Archaeological theory: an introduction, Johnson, M., 2019, John Wiley & Sons",
+          "Required - Textbook: Archaeological theory in the new millennium: introducing current perspectives, Harris, O.J. and Cipolla, C.N, 2017, Routledge"
+        ],
+        "outcomes": [
+          "Discuss in class the issues of the weekly reading list.",
+          "Write a critical report on the issues and argumentation from a series of readings.",
+          "Assemble a critical annotated bibliography for the topic selected for the term project.",
+          "Present the results of the term project research.",
+          "Write a formal report on the results of the term project research."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:21.942Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 514": {
+    "sections": {"1":"208cc73ea3"},
+    "variants": {
+      "208cc73ea3": {
+        "coordinator": "Roland Ralph Redfern Smith",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":2,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Report","count":1,"weight":20},
+          {"type":"Research essay","label":"Research Essay","count":1,"weight":30},
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":20}
+        ],
+        "fzText": "Attendance: 80% minimum",
+        "weekly": [
+          "Hellenistic art: visual cultures from Macedonia to Bactria, 330-30 BC Introduction",
+          "Alexander Mosaic",
+          "Macedonia & Hellenistic kingship",
+          "Greek cities",
+          "Seleukid Syria & Babylonia",
+          "Seleukid & Parthian Iran",
+          "Bactria & India",
+          "Attalid Pergamon",
+          "The Great Altar",
+          "Ptolemaic Egypt",
+          "Ptolemaic Alexandria",
+          "Hellenistic coins",
+          "Delos to Rome",
+          "First century BC, east & west"
+        ],
+        "textbooks": [
+          "Recommended - Reading: The Hellenistic World from Alexander to the Roman Conquest , M.M. Austin, 2nd ed. 2006, Cambridge",
+          "Recommended - Reading: The architectural development of the Greek stoa , J.J. Coulton, 1977, Oxford",
+          "Recommended - Reading: A Companion to the Hellenistic World , A. Erskine (ed.), 2003, Oxford",
+          "Recommended - Reading: Brill’s Companion to Ancient Macedon , R.J. Lane Fox, 2011, Leiden",
+          "Recommended - Reading: Art in the Hellenistic Age , J.J. Polit, 1986, Cambridge",
+          "Recommended - Reading: Hellenistic Sculpture , R.R.R. Smith, 1991, London",
+          "Recommended - Reading: The Hellenistic Age: A very short introduction , P. Thonemann, 2018, Oxford",
+          "Recommended - Reading: From Samarkhand to Sardis , S. Sherwin White & A. Kuhrt, 1993, London"
+        ],
+        "outcomes": [
+          "Present in well-organized fashion an analysis of scholarly articles",
+          "Analyze a research problem in the light of information learned from class discussions and from readings.",
+          "Apply information learned in class discussions and from readings to the analysis of specific questions."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:22.338Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 523": {
+    "sections": {"1":"95d6e0c96e"},
+    "variants": {
+      "95d6e0c96e": {
+        "coordinator": "Luca Zavagno",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":25},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":25},
+          {"type":"Research essay","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Attendance: 80% minimum",
+        "weekly": [
+          "The topic of the course and the instructor will change each time the course is given. The contents, weekly assignments, term assignments, and assessment methods will vary, according to the program set by the particular instructor.",
+          "TBA (to be announced)",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA",
+          "TBA"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Present in well-organized fashion an analysis of scholarly articles.",
+          "Analyze a specific research problem in the light of information learned from lectures, class discussions, and readings.",
+          "Apply information learned in lectures, class discussions, and readings to the analysis of specific questions."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:22.743Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 540": {
+    "sections": {"1":"356d7868aa"},
+    "variants": {
+      "356d7868aa": {
+        "coordinator": "Roland Ralph Redfern Smith",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:23.133Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 547": {
+    "sections": {"1":"20a64f7b3f"},
+    "variants": {
+      "20a64f7b3f": {
+        "coordinator": "Nebahat İlgi Gerçek",
+        "assessments": [
+          {"type":"In-class attendance","label":"In-class attendance and participation","count":1,"weight":10},
+          {"type":"Homework","label":"Weekly homework","count":12,"weight":10},
+          {"type":"Quiz","label":"Quizzes","count":6,"weight":20},
+          {"type":"Midterm","label":"Midterm exam","count":1,"weight":30},
+          {"type":"Final","label":"Final exam","count":1,"weight":30}
+        ],
+        "fzText": "At least 80% attendance and 25% grades accumulated during the semester.",
+        "weekly": [
+          "A Grammar of Akkadian (GA) Lesson 16",
+          "GA Lesson 17",
+          "GA Lesson 18",
+          "GA Lesson 19",
+          "GA Lesson 20 - 21",
+          "GA Lesson 22",
+          "GA Lesson 23",
+          "GA Lesson 24",
+          "GA Lesson 25",
+          "GA Lesson 26",
+          "GA Lesson 27-28",
+          "GA Lesson 29",
+          "GA Lesson 30"
+        ],
+        "textbooks": ["Required - Textbook: A Grammar of Akkadian, John Huehnergard, 2011/3rd edition, Brill/Eisenbrauns"],
+        "outcomes": [
+          "Demonstrate familiarity with the research tools of the field, such as grammars, dictionaries, sign-lists, and online databases.",
+          "Demonstrate ability to read and transliterate cuneiform",
+          "Demonstrate ability to translate passages in Akkadian into English",
+          "Demonstrate ability to recognize Akkadian vocabulary and grammar on quizzes and exams."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:23.532Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 552": {
+    "sections": {"1":"fc49690682"},
+    "variants": {
+      "fc49690682": {
+        "coordinator": "Scott Allen Kennedy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Athenaze, lessons 11-15","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Athenaze, lessons 16-20","count":1,"weight":25},
+          {"type":"Quiz","label":"5 of 7 quizzes will count towards the final grade","count":7,"weight":20},
+          {"type":"Homework","label":"4 of 5 assignments will count toards the final grade","count":5,"weight":15},
+          {"type":"In-class participation","label":"Active participation is required (being able to answer questions, etc)","count":1,"weight":20}
+        ],
+        "fzText": "At least 75% attendance AND 25% grades accumulated during the semester",
+        "weekly": [
+          "Athenaze, lesson 11",
+          "Athenaze, lesson 11 cont'd; lesson 12",
+          "Athenaze, lesson 12 cont'd",
+          "Athenaze, lesson 13",
+          "Athenaze, lesson 13 cont'd; lesson 14",
+          "Athenaze, lesson 14 cont'd",
+          "Athenaze, lesson 15",
+          "Athenaze; lesson 15 cont'd; lesson 16",
+          "Athenaze, lesson 16; mid-term (Friday 3 April)",
+          "Athenaze, lesson 17",
+          "Athenaze, lesson 17 cont'd; lesson 18",
+          "Athenaze, lesson 18 cont'd",
+          "Athenazxe lesson 19",
+          "Athenaze, lesson 20"
+        ],
+        "textbooks": [
+          "Required - Textbook: Athenaze, book 1, Maurice Balme & Gilbert Lawall, 2003, Oxford University Press",
+          "Required - Textbook: Athenaze, book II, Maurice Balme & Gilbert Lawall, 2003, Oxford University Press",
+          "Recommended - Textbook: Oxford Grammar of Classical Greek, James Morwood, 1st edition, 2001, Oxford University Press",
+          "Recommended - Textbook: Pocket Oxford Classical Greek Dictionary, James Morwood & John Taylor, 1st edition, 2002, Oxford University Press"
+        ],
+        "outcomes": [
+          "Can analyze a Greek text in order to demonstrate mastery of the intricacies of Ancient Greek syntax.",
+          "Can recognize the vocabulary and grammar of Ancient Greek and can translate texts.",
+          "Takes a proactive part in the learning process by analyzing the grammar and syntax of Ancient Greek.",
+          "On the midterm and final examinations, demonstrates mastery of the vocabulary and grammar of Ancient Greek and can translate texts with accuracy."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:23.932Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 564": {
+    "sections": {"1":"7a0bfc9158"},
+    "variants": {
+      "7a0bfc9158": {
+        "coordinator": "Rachel Bruzzone",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "At least 80% attendance and 25% grades accumulated during the semester.",
+        "weekly": [
+          "Third declension adjectives",
+          "The relative pronoun",
+          "First and second conjugations: present system passive; ablative of agent",
+          "Perfect passive system; interrogative pronouns and adjectives",
+          "Fourth declension; ablatives of place from which and separation",
+          "Third and fourth conjugations: present system passive",
+          "Fifth declension; ablative of place where and summary of ablative uses",
+          "Review and MIDTERM",
+          "Participles",
+          "Ablative absolute; passive peripherastic; dative of agent",
+          "Infinitives; indirect statement",
+          "Comparison of adjectives; ablative of comparison; irregular comparison of adjectives",
+          "Subjunctive mood; present subjunctive; Jussive and purpose clauses",
+          "Imperfect subjunctive; present and imperfect subjunctive of sum and possum; result clauses"
+        ],
+        "textbooks": [
+          "Required - Textbook: Wheelock's Latin 7th Edition , Frederic M. Wheelock & Richard A. LaFleur, 7th Edition/2011 , USA",
+          "Required - Textbook: Workbook for Wheelock's Latin 3rd Revised Edition, Paul T. Comeau and Richard A. LaFleur, 2000, Harper Collins"
+        ],
+        "outcomes": ["Analyze the etymology of vocabulary items.","Demonstrate knowledge of the elements of Latin taught in class.","Anatlyze word formation and the use of vocabulary in the Latin language."],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:24.331Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 590": {
+    "sections": {"1":"1283806ce9"},
+    "variants": {
+      "1283806ce9": {
+        "coordinator": "Emma Louise Baysal",
+        "assessments": [
+          {"type":"Presentations","label":"Attendance, Participation, and Presentation","count":1,"weight":100}
+        ],
+        "fzText": "No final exam in this course.",
+        "weekly": [
+          "Seminar presentations 1",
+          "Seminar presentations 2",
+          "Seminar presentations 3",
+          "Seminar presentations 4",
+          "Seminar presentations 5",
+          "Seminar presentations 6",
+          "Seminar presentations 7",
+          "Seminar presentations 8",
+          "Seminar presentations 9",
+          "Seminar presentations 10",
+          "Seminar presentations 11",
+          "Seminar presentations 12",
+          "Seminar presentations 13",
+          "Seminar presentations 14"
+        ],
+        "textbooks": [],
+        "outcomes": ["Analyze a research problem in the light of discussions with the instructor and fellow students and the information learned from readings."],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:24.732Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 599": {
+    "sections": {"1":"02e8a38dc2"},
+    "variants": {
+      "02e8a38dc2": {
+        "coordinator": "Emma Louise Baysal",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Research and writing of the MA thesis",
+          "Continuation of the above",
+          "Continuation of the above",
+          "Continuing research and writing of the MA thesis",
+          "Continuing the above",
+          "Continuing the above",
+          "Continuing research and writing of the MA thesis",
+          "Continuing the above",
+          "Continuing the above",
+          "Continuing research and writing of the MA thesis",
+          "Continuing the above",
+          "Continuing the above",
+          "Continuing the above",
+          "Continuing the above"
+        ],
+        "textbooks": [],
+        "outcomes": ["The student will prepare a clearly written, well organized thesis, normally 60-100 pages in length, that demonstrates mastery of research techniques and scholarship in the chosen area of study."],
+        "ectsWorkloadTotal": 2130,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:25.145Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

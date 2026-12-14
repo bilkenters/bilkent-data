@@ -1,0 +1,387 @@
+{
+  "NSC 510": {
+    "sections": {"1":"d0528db22b"},
+    "variants": {
+      "d0528db22b": {
+        "coordinator": "Hüseyin Boyacı",
+        "assessments": [
+          {"type":"Quiz","label":"","count":10,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Students with a grade average below 45/100 before the finals will get a grade of FZ and won't be eligible to take the final exam",
+        "weekly": [
+          "Introduction & Fundamentals of Sensory Systems",
+          "Chemical Senses Taste and Olfaction",
+          "The Somatosensory System",
+          "Audition",
+          "Vision",
+          "Fundamentals of Motor Systems",
+          "The Spinal and Peripheral Motor System",
+          "Control of Movement",
+          "The Basal Ganglia",
+          "Cerebellum",
+          "Eye Movements",
+          "Visual Perception of Objects",
+          "Spatial Cognition",
+          "Revision"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Principles of Neural Science, E.R. Kandel et al., 5th, McGraw-Hill",
+          "Recommended - Textbook: Fundamental Neuroscience, Squire, Berg, Bloom et al., 4th, Academic Press",
+          "Recommended - Textbook: Neuroscience, Purves et al, 3rd Edition, Sinauer Associates"
+        ],
+        "outcomes": [
+          "Demonstrating knowledge of the organization of the brain",
+          "Demonstrating knowledge of motor and sensory systems and how they are related to one another",
+          "Demonstrating knowledge of how to test for motor and sensory difficiencies"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:11.534Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 513": {
+    "sections": {"1":"7a626486f5"},
+    "variants": {
+      "7a626486f5": {
+        "coordinator": "Grant Navid Doering",
+        "assessments": [
+          {"type":"Presentations","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":13,"weight":35},
+          {"type":"Homework","label":"","count":13,"weight":35}
+        ],
+        "fzText": "Students must receive at least a 50% on the mid-term.",
+        "weekly": [
+          "Introduction & research methods in behavioral neuroscience",
+          "Emotion",
+          "Evolutionary perspectives in behavioral neuroscience",
+          "Developmental perspectives in behavioral neuroscience",
+          "Sensation",
+          "Reproductive behaviors",
+          "Biological rhythms and sleep & midterm",
+          "Ultradian rhythms and sleep",
+          "Learning",
+          "Memory",
+          "Language",
+          "Neuropsychiatric disorders",
+          "Decision-making",
+          "Social behavior"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Neuroscience: Exploring the Brain, Mark F. Bear, Barry W. Connors, Michael A. Paradiso, Fourth Edition (2015)",
+          "Recommended - Textbook: Biological Psychology: An Introduction to Behavioral, Cognitive, and, S. Marc Breedlove, Neil V. Watson, 2013",
+          "Recommended - Textbook: Foundations of Behavioral Neuroscience, Neil R. Carlson, 2013"
+        ],
+        "outcomes": ["Explain how behavior is studied by Neuroscientists","Explain different methods used to study behavioral neuroscience","Write a grant proposal to study a particular behavior of interest"],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:11.930Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 518": {
+    "sections": {"1":"8233caf2c2"},
+    "variants": {
+      "8233caf2c2": {
+        "coordinator": "Turgay Dalkara",
+        "assessments": [
+          {"type":"Homework","label":"Homework","count":14,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "70% attendance",
+        "weekly": [
+          "Introduction to Brain Disorders and Basic Neurophysiopathological Mechanisms",
+          "Calcium Cytotoxicity and Excitotoxicity",
+          "Free Oxygen Radicals and Nitric Oxide Toxicity",
+          "Neuroinflammation, Apoptosis, Necrosis and Cellular Survival",
+          "Genetic Clues and Polyglutamine Diseases",
+          "Protein Aggregation and Slow Neurodegeneration",
+          "Presentations",
+          "Midterm Exam",
+          "Neurobiology of Movement Disorders",
+          "Neurobiology of Pain and Migraine",
+          "Neurobiology of Mood Disorders",
+          "Neurobiology of Psychotic Disorders",
+          "Neurobiology of Epilepsy",
+          "Physiopathology of Neural Trauma, Cerebral Ischemia and Hemorrhage"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Neurobiology of Brain Disorders, Biological Basis of Neurological and Psychiatric Disorders., Michael J. Zigmond, Clayton A. Wiley, Marie-Françoise Chesselet, 2nd Edition - May 19, 2022, Elsevier",
+          "Recommended - Textbook: Principles of Neural Science, Eric R. Kandel, John D. Koester, Sarah H. Mack, Steven A. Siegelbaum, 2021 6th Edition, McGraw Hill Medical Books"
+        ],
+        "outcomes": [
+          "Demonstrate breadth and depth of knowledge in the covered conceptual topics",
+          "Demonstrate knowledge of covered techniques and methods",
+          "Demonstrate knowledge of critically assessing covered subjects, drawing conclusions, and preparing new directions for research questions"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:12.337Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 519": {
+    "sections": {"1":"a02efe560e"},
+    "variants": {
+      "a02efe560e": {
+        "coordinator": "Ronny Rosner",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":14,"weight":35},
+          {"type":"Papers(s)/Reports","label":"Term Paper","count":1,"weight":30},
+          {"type":"Presentations","label":"Term Paper Presensation","count":1,"weight":35}
+        ],
+        "fzText": "In-class participation should be significant, meaning the student should actively contribute to discussions in more than 60% of course hours.",
+        "weekly": [
+          "Greetings and Syllabus Discussion",
+          "Introduction to comparative cognitive neuroscience. --------- Perception: Interpreting sensory information from the environment. Neuronal substrates such as optic lobes (insects), entopallium (birds), and occipital lobe (primates).",
+          "Higher-Order Perception: Object-level and multisensory integration of sensory input. Neuronal substrates such as mushroom bodies and central complex (insects), mesopallium (birds), and extrastriate and parietal cortex (primates).",
+          "Attention: Selecting relevant sensory information. Neuronal substrates such as central complex (insects), optic tectum and nidopallium (birds), and parietal cortex (primates).",
+          "Attention: Selecting relevant sensory information. Neuronal substrates such as central complex (insects), optic tectum and nidopallium (birds), and parietal cortex (primates).",
+          "Memory: Encoding and storing information. Neuronal substrates such as mushroom bodies (insects), hippocampal formation (birds), and hippocampus (primates).",
+          "Memory: Maintaining and retrieving information across short time scales. Neuronal substrates such as mushroom bodies (insects), nidopallium (birds), and prefrontal–hippocampal interactions (primates).",
+          "Executive Function: Coordinating behavior and inhibiting prepotent responses. Neuronal substrates such as central complex (insects), nidopallium caudolaterale (birds), and prefrontal cortex (primates).",
+          "Executive Function: Flexible control of behavior across changing contexts. Neuronal substrates such as central complex and mushroom bodies (insects), nidopallium caudolaterale (birds), and prefrontal–parietal networks (primates).",
+          "Decision Making: Selecting actions among alternatives. Neuronal substrates such as central complex (insects), nidopallium caudolaterale (birds), and prefrontal cortex (primates).",
+          "Decision Making: Evaluating outcomes and adjusting choices based on experience. Neuronal substrates such as central complex and mushroom bodies (insects), nidopallium caudolaterale (birds), and prefrontal–striatal circuits (primates).",
+          "Non-perceptual Abstraction: Forming generalized representations beyond immediate sensory input. Neuronal substrates such as mushroom bodies (insects), nidopallium (birds), and prefrontal cortex (primates).",
+          "Non-perceptual Abstraction: Applying abstract rules and relationships across contexts. Neuronal substrates such as mushroom bodies (insects), nidopallium caudolaterale (birds), and prefrontal association cortex (primates).",
+          "Social Cognition: Processing social information and guiding interactions with others. Neuronal substrates such as mushroom bodies (insects), nidopallium caudolaterale (birds), and medial prefrontal and temporoparietal regions (primates)."
+        ],
+        "textbooks": [
+          "Recommended - Reading: Review/ research articles ---- Larger parts of the course are not covered in any textbook!",
+          "Recommended - Textbook: Textbook: Principles of neurobiology, Luo, L. , 2020, Garland Science",
+          "Recommended - Textbook: Cognition, evolution, and behavior. , Shettleworth, 2009, Oxford university press",
+          "Recommended - Textbook: The Student’s Guide to Cognitive Neuroscience, Jamie Ward, Third edition or higher, Psychology Press"
+        ],
+        "outcomes": [
+          "Demonstrate breadth and depth of knowledge in the covered conceptual topics",
+          "Demonstrate knowledge of covered techniques and methods",
+          "Demonstrate knowledge of critically assessing covered subjects, drawing conclusions, and preparing new directions for research questions."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:12.734Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 539": {
+    "sections": {"1":"32c5fdd02d"},
+    "variants": {
+      "32c5fdd02d": {
+        "coordinator": "Ronny Rosner",
+        "assessments": [
+          {"type":"Presentations","label":"Paper presentation","count":1,"weight":25},
+          {"type":"Quiz","label":"Quizes after about 5 and 10 weeks","count":2,"weight":20},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation in discussions throughout the course","count":1,"weight":25}
+        ],
+        "fzText": "Accumulation of at least 45 percent of points before the final exam",
+        "weekly": [
+          "Updated Course Description --- This course explores visual systems as a model for understanding complex brain functions and discusses methods used to unravel these functions. We will examine how the brains of different organisms processes visual information related to brightness, motion, depth, and color among others, and how this information is used to guide behavior and create perceptual experiences. The course combines lectures and literature seminars emphasizing the architecture and evolution of visual systems across animal species, particularly insects and mammals, including primates. The course will focus on how visual systems are adapted to support survival in natural environments. ----- Introduction to the course and visual neuroscience: Overview of visual systems. Evolutionary perspectives.",
+          "Photoreceptors and transduction mechanisms.",
+          "Early visual processing (retina and equivalent structures in invertebrates/insects) - Part 1.",
+          "Early visual processing - Part 2.",
+          "Early visual processing - Part 3.",
+          "Intermediate stages of visual processing (e.g. lateral geniculate nucleus).",
+          "Overview of central visual processing in the cortex of mammals and high brain structures in invertebrates/insects.",
+          "Parallel pathways for motion vision, depth perception, color vision and polarized light vision - Part 1.",
+          "Parallel pathways for motion vision, depth perception, color vision and polarized light vision - Part2.",
+          "Parallel pathways for motion vision, depth perception, color vision and polarized light vision - Part 3.",
+          "Internal states, attention, feedback mechanisms – Part 1.",
+          "Internal states, attention, feedback mechanisms – Part 2.",
+          "Internal states, attention, feedback mechanisms – Part 3.",
+          "Course summary and expectations for final knowledge assessment."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The senses: a comprehensive reference. Academic Press. , Fritzsch, B. , 2021, Academic Press.",
+          "Recommended - Textbook: Principles of neural science. , Kandel, E. R., Schwartz, J. H., Jessell, T. M., Siegelbaum, S., Hudspeth, A. J., & Mack, S. , McGraw-hill",
+          "Recommended - Textbook: The new visual neurosciences, Werner, J. S., & Chalupa, L. M.",
+          "Recommended - Textbook: Principles of neurobiology, Luo, L. , 2020, Garland Science"
+        ],
+        "outcomes": [
+          "Demonstrate a solid knowledge of the visual processes, such as lightness, color, motion perception, and effects of high level cognitive functions, such as attention, on these processes",
+          "Demonstrate critical assessment of the recent literature on visual perception and its neuronal correlates."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:13.144Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 591": {
+    "sections": {"1":"fdd5edae52"},
+    "variants": {
+      "fdd5edae52": {
+        "coordinator": "Hüseyin Boyacı",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":25},
+          {"type":"In-class attendance","label":"","count":1,"weight":25},
+          {"type":"Presentations","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": ["Introduction","Paper 1","Paper 2","Paper 3","Paper 4","Paper 5","Paper 6","Paper 7","Paper 8","Paper 9","Paper 10","Paper 11","Paper 12","Paper 13"],
+        "textbooks": ["Required - Reading: Current Articles in the literature"],
+        "outcomes": ["Be able to critically analyze scientific research articles and data"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:13.537Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 599": {
+    "sections": {"1":"75472e40b4"},
+    "variants": {
+      "75472e40b4": {
+        "coordinator": "Burcu Ayşen Ürgen",
+        "assessments": [
+          {"type":"Oral presentation","label":"","count":1,"weight":20},
+          {"type":"Thesis","label":"","count":1,"weight":80}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, defend the thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Be able to prepare a research proposal with appropriate research design in the context of existing research",
+          "Be able to follow through and defend that research proposal both in oral and written format",
+          "Be able to follow through that research proposal, conduct research, and defend the conclusions",
+          "Be able to propose future directions based on the outcomes of their studies"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:13.935Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 613": {
+    "sections": {"1":"16d9ea1cb0"},
+    "variants": {
+      "16d9ea1cb0": {
+        "coordinator": "Hüseyin Boyacı",
+        "assessments": [
+          {"type":"Presentations","label":"Paper summary","count":2,"weight":20},
+          {"type":"Quiz","label":"","count":5,"weight":45},
+          {"type":"Final:Essay/written","label":"Presentation + written","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Having completed presentations related to the course",
+        "weekly": [
+          "Introduction to the course, assessment; What is biology; Some basics",
+          "Adaptationist programme",
+          "Preparedness; Constraints",
+          "Behaviour systems",
+          "Ethology",
+          "Comparative methods; behavioural cladistics; capacities approach",
+          "Modularity, Encapsulated knowledge",
+          "Evolution of cognition; Evolution of mind",
+          "Cognitive biases and predudices",
+          "Ecological rationality",
+          "Search; Sex",
+          "Normativity and rationality",
+          "Evolution of learning",
+          "Synthetic approaches; summing up"
+        ],
+        "textbooks": ["Required - Reading: Select chapters and articles"],
+        "outcomes": [
+          "Be able to criticlally analyze and discuss research related to a specific topic in neuroscience",
+          "Write an effect research proposal or complete a research project on a topic related to the selected topic in neuroscience"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:14.334Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 691": {
+    "sections": {"1":"05e4c2b457"},
+    "variants": {
+      "05e4c2b457": {
+        "coordinator": "Hüseyin Boyacı",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":25},
+          {"type":"In-class attendance","label":"","count":1,"weight":25},
+          {"type":"Presentations","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": ["Introduction","Paper 1","Paper 2","Paper 3","Paper 4","Paper 5","Paper 6","Paper 7","Paper 8","Paper 9","Paper 10","Paper 11","Paper 12","Paper 13"],
+        "textbooks": [],
+        "outcomes": ["Be able to critically analyze scientific research articles and data"],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:14.733Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "NSC 699": {
+    "sections": {"1":"4785ed864e"},
+    "variants": {
+      "4785ed864e": {
+        "coordinator": "Burcu Ayşen Ürgen",
+        "assessments": [
+          {"type":"Presentations","label":"TIK meetings","count":1,"weight":5},
+          {"type":"Oral Exam","label":"Defense","count":1,"weight":10},
+          {"type":"Thesis","label":"PhD Dissertation","count":1,"weight":80},
+          {"type":"Performance","label":"PhD Qualifier Exam (Written and Oral)","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis",
+          "Meet with advisor, prepare a research project, collect data, prepare a paper for submission in a scientific journal, defend the thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Be able to prepare a research proposal with appropriate research design the context of existing research",
+          "Be able to follow through and defend that research proposal both in oral and written format",
+          "Be able to follow through that research proposal, conduct research, and defend the conclusions",
+          "Be able to propose future directions based on the outcomes of their studies",
+          "Be able to publish the results in a scientific paper in an SCI indexed journal"
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:15.135Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

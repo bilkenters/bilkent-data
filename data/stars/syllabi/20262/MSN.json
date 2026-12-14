@@ -1,0 +1,94 @@
+{
+  "MSN 518": {
+    "sections": {"1":"8da06c8acd"},
+    "variants": {
+      "8da06c8acd": {
+        "coordinator": "Aykut Erbaş",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Homework","label":"Homework","count":5,"weight":25},
+          {"type":"Quiz","label":"Quiz (10 highhest)","count":10,"weight":30},
+          {"type":"Project","label":"Project","count":1,"weight":0},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":0},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":0},
+          {"type":"Final","label":"Final exam","count":1,"weight":25}
+        ],
+        "fzText": "Midterm> 40 (over 100) is required to take the Final exam.",
+        "weekly": [
+          "Introduction to nanoscience and nanotechnology Historical perspective",
+          "Low dimensional nanostructures *Quantum dots, wells, nanowires *Carbon nanotubes, graphene, bucky balls *Density of states and electron transport",
+          "Surfaces at the nanoscale *Surface energy *Catalysis",
+          "Surfaces at the nanoscale *Surfactants *Supramolecular chemistry *Sol-gel synthesis",
+          "Fabrication methods: Self-assembly and self-organization *Thin films *Colloids *DNA origami",
+          "Fabrication methods: Self-assembly and self-organization *Polymers *Liquid crystals",
+          "Characterization methods: Structural/topological properties *Microscopy *Tomography *X-ray diffraction",
+          "Characterization methods: Chemical properties *Raman spectroscopy *X-ray photoelectron spectroscopy *Fourier-transform infrared spectroscopy *Mass spectroscopy",
+          "Characterization methods: Magnetic and mechanical properties *Nuclear magnetic resonance *Tribology *Nanoindentation",
+          "Characterization methods: Optical properties *UV-Visible spectroscopy *Photo- and electro-luminescence spectroscopy *Spectroscopic ellipsometry",
+          "Characterization methods: Electrical properties *Current-voltage measurements *Hall effect measurements",
+          "Nanotechnology applications: Energy and electronics",
+          "Nanotechnology applications: Chemistry and physics",
+          "Nanotechnology applications: Biology and medicine"
+        ],
+        "textbooks": [
+          "Required - Textbook: Introduction to Nanoscience, Stuart Lindsay, 2009, Oxford University Press",
+          "Recommended - Textbook: Introduction to nanoscience and nanotechnology, G.L. Hornyak, H.F. Tibbals, J.Dutta, J.J. Moore, CRC Press.",
+          "Recommended - Textbook: Science at the nanoscale: an introductory text book, C.W. Shong, S.C. Haur, A.T.S. Wee, Pan Stanford Publishing"
+        ],
+        "outcomes": [
+          "This course is the second installment of a two-semester “Nanoscience and Nanotechnology” courses. The course aims to give students a perspective on (i) how to design and fabricate nanomaterials towards predetermined topologies and properties",
+          "Train students on how to characterize these nanomaterials using advance research tools and analytical analyses",
+          "Apply nano-scale characterization and fabrications methods to the technology used in various research fields such as (but not limited to) biology, medicine, chemistry, physics, electronics, and energy.",
+          "Becoming acquainted with the historical foundations of multidisciplinary nanoscale science that have shaped our modern understanding—and recognizing how these insights influence fields ranging from engineering to biology.",
+          "Characterizing a nanomaterial or biotechnological system in terms of the energy, time, and length scales involved in nanoscale phenomena governing systems novel properties.",
+          "Being able to critically read and analyze interdisciplinary research articles from the fields of nanotechnology and biotechnology and possibly design new research directions based on those research output",
+          "Become a member of the scientific community respecting to social, scientific, and professional ethics during data acquisition, interpretation, and publication as well as in all professional activities"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:10.737Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 551": {
+    "sections": {"1":"9af9fc1816","2":"9af9fc1816"},
+    "variants": {
+      "9af9fc1816": {
+        "coordinator": "Hilmi Volkan Demir",
+        "assessments": [
+          {"type":"Quiz","label":"","count":4,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Project","label":"","count":1,"weight":25}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction + Fundamental concepts in microfabrication",
+          "Deposition",
+          "Lab Session (I): Deposition – CVD",
+          "Lithography",
+          "Lab Session (II): Photolithography",
+          "Etching",
+          "Lab Session (III): Etching",
+          "Review & Midterm exam",
+          "Doping",
+          "Lab Session (IV): Deposition – PVD",
+          "Process flow design & Process integration",
+          "Fabrication project – I",
+          "Fabrication project – II",
+          "Fabrication project – III"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate undestanding of basic process techniques used for fabrication of devices at the micro and nanoscale. Demonstrate knowledge the nanodevice basics, fabrication and characterization. Gain hands-on experience in cleanroom micro/nano-fabrication and materials/device characterization methods. Improve scientific report writing skills. Demonstrate knowledge the nanodevice basics, fabrication and characterization.",
+          "Able to use the techniques, skills, and modern engineering tools necessary for scientific and engineering practice."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:31:11.142Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

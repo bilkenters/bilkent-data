@@ -1,0 +1,1087 @@
+{
+  "IR 101": {
+    "sections": {"1":"2be7720f6a","2":"2be7720f6a","3":"2be7720f6a","4":"2be7720f6a","5":"2be7720f6a","6":"2be7720f6a","7":"2be7720f6a","8":"2be7720f6a","9":"2be7720f6a","10":"2be7720f6a"},
+    "variants": {
+      "2be7720f6a": {
+        "coordinator": "Hatice Pınar Bilgin",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"In-class participation","label":"Weekly Tutorials (12 weeks)","count":1,"weight":20},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":10}
+        ],
+        "fzText": "In order to qualify for the final examination, a student must have taken the mid-term examination. Students who fail to satisfy this requirement will receive an FZ grade and will not be able to take the final exam.",
+        "weekly": [
+          "Introduction C1 & C2",
+          "Histories C3",
+          "Theories I (traditional) C6",
+          "Theories II (critical) C7",
+          "International Organisations and Global Governance C8",
+          "Mid-term",
+          "International Security C14",
+          "Actors beyond States C9",
+          "International Law C11",
+          "Poverty and Wealth C17",
+          "Global Health C18",
+          "Environment and Climate C19",
+          "Connectivity C20",
+          "Transnational Terrorism C15"
+        ],
+        "textbooks": [
+          "Required - Textbook: Foundations of International Relations, Stephen McGlinchey, 2022, Bloomsbury Academic",
+          "Required - Web Link: FZ policy: A student must have taken the mid-term exam to qualify for the final exam, please see your syllabus",
+          "Required - Web Link: FULL syllabus, go to Moodle"
+        ],
+        "outcomes": [
+          "Identify and relate to diverse perspectives and views regarding international phenomena",
+          "Distinguish between central concepts and employ key methods of social inquiry",
+          "Apply the appropriate level of analysis to past and present world events"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:48.339Z"
+      }
+    },
+    "fetched": ["1","9"]
+  },
+  "IR 205": {
+    "sections": {"1":"eb26f40287","2":"eb26f40287"},
+    "variants": {
+      "eb26f40287": {
+        "coordinator": "Samuel John Hirst",
+        "assessments": [
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":10},
+          {"type":"Portfolio","label":"Portfolio","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":30},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "General introduction/course requirements",
+          "Westphalia",
+          "Asian Orders",
+          "The Age of Revolutions",
+          "The Concert of Europe",
+          "British Empire",
+          "Liberalism Triumphant",
+          "Nationalism in power",
+          "A World Transformed",
+          "Sources of Instability",
+          "High Imperialism",
+          "World War I",
+          "New Visions of International Order",
+          "Final Exam review"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Understand and evaluate the significance of key events, people, and processes in European international relations from 1648 until 1919",
+          "Understand the meaning and historical development of central issues in the history of European international relations, including hegemony, the balance of power, and the concert of powers",
+          "Evaluate the questions being asked when academics write about European international relations and the broader objectives that shape those questions",
+          "Be able to think critically about how historical analysis and historical comparisons influence our understanding of contemporary international relations"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:48.742Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IR 214": {
+    "sections": {"1":"a8f6ffd26c"},
+    "variants": {
+      "a8f6ffd26c": {
+        "coordinator": "Tore Fougner",
+        "assessments": [
+          {"type":"Midterm","label":"Essay/written","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Papers(s)/Reports","label":"Other assignments","count":1,"weight":20}
+        ],
+        "fzText": "Must have taken the midterm exam and done other assignments.",
+        "weekly": [
+          "Course introduction",
+          "Cause: Tragedy of the commons & population growth",
+          "Cause: Poverty & capitalism",
+          "Cause: Systems of domination",
+          "Response: Conflict and securitization (case: water scarcity)",
+          "Response: Multilateral diplomacy (case: sustainable development)",
+          "Midterm exam",
+          "Response: Transnational governance (case: climate change)",
+          "Response: Finance (case: deforestation & biodiversity loss)",
+          "Response: Individualising responsibility (case: unsustainable consumption)",
+          "Response: Problem displacement (case: hazardous substances)",
+          "Response: Resistance and localization (case: unsustainable agriculture)",
+          "Appraising global environmental governance",
+          "Concluding the course"
+        ],
+        "textbooks": ["Required - Textbook: Global Environmental Politics: Problems, Policy, and Practice, Hayley Stevenson, 2026 (2nd edition), Cambridge University Press","Required - Reading: See detailed syllabus"],
+        "outcomes": [
+          "Knowledge of global environmental issues/problems",
+          "Knowledge of contending explanations of and different responses to global environmental problems",
+          "Ability to reflect critically on the causes and resolvability of global environmental problems",
+          "Ability to apply acquired course knowledge in written and oral discussions on global environmental issues/problems"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:49.143Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 227": {
+    "sections": {"1":"72f2fad445","2":"72f2fad445"},
+    "variants": {
+      "72f2fad445": {
+        "coordinator": "Ömer Zarplı",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":40},
+          {"type":"Final","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to IR Methods",
+          "Research Philosophy & Ethics",
+          "Research Question",
+          "Literature Review & Theory Building",
+          "Theory Building (continued)",
+          "Research Design & Measurement",
+          "Quantitative Methods in IR",
+          "Quantitative Methods in IR (Software use)",
+          "Hands-on Empirical Analysis",
+          "Public Opinion Data & Survey Method in IR",
+          "Experiments & Quasi-Experiments in IR",
+          "Game Theory in IR",
+          "Qualitative Methods and Case Studies in IR",
+          "Qualitative Methods and Case Studies in IR (cont'd)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop original research projects, correctly demonstrate an understanding of research methods and research design, and complete the assignment within deadlines.",
+          "Use the terms related to the research process in their proposals correctly",
+          "Analyze theoretical knowledge on research methods and philosophy of science and evaluate its reflections in practice.",
+          "Obtain, assess, and classify data to be used in the project and develop skills to conduct research in the library and online databases",
+          "Correctly demonstrate a clear understanding of theoretical and practical debates in research methods in International Relations",
+          "Correctly identify and define important concepts in qualitative and quantitative research methods"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:50.337Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IR 236": {
+    "sections": {"1":"085184d4cf","2":"085184d4cf"},
+    "variants": {
+      "085184d4cf": {
+        "coordinator": "Can Öztaş",
+        "assessments": [
+          {"type":"In-class attendance","label":"","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":40},
+          {"type":"Final Exam","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Course Overview",
+          "World War I",
+          "Revolutions",
+          "The Great Depression",
+          "Interwar Fascism",
+          "World War II",
+          "Midterm Week",
+          "Decolonization",
+          "The Cold War",
+          "Postwar Economic Growth",
+          "The Second World",
+          "The 1970s",
+          "The Third World",
+          "Collapse of the Soviet Union and its Aftermath"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Outline the scope of world politics in the 20th Century, with an eye on interstate relations, mass ideologies and counter-cultures that transcended local boundaries and became ubiquitous at one point or another",
+          "Set forth the interaction between domestic politics and foreign affairs",
+          "Measure the impact of super-power rivalry (both during the Interbellum and Cold War years) on local conflicts in the third world and assess how global politics shaped counter-cultures in different geographical settings.",
+          "Explore underlying historical motives that continue to guide international relations"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:49.945Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 303": {
+    "sections": {"1":"42dd419c96","2":"42dd419c96"},
+    "variants": {
+      "42dd419c96": {
+        "coordinator": "Tuğba Bayar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":45},
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "To qualify for the final exam students must: take part in the mid-term evaluation. Students not qualifying for the final examination based on these requirements will receive the grade FZ after the last day of classes.",
+        "weekly": [
+          "Course introduction Reading: Koskenniemi, What is international law for (Evans: 28-50.)",
+          "Introduction to International Law • International Law vs. Municipal Law (Evans: 383-411.) Reading 1: Stephen C Neff, A Short History of International Law (Evans: 3-24.) Reading 2: Anthea Roberts and Sandesh Sivakumaran, The Theory and Reality of the Sources of International Law (Evans: 89-116.) Reading 3: Deenza, Relationship between international law and national law (Evans: 383-409.)",
+          "• The Sources of International Law (Evans: 89-118.) Reading: Stephen C Neff, A Short History of International Law Reading: Anthea Roberts and Sandesh Sivakumaran, The Theory and Reality of the Sources of International Law • The Law of Treaties (Evans: 138-173.) Reading: Malgosia Fitzmaurice, The Practical Working of the Law of Treaties",
+          "• The Law of Treaties (cont.) • The Subjects of International Law: State (Evans: 177-226.) Reading: Matthew Craven and Rose Parfit, Statehood, Self-Determination and Recognition",
+          "• The Subjects of International Law: International Organizations (Evans: 227-258.) Reading: Dapo Akande, International Organizations • State Responsibility (Evans: 415-449.) Reading: James Crawford and Simon Olleson, The Character and Forms of International Responsibility",
+          "• International Criminal Law (Evans: 743-773.) Reading: Robert Cryer, International Criminal Law",
+          "• Review ",
+          "Mid-Term Examination on Nov.3.",
+          "• The Law of Territory • The Law of the Sea (Evans: 635-674.) Reading: Malcolm D Evans, The Law of the Sea",
+          "• The Law of Air and Outer Space • Use of Force (Evans: 601-632.) Reading: Christine Gray, The Use of Force and the International Legal Order (Evans: 601-629.) Reading: Zifcak, Responsibility to protect (Evans: 484-515.)",
+          "• The Settlement of Disputes by Peaceful Means (Evans ed., pp.548-572.) Recommended Reading: John Merrills, The Means of Dispute Settlement Recommended Reading: Nigel D White and Ademola Abass, Countermeasures and Sanctions (Responding to Breaches in International Law) • The International Court of Justice (Evans ed., pp.573-600.) Recommended Reading: Hugh Thirlway, The International Court of Justice Recommended Reading: Nigel D White and Ademola Abass, Countermeasures and Sanctions (Responding to Breaches in International Law)",
+          "• Diplomatic Law (Evans: 349-382.) Reading: Chanaka Wickremasinghe, Immunities Enjoyed by Officials of States and International Organizations",
+          "• International Migration and Refugee Regime (Evans: 811-839.) Reading: Geoff Gilbert and Anna Magdalena Rüsch, International Refugee and Migration Law.",
+          "• Review, Q&A • 25 Dec – Last day of classes • 26 Dec-10 Jan Final exams"
+        ],
+        "textbooks": [
+          "Required - Textbook: International Law , Malcolm Evans ed., 2024 / 6th edition, Oxford University Press",
+          "Recommended - Textbook: International Law , Malcolm Shaw, 2009 (6th Ed.), Cambridge University Press",
+          "Recommended - Textbook: International Law , Vaughan Lowe, 2007, Oxford University",
+          "Recommended - Reading: International Law, Antonio Cassese, 2005, Oxford University Press",
+          "Recommended - Textbook: Uluslararası Hukuk, Hüseyin Pazarcı, Turhan Kitabevi"
+        ],
+        "outcomes": [
+          "Can define major concepts in the field and distinguish between them.",
+          "Can identify major theoretical perspectives in the field and compare and contrast.",
+          "Can plan the process and schedule of an independent project.",
+          "Can evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships.",
+          "Can communicate field related knowledge and skills in writing and speaking."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:50.746Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 305": {
+    "sections": {"1":"747571098c","2":"747571098c"},
+    "variants": {
+      "747571098c": {
+        "coordinator": "Tuğba Bayar",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"Midterm:Practical (skills)","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":45},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "To qualify for the final exam, students must participate in the mid-term exam. Students, who fail to satisfy this criteria will not be able to sit the final exam or the retake exam, and will obtain an FZ grade for this course.",
+        "weekly": [
+          "Course introduction , • Introduction to International Organizations Compulsory Reading: Hurd, I. (2021) ‘Introduction to International Organizations’, pp. 1-15. Recommended Reading: Alvarez, J. (2006) ‘International Organizations: Then and Now’, American Journal of International Law, pp.324-46. Recommended Reading: Griffin, K. (2003) ‘Economic Globalization and Institutions of Global Governance’, Development & Change, 34(5): 789-807. Recommended Reading: Katzenstein, Peter J., Robert O. Keohane, and Stephen D. Krasner. “International Organization and the Study of World Politics.” International Organization 52, no. 4 (1998): 645-85.",
+          "Theorizing International Organizations & Research Methods Compulsory Reading: Hurd, I. (2021) ‘Theory, Methods and International Organizations’, pp. 16-41. Recommended Reading: Hurd, I. (2014) ‘Theory, Methods and International Organizations’, pp. 15-40. • Barnett, M.N. and Finnemore, M. (1999) ‘The Politics, Power and Pathologies of International Organizations’, International Organization, 53(4): 699-732. • Chimni, B.S. (2004) ‘International Institutions Today: An Imperial Global State in the Making’, European Journal of International Law, 15(1): 1-37. Recommended Reading: Hurd, Ian. “Theorizing International Organizations: Choices and Methods in the Study of International Organizations.” Journal of International Organizations Studies 2, no. 2 (2011): 7-22. Recommended Reading: Barnett, M.N. and Finnemore, M. (1999) ‘The Politics, Power and Pathologies of International Organizations’, International Organization, 53(4): 699-732. Recommended Reading: Mearsheimer, J. (1994) ‘The False Promise of International Institutions’, International Security, 19(3): 5-49. Recommended Reading: Keohane, R. and Martin, L. (1995) ‘The Promise of Institutionalist Theory’, International Security, 20(1): 39-51.",
+          "The United Nations I: Law and Administration Compulsory Reading: Hurd, Chapter 3. (pp:42-80) Recommended Reading: Beckfield, J. (2003) ‘Inequality in the world polity: the structure of international organization’, American Sociological Review, 68(3): 401-424 Recommended Reading: Otto, D. (1996) ‘Nongovernmental organizations in the United Nations System: The Emerging Role of International Civil Society, Third World Quarterly, 18(1): 107-141. Available at: http://muse.jhu.edu/journals/human_rights_quarterly/v018/18.1otto.html",
+          "The United Nations II: International Peace and Security Compulsory Reading: Hurd, Chapter 4. (pp:81-108) Recommended Reading: Tryggestad, T.L. (2009) ‘Trick or Treat? The UN and Implementation of Security Council Resolution 1325 on Women, Peace and Security’, Global Governance, 15(4): 539-558. Recommended Reading: Claude, I.L. (1996) ‘Peace and Security: Prospective Roles for the United Nations’, Global Governance, 2: 289-98.",
+          "The World Trade Organization Compulsory Reading: Hurd, Chapter 5.(pp:109-140) Recommended Reading: Wade, R.H. (2010) ‘What strategies are available for developing countries today? The World Trade Organization and the shrinking of “development space”’, Review of International Political Economy, 10(4): 621-44. Recommended Reading: Baldwin, R. (2016) ‘The World Trade Organization and the Future of Multilateralism’, Journal of Economic Perspectives, 30(1): 95-116.",
+          "The International Monetary Fund & the World Bank Compulsory Reading: Hurd, Chapter 6. (pp:141-170.) Recommended Reading: Woods, N. (2010) ‘Global Governance after the Financial Crisis: a new multilateralism or the last gasp of the Great Powers?’, Global Policy, 1(1): 51-63 Recommended Reading: Williams, D. (2012) From structural adjustment to good governance’ in The World Bank and Social Transformation in International Politics, ch.3, pp. 48-74. Recommended Reading: Nielson, D.L. and Tierney, M.J. (2003) ‘Delegation to International Organizations: Agency Theory and World Bank Environmental Reform’, International Organization, 57(2): 241-276.",
+          "The International Monetary Fund & the World Bank (cont.), Review of the former weeks, Q&A",
+          "Mid-Term Examination on Nov.3.",
+          "The International Labour Organization Compulsory Reading: Hurd, Chapter 7. (pp:171-194) Recommended Reading: Standing, G. (2010) ‘The International Labour Organization’, New Political Economy, 15(2): 307-18. Recommended Reading: Maul, D. (2009) ‘Help Them Move the ILO Way’: The International Labor Organization and the Modernization Discourse in the era of Decolonization and the Cold War’, Diplomatic History, 33(3): 387-404.",
+          "Refugees and International Migration: UNHCR, the IOM and the 1951 Convention Compulsory Reading: Hurd, Chapter 8. (pp:195-218) Recommended Reading: Klabbers, Jan. \"Notes on the ideology of international organizations law: The International Organization for Migration, state-making, and the market for migration.\" Leiden Journal of International Law 32, no. 3 (2019): 383-400. Recommended Reading: Pécoud, Antoine. \"What do we know about the International Organization for Migration?\" (2018): 1621-1638.",
+          "The International Court of Justice Compulsory Reading: Hurd, Chapter 9. (pp:219-252) Recommended Reading: Slaughter-Burley, A.M. (1993) ‘International Law and International Relations Theory: A Dual Agenda’, American Journal of International Law, 87(2): 205-239.",
+          "The International Criminal Court Compulsory Reading: Hurd, Chapter 10. (pp:253-280) Recommended Reading: Goldsmith, Jack. “The self-defeating international criminal court.” The University of Chicago Law Review 70, no. 1 (2003): 89-104. Recommended Reading: Jo, Hyeran, and Beth A. Simmons. “Can the International Criminal Court Deter Atrocity?.” International Organization 70, no. 3 (2016): 443-475. Recommended Reading: Mills, Kurt, and Alan Bloomfield. \"African resistance to the International Criminal Court: Halting the advance of the anti-impunity norm.\" Review of International Studies 44, no. 1 (2018): 101-127.",
+          "The EU and Regional Organizations Compulsory Reading: Hurd, Chapter 11. (pp:281-310) Compulsory Reading: Hurd, Chapter 12. (pp:311-317) Recommended Reading: Ladi, S. and Tsarouhas, D. (2017) ‘International diffusion of regulatory governance: EU actorness in public procurement’, Regulation & Governance, 11(4): 388-403 Recommended Reading: Graeger, N. (2014) ‘Security: EU-NATO Relations –Informal Cooperation as a Common Lifestyle’, in A. Orsini (Ed.) The European Union with(in) International Organisations, London: Ashgate, pp. 157-79. Recommended Reading: Xiarchogiannopoulou, E. and Tsarouhas, D. (2014) ‘Flexicurity: The EU Actorness at the ILO on Flexicurity’ in A. Orsini (Ed.) The European Union with(in) International Organisations, London: Ashgate, pp. 117-36.",
+          "General Review, Q&A"
+        ],
+        "textbooks": [
+          "Required - Textbook: International Organizations: Politics, Law, Hurd, Ian , 2021, 4th Edition, Cambridge University Press",
+          "Recommended - Textbook: International Organizations, Archer, Clive, 2001, Routledge",
+          "Recommended - Textbook: International Organization: Theories and Institutions, Barkin, J. Samuel., Springer"
+        ],
+        "outcomes": [
+          "Understand and apply different theoretical perspectives to the analysis of International Organizations",
+          "Comprehend the function, role and influence of different International Organizations in world politics",
+          "Appreciate the challenges International Organizations face, and the impact political and economic change has on their function",
+          "Be in a position to apply acquired knowledge to the study of International Organizations through systematic, structure-based research"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:51.946Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IR 319": {
+    "sections": {"1":"34ce926d6f"},
+    "variants": {
+      "34ce926d6f": {
+        "coordinator": "Seçkin Köstem",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [
+          "Introduction and meeting with the class in person",
+          "The meaning of diplomacy as an occupation, meanings of bilateral and multilateral diplomacy, how is it perceived by the politicians and ordinary people, the role of The Ministry of Foreign Affairs, The rules and procedures to be followed to be a diplomat, the need for certain personal traits for a successful professional life in diplomacy, difficulties that newly recruited diplomats encounter, role of spouses at diplomatic life, advantages and disadvantages of being a Turkish diplomat, Features of diplomatic life, Personal traits need to be a good diplomat,",
+          "The role and function of the Embassies and Consulates abroad (ways and means for a diplomat to monitor political developments at the served country, what is a cable and its difference from ordinary reports, how to write an analysis report, the role of military, culture and trade attaches at the Embassies, how do the diplomats contribute to the public relations of their country with a special emphasis on social media, diplomatic immunities of diplomats at Embassies and Consulates etc.), The meaning of Letter of Credence, it’s ceremonial importance and the steps taken by the Ambassadors after the presentation of the Letter,",
+          "Types of diplomatic correspondence (Note Verbal, Note Signee, Note Circular, Diplomatic Letter, Aide Memoire, Talking Points etc.), diplomatic terminology used at diplomatic correspondence, Rules to be followed in writing official and non-official letters, Review of diplomatic letters exchanged between the Presidents, Diplomatic words used frequently at correspondence,",
+          "Analysis of international terrorism aimed at Turkish diplomats between 1975-1993 Discussion topic: Documentary entitled ”Şehitlerimiz” (Our Martyrs) (45 minutes) Optional presentations (10 minutes plus QA session),",
+          "International negotiations-conferences (conditions necessary for negotiations to start, types of international negotiations, communication between delegations during negotiations, ways and means in solving problems during negotiations, negotiation strategies, cultural differences of negotiating parties etc.), Case studies of international negotiations (Cod Fish Case between Iceland and the UK, Panama Canal Case between Panama and the US),",
+          "The negotiation and diplomatic tactics applied at the Lausanne Peace treaty both by the Turkish and British Delegations, Optional presentations (10 minutes plus QA session),",
+          "Vienna Diplomatic Convention and it’s contribution to the lives’ of diplomats, The meaning of immunity brought by the Convention,",
+          "The concept of Defense Industry (with a special emphasis of Turkish Defense Ind. from a historical perspective) and its role at the international relations.",
+          "The role of the protocol and etiquette rules) both at professional and daily life of a diplomat.",
+          "Propaganda techniques used by the states (with a special emphasis on propaganda methods used by the US government during the war in Iraq),",
+          "(Part 1) Presentation of small groups on the topics to be chosen (the presenters are expected to answer the questions posed by the class). Topics are expected to be analyzed taking diplomatic strategies followed by parties into consideration. The topics are as follows -Analysis of Turkish-Greek relations, -Cyprus issue, -Türkiye’s NATO membership, -Impact of Montreaux system on Turkish foreign policy, -Accession of Hatay to Türkiye, -Conflict between Azerbaijan and Armenia, -The war in Ukraine, -The war in Syria, -Analysis of Arab-Israeli conflicts -Far right movements in Europe -Henry Kissinger’s impact on the international relations at global level, -Importance of the Tigris and Euphrates rivers for the Middle Eastern peace Additional topics are welcomed following a brief discussion with the Professor.",
+          "(Part 2) Continuation of Week 12, presentations",
+          "Wrap up, summary, Q&A. **All issues in this syllabus are subject to change during the semester by the instructor, although none expected at this time.**"
+        ],
+        "textbooks": [
+          "Required - Textbook: Diplomacy in a Globalizing World: Theories and Practices, Kerr, Pauline and Geoffrey Wiseman, 2018, Oxford University Press",
+          "Required - Textbook: English for Academic Correspondence and Socializing, Wallwork, Adrian, 2011, Springer Sciene",
+          "Required - Textbook: Diplomatic Handbook, Feltham R.G., , 1998, Longman Limited",
+          "Required - Textbook: The abuse of Diplomatic Privileges and Immunities, Barker, Craig, 1996 , Cambridge University Press",
+          "Required - Textbook: International Negotiations in the Digital Age, Lebedeva M.M, Zinovieva E.S., , 2022, Aspect Press Ltd.",
+          "Required - Textbook: Ottoman Diplomacy: Conventional or Unconventional, Yurdusev, Nuri, 2004, Palgrave Macmilan",
+          "Recommended - Reading: World Order, Kissinger, Henry, 2014, Penguin Press",
+          "Recommended - Textbook: Turbulent Era, A Diplomatic Record of Forty Years, Grew C. Joseph, 1953, Hammond and Co.Ltd"
+        ],
+        "outcomes": [
+          "Prepare a white paper which is designed to support of the host country you are posted as ambassador",
+          "Write an essay based on your reflections as to modern diplomatic (etiquette rules) at daily life of a diplomat (the meaning of dress code, daily protocol rules to be followed at semi-formal activities including banquets, social gatherings, flower protocol etc.)",
+          "Presentation by small groups (the presenters are expected to answer the questions posed by the class) Topics are expected to be analyzed taking Turkey’s diplomatic strategies."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:51.543Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 322": {
+    "sections": {"1":"c4db68d800"},
+    "variants": {
+      "c4db68d800": {
+        "coordinator": "Tuğba Bayar",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Quiz","label":"Unannounced Pop Quizzes","count":2,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "To qualify for the final exam, students must: take part in the two mid-term evaluations. Those who do not meet these conditions will obtain a FZ grade for this course.",
+        "weekly": [
+          "(Sep 15) Introduction to IR 322 Introduction to International and European Protection of Human Rights course.",
+          "(Sep 22) No classes this week, due to academic conference attendance.",
+          "(Sep 29) International Relations Theories: International Human Rights Cooperation Readings: - Verdirame, Guglielmo. \"Human rights in political and legal theory.\" In Routledge Handbook of International Human Rights Law, pp. 41-64. Routledge, 2014.s - Moravcsik, Andrew. \"The origins of human rights regimes: Democratic delegation in postwar Europe.\" International organization (2000): 217-252. Recommended Reading: - Kenneth W. Abbott; Duncan Snidal, “Why States Act through Formal International Organizations” - Sikkink, Kathryn. \"Transnational politics, international relations theory, and human rights.\" Sources of International Human Rights Law Required Readings: - Chinkin, Christine. “Sources” International human rights law. Edited by Daniel Moeckli, Sangeeta Shah, David Harris, and Sandesh Sivakumaran. Oxford University Press (2018): 63-85. - Besson, Samantha. \"The Sources of International Human Rights Law: How General is General International Law?.\" In The Oxford handbook on the sources of international law, pp. 837-870. Oxford University Press, 2017. - The Statute of the International Court of Justice: http://www.icj-cij.org/documents/?p1=4&p2=2 - The Charter of the United Nations: http://www.un.org/en/charter-united-nations/",
+          "(Oct 6) How does the international law protect human rights? Required Readings: - Wuerth, Ingrid. “International Law in the Post-Human Rights Era.” Tex. L. Rev. 96 (2017): 279. - Mégret, Frédéric. “The Nature of International Human Rights Obligations” in International human rights law by Moeckli, Daniel, Sangeeta Shah, David Harris, and Sandesh Sivakumaran, eds. Oxford University Press, 2018. Recommended Reading: - Kälin, Walter, and Jörg Künzli. “The Legal Nature of Human Rights Obligations.” The law of international human rights protection. Oxford University Press, (2019): 68-112.  Categories of Rights Required Readings: - Van Boven, Theo. \"Categories of rights.\" Edited by Daniel Moeckli, Sangeeta Shah, David Harris, and Sandesh Sivakumaran. Oxford University Press (2014): 135-147. Web Links: - The Universal Declaration of Human Rights: http://www.un.org/en/universal-declaration-human-rights/ - Charter of the United Nations: http://www.un.org/en/charter-united-nations/ - The text of the ICCPR: http://www.ohchr.org/en/professionalinterest/pages/ccpr.aspx - The text of the ICESCR: https://www.ohchr.org/en/professionalinterest/pages/cescr.aspx",
+          "(Oct 13) Domestic Protection of Human Rights Required Readings: - Byrnes, Andrew. “Within the state” in International human rights law by Moeckli, Daniel, Sangeeta Shah, David Harris, and Sandesh Sivakumaran, eds. Oxford University Press, (2018): 482-502. Recommended Reading: - Mitchell, Sara McLaughlin, Jonathan J. Ring, and Mary K. Spellman. \"Domestic legal traditions and states’ human rights practices.\" Journal of Peace Research 50, no. 2 (2013): 189-202.",
+          "Oct 20) Non-Governmental Organizations and Human Rights Required Readings: - Clapham, Andrew. “The use of international human rights law by civil society organisations.” In Routledge Handbook of International Human Rights Law, pp. 153-168. Routledge, 2014. - Clark, Ann Marie. “Amnesty International in International Politics.” Diplomacy of conscience: Amnesty International and changing human rights norms. Princeton University Press, (2010): 3-20. - Clark, Ann Marie. “NGOs and Norms in International Politics.” Diplomacy of conscience: Amnesty International and changing human rights norms. Princeton University Press, (2010): 124-141. Recommended Reading: - Keck, Margaret E., and Kathryn Sikkink. Activists beyond borders: advocacy networks in international politics. Ithaca, NY: Cornell University Press, 2004. - Van Boven, Theo. \"The Role of Non-Governmental Organizations in International Human Rights Standard-Setting: A Prerequisite of Democracy.\" Cal. W. Int'l LJ 20 (1989): 207. Web Link: - Human Rights Watch: https://www.hrw.org/ - Amnesty International: www.amnesty.org",
+          "(Oct 27) Revision  27,28,29 October2025 – No Classes – 29 October Republic Day Holiday",
+          "(Nov 3) Q&A, Revision, MidTerm Exam (on 7 November)",
+          "(Nov 10) The United Nations Human Rights Protection Mechanisms Required Readings: - Connors, Jane. “United Nations.” International human rights law by Moeckli, Daniel, Sangeeta Shah, David Harris, and Sandesh Sivakumaran, eds. Oxford University Press, (2018): 369-410. - McGregor, Lorna. \"The relationship of the UN treaty bodies and regional systems.\" In Routledge Handbook of International Human Rights Law, pp. 521-536. Routledge, 2014. Web Link: - The Charter of the UN: http://www.un.org/en/charter-united-nations/ Recommended Reading: - Kälin, Walter, and Jörg Künzli. “Implementation of Human Rights.” The law of international human rights protection. Oxford University Press, (2019): 179-255. - Bernaz, Nadia. \"Continuing evolution of the United Nations treaty bodies system.\" In Routledge Handbook of International Human Rights Law, pp. 723-740. Routledge, 2014. - Piccone, Ted. \"The Future of the United Nations Special Procedures.\" In Routledge Handbook of International Human Rights Law, pp. 741-758. Routledge, 2014. - Abebe, Allehone M. \"The role and future of the Human Rights Council.\" In Routledge Handbook of International Human Rights Law, pp. 759-776. Routledge, 2014.",
+          "(Nov 17) The European Human Rights Protection System: The Architecture Required Readings: - Çalı, Başak. “Regional Protection.” International human rights law by Moeckli, Daniel, Sangeeta Shah, David Harris, and Sandesh Sivakumaran, eds. Oxford University Press, (2018): 411-424. - Greer, Steven. “Europe.” International human rights law by Moeckli, Daniel, Sangeeta Shah, David Harris, and Sandesh Sivakumaran, eds. Oxford University Press, (2018): 441-464. - Leach, Philip. \"The European system and approach.\" In Routledge handbook of international human rights law, pp. 423-442. Routledge, 2014. Recommended Reading: - Greer, Steven, Janneke Gerards, and Rose Slowe. Human rights in the Council of Europe and the European Union: achievements, trends and challenges. Vol. 29. Cambridge University Press, 2018: 209-292. - De Burca, Grainne. \"The road not taken: the European Union as a global human rights actor.\" American Journal of international law 105, no. 4 (2011): 649-693. Web Link: - European Unions Council/ Representatives for Human Rights:http://www.consilium.europa.eu",
+          "(Nov 24) The Council of Europe and the European Convention on Human Rights Required Readings on the CoE: - Greer, Steven, Janneke Gerards, and Rose Slowe. Human rights in the Council of Europe and the European Union: achievements, trends and challenges. Vol. 29. Cambridge University Press, 2018: 58-128. - Tomkins, Adam .1997. “Civil Liberties and the Council of Europe: A critical survey”, in: Gearty, C.A (Ed.) European Civil Liberties and the European Convention on Human Rights, A Comparative Study. Kluwer, p. 1-47. Web Link: - The European Convention on Human Rights: https://www.echr.coe.int/documents/convention_eng.pdf The European Court of Human Rights Required Readings: - Spano, Robert. \"The Future of the European Court of Human Rights—Subsidiarity, Process-Based Review and the Rule of Law.\" Human Rights Law Review 18, no. 3 (2018): 473-494. - Clements, Luke, and Alan Simmons. \"European Court of Human Rights. Sympathetic Unease.\" Social Rights Jurisprudence-Emerging Trends in International and Comparative Law (2008): 409-427. Web Link: - European Court of Human Rights: http://www.echr.coe.int/",
+          "(Dec 1) The OSCE Required Readings: - David J. Galbreath, The Organization for Security and Co-operation in Europe, in David J. Galbreath, Jocelyn Mawdsley, and Laura Chappell (eds.) Contemporary European Security, Routledge, 2019, pp. 68-83. - Wolfgang Zellner, Old and New Challenges for the OSCE, IFSH (ed.), OSCE Yearbook 2016, Baden-Baden 2017, pp. 33-44 Web Link: - The Organization for Security and Co-operation in Europe: www.osce.org Recommended Reading: - Alston, Philip (Ed) .1999. The European Union and Human Rights. New York, p.3-68 - Peers, Steven (Ed) .2004. The European Union Charter of fundamental Rights. Oxford et al. - Brett, Rachel. \"Human Rights and the OSCE.\" Hum. Rts. Q. 18 (1996): 668. - David J. Galbreath, “The Helsinki Final Act and Comprehensive Security”, in: The Organization for Security and Co-operation in Europe, Routledge, London, 2007, pp. 43-57. - Galbreath, David J. “Democratization and Human Rights,” The Organization for Security and Cooperation in Europe, Abingdon, Routledge, pp. 92-115.",
+          "(Dec 8) Human Rights and Foreign Policy Required Readings: - Baehr, Peter, and Monique Castermans-Holleman. The role of human rights in foreign policy. Springer, 2003: 1-22 and 45-88. - A general blick into IR cooperation theories",
+          ": (Dec 15) EU Foreign Policy and Human Rights Required Readings: - Kreutz, Joakim. \"Human rights, geostrategy, and EU foreign policy, 1989-2008.\" International Organization (2015): 195-217. - Hale, William. \"Human rights, the European Union and the Turkish accession process.\" Turkish Studies 4, no. 1 (2003): 107-126. Week 15: (Dec 22) Review of the former weeks, Q&A Dec 24  Last day of classes."
+        ],
+        "textbooks": [
+          "Required - Textbook: Human Rights in International Relations, David P. Forsythe, 2000, Cambridge Univ. Press",
+          "Required - Textbook: International Human Rights Law, D. Moeckli et. al., 2014, Oxford University Press",
+          "Required - Textbook: International Human Rights Law, Javaid Rehman, 2010, Pearson Education",
+          "Required - Textbook: Routledge Handbook of Human Rights Law, Scott Sheeran and Sir Nigel Rodley, 2014"
+        ],
+        "outcomes": [
+          "Analyse advanced level of theoretical knowledge in consideration with its practical implications",
+          "Communicate knowledge in writing",
+          "Obtain, assess, and classify data",
+          "Show awareness of about the issues of universality of social rights, social justice, quality and cultural values"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "IR 303",
+        "fetchedAt": "2026-12-14T21:30:52.348Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 333": {
+    "sections": {"1":"8febe1ebab","2":"8febe1ebab"},
+    "variants": {
+      "8febe1ebab": {
+        "coordinator": "Esra Çuhadar",
+        "assessments": [
+          {"type":"Quiz","label":"exam","count":4,"weight":30},
+          {"type":"Final:Essay/written","label":"exam/open-book","count":1,"weight":35},
+          {"type":"Performance","label":"construction and presentation of knowledge","count":1,"weight":35}
+        ],
+        "fzText": "To be admitted to the final exam, you need to satisfy these conditions: 1. You must take the quizzes, and you must attend at least 70% of the class hours. If you do not satisfy this condition, you will not be admitted to the final exam and will automatically receive the “FZ” grade.",
+        "weekly": [
+          "Introduction to Foreign Policy Analysis",
+          "Studying Foreign Policy Comparatively",
+          "Rational Choice Approach and Revisiting National Interest",
+          "Systemic and Situational Explanations of Foreign Policy",
+          "Sources of Explanation: Domestic Politics and Domestic-International Interaction",
+          "Decision -Making",
+          "Decision Units: Leaders",
+          "Decision Units: Groups and Coalitions",
+          "Public Opinion",
+          "Culture and Role Theory",
+          "IR Theories and FPA, Integration: Overview",
+          "Presentations in Class",
+          "Presentations in class",
+          "Presentations in class"
+        ],
+        "textbooks": ["Required - Textbook: Studying Foreign Policy Comparatively: Cases and Analysis, Laura Neack, 2018, New Millenium Books in International Studies","Required - Reading: Various articles and chapters"],
+        "outcomes": [
+          "Develop an in-depth understanding of major theoretical and methodological issues in the study of foreign policy",
+          "Compare and contrast different FPA theories in terms of their assumptions about the making of foreign policy, and the conceptual frameworks used to study foreign policy making as a process, outcome, output, resultant and so on",
+          "Apply FPA theories to the study of specific case studies",
+          "Relate FPA theories and conceptual frameworks to recent/current regional and global developments"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:53.543Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IR 335": {
+    "sections": {"1":"a39c8536c4","2":"a39c8536c4"},
+    "variants": {
+      "a39c8536c4": {
+        "coordinator": "Tudor Andrei Onea",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Exam","label":"","count":1,"weight":40},
+          {"type":"Other","label":"Other assignments assignments","count":1,"weight":30}
+        ],
+        "fzText": "To qualify for the final exam, a student must have taken the midterm essay and done other assignments by the end of the class.",
+        "weekly": [
+          "Course intro",
+          "What is IR theory?",
+          "Realism",
+          "Liberalism",
+          "English School",
+          "Marxism",
+          "Midterm exam",
+          "Critical Theory",
+          "Constructivism",
+          "Feminism",
+          "Poststructuralism",
+          "Postcolonialism",
+          "Green Theory",
+          "Course review"
+        ],
+        "textbooks": ["Required - Textbook: International Relations Theories: Discipline and Diversity, Tim Dunne et al., 2016 (4th ed.), Oxford University Press"],
+        "outcomes": [
+          "Knowledge of different theories, and ability to compare, contrast and analyse them.",
+          "Ability to think theoretically and apply theories to real-world cases.",
+          "Ability to communicate about theory both verbally in debates and in written essays."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:53.936Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "IR 338": {
+    "sections": {"1":"0a0f49805e","2":"0a0f49805e"},
+    "variants": {
+      "0a0f49805e": {
+        "coordinator": "Seçkin Köstem",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"Other Assignments","count":1,"weight":20}
+        ],
+        "fzText": "In order to qualify for the final examination, a student must have taken the mid-term examination. Students not qualifying for the final examination based on this requirement will receive an FZ grade in the course.",
+        "weekly": [
+          "Introduction",
+          "Theoretical perspectives",
+          "Pre-1945 history of the world political economy",
+          "The post-1945 world political economy",
+          "International trade",
+          "Transnational production",
+          "Midterm examination",
+          "Global financial system I",
+          "Global financial system II",
+          "Global division of labour",
+          "Gender",
+          "Economic development",
+          "Global environmental change",
+          "Global economic governance"
+        ],
+        "textbooks": ["Required - Textbook: Global Political Economy: Evolution and Dynamics (6th ed.), Robert O'Brien and Marc Williams, 2020, Palgrave Macmillan"],
+        "outcomes": [
+          "Understand and evaluate diverse theoretical perspectives and views regarding the global political economy",
+          "Know historical developments and current trends in the world economy, and how politics interact with economic interests.",
+          "Understand structural and actor driven challenges in world trade, transnational production, global financial system, and economic development.",
+          "Be able to apply the acquired course knowledge and theoretical perspectives to discuss and conduct research on the historical developments and recent challenges in the global political economy."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:54.347Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 354": {
+    "sections": {"1":"54886cf636"},
+    "variants": {
+      "54886cf636": {
+        "coordinator": "Tuğba Bayar",
+        "assessments": [
+          {"type":"Essay","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Students who (1) take the midterm exam AND (2) attend at least 50% of all lecture hours qualify to take the Final Exam",
+        "weekly": [
+          "Introduction – the Middle East: geographical, religious, and ethnic perspectives",
+          "Middle East and International Relations theory",
+          "Modern nationalism, Decline of the Ottoman Empire and WWI",
+          "European Involvement in the Middle East – Britain and France",
+          "Jewish settlement in Palestine and the rise of the Palestinian National Movement",
+          "End of the British Mandate and Arab-Israeli wars",
+          "Arab-Israeli wars cont. (1967-1973)",
+          "Egyptian Revolution (1952) and Nasserism",
+          "Arab-Israeli peace process – Egypt and Jordan",
+          "Arab-Israeli peace process – Palestinians and Syria",
+          "Oil – a blessing or a curse (Saudi Arabia and the Persian Gulf)",
+          "Iran, the Islamic Revolution and its influence on the Middle East",
+          ": The Arab Spring – was it a revolution? Why did it fail?",
+          "Future challenges for the Middle East"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Appraise the value of the Middle East in world politics",
+          "Engage critically with debates on the Middle East while using suitable theoretical and empirical evidence",
+          "Review developments in the Middle East and comprehend their salience",
+          "Recognize the geographical salience of bordering states in the Middle East"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:54.746Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 358": {
+    "sections": {"1":"11296080b5","2":"11296080b5"},
+    "variants": {
+      "11296080b5": {
+        "coordinator": "Ersel Aydınlı",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":10},
+          {"type":"In-class attendance","label":"Attendance","count":1,"weight":10},
+          {"type":"Midterm","label":"In-class midterm exam","count":1,"weight":25},
+          {"type":"Final","label":"In-class final exam","count":1,"weight":25},
+          {"type":"Case study","label":"Simulation","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introductions & What is Security?",
+          "Anarchy, Power, and the Security Dilemma",
+          "Coercion and War",
+          "Great Power War",
+          "Alliances",
+          "Nuclear Weapons",
+          "Simulation & Midterm",
+          "Economics and Security",
+          "Ethnic Conflict, Civil Wars, and Terrorism",
+          "Migration and Refugees",
+          "Emerging Technologies: Cyber, Drones, AI",
+          "Energy Security",
+          "Environmental Change and Security",
+          "Gender and Security"
+        ],
+        "textbooks": [
+          "Required - Textbook: Security Studies: An Introduction, Williams, Paul D., and Matt McDonald, 2018, Third Edition, Routledge",
+          "Required - Textbook: Conflict after the Cold War: Arguments on Causes of War and Peace, Betts, Richard, 2017/6th, Longman Pearson",
+          "Required - Textbook: The Oxford Handbook of International Security, Gheciu, Alexandra, and William Curti Wohlforth, 2018, Oxford University Press"
+        ],
+        "outcomes": [
+          "Understanding the complex security challenges of 21st century",
+          "Develop analytical skills to follow contemporary security developments",
+          "Accumulate knowledge and skills to conduct graduate level work on international security",
+          "Can obtain, assess, and classify data on contemporary security developments"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:55.138Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 413": {
+    "sections": {"1":"9e68d6be2c"},
+    "variants": {
+      "9e68d6be2c": {
+        "coordinator": "Ekrem Taha Başer",
+        "assessments": [
+          {"type":"Homework","label":"Problem Sets","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Final","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introductions, preliminaries",
+          "Preliminaries, rationality",
+          "Strategic form games",
+          "Strategic form games",
+          "Strategic form games",
+          "Extensive form games",
+          "Extensive form games",
+          "Extensive form games",
+          "Repeated games",
+          "Repeated games",
+          "Information",
+          "Static games of incomplete information",
+          "Static games of incomplete information",
+          "Dynamic games of incomplete information"
+        ],
+        "textbooks": ["Required - Textbook: An introduction to game theory, Osborne, M. J., 2004, Oxford","Required - Textbook: Game Theory: An Introduction, Tadelis, Steven, 2013, Princeton"],
+        "outcomes": [
+          "Can simplify complex events and construct models of strategic interaction",
+          "Can interpret formal results in accordance with the axioms of models",
+          "Can explain empirical observations of state and inter-state choices",
+          "Can assess data needed to jump from theoretical domain into the empirical one"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:55.569Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 439": {
+    "sections": {"1":"445737a748"},
+    "variants": {
+      "445737a748": {
+        "coordinator": "Can Öztaş",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Conceptual knowledge, empirical analysis","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"Conceptual knowledge, empirical analysis","count":1,"weight":45},
+          {"type":"Interviews","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Students who do not take the midterm (without a university-approved excuse) will not be allowed to take the final exam and will automatically receive FZ.",
+        "weekly": [
+          "Introduction: What is Foreign Policy? • Theme: Defining foreign policy; methods of study; Türkiye’s FP foundations. • Guiding Questions: How does foreign policy differ from domestic politics? What makes Turkish Foreign Policy distinctive? Core Readings • Walter Carlsnaes (2002), “Foreign Policy” general principles. • Binnur Özkeçeci-Taner & Sinem Akgül Açıkmeşe (2023), “Historical and Theoretical Aspects of Turkey’s Foreign Policy” (Chapter 1, One Hundred Years of Turkish Foreign Policy) • William Hale, Turkish Foreign Policy since 1774 → Introduction. • Baskın Oran (ed.), Turkish Foreign Policy, 1919–2006 → Introductory section. Recommended / Optional • James Rosenau (1966), “Pre-theories and Theories of Foreign Policy.” • James Rosenau (2006), “Pre-theorizing Foreign Policy in a Globalized World.” • Graham Allison, “Conceptual Models and the Cuban Missile Crisis.” (for the three decision-making models) • Goldstein & Pevehouse, Foreign Policy (individuals, groups, bureaucracies) • Bill Park, Modern Turkey: People, State and Foreign Policy in a Globalised World (domestic–foreign entanglement) • Filiz Coban Oran, Religion, Nationalism and Foreign Policy → Introduction (identity/discourse lens)",
+          "Historical Foundations I: Ottoman Legacy & Early Republic • Theme: Ottoman diplomacy, Lausanne, and the early Republic’s “foreign policy of survival.” • Guiding Questions: How did the Ottoman legacy shape the Republic? How did Lausanne define Türkiye’s external orientation? • Preparation: Reflect on the role of nationalism, secularism, and minorities.",
+          "Historical Foundations II: Cold War & Alignment with the West • Theme: NATO membership, the U.S. alliance, Cyprus crises. • Guiding Questions: Was Türkiye a loyal or reluctant ally? How did Cyprus reshape its Western orientation? • Preparation: Consider alliance theory and autonomy vs dependence.",
+          "Theoretical Approaches to Turkish Foreign Policy • Theme: Realism, liberalism, constructivism, critical approaches, and role theory. • Guiding Questions: Which theory best explains Turkish Foreign Policy? How does identity interact with theory? • Preparation: Apply different theories to Türkiye’s behaviour toward neighbours.",
+          "Türkiye–U.S. Relations & NATO • Theme: Strategic bargains, crises, and endurance of the alliance. • Guiding Questions: Why has NATO remained central despite recurrent crises? How do betrayal narratives shape Turkish identity? • Preparation: Think about entrapment vs abandonment in alliance politics.",
+          "FROM MARGINALITY TO CENTRALITY, 1981-2001 • Hale, Chapter 6. • Sabri Sayari,” Turkish Foreign Policy in the Post-Cold War Era: The Challenges of Multi-Regionalism,” Journal of International Affairs 54, no. 1 (2000):169-82.",
+          "TURKISH FOREIGN POLICY SINCE THE AKP I • Kemal Kirisci, “The Transformation of Turkish Foreign Policy: The Rise of the Trading State,” New Perspectives on Turkey 40 (2009): 29-56. • Behlül Özkan, “Turkey, Davutoglu and the idea of pan-Islamism,” Survival 56, no. 4 (2014): 119-140",
+          "TURKISH FOREIGN POLICY SINCE THE AKP II • Süleymanoglu-Kürüm, Rahime. “The Sociology of Diplomats and Foreign Policy Sector: The Role of Cliques on the Policy-Making Process.” Political Studies Review, (2020). • Berkay Gülen, “Turf Wars in Foreign Policy Bureaucracy: Rivalry between the Government and the Bureaucracy in Turkish Foreign Policy,” Foreign Policy Analysis 18, no. 4 (2022).",
+          "NEIGHBORS AND RIVALS • Hale, Chapter 9. • Hakkı Taş, “The Formulation and Implementation of Populist Foreign Policy: Turkey in the Eastern Mediterranean,” Mediterranean Politics 27, no. 5 (2020): 563–87. • Ioannis N. Grigoriadis, “Between escalation and détente: Greek-Turkish relations in the aftermath of the Eastern Mediterranean crisis,” Turkish Studies 23, no. 5 (2022): 802-820. • Nikos Christofis. “Securitizing the Aegean: de-Europeanizing Greek–Turkish relations,” Southeast European and Black Sea Studies 22, no. 1 (2022): 83-100.",
+          "TURKISH-AMERICAN RELATIONS • Hale, Chapter 7. • Barıs Kesgin and Juliet Kaarbo, “When and How Parliaments Influence Foreign Policy: The Case of Turkey’s Iraq Decision,” International Studies Perspectives 11, no.1 (2010): 19-36. • Didem Buhari Gulmez, “The resilience of the US–Turkey alliance: divergent threat perceptions and worldviews,” Contemporary Politics 26, No. 4 (2020): 475-492. • Mehtap Kara, “Turkish-American Strategic Partnership: Is Turkey Still a Faithful Ally?,” Southeast European and Black Sea Studies (2023).",
+          "TURKEY’S EU VOCATION • Hale, Chapter 8. • Senem Aydın-Düzgit and Alper Kaliber, “Encounters with Europe in an Era of Domestic and International Turmoil: Is Turkey a De-Europeanising Candidate Country?” South European Society and Politics 21, no. 1 (2016): 1–14. • Beken Saatçioğlu, “The European Union’s Refugee Crisis and Rising Functionalism in EU-Turkey Relations,” Turkish Studies (2019). • Alper Kaliber and Esra Kaliber, “From De-Europeanisation to Anti-Western Populism: Turkish Foreign Policy in Flux,” The International Spectator 54, no. 4 (2019), pp. 1–16.",
+          "TURKEY, RUSSIA, AND EURASIA • Hale, Chapter 10. • Seçkin Köstem, “Russian-Turkish cooperation in Syria: geopolitical alignment with limits,” Cambridge Review of International Affairs (2020). • Paul Kubicek, “Structural dynamics, pragmatism, and shared grievances: explaining Russian-Turkish relations,” Turkish Studies 23, no. 5 (2022), pp. 784-801. • Meliha B. Altunışık, “Turkey’s ‘Return’ to Central Asia in a Shifting Global and Regional Context: New Opportunities and Limitations,” Journal of Balkan and Near Eastern Studies 26, no. 5 (2024), pp. 716–731.",
+          "TURKEY AND THE MIDDLE EAST • Hale, Chapter 11. • Birce Altıok and Salih Tosun, “Understanding foreign policy strategies during migration movements: a comparative study of Iraqi and Syrian mass refugee inflows to Turkey,” Turkish Studies 21, no. 5 (2021): 684-704. • Ersel Aydınlı and Onur Erpul, “Elite Change and the Inception, Duration, and Demise of the Turkish-Israeli Alliance,” Foreign Policy Analysis 17, no. 2 (2021): 1-21. • Birol Başkan, “Turkey between Qatar and Saudi Arabia: Changing Regional and Bilateral Relations,” Uluslararasi Iliskiler 16, no. 62 (2019): 85-99. • Meliha B. Altunışık, “Domestic Sources of AKP’s Foreign Policy Toward the MENA Region: Ideology and Pragmatism,” in Özkeçeci-Taner, B., Akgül Açıkmeşe, S. (eds) One Hundred Years of Turkish Foreign Policy (1923-2023) (Palgrave Macmillan, 2023).",
+          "CURRENT CRISES • Ariel González Levaggi, Federico Donelli, “Turkey's changing engagement with the global South,” International Affairs 97, no. 4 (2021): 1105–1124. • Mustafa Kutlay, Ziya Öniş, “Turkish foreign policy in a post-western order: strategic autonomy or new forms of dependence?” International Affairs 97, no. 4 (2021): 1085–1104. • Hüseyin Emrah Karaoğu and Mustafa Kutlay, “The Ties That Don’t Bind: Trading State Debates and Role of State Capacity in Turkish Foreign Policy,” Southeast European and Black Sea Studies 23, no. 2 (2022), pp. 409–29. • Ertan Erol, “The Decline of Turkey as a Subimperialist Power: Political Economy of the Turkish Foreign Policy under AKP Rule,” Journal of Balkan and Near Eastern Studies (2024): 1–16."
+        ],
+        "textbooks": [
+          "Required - Textbook: Turkish Foreign Policy since 1774, William Hale,, 2012, Routledge",
+          "Required - Textbook: One Hundred Years of Turkish Foreign Policy (1923–2023): Historical and Theoretical Reflections, Binnur Özkeçeci-Taner & Sinem Akgül Açıkmeşe (eds.),, 2023, Palgrave",
+          "Required - Reading: Turkish Foreign Policy, 1919–2006: Facts and Analyses with Documents, Baskın Oran (ed.), 2010, University of Utah"
+        ],
+        "outcomes": [
+          "Comparing patterns of continuum and change between foreign policy machinations of successive Turkish governments.",
+          "Evaluating field-related issues in a transdisciplinary manner.",
+          "Analyzing theoretical knowledge and evaluating its reflections in practice.",
+          "Obtaining, assessing and classifying determinants of contemporary Turkish diplomacy."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "IR 101",
+        "fetchedAt": "2026-12-14T21:30:55.949Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 493": {
+    "sections": {"1":"cfed40f8bd"},
+    "variants": {
+      "cfed40f8bd": {
+        "coordinator": "Tuğba Bayar",
+        "assessments": [
+          {"type":"Quiz 1","label":"","count":1,"weight":10},
+          {"type":"Quiz 2","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Attendance","label":"and participation","count":1,"weight":10}
+        ],
+        "fzText": "To qualify for the final exam, students must: a) have a minimum of 50% from the combined weight of the quizzes and midterm exam. (i.e. a minimum total of 30/100 points). Students who fail to satisfy this criterion will not be able to sit the final exam or the retake exam, and will obtain an FZ grade for this course. Please Note that it is your responsibility to keep track of the lecture hours missed. I will be providing you with such information upon request only towards the end of the semester.",
+        "weekly": [
+          "Week 1 Welcome, Course Policies and Procedures",
+          "Week 2: EU History Core Reading • Phinnemore, D. (2016) ‘The European Union: establishment and development’ in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 11-29. • Church, C. and Phinnemore, D. (2016) ‘From the Constitutional Treaty to the Treaty of Lisbon and Beyond’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 30-49. Recommended Bibliography • Dinan, D. (2007) ‘Fifty Years of European Integration: a remarkable achievement’, Fordham International Law Journal, 31(5): 118-1142. • Lelieveldt, H. and Princen, S. (2011) “The Historical Development of the EU”, in The Politics of the European Union, Cambridge: Cambridge University Press, pp. 3-30. • Nikolaidis, K. (2004) ‘The New Constitution as European Demoi-cracy?’, Critical Review of International Social and Political Philosophy, 7(1): 76-93. • Dinan, D. (2004) Europe Recast: A History of European Union, Boulder: Lynne Riener, pp. 205-64.",
+          "Week 3: Theories I: Neo-functionalism, intergovernmentalism and beyond Core Reading • Jensen, C. S. (2016) ‘Neo-functionalism’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 53-64. • Cini, M. (2016) ‘Intergovernmentalism’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 65-78. • Rosamond, B. (2016) ‘Theorizing the European Union after Integration Theory’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 79-96. Recommended Bibliography • Hooghe, L. and Marks, G. (2019) ‘Grand theories of European integration in the twenty-first century’, Journal of European Public Policy, 26(8): 1113-1133. • Webber, D. (2019) ‘Trends in European political (dis)integration. An analysis of post-functionalist and other explanations’, Journal of European Public Policy, 1134-1152. • Pollack, M.A. (2010) ‘Theorizing EU Policy-Making’, in Wallace, H., Pollack, M.A. and Young, A.R. (eds.) (2010) Policy-making in the European Union, Oxford: Oxford University Press. (6th edition), ch. 2. • Rosamond, B. (2007) “New Theories of European Integration”, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.8, pp. 117-36.",
+          "Week 4: Theories II: Governance and Europeanization Core Reading • Christiansen, T. (2016) ‘Governance in the European Union’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 97-109. • Börzel, T. and Panke, D. (2016) ‘Europeanization’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 110-121. Recommended Bibliography • Exadaktylos, T. and Radaelli, C. (2009) “Research Design in European Studies: The Case of Europeanization”, Journal of Common Market Studies, 47(3): 507-30. • Börzel, T. and Risse, T. (2000) “When Europe Hits Home: Europeanization and Domestic Change”, European Integration Online Papers, 4 (15).",
+          "Week 5: The Council and European Council Core Reading • Lewis, J. (2016) ‘The European Council and the Council of the European Union’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 138-154. Recommended Bibliography • Lelieveldt, H. and Princen, S. “The institutional framework”, ch.3, pp. 51-62. • McCormick, J. (2008) Understanding the European Union: a Concise Introduction, Basingstoke: McMillan, pp. 69-93. • Bache, I. and George, S. (2006) “The Council”, in Politics in the European Union, Oxford: Oxford University Press, ch. 20, pp. 276-293.",
+          "Week 6: The Commission, the EP and the Court of Justice Core Reading • Egeberg, M. (2016) ‘The European Commission’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 123-137. • Burns, C. (2016) ‘The European Parliament’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 156-166. • Kapsis, I. (2016) ‘The Court of Justice of the European Union’, in M. Cini (ed.) European Union Politics, Oxford: Oxford University Press, pp. 167-178. Recommended Bibliography • Bache, I. and George, S. (2006) Politics in the European Union, chs. 19,21-22. • Egeberg, M. (2007) “The European Commission”, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.9, pp. 139-153. • Scully, R. (2007) “The European Parliament”, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.11, pp. 174-187. • Kapsis, I. (2007) “The Courts of the European Union”, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.12, pp. 188-201.",
+          "Week 7: The Policy Making Process and Interest Groups Core Reading • Drachenberg, R. and Brianson, A. (2016) ‚Policy-making in the European Union‘, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.9, pp. 197-213. • Eising, R. (2016) ‘Interest Groups and the European Union’, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, ch.9, pp. 179-194. Recommended Bibliography • Wallace, H. (2010) ‘An Institutional Anatomy and Five Policy Modes’, in Wallace, H., Pollack, M.A. and Young, A.R. (eds.) (2010) Policy-making in the European Union, Oxford: Oxford University Press. (6th edition), ch. 4. • Lelieveldt, H. and Princen, S. (2011) “Interest groups and interest representation”, in The Politics of the European Union, Cambridge: Cambridge University Press, pp. 128-150 • Bache, I. and George, S. (2006) “Organized interests”, in Politics in the European Union, Oxford: Oxford University Press, ch. 23, pp. 333-349. • McCormick, J. (2008) “The EU Policy Process” in Understanding the European Union: a Concise Introduction, Basingstoke: McMillan, ch.5, pp. 94-118.",
+          "Week 8: EMU Core Reading • Verdun, A. (2016) ‘Economic and Monetary Union’, in European Union Politics, M. Cini (ed.) Oxford: Oxford University Press, pp.296-307. • Höpner, M. and Spielau, A. (2018) ‘Better Than the Euro? The European Monetary System (1979–1998)’, New Political Economy, 23(2): 160-173. Recommended Bibliography • Verdun, A. (2009) “Regulation and Cooperation in Economic and Monetary Policy”, in Tömmel, I. and Verdun, A. (eds.) Innovative Governance in the European Union, London: Lynne Rienner, pp. 75-86. • Dyson, K. (2000) “EMU as Europeanization: Convergence, Diversity and Contingency”, Journal of Common Market Studies, 38(4): 645-666.",
+          "Week 9: Euro Crisis I: Causes Core Reading • Parker, O. and Tsarouhas, D. (2018) ‘Causes and Consequences of Crisis in the Eurozone Periphery’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 1-27. • Copelovitch et al. (2016) ‘The political economy of the Euro crisis’, Comparative Political Studies, 49(7): 811-840. Recommended Bibliography • Hall, P. (2014) ‘Varieties of Capitalism and the Euro Crisis’, West European Politics, 37(6): 1223-1243. • Risse, T. (2014) ‘No Demos? Identities and public spheres in the Euro crisis’, Journal of Common Market Studies, 52(6): 1207-1215. • Dyson, K. (2000) “EMU as Europeanization: Convergence, Diversity and Contingency”, Journal of Common Market Studies, 38(4): 645-666.",
+          "Week 10: Euro Crisis II: Consequences, Brexit and Beyond Core Reading • Parker, O. and Tsarouhas, D. (2018) ‘Conclusion’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 203-212. • Perez, S.A. and Matsaganis, M. (2018) ‘The political economy of austerity in Southern Europe’, New Political Economy, 23(2): 192-207. Recommended Bibliography • Ladi, S. and Tsarouhas, D. (2014) ‘The politics of austerity and public policy reform in the EU’, Political Studies Review, 12(2): 171-180. • Tsarouhas, D. (2019) ‘The EU in Crises: Brexit, Populism and the future of the Union’, in Diamond, P. (ed.) The Crisis of Globalization: democracy, capitalism and inequality in the 21st Century, pp. 127-143 • Hobolt, S. (2016) ‘The Brexit vote: a divided nation, a divided continent’, Journal of European Public Policy, 23(9): 1259-1277. • Busch, K. (2012) “Is the Euro failing? Structural problems and policy failures bringing Europe to the brink’, Friedrich Ebert Stiftung – International Policy Analysis, April.",
+          "Week 11: Greece: a special case? Core Reading • Gkasis , P. (2018) ‘Greece and European Monetary Union: The Road to the Demise of the Greek Economy’ in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 93-110. • Prodromidou, A. (2018) ‘Continuity and Change in Greek Politics in an Age of Austerity’ in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 181-202. Recommended Bibliography • Featherstone, K. (2014) ‘External conditionality and the debt crisis: the “Troika” and public administration reform in Greece’, Journal of European Public Policy, 22(3): 295-314. • Tsarouhas, D. (2012) “The political origins of the Greek crisis: domestic failures and the EU factor”, Insight Turkey, 14(2): 83-98.",
+          "Week 12: Ireland: the ‘Celtic Tiger’ and its discontents Core Reading • Kiersey, N. (2018) ‘Narrating Crisis in Ireland’ Great Recession’ in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 113-140 • O’Riain, S. (2018) ‘Tracing Ireland’s “Liberal” Crisis and Recovery’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 31-50. • Recommended Bibliography • Brazys, S. and Regan, A. (2017) ‘The politics of capitalist diversity in Europe: explaining Ireland’s divergent recovery from the Euro crisis’, Perspectives on Politics, 15(2): 411-427. • Robbins, G. and Lapsley, I. (2014) ‘The success story of the Eurozone crisis? Ireland’s austerity measures’, Public Money & Management, 34(2): 91-98.",
+          "Week 13: Spain: real estate and other stories Core Reading • Bendia, L. (2018) ‘The Spanish Economic “Miracle” That Never Was’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 51-72. • Clua-Losada, M. (2018) ‘The Unfolding of Spain’s Political Crisis: From the Squares to the Ballot Box’ in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 141-160. Recommended Bibliography • Fernandez-Albertos, J. and Kuo, A. (2016) ‘Economic Hardship and Policy Preferences in the Eurozone Periphery: Evidence From Spain’, Comparative Political Studies, 49(7): 874-906. • Charnock, G., Purcell, T. and Ribera-Fumaz, R. (2011) ‘Indignate! The 2011 popular protests and the limits to democracy in Spain’, Capital & Class, 36(1): 3-11.",
+          "Week 14: Portugal: austerity and beyond Core Reading • David, I. (2018) ‘Portuguese Democracy Under Austerity: politics in exceptional times’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 161-180. • Dooley, N. (2018) ‘Portugal’s Economic Crisis: overheating without accelerating’, in Crisis in the Eurozone Periphery: the political economies of Greece, Spain, Portugal and Ireland, London: Palgrave, pp. 73-92. Recommended Bibliography • Santos, A.C. et al., (2018) ‘Semi-peripheral Financialisation and Social Reproduction: The Case of Portugal’, New Political Economy, 23(4): 475-494."
+        ],
+        "textbooks": ["Required - Textbook: Crisis in the Eurozone Periphery, Parker, O. and Tsarouhas, D., 2018/1st, Palgrave","Recommended - Textbook: European Union Politics, Cini, M., 2016/5th, Oxford UP"],
+        "outcomes": [
+          "Can define major concepts in the field and distinguish between them.",
+          "Can examine the salience of data and evaluate its salience by use of theoretical and empirical data.",
+          "Can conduct independent research on the subject by use of different data sources."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:56.344Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 625": {
+    "sections": {"1":"1f24cebb6c"},
+    "variants": {
+      "1f24cebb6c": {
+        "coordinator": "Ömer Zarplı",
+        "assessments": [],
+        "fzText": "The course does not have a final exam.",
+        "weekly": [
+          "Introduction to the course and course requirements",
+          "History's place in the field of International Relations",
+          "The Peace of Westphalia",
+          "The Emergence of a Great Power System",
+          "The Concert of Europe",
+          "The 19th-c. Balance of Power",
+          "Origins of the First World War I",
+          "Origins of the First World War II",
+          "The Emergence of International Law",
+          "The Appropriation of the tools of European International Relations outside of Europe",
+          "The League of Nations and the Internationalization of Empire",
+          "History of the Idea of Global Governance",
+          "Non-State Actors and Global Governance",
+          "New Approaches to the History of the Cold War"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "understand the differences between various approaches to diplomatic and international history and their relationship with the broader field of international relations",
+          "understand how the study of diplomacy and international relations has changed over time and be familiar with both classic and new works in the field",
+          "know how to identify and recapitulate central debates in the fields of diplomatic and international history",
+          "orally summarize and present complex historiographical debates in a clear and precise manner"
+        ],
+        "ectsWorkloadTotal": 198,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:56.742Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 626": {
+    "sections": {"1":"9950cbd100"},
+    "variants": {
+      "9950cbd100": {
+        "coordinator": "Seçkin Köstem",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Response Papers","count":3,"weight":30},
+          {"type":"Paper Proposal","label":"Research Paper Proposal","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Final Research Paper","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "IPE as a Field of Study",
+          "Fundamentals of IPE - I",
+          "Fundamentals of IPE - II",
+          "Political Economy of International Trade",
+          "Political Economy of Globalization",
+          "Political Economy of Currencies & Exchange Rates",
+          "The Global Financial Crisis",
+          "International Development - I",
+          "International Development - II",
+          "Rising Powers and the Global Economy - I",
+          "Rising Powers and the Global Economy - II",
+          "Economic Statecraft and Foreign Economic Strategy - I",
+          "Economic Statecraft and Foreign Economic Strategy - II",
+          "Political Economy of Energy and Climate Change"
+        ],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:57.139Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 4116": {
+    "sections": {"1":"7563494fe2"},
+    "variants": {
+      "7563494fe2": {
+        "coordinator": "Özgür Özdamar",
+        "assessments": [
+          {"type":"In-class attendance","label":"Contribution and Participation","count":1,"weight":10},
+          {"type":"Homework","label":"Research Paper","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": "Those students who fail (1) to take midterm exam and (2) to collect at least total 30 points before final exam will not be qualified to take final exam or retake exam.",
+        "weekly": [
+          "Introduction and Logistics Overview",
+          "International Logistics, International Trade and International Relations Perspective",
+          "International Logistics, International Trade and International Relations Perspective/Supply Chain Management",
+          "Supply Chain Management and International Relations Perspective",
+          "International Logistics Infrastructure",
+          "International Methods of Entry into Foreign Countries",
+          "Midterm Exam",
+          "International Contract/Incoterms",
+          "Terms of Payment/International Documentation",
+          "International Insurance/International Ocean Transportation",
+          "International Air Transportation",
+          "International Land and Multimodel Transportation",
+          "Packaging for Export/Review of IL, SCM and IRP",
+          "Students' Homework/Research Paper Presentations"
+        ],
+        "textbooks": [
+          "Course Book - Textbook: International Logistics: Management of International Trade Operations, Pierre A. David, 2018/5, Cicero Books",
+          "Required - Reading: Managing Global Supply Chains: Contemporary Global Challenges in Supply Chain Management, Ron Basu, 2023/3, Routledge"
+        ],
+        "outcomes": [
+          "Identify the key issues behind core course concepts and discuss their relevance and management perspective",
+          "Show how international trade elements are related to the international logistics and supply chain management and outline their relevance",
+          "Describe international trade operations from the point of view of international logistics and supply chain management and international relations",
+          "Assess and appreciate how international relations reciprocally affect international logistics and trade operations and relation to one another and critically evaluate their salience"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:57.553Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 4127": {
+    "sections": {"1":"cf66ca7a1b"},
+    "variants": {
+      "cf66ca7a1b": {
+        "coordinator": "Özlem Sefer",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Term essay","label":"","count":1,"weight":0},
+          {"type":"Presentations","label":"Debates","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"In-class participation","label":"Attendance & Participation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "The brief history of the EU",
+          "Theories of the European integration",
+          "The national identities and European identity",
+          "National citizenship and EU citizenship",
+          "Draft Treaty establishing a Constitution for Europe and Treaty of Lisbon",
+          "Democracy in the EU",
+          "MIDTERM",
+          "Eurozone crisis and identity",
+          "Migration and identity",
+          "Refugee crisis",
+          "Euroscepticism, Brexit and identity",
+          "European public sphere",
+          "Review and Q&A"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Provide interdisciplinary interpretation by establishing relationships between subfields of the major and other fields of social sciences, have interdisciplinary analysis skills of these relationships, and develop these skills further.",
+          "Have knowledge on social research and planning.",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships.",
+          "Have the capacity to share knowledge and learn collectively.",
+          "Analyse theoretical knowledge and evaluate its reflections in practice."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:57.947Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 4132": {
+    "sections": {"1":"242b1700a6"},
+    "variants": {
+      "242b1700a6": {
+        "coordinator": "Tudor Andrei Onea",
+        "assessments": [
+          {"type":"Final","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Research essay","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction- What Is Grand Strategy?",
+          "Great Powers and Grand Strategy",
+          "The Grand Strategies of Rising Powers: Self-Strengthening",
+          "The Grand Strategies of Rising Powers: Opportunity Strike and Fait Accompli",
+          "The Grand Strategies of Rising Powers: Divide and Conquer",
+          "The Grand Strategies of Rising Powers: Reassurance and Biding Your Time",
+          "The Grand Strategies of Status Quo Powers: Primacy and Semi-Detachment",
+          "The Grand Strategies of Status Quo Powers: Concert",
+          "The Grand Strategies of Status Quo Powers: Containment",
+          "The Grand Strategies of Declining Powers: Appeasement",
+          "The Grand Strategies of Declining Powers: Lying-in Wait",
+          "Grand Strategy Today: The United States",
+          "Grand Strategy Today: China",
+          "Grand Strategy Today: Russia"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Enable students to identify, classify, and critically debate grand strategy in terms of its advantages/ disadvantages/ and conditions of application.",
+          "Help students become better strategists by providing them with the skills to not only comment cogently upon grand strategy, but also recommend it.",
+          "Enable students to critically understand the existing theoretical and empirical literature in grand strategy"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "IR 358",
+        "fetchedAt": "2026-12-14T21:30:58.349Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 4135": {
+    "sections": {"1":"afe88d38d5"},
+    "variants": {
+      "afe88d38d5": {"coordinator":"Çağla Demir","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":152,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:30:58.743Z"}
+    },
+    "fetched": ["1"]
+  },
+  "IR 5012": {
+    "sections": {"1":"0b2a3f35d6"},
+    "variants": {
+      "0b2a3f35d6": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [
+          {"type":"Essay","label":"Essay 1","count":1,"weight":20},
+          {"type":"Essay","label":"Essay 2","count":1,"weight":20},
+          {"type":"Project","label":"Final paper and presentation","count":1,"weight":40},
+          {"type":"In-class participation","label":"Participation in seminars","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [
+          "Required - Reading: Erased: A History of International Thought Without Men, Owens, Patricia, 2025, Princeton University Press",
+          "Required - Reading: Bananas, Beaches and Bases: Making Feminist Sense of International Politics, Second Edition, Enloe, Cynthia, 2014, 2nd edition, University of California Press",
+          "Required - Reading: Global Gender Politics, 5th edition, Runyan, Anne Sisson, 2018, 5th, Routledge",
+          "Required - Reading: The Invention of Women: Making an African Sense of Western Gender Discourses, Oyěwùmí, Oyèrónkẹ́, 1997, University of Minnesota Press",
+          "Required - Reading: Gender in International Relations, Tickner, J. Ann, 1992, Columbia University Press",
+          "Required - Reading: Gender and International Relations, 3rd Edition, Steans, Jill, 2013, 3rd, Polity",
+          "Required - Reading: Gendering Global Conflict: Toward a Feminist Theory of War., Sjoberg, Laura, 2013, Columbia University Press",
+          "Required - Reading: Disordered Violence: How Gender, Race and Heteronormativity Structure Terrorism, Gentry, Caron, 2020, Edinburgh University Press",
+          "Required - Reading: The First Political Order: How Sex Shapes Governance and National Security Worldwide, Hudson, Valerie, Donna Lee Bowen and Perpetua Lynne Nielsen, 2020, Columbia University Press",
+          "Required - Reading: The Gender Order of Neoliberalism, Radhakrishnan, Smitha and Cinzia D. Solari, 2020, Polity",
+          "Required - Reading: Depletion: The Human Costs of Caring, Rai, Shirin, 2024, Oxford University Press",
+          "Required - Reading: The Beauty Trade: Youth, Gender, and Fashion Globalization, McCracken, Angela B., 2014, Oxford University Press",
+          "Required - Reading: Servants of Globalization: Migration and Domestic Work, Second Edition, Parreñas, Rhacel Salazar, 2015, 2nd, Stanford University Press",
+          "Required - Reading: Feminist International Relations Through a Technospatial Lens: An Interdisciplinary Approach, Youngs, Gillian, 2024, Routledge",
+          "Required - Reading: Queering Governance and International Law, Biddolph, Caitlin, 2025, Oxford University Press"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:59.138Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 5104": {
+    "sections": {"1":"967f72bcfb"},
+    "variants": {
+      "967f72bcfb": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [
+          {"type":"In-class participation","label":"Weekly reading, question preparation and participation INDIVIDUAL GROUP WORK","count":1,"weight":20},
+          {"type":"Project","label":"Paper First phase and presentation","count":1,"weight":20},
+          {"type":"Project","label":"Project PaperFinal Draft of Research Paper","count":1,"weight":50},
+          {"type":"Presentations","label":"Course Hours and Presentatıons","count":1,"weight":10},
+          {"type":"Homework","label":"homeowrk","count":14,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction September 23 and 27 1 Foreign Policy Analysis September 30, October 4 week Required readings: Hudson, Valerie and Benjamin S. Day. 2020. Foreign Policy Analysis. 3rd Edition. Rowman and Littlefield. Pp. 1-188",
+          "2 Foreign Policy Analysis October 11 week Required readings: Hudson, Valerie and Benjamin S. Day. 2020. Foreign Policy Analysis. 3rd Edition. Rowman and Littlefield. Pp. 1-188",
+          "3 Earlier Works October 18 week Required readings: Rosenau. 1968. “Comparative Foreign Policy: Fad, Fantasy, or Field?” International Studies Quarterly. Vol. 12. pp. 296-329 Rosenau. 1984. “A Pre-Theory Revisited: World Politics in an Era of Cascading Interdependence.” International Studies Quarterly Vol. 28: pp. 245-305. Carolyn C. James and Özgür Özdamar. “Modeling Foreign Policy and Ethnic Conflict: Turkey's Policies towards Syria”, Foreign Policy Analysis 5, Issue 1, (2009): 475-494. Recommended Readings: McGowan, Patrick J., and Howard B. Shapiro. (1973) The Comparative Study of Foreign Policy: A Survey of Scientific Findings. Beverly Hills, CA: Sage. (Introduction Ch., Ch.2) Snyder et al. 2002. Foreign Policy Decision-Making. 1-152.",
+          "4 Rational Choice Perspectives October 24 Week Required readings: Allison, Graham T. 1969. “Conceptual Models and the Cuban Missile Crisis.” American Political Science Review. 63: 689-718. Bueno de Mesquita, Bruce. 2010. “Foreign Policy Analysis and Rational Choice Models.” In (Ed.) Robert Denemark. ISA Compendium . Hermann and Hermann. 1989. “Who Makes Foreign Policy Decisions and How.” International Studies Quarterly. 33: 361-387. Zeynep Taydaş and Özgür Özdamar, “A Divided Government, an Ideological Parliament, and an Insecure Leader: Turkey’s Indecision about Joining the Iraq War.” Social Science Quarterly, Vol. 94, Issue 1 p. 217-241, March 2013. Morrow, James. 1997. “A Rational Choice Approach to International Conflict” in Decisionmaking on War and Peace. Recommended readings: Zagare. 2004. “Reconciling Rationality with Deterrence.” Journal of Theoretical Politics 16: 107-141. Stein and Welch. 1997. “Rational and Psychological Approaches to the Study of International Conflict” in Decisionmaking on War and Peace. Quackenbush, Stephen. 2004. “The Rationality of Rational Choice Theory.” International Interactions. 30: 87-107.",
+          "Bueno de Mesquita, Bruce. 2002. “The End of Cold War: Predicting an Emergent Property” in Predicting Politics. pp. 78-97. Özdamar, Özgür. “Oyun Kuramının Uluslararası İlişkiler Yazınına Katkıları,” Uluslararası İlişkiler, 4, Issue 15 (2007): 33-66. Özdamar, Özgür. 2019. “An Application of Expected Utility Modeling and Game Theory in IR: Assessment of International Bargaining on Iran’s Nuclear Program”. All Azimuth: A Journal of Foreign Policy and Peace. Volume 8, No: 2, pp. 205-230. Bueno de Mesquita, Bruce. 2002. “Tools for Predicting Politics” in Predicting Politics. pp. 50-77 Bueno de Mesquita et al. 2002. “Political Institutions, Policy Choice and the Survival of Leaders.” British Journal of Political Science. 32: 559–590. Bennett and Stam. 2006. “Predicting the Length of the 2003 Iraq War.” Foreign Policy Analysis. 2: 101-116. Özdamar, Özgür. “Dış Politika Karar Alımı Sürecinde Lider Merkezli Yaklaşım: Akılcı Tercih Kuramı ve Türkiye'Nin Irak Savaşına Katılmama Kararı” Dış Politika Teorileri Bağlamında Türk Dış Politikasının Analizi. Ed.",
+          "Operational Code Analysis Nov 1 Week Required readings: George, Alexander L. 1969. “The Operational Code: A Neglected Approach to the Study of Political Leaders and Decision Making.” International Studies Quarterly. 23: 190-222. Walker, Stephen G., Mark Schafer, and Michael Young. 1998. “Systematic Procedures for Operational Code Analysis.” International Studies Quarterly. 42: 175-190. Özgür Özdamar. “Leadership Analysis at a ‘Great Distance’: Using Operational Code Construct to Analyze Islamist Leaders.” Global Society. Volume 31, Issue 2, 2017. Özdamar, Özgür and Sercan Canbolat. “Understanding New Middle Eastern Leadership: An Operational Code Approach,” With Sercan Canbolat, Political Research Quarterly. Vol 71, No 1, pp. 19-31. Özdamar, Özgür and Erdem Ceydilek. 2019. “European populist radical right leaders’ foreign policy beliefs: An operational code analysis”, with Erdem Ceydilek, European Journal of International Relations. Article first published online: May 30, 2019.",
+          "Ideas, National Images and Role Conceptions Nov 8 Week Required readings: Holsti, K. J. 1970 National Role Conceptions in the Study of Foreign Policy. International Studies Quarterly 14(3): 233-309 Thies, C. 2010. “Role Theory and Foreign Policy.” ISA Compendium Project. Ed: Robert E. Denmark. Blackwell Publishing. Akbaba, Yasemin and Özgür Özdamar. 2019. Role Theory in the MENA. Routledge Press.",
+          "Required readings: Holsti, Ole. 1992. “Public Opinion and Foreign Policy: Challenges of the Almond Lippmann Consensus.” International Studies Quarterly. 36: 439-466. Jentleson, Bruce W. 1992. “The Pretty Prudent Public: Post Post-Vietnam American Opinion on the Use of Military Force.” International Studies Quarterly 36: 49-73. Özdamar, Özgür and Zeynep Taydaş. “Foreign Policy, Public Opinion and the Iraq War: The Turkish Case”, International Public Opinion and the Iraq War, eds. Richard Sobel, Bethany Barratt and Peter Furia. Forthcoming, 2012.",
+          "Levy, Jack S. 1997. “Prospect Theory, Rational Choice, and International Relations.” International Studies Quarterly. 41: 87–112. Mintz, Alex. 2003. Integrating Cognitive and Rational Theories of Foreign Policy Decision Making. Ch. 1, 7, and 9. Özdamar, Özgür and Okhan Erciyas. 2019. \"Turkey and Cyprus: A Poliheuristic Analysis of Decisions During the Crises of 1964, 1967 and 1974\". Foreign Policy Analysis. Article first published online: 13 August 2019.",
+          "Required readings: George, Alexander L. 1980. Presidential Decisionmaking in Foreign Policy. Ch. 1-6. Hermann and Preston. 1994. “Presidents, Advisors and Foreign Policy.” Political Psychology. 15: 75-96. Mitchell, David. 2005. “Centralizing Advisory Systems.” Foreign Policy Analysis. 2: 181-206. Recommended readings: Kaarbo and Beasley. 2008. “Taking it to the Extreme.” Foreign Policy Analysis. 4: 67 Bak and Palmer. 2010. “Testing the Biden Hypothesis.” Foreign Policy Analysis. 6: 257-274.",
+          "10 Integration and Future of TFP/FPA Studies: How to explain TFP? December 6 Required readings: Hudson, Valerie and Benjamin S. Day. 2020. Foreign Policy Analysis. 3rd Edition. Rowman and Littlefield. Pp. 189-230",
+          "10 Integration and Future of TFP/FPA Studies: How to explain TFP? December 6 Required readings: Hudson, Valerie and Benjamin S. Day. 2020. Foreign Policy Analysis. 3rd Edition. Rowman and Littlefield. Pp. 189-230",
+          "Contact hours with instructor about your paper/Project",
+          "Presentation of projects."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "O1. Analyse FPA theories and evaluate its reflections in Turkish foreign policy.",
+          "O2. Have command of theories of FPA, have the ability to convert these theories into a Turkish foreign policy analysis, and the knowledge to prepare works compatible with academic rules.",
+          "O3. Use FPA theoretical knowledge while making a TFP decision, implementing it and converting the decision into a behavior.",
+          "O4. Have the ability to transfer the foreign policy decision-making knowledge with its theoretical and practical principles to those who are concerned with TFP decisions.",
+          "O5. Create new knowledge and interpretations by conducting original research on TFP and collecting original data."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:59.545Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 5512": {
+    "sections": {"1":"fb51f304f7"},
+    "variants": {
+      "fb51f304f7": {
+        "coordinator": "Ekrem Taha Başer",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"Article Review","count":1,"weight":15},
+          {"type":"Homework","label":"Data Analysis Assignments","count":5,"weight":35},
+          {"type":"Final","label":"Final Paper - Research / Replication","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, course overview, software",
+          "Probability, Distributions, Hypothesis Testing",
+          "Data Description & Visualization",
+          "OLS I: Bivariate Regression",
+          "OLS II: Multivariate Regression",
+          "OLS III: Modeling Conditionality – Interactive Models",
+          "Panel Data, Fixed & Random Effects",
+          "Non-Linear Regression: Assumptions & Violations in OLS",
+          "MLE I: Logistic Regression",
+          "MLE II: Intro to Ordered & Categorical Choice Models",
+          "MLE III: Intro to Event Count Models",
+          "MLE IV: Intro to Time Series Analysis",
+          "Intro to Causal Inference I: Instrumental Variables",
+          "Intro to Causal Inference II: RDD & DiD"
+        ],
+        "textbooks": [
+          "Recommended - Software: R and RStudio",
+          "Recommended - Textbook: Quantitative social science: an introduction, Imai, Kosuke, 2018, Princeton",
+          "Recommended - Textbook: Thinking Clearly About Data: A Guide to Quantitative Reasoning and Analysis, Bueno de Mesquita, Ethan and Anthony Fowler, 2021, Princeton",
+          "Recommended - Textbook: Mastering Metrics, Angrist, Joshua and Jörn-Steffen Pischke, 2014, Princeton University Press",
+          "Recommended - Textbook: Mostly Harmless Econometrics, Angrist, Joshua and Jörn-Steffen Pischke, 2009, Princeton University Press"
+        ],
+        "outcomes": [
+          "Can design effective experiments to test experimental hypotheses.",
+          "Can identify the appropriate statistical tests to conduct for a given experiment.",
+          "Can perform statistical tests",
+          "Can interpret test results",
+          "Thinks critically about the virtues and limitations of different statistical methods"
+        ],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:30:59.937Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

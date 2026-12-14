@@ -1,0 +1,1331 @@
+{
+  "ECON 101": {
+    "sections": {"1":"d81677a97a","2":"d81677a97a","3":"d81677a97a","4":"d81677a97a","5":"d81677a97a","6":"d81677a97a","7":"d81677a97a"},
+    "variants": {
+      "d81677a97a": {
+        "coordinator": "Tarık Kara",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homeworks/Quizzes","count":1,"weight":10},
+          {"type":"In-class participation","label":"Recitation participation","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Consumer Theory",
+          "Consumer Theory",
+          "Exchange Economies: General Equilibrium",
+          "Exchange Economies: Welfare",
+          "Demand",
+          "Elasticity",
+          "Producer Theory",
+          "Producer Theory",
+          "Supply",
+          "Competitive Equilibrium",
+          "Economic Efficiency and Government Policies",
+          "Market Power: Monopoly, Monopolistic Competition, Oligopoly",
+          "Markets for Labor and Other Factors of Production",
+          "Externalities and Coase Theorem"
+        ],
+        "textbooks": ["Recommended - Textbook: Economics, R. Glenn Hubbard abd Anthony Patrick O'Brien, 6th Edition, Pearson"],
+        "outcomes": [
+          "Can have command of fundamental concepts in microeconomics (K2)",
+          "Can have fundamental conceptual knowledge in economics so as to analyze and evaluate real life problems (K6)",
+          "Can communicate field related knowledge and skills in speaking. (C1)",
+          "Can have the capacity to interpret real life events and improve views about social and behavioral facts by using the body of methodologies and information provided within the field (F4)"
+        ],
+        "ectsWorkloadTotal": 200,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:33.558Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 102": {
+    "sections": {
+      "1": "c77c938c8a",
+      "2": "c77c938c8a",
+      "3": "c77c938c8a",
+      "4": "c77c938c8a",
+      "5": "c77c938c8a",
+      "6": "c77c938c8a",
+      "7": "c77c938c8a",
+      "8": "c77c938c8a",
+      "9": "c77c938c8a",
+      "10": "c77c938c8a",
+      "11": "c77c938c8a",
+      "12": "c77c938c8a"
+    },
+    "variants": {
+      "c77c938c8a": {
+        "coordinator": "Ali Hakan Kara",
+        "assessments": [
+          {"type":"Homework","label":"Homeworks and Quizzes","count":1,"weight":20},
+          {"type":"In-class participation","label":"In class participation","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":40}
+        ],
+        "fzText": "FZ will not be used this semester.",
+        "weekly": [
+          "-Introduction to Macroeconomics -Measuring Total Output and Income",
+          "Balance of Payments",
+          "Inflation/Unemployment",
+          "Growth Facts/Solow Model",
+          "Cyclical Facts and Goods Market Equilibrium: Aggregate Expenditure and Output",
+          "Money and Banking",
+          "Midterm",
+          "Term structure of interest rates/ Cryptoassets",
+          "Money Market and Central Banking",
+          "IS/LM",
+          "Exchange Rates",
+          "AS/AD",
+          "Fiscal Policy/Phillips Curve",
+          "Phillips Curve and Policy Analysis"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Economics, R. G. Hubbard and A. P. OBrien, 5th Edition, Pearson/ Prentice Hall",
+          "Recommended - Textbook: Macroeconomics, Dornbusch, R., S. Fischer and R. Startz, 11th Edition"
+        ],
+        "outcomes": [
+          "Have basic conceptual knowledge of the fundamental concepts of the field. (K1)",
+          "Develop solid understanding of the causal relationships in the theoretical models of the field. (K4)",
+          "Can follow, analyze and interpret the basic theoretical relationships in the field related data. (S1)",
+          "Develop the capacity to utilize and apply the knowledge learned in further education, in life-long analysis of events and decision making. (C2)"
+        ],
+        "ectsWorkloadTotal": 195.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:34.747Z"
+      }
+    },
+    "fetched": ["1","7"]
+  },
+  "ECON 103": {
+    "sections": {"1":"e40d8f98c8","2":"e40d8f98c8","3":"e40d8f98c8","4":"e40d8f98c8"},
+    "variants": {
+      "e40d8f98c8": {
+        "coordinator": "Güneş Karamullaoğlu",
+        "assessments": [
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "1: Economics: Foundations and Models 2: Trade-offs, Comparative Advantage, and the Market System",
+          "3: Where Prices Come From: The Interaction of Demand and Supply",
+          "4: Economic Efficiency, Government Price Setting, and Taxes",
+          "6: Elasticity: The Responsiveness of Demand and Supply",
+          "11: Technology, Production, and Costs",
+          "12: Firms in Perfectly Competitive Markets",
+          "13: Monopolistic Competition: The Competitive Model in a More Realistic Setting 14: Oligopoly: Firms in Less Competitive Markets 15: Monopoly and Antitrust Policy",
+          "18: GDP: Measuring Total Production and Income",
+          "19: Unemployment and Inflation",
+          "22: Aggregate Expenditure and Output in the Short Run",
+          "23: Aggregate Demand and Aggregate Supply Analysis",
+          "24: Money, Banks, and the Federal Reserve System",
+          "25: Monetary Policy 26: Fiscal Policy",
+          "28: Macroeconomics in an open Economy"
+        ],
+        "textbooks": ["Required - Textbook: Economics, Hubbard&O'Brien, 8th Ed., Pearson Prentice Hall"],
+        "outcomes": [
+          "Can grasp the fundamental concepts and analytical framework of current economic theory.",
+          "Can obtain information from the field and analyse the decisions and behavior of firms and consumers in the markets.",
+          "Can analyse and critically evaluate the government policies involving economic issues.",
+          "Can formulate and defend a personal stance involving economic issues by utilizing the knowledge acquired with a critical approach by investigating casual relationships."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:35.145Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ECON 107": {
+    "sections": {"1":"2fe560ba95","2":"2fe560ba95","3":"2fe560ba95","4":"2fe560ba95","5":"2fe560ba95"},
+    "variants": {
+      "2fe560ba95": {
+        "coordinator": "Hakan Berument",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm I","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Midterm II","count":1,"weight":30},
+          {"type":"Homework","label":"Homework Or Quiz Or Assignment","count":4,"weight":20},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":20},
+          {"type":"Performance","label":"participation/Extra question","count":1,"weight":8}
+        ],
+        "fzText": "ATTENDANCE WILL BE TAKEN AND MORE THAN 70% ATTENDANCE IS REQUIRED TO PASS THE COURSE. If you fail to attend 13 classes from the beginning of the semester, even for late registered students, then you will get FZ. Any reports (including medical) are not valid for attendance.",
+        "weekly": [
+          "Economics: Foundations and Models [Ch 1]",
+          "Trade-offs, Comparative Advantage, and the Market System [Ch 2]",
+          "Where Prices Come from: The Interaction of Demand and Supply [Ch 3]",
+          "Elasticity: The Responsiveness of Demand and Supply [Ch 6]",
+          "Economic Efficiency, Government Price Setting, and Taxes [Ch 4]",
+          "Externalities, Environmental Policy, and Public Goods [Ch 5]",
+          "Externalities Continues",
+          "Technology, Production and Costs [Ch 11]",
+          "Firms in Perfectly Competitive Markets [Ch 12]",
+          "Firms in Perfectly Competitive Markets [Ch 12 con’t]",
+          "Monopolistic Competition Monopoly and Antitrust Policy [Ch 13&15]",
+          "Monopoly Continues",
+          "Oligopoly [14]",
+          "Oligopoly Continues"
+        ],
+        "textbooks": ["Required - Textbook: Economics, Hubbard&O'Brien, Pearson Prantice Hall"],
+        "outcomes": [
+          "Can interpret real life events using microeconomic principles (K1)",
+          "Can differentiate between economic concepts that govern social decision making (K2)",
+          "Can explain the deviations of some theories from observed social phenomena and recommend changes (L3)",
+          "Can carry out counterfactual scenarios by using lectured material (S4)"
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:37.943Z"
+      }
+    },
+    "fetched": ["1","2","3","4"]
+  },
+  "ECON 108": {
+    "sections": {"1":"4580a4386a","2":"4580a4386a","3":"4580a4386a","4":"4580a4386a","5":"4580a4386a"},
+    "variants": {
+      "4580a4386a": {
+        "coordinator": "Bilin Neyaptı",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"1st Midterm","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"2nd Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Either a Minimum 25 (out of 100) of the average of the 2 Mid-Term Exams OR; lack of attendance to at least half of the quizzes (or attendance).",
+        "weekly": [
+          "Chapter 19: GDP-Measuring Total Production and Income",
+          "Chapter 20: Unemployment&Inflation",
+          "Chapters 21,22: Economic Growth, the Financial System and Business Cycles;Long Run Economic Growth-Sources and Policies",
+          "Chapters 23,24:Output and Expenditure in the Short-run;Aggregate Demand and Aggregate Supply Analysis",
+          "Chapter 24:Aggregate Demand and Aggregate Supply analysis",
+          "Chapter 25:Money,Banks,and the Central Banking System",
+          "Chapter26:Monetary Policy",
+          "Chapter27:Fiscal Policy",
+          "Chapter28:Inflation,Unemployment,and the Central Bank",
+          "Chptr28:Inflation,Unemloyment,and the Central Bank",
+          "Chptr29:Macroeconomics in an Open Economy",
+          "Chptrs29&30:Macroeconomics in Open Economy;The International Financial System",
+          "Chptr30-31:The International Financial System",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: ECONOMICS, R.Glann Hubbard&A.Patric O`Brien, Any Edition, Pearson-Prentice Hall"],
+        "outcomes": [
+          "Can evaluate the economic performance of a nation at the aggregate level: To measure GDP (gross domestic product), to calculate inflation and unemployment rate, to calculate short and long term growth rates and analyzing policies for long term growth. (Bachelors K1, S1)",
+          "Can analyze theoretical knowledge (i.e. Aggregate expenditure and AD-AS analysis) regarding short term economic fluctuations (or business cycles): To measure equilibrium GDP, expansionary and recessionary gaps. (Bachelors K1, L1)",
+          "Can decide on application of monetary and fiscal economic policies as well as their directions to fight with recession, expansion, stagflation and unemployment problems: To calculate the proper amount of taxes or amount of money supply in dealing with business cycles; distinguishing of short and long term Phillips curves regarding policies related with unemployment-inflation trade off. (Bachelors K1, S1, S4, L1)",
+          "Can analyze and decide on various macroeconomic policy decisions in an open economy: to evaluate balance of payments, to decide on monetary and fiscal policies in an open economy and compare these policies with a closed economy. To analyze the transactions in foreign exchange markets and to decide on the values of the exchange rates accordingly. (Bachelors, K1, L1, S4)"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:37.540Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "ECON 203": {
+    "sections": {"1":"2775115f0c"},
+    "variants": {
+      "2775115f0c": {
+        "coordinator": "Changwoo Park",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":55},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Preference, Choice, and Utility",
+          "Preference, Choice, and Utility",
+          "Demand Functions",
+          "Demand Functions",
+          "Demand Functions",
+          "Production; Cost Minimization; Profit Maximization",
+          "Production; Cost Minimization; Profit Maximization",
+          "Production; Cost Minimization; Profit Maximization",
+          "Consumer and Producer Surplus; Social Welfare",
+          "Consumer and Producer Surplus; Social Welfare",
+          "Partial Equilibrium Competitive Model",
+          "Partial Equilibrium Competitive Model",
+          "Edgeworth Box Economies and the General Equilibrium",
+          "Edgeworth Box Economies and the General Equilibrium"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Use the techniques in differential calculus to analyse the behaviour of economic agents, such as consumers and firms (K1)",
+          "Analyse changes in equilibrium outcomes due to changes in exogenous variables (K2)",
+          "Characterise the partial equilibrium of a perfectly competitive market (W2)",
+          "Interpret the solution of a consumer's or firm's optimisation problem (C1)"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "(ECON 101 and MATH 106) or MATH 102 or MATH 114",
+        "fetchedAt": "2026-12-14T21:29:38.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 204": {
+    "sections": {"1":"866d6a9772","2":"866d6a9772"},
+    "variants": {
+      "866d6a9772": {
+        "coordinator": "Kemal Yıldız",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Choice and preferences",
+          "Choice and preferences",
+          "Competitive equilibrium in housing markets",
+          "Welfare Theorems and special topics",
+          "Normal Form Games and Nash equilibrium",
+          "Cournot duopoly",
+          "Bertrand price competition",
+          "Special Topics: Applications",
+          "Dominant Strategy Equilibrium and Auctions",
+          "Applications such as the marriage problem",
+          "Applications such as the marriage game",
+          "Extensive form games and Subgame Perfect Nash Equilibrium",
+          "Applications: Ultimatom game and bargaining",
+          "Special Topics"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can distinguish between the economic implications of perfectly versus imperfectly competitive markets (K2)",
+          "Can apply the tools equipped for the study of markets and economic behavior under certainty to the world with uncertainty (S1)",
+          "Can come up with predictions for the outcome of strategic interactions (K1)",
+          "Have an eclectic attitude towards theories of economic behavior (F3)",
+          "Use field-related knowledge while making real-life decisions (S4)",
+          "Identify deficiencies in knowledge and practice related to the field (L3)"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ECON 203 and (ECON 225 or MATH 220 or MATH 223 or MATH 227 or MATH 241 or MATH 225)",
+        "fetchedAt": "2026-12-14T21:29:39.542Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ECON 205": {
+    "sections": {"1":"a1a389af3f","2":"a1a389af3f","3":"a1a389af3f","4":"a1a389af3f"},
+    "variants": {
+      "a1a389af3f": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":20}
+        ],
+        "fzText": "Students with grades under 25 from the Midterm will get an FZ grade.",
+        "weekly": [
+          "Two-Period Consumption-Saving Model in Endowment Economy",
+          "Two-Period Consumption-Saving Model in Endowment Economy (cont'd)",
+          "Theories of Consumption Determination",
+          "Production Economy",
+          "Fiscal Policy",
+          "Money in utility",
+          "Real Business Cycle Models: Shocks",
+          "Real Business Cycle Models: Empirical Relevance",
+          "From Flexible to Sticky Prices",
+          "Intertemporal Theory of the Current Account",
+          "Current Account Determination in a Production Economy",
+          "Determinants of Real Exchange Rates",
+          "Deteminants of Real Exchange Rates (cont'd)",
+          "Nominal Rigidity, Exchange Rate Policy, Unemployment"
+        ],
+        "textbooks": [
+          "Required - Textbook: Intermediate Macroeconomics, Julio Garlin, Robert Lester and Eric Sims, 2021",
+          "Required - Textbook: International Macroeconomics, Stephanie Schmitt-Grohe, Martin Uribe, Micheal Woodford, 2022, Princeton University Press"
+        ],
+        "outcomes": [
+          "Can formulate and solve the optimization problems of various economic agents",
+          "Can formulate and solve the long-run optimization problems of various economic agents",
+          "Analyze the long-run general equilibrium"
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": "ECON 206 and (ECON 225 or MATH 220 or MATH 223 or MATH 227 or MATH 241 or MATH 225)",
+        "fetchedAt": "2026-12-14T21:29:39.135Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 206": {
+    "sections": {"1":"cfd24fbe8b"},
+    "variants": {
+      "cfd24fbe8b": {
+        "coordinator": "Özlem Kına",
+        "assessments": [
+          {"type":"Homework","label":"Homework and Quizzes","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":45}
+        ],
+        "fzText": "The FZ grade will be assigned to those having less than 25 points in the midterm exam.",
+        "weekly": [
+          "Introduction: Growth Facts",
+          "Introduction: Growth Empirics",
+          "Introduction: Growth Accounting",
+          "The Solow-Swan Model",
+          "The Solow Growth Model with Technological Progress",
+          "The Solow growth Model with Human Capital",
+          "Overlapping Generations Model: Competitive Equilibrium",
+          "Overlapping Generations Model: Optimality",
+          "Ramsey-Cass-Koopmans Models",
+          "Optimal Growth and Dynamic Programming",
+          "The AK Model",
+          "The AK Model with Physical and Human Capital",
+          "Endogenous Technological Change",
+          "Innovation and Growth"
+        ],
+        "textbooks": [
+          "Required - Textbook: Intermediate Macroeconomics, Julio Garin, Robert Lester and Eric Sims",
+          "Required - Textbook: Introducing Advanced Macroeconomics: Growth and Business Cycles, Peter Birch Sorensen and Hans Jorgen Whitta-Jacobsen",
+          "Required - Textbook: Macroeconomic Theory: A Dynamic General Approach, M. Wickens, 2011",
+          "Recommended - Textbook: Economic Growth, D.N. Weil, Pearson",
+          "Recommended - Textbook: Introduction to Economic Growth, C.I. Jones and D. Vollrath, Norton & Company",
+          "Recommended - Textbook: Economic Dynamics, G. Gandolfo, 1995, Springer-Verlag"
+        ],
+        "outcomes": [
+          "Analyze dynamic general equilibrium using Overlapping Generations Framework (K1, S1,L1, F4)",
+          "Analyze dynamic general equilibrium using Overlapping Generations Framework (K1, S1,L1, F4)",
+          "Analyze the long-run macroeconomic issues using Overlapping Generations Framework. Owerview of the Growth Models (K1, S1,L1, F4)"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "(ECON 102 or ECON 103 or ECON 108 or ECON 207) and (MATH 102 or MATH 106)",
+        "fetchedAt": "2026-12-14T21:29:39.938Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 207": {
+    "sections": {"1":"0276779898","2":"0276779898"},
+    "variants": {
+      "0276779898": {
+        "coordinator": "Hakan Berument",
+        "assessments": [
+          {"type":"Homework","label":"Homework/Quizes","count":4,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":75},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":5}
+        ],
+        "fzText": "ATTENDANCE WILL BE TAKEN AND MORE THAN 70% ATTENDANCE IS REQUIRED TO PASS THE COURSE. If you fail to attend 13 classes from the beginning of the semester, even for late registered students, then you will get FZ. Any reports (including medical) are not valid for attendance.",
+        "weekly": [
+          "Chp3: Preferences and Utility",
+          "Chp4: Utility Maximization and Choice",
+          "Chp5: Income and Substitution Effects",
+          "Chp9: Production Functions",
+          "Chp10: Cost Functions",
+          "Chp11: Profit Maximization",
+          "Chp12: The Partial Equilibrium Competitive Model",
+          "Chp12: The Partial Equilibrium Competitive Model",
+          "Chp7: Uncertainty",
+          "Chp7: Uncertainty Chp8: Game Theory",
+          "Chp8: Game Theory Chp14: Monopoly",
+          "Chp14: Monopoly Chp15: Imperfect Competition",
+          "Chp15: Imperfect Competition",
+          "Chp19: Measuring Total Production and Income* Chp20: Unemployment and Inflation* *Hubbard and O'Brien"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Microeconomic Theory: Basic Principles and Extensions, Walter Nicholson and Christopher Snyder",
+          "Recommended - Textbook: Economics, R. Glenn Hubbard and Anthony P. O’Brien",
+          "Recommended - Textbook: Microeconomics: An Intuitive Approach with Calculus, Nechyba, Thomas, 2nd, Cengage Learnin"
+        ],
+        "outcomes": [
+          "Familiarity with core concepts of economics, being able to think clearly using these concepts.",
+          "Ability to use economic theory to verbally, graphically and analytically analyze household and firm decisions, market outcomes and policy choices.",
+          "Ability to analyze changes in equilibrium outcomes due to changes in exogenous variables.",
+          "Ability to analyze social science questions using quantitative methods, understanding their uses and limitations."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MATH 102 or MATH 225",
+        "fetchedAt": "2026-12-14T21:29:41.136Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ECON 221": {
+    "sections": {"1":"044841eece","2":"044841eece","3":"044841eece","4":"044841eece","5":"044841eece","6":"044841eece"},
+    "variants": {
+      "044841eece": {
+        "coordinator": "Mustafa Eray Yücel",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homework (upto 5)","count":1,"weight":20},
+          {"type":"Lab work","label":"Recitations (upto 10)","count":1,"weight":5}
+        ],
+        "fzText": "There is no compulsory or bonus-bearing attendance for any course activity other than the final exam. Failing to take the final exam returns an FX.",
+        "weekly": [
+          "Describing data: Taxonomy of data, Representation of distributions",
+          "Describing data: Measures of central tendency, Measures of dispersion, Chebyshev’s inequality",
+          "Describing data: Measures of association for bivariate data, Recap",
+          "Probability basics: Modeling a random experiment, Probability postulates, Methods of assigning probability",
+          "Probability basics: Classical probability, Relative frequency probability, Subjective probability",
+          "Probability basics: Conditional, Joint and Marginal probabilities, Independence of events, Bayes theorem",
+          "Random variables: Definition, CDF, PDF",
+          "Random variables: Expected value, Variance",
+          "Random variables: Discrete probability laws: Bernoulli, Binomial, Poisson, Hypergeometric, Geometric, Negative Binomial, Discrete Uniform, Triangular",
+          "Random variables: Discrete probability laws: Bernoulli, Binomial, Poisson, Hypergeometric, Geometric, Negative Binomial, Discrete Uniform, Triangular",
+          "Random variables: Continuous probability laws: Uniform, Exponential and Normal",
+          "Random variables: Continuous probability laws: Uniform, Exponential and Normal",
+          "Sampling distributions: Chebyshev’s theorem, Law of Large Numbers theorem, Central Limit Theorem",
+          "Sampling distributions: Sample mean, Sample proportion and Sample variance"
+        ],
+        "textbooks": ["Required - Web Link: Teaching page, Mustafa Eray Yucel, Intermittently updated, Published online at Instructor's web page"],
+        "outcomes": [
+          "Correctly derive summary statistics for both theoretical and real world random variables. (K1, K2, S1, S4, C1, F4)",
+          "Correctly conduct statistical inference using numerical and graphical methods in both theoretical and real data settings. (K1, K2, S1, S4, C1, F4)",
+          "Correctly apply basic probability concepts and results to accurately derive the likelhood of occurrence of events of interest. (K1, K2, S1, S4, C1, F4)",
+          "Correctly conduct univariate statistical inference using discrete and continuous probability distributions in theoretical and real data settings. (K1, K2, S1, S4, C1, F4)",
+          "Correctly conduct multivariate statistical inference using discrete and continuous probability distributions in theoretical and real data settings. (K1, K2, S1, S4, C1, F4)"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MATH 105",
+        "fetchedAt": "2026-12-14T21:29:40.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 222": {
+    "sections": {"1":"8dfc56947c","2":"8dfc56947c","3":"8dfc56947c","4":"8dfc56947c","5":"8dfc56947c","6":"8dfc56947c","7":"8dfc56947c","8":"8dfc56947c","9":"8dfc56947c","10":"8dfc56947c"},
+    "variants": {
+      "8dfc56947c": {
+        "coordinator": "Mustafa Eray Yücel",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homework (upto 5)","count":1,"weight":20},
+          {"type":"Lab work","label":"Recitations (upto 10)","count":1,"weight":5}
+        ],
+        "fzText": "There is no compulsory or bonus-bearing attendance for any course activity other than the final exam. Failing to take the final exam returns an FX.",
+        "weekly": [
+          "Topics of ECON 221 deferred to ECON 222 if any, Point estimators: Derivation, Properties",
+          "Confidence intervals: One population",
+          "Confidence intervals, Hypothesis testing: One population",
+          "Hypothesis testing: One population",
+          "Confidence intervals: Two populations",
+          "Confidence intervals, Hypothesis testing: Two populations",
+          "Hypothesis testing: Two populations",
+          "Recap: Confidence intervals and Hypothesis testing",
+          "Extents of Linear Regression Analysis; econometric modeling; Occam's razor and the principle of parsimony",
+          "Model of mean, Simple Linear Regression (SLR) model, Multiple Linear Regression (MLR) model; functional forms and elasticity calculations",
+          "Deriving the estimators of the linear regression parameters, in the model of mean, in SLR and in MLR",
+          "Goodness of fit; Modeling examples",
+          "Inference in Linear Regression Analysis: relating the t tests and F tests",
+          "Model building, reduction and inference"
+        ],
+        "textbooks": ["Required - Web Link: Teaching page, Mustafa Eray Yucel, Intermittently updated, Published online at Instructor's web page"],
+        "outcomes": [
+          "Students can formally describe the theoretical details of the statistical methods they have to utilize for a given task. (K1)",
+          "Students can correctly apply hypothesis testing methods in order to investigate unobservable properties of economic and financial datasets. (S1)",
+          "Students can utilize the concepts of correlation and covariance in order to formally analyse the co-movements between pairs of economic or financial variables. (S1)",
+          "Students can conduct introductory level econometric analysis using the least squares estimation method in order to investigate linear relationships between economic and financial variables. (S1)",
+          "Students can correctly interpret and report the empirical results of a statistical procedure. (C1)"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "(ECON 221 or MATH 119 or MATH 264 or PSYC 202) and (ECON 225 or MATH 227)",
+        "fetchedAt": "2026-12-14T21:29:41.541Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 225": {
+    "sections": {"1":"6f7a20e4be","2":"6f7a20e4be"},
+    "variants": {
+      "6f7a20e4be": {
+        "coordinator": "Serkan Karademir",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz","count":4,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": "Any student will be qualified to take the final exam.",
+        "weekly": [
+          "Introduction to Euclidean (vector and metric) spaces.",
+          "Introduction to Euclidean (vector and metric) spaces.",
+          "Unconstrained optimization.",
+          "Unconstrained optimization.",
+          "Constrained optimization.",
+          "Constrained optimization.",
+          "Constrained optimization.",
+          "Matrix algebra",
+          "Matrix algebra",
+          "Matrix algebra",
+          "Difference equations.",
+          "Difference equations.",
+          "Dynamic programming.",
+          "Dynamic programming."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Find the span of a set of vectors. Determine if a set of vectors is linearly independent. Determine is a set of vectors forms a basis (K1, L2)",
+          "Setup and solve system of linear equations (K1, L2)",
+          "Perform various calculations with matrices. Find eigenvalues and eigenvectors (K1, L2)",
+          "Find limits. Decide if a set is closed/open, compact, and convex. (K1, L2)",
+          "Set and solve unconstrained and constrained optimization problems (K1, L2)",
+          "Set and solve difference and differential equations (K1, L2)",
+          "Set and solve dynamic optimization problems (K1, L2)"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "MATH 102 or MATH 106",
+        "fetchedAt": "2026-12-14T21:29:41.939Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 301": {
+    "sections": {"1":"aa31341cab","2":"aa31341cab"},
+    "variants": {
+      "aa31341cab": {
+        "coordinator": "Taner Yiğit",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":20},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":20},
+          {"type":"Final","label":"Final","count":1,"weight":35},
+          {"type":"Homework","label":"Homeworks","count":1,"weight":10},
+          {"type":"Performance","label":"Participation","count":1,"weight":7},
+          {"type":"Lab work","label":"Lab attendance","count":1,"weight":8}
+        ],
+        "fzText": "Students should take both midterm exams in order to be eligible to take the final exam. Only those students who miss a midterm exam with valid medical excuse can take a makeup exam. Those students who miss 3 or more lab sessions cannot take the final exam.",
+        "weekly": [
+          "Review of Statistics, Simple Linear Regression and Multiple Linear Regression",
+          "Review of Statistics, Simple Linear Regression and Multiple Linear Regression",
+          "Violations to Gauss-Markov assumptions: Random Sampling",
+          "Violations to Gauss-Markov assumptions: Multicollinearity",
+          "Violations to Gauss-Markov assumptions: Heteroskedasticity",
+          "Violations to Gauss-Markov assumptions: Serial Correlation",
+          "Violations to Gauss-Markov assumptions: Endogeneity",
+          "Simultaneous Equation Models",
+          "Time Series: ARMA Models",
+          "Time Series: VAR Models",
+          "Panel Data Estimation",
+          "Maximum Likelihood Estimation",
+          "Limited Dependent Variables: Binary Choice Models",
+          "Limited Dependent Variables: Binary Choice Models"
+        ],
+        "textbooks": ["Recommended - Textbook: Introductory Econometrics: A Modern Approach, Jeffrey M Wooldridge"],
+        "outcomes": [
+          "Correctly communicate the difference between causality and correlation and the idea of ceteris paribus in linear regression analysis. (K1, K2, K6, S4, L1, C1, F4)",
+          "Correctly interpret the relationships between dependent and independent variables in simple and multiple linear regression. (K1, K2, K6, S1, S4, L1, C1, F4)",
+          "Correctly conduct statistical inference using linear regressions analysis in theoretical settings. (K1, K2, K6, S1, S4, L1, C1, F1, F4)",
+          "Correctly conduct statistical inference using linear regressions analysis using statistical software packages on real world data. (K1, K2, K6, S1, S3, S4, L1, C1, C7, F1, F4)",
+          "Correctly demonstrate the theoretical statistical properties for estimators obtained in linear regression analysis. (K1, K2, K6, S1, S4, L1, C1)",
+          "Correctly identify and communicate using examples, the conditions under which linear regression fails or needs to be modified. (K1, K2, K6, S1, S3, S4, L1, L3, C1, C7, F1, F4)"
+        ],
+        "ectsWorkloadTotal": 193,
+        "prerequisiteText": "(ECON 101 and ECON 102 and ECON 222) or ((ECON 207 or (ECON 203 and ECON 204)) and (MATH 230 or MATH 255 or MATH 260 or MATH 262))",
+        "fetchedAt": "2026-12-14T21:29:43.153Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "ECON 322": {
+    "sections": {"1":"6ee9015713"},
+    "variants": {
+      "6ee9015713": {
+        "coordinator": "Ali Hakan Kara",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Class Participation","label":"","count":1,"weight":10},
+          {"type":"Final","label":"30","count":1,"weight":30},
+          {"type":"Term paper (essay)","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Absence of no more than 12 class hours.",
+        "weekly": [
+          "Why study money?",
+          "Financial markets and money",
+          "Understanding interest rates, the behavior of interest rates.",
+          "The risk and term structure of interest rates",
+          "An economic analysis of financial structure, banking and the management of financial institutions",
+          "First midterm examination",
+          "Financial crises in emerging economies",
+          "Tools of monetary policy",
+          "The conduct of monetary policy",
+          "Foreign exchange markets and interest parity condition",
+          "International financial system",
+          "Monetary Policy Theory and the Role of Expectations",
+          "Transmission Mechanisms of Monetary Policy",
+          "Central Banking and Monetary Policy in Turkey"
+        ],
+        "textbooks": [
+          "Required - Book: Economics of Money, Banking and Financial Markets , Frederic S. Mishkin , Global Edition, 12/E, 2019, Pearson",
+          "Recommended - Book: The Economics of Central Banking , Livio Stracca , 2019, Routledge"
+        ],
+        "outcomes": ["Master the newest developments in monetary theory and monetary policy practices","Tie the learned material to recent developments"],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 202 or ECON 206",
+        "fetchedAt": "2026-12-14T21:29:42.740Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 363": {
+    "sections": {"1":"5db962629a"},
+    "variants": {
+      "5db962629a": {
+        "coordinator": "Türkan Mine Kara",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":34},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":36},
+          {"type":"Homework","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":4,"weight":25}
+        ],
+        "fzText": "No minimum requirement.",
+        "weekly": [
+          "Introduction: Types of Histories in Economics: Economic History and History of Economic Thought",
+          "Emergence of Markets and Capitalism: Industrial Revolution: Why Did It Occur in England and not in France?",
+          "Institutional Explanations: Why Nations Fail by D. Acemoglu and Comparison with Another Institutionalist: K. Marx",
+          "Mercantilism and The Rise of Classical School: Idea of Economic Growth in A. Smith, T. Malthus, D. Ricardo and K. Marx General Tendencies and Applications related with Economic Inequality",
+          "Rise of Classical School Continues",
+          "Fall of Classical School and Rise of Marginalist Revolution in Europe (Cournot, Menger, Jevons) and Late Marginalism: A. Marshall",
+          "Fall of Classical School and Rise of Marginalist Revolution in Europe (Cournot, Menger, Jevons) and Late Marginalism: A. Marshall Continues",
+          "Mİdterm",
+          "Demographic Transition",
+          "The Great Depression",
+          "John Maynard Keynes and Keynesian Economics",
+          "Keynesian Macroeconomics Continues",
+          "Contemporary Macroeconomics and a Documentary Movie",
+          "Recent Trends in Economics"
+        ],
+        "textbooks": [
+          "Required - Textbook: A Little History of Economics , Niall Kishtainy, 2018, Yale Press",
+          "Required - Textbook: History of Economic Thought and Method, Robert Ekelund and Robert Hebert, 2010",
+          "Required - Textbook: Economic History of Europe, Karl Gunnar Persson, 2012",
+          "Required - Reading: Why Nations Fail?, D. Acemoğlu and J. A. Robinson, 2012, Crown Business",
+          "Required - Textbook: Visions of Inequality, Branko Mİlanovic"
+        ],
+        "outcomes": [
+          "Can analyze the origins of economic differences in between developed and developing nations: To evaluate various theories for this reasons. (Bachelors: K1, K4, S5)",
+          "Can distinguish the evolution of economic thought and concepts throughout the history: To analyze and to compare and contrast various theoretical ideas in economics, such as Classical school, Neoclassical school, Keynesian, Monetarist and Post Keynesian schools. (Bachelors: K1, L1, F4)",
+          "Can derive various lessons from the history and to relate these issues with today's problems: To analyse Ricardo's rent, the reasons of 1929 Great Depression and to relate it with 2007 Great Recession, demographical transition and population problems, international monetary systems and their effects. (Bachelors: K1, L1, S1, F4)",
+          "Can analyze international and national political economy under the lights of various macroeconomic theories (especially Keynesian, Monetarist, Rational Expectationist and Supply Siders (Bachelors: K1, L1, S1, F4) .",
+          "Can analyze the recent trends and changes in economic theory and application: To evaluate recent trends such as behavioral economics, institutional economics, evolutionary economics. (Bachelors K1, S1, L1 and F4)"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": "ECON 203 and ECON 206",
+        "fetchedAt": "2026-12-14T21:29:43.545Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 420": {
+    "sections": {"1":"bb343b44d9"},
+    "variants": {
+      "bb343b44d9": {
+        "coordinator": "Özlem Kına",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":45},
+          {"type":"Quiz","label":"Quiz","count":3,"weight":15}
+        ],
+        "fzText": "To be admitted to the final exam, a student must get at least 20 (out of 100) in the midterm exam. Students not satisfying this criteria will not be admitted to the final exam and receive an FZ grade from the course.",
+        "weekly": [
+          "Foundations: The Role of Government, Pareto Optimality",
+          "Foundations: Competitive Equilibrium, The Two Fundamental Theorems of Welfare Economics",
+          "Introduction to Taxation and Redistribution: Background and Empirical Evidence",
+          "Introduction to Taxation and Redistribution: Limits on Lump-sum Taxes and Transfers",
+          "Mirrleesian Approach to Optimal Income Taxation",
+          "Mirrleesian Approach to Optimal Income Taxation",
+          "Redistributing Income Through Tagging and Targeting",
+          "Optimal Commodity Taxation",
+          "Ramsey Approach to Tax Labor and Capital Income",
+          "Ramsey Approach to Tax Labor and Capital Income",
+          "Special Topics: Technological Change and Inequality",
+          "Special Topics: Robot Taxation",
+          "Special Topics: Labor Market Insurance Policies",
+          "Special Topics: Universal Basic Income"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Intermediate Public Economics, Hindriks J., and Myles G. D., 2006, MIT Press",
+          "Recommended - Textbook: Public Finance and Public Policy, Jonathan Gruber, 6th edition, Macmillan",
+          "Recommended - Textbook: A Course in Public Economics, Leach, J., Cambridge University Press"
+        ],
+        "outcomes": [
+          "• Explain the rationale for government intervention in the economy",
+          "• Apply welfare theorems and efficiency concepts to evaluate policy outcomes",
+          "• Evaluate how taxation and redistribution affect individuals’ behavior, inequality, and aggregate outcomes.",
+          "• Apply Mirrleesian and Ramsey models to derive policy implications for income, and commodity taxation.",
+          "• Assess the effectiveness of welfare and redistribution programs",
+          "• Critically evaluate current policy debates on taxation and inequality using theoretical insights",
+          "• Develop analytical and critical thinking skills in public policy analysis"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": "ECON 206",
+        "fetchedAt": "2026-12-14T21:29:43.940Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 439": {
+    "sections": {"1":"1e84aad323"},
+    "variants": {
+      "1e84aad323": {
+        "coordinator": "Kemal Yıldız",
+        "assessments": [
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Normal form games",
+          "Normal form Games",
+          "Dominant and undominated strategies - Iterated elimination of dominated strategies",
+          "Mixed strategies",
+          "Mixed Strategies",
+          "Bayesian Games",
+          "Bayesian Games",
+          "Extensive form Games with Perfect Information",
+          "Subgame Perfect Equilibrium",
+          "Repeated Games",
+          "Repeated Games",
+          "General Extensive form games",
+          "General Extensive form games",
+          "Special Topics"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Understanding the concept of games and strategic interactions. Understanding the concept of equilibrium in games.",
+          "Understanding normal form games, domination, and Nash equilibria.",
+          "Understanding extensive form games and subgame perfect equilibria.",
+          "Understanding Bayesian equilibria, Bayesian games and repeated games.",
+          "Understanding the application of game theory tools to real world examples and how these help in assessing mechanisms and policies."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 204 or ECON 207 or MATH 223 or MATH 225 or MATH 242",
+        "fetchedAt": "2026-12-14T21:29:44.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 444": {
+    "sections": {"1":"96ec1d6678"},
+    "variants": {
+      "96ec1d6678": {
+        "coordinator": "Emin Karagözoğlu",
+        "assessments": [
+          {"type":"Homework","label":"Homework Assignments","count":7,"weight":56},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":44}
+        ],
+        "fzText": "To be admitted to the final exam, a student must collect at least 50% of the grades in the first five assignments.",
+        "weekly": [
+          "Introduction to Bargaining. Study of bargaining in economics as well as in other fields. Why is it so multi-disciplinary? Why is it so well-studied? Different methods/approaches within economics.",
+          "Introduction to Bargaining Cont'd. Introduction to Axiomatic Approach, Strategic Approach, and Experimental Approach.",
+          "Axiomatic Approach to Bargaining: Basic Models",
+          "Axiomatic Approach to Bargaining: Basic Models Cont'd",
+          "Axiomatic Approach to Bargaining: Extensions. Critique of the Approach",
+          "Strategic Approach to Bargaining: Basic Models",
+          "Strategic Approach to Bargaining: Basic Models Cont'd",
+          "Strategic Approach to Bargaining: Extensions",
+          "Strategic Approach to Bargaining: Special Topics",
+          "Strategic Approach to Bargaining: A Critique",
+          "Experimental Approach to Bargaining: Early Experiments",
+          "Experimental Approach to Bargaining: Special Topics",
+          "Experimental Approach to Bargaining: Special Topics",
+          "Future Directions in Bargaining Research"
+        ],
+        "textbooks": ["Recommended - Textbook: Bargaining and markets, Martin Osborne and Ariel Rubinstein, 1990, Academic Press"],
+        "outcomes": [
+          "Have advanced level of knowledge on theories of bargaining so as to consider its reflections in practice (K1)",
+          "Analyse theoretical knowledge and evaluate its reflections in practice (S1)",
+          "Access to authentic resources for information (S2)",
+          "Use bargaining theories and stylized facts from bargaining experiments while negotiating in real-life (S4)",
+          "Identify deficiencies in knowledge and practice related to the field (L3)",
+          "Solve a field-related problem both as a team member and as an independent individual (W2)"
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": "ECON 204 or ECON 207",
+        "fetchedAt": "2026-12-14T21:29:44.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 453": {
+    "sections": {"1":"b5d639b07d"},
+    "variants": {
+      "b5d639b07d": {
+        "coordinator": "Hüseyin Çağrı Sağlam",
+        "assessments": [
+          {"type":"Homework","label":"Homework and Quiz","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Paper Proposal","label":"Research Proposal","count":1,"weight":30}
+        ],
+        "fzText": "To be admitted to the final exam, a student must take the midterm exam and submit the research proposal. Students who do not satisfy these criteria will not be admitted to the final exam and will receive an FZ grade from the course.",
+        "weekly": [
+          "Dynamic Optimization: Calculus of variations",
+          "Calculus of variations: The Euler equation",
+          "Calculus of variations: Variable endpoints, infinite planning horizon and the Transversality condition",
+          "Optimal control theory: Pontryagin's maximum principle",
+          "Optimal control theory: Constraints on state and control variables",
+          "Optimal control theory: Sufficient conditions of optimality",
+          "Dynamic programming: Separability and the principle of optimality",
+          "Dynamic programming: Bellman equation, contraction mapping theorem",
+          "Dynamic Systems and Stability: Linear systems",
+          "Dynamic Systems and Stability: Nonlinear systems, local theory",
+          "Dynamic Systems and Stability: Saddles, nodes, foci, and centers",
+          "Dynamic Systems and Stability: Limit sets and attractors, periodic orbits and limit cycles",
+          "Economic Applications",
+          "Economic Applications"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have advanced level of fundamental conceptual knowledge so as to consider its reflections in practice.",
+          "Have command of fundamental concepts in social and behavioral sciences and of relationships between concepts.",
+          "Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships",
+          "Have the capacity to share knowledge and learn collectively."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": "(ECON 201 and ECON 202) or (ECON 204 and ECON 206)",
+        "fetchedAt": "2026-12-14T21:29:45.138Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 455": {
+    "sections": {"1":"0d4eaa1e58"},
+    "variants": {
+      "0d4eaa1e58": {
+        "coordinator": "Bilin Neyaptı",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":2,"weight":50},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Project","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Greater than 30/100 avarage in two mid-terms.",
+        "weekly": [
+          "Introduction to Institutional Economics",
+          "Earlier development theories; definition of an institution; main approaches to institutional analysis",
+          "New Institutional Economics Approach",
+          "Collective Action Theory",
+          "Modeling Institutional Evolution; Measurement and Estimation issues",
+          "Review and Mid-Term",
+          "Fiscal Institutions : Budgetary Procedures",
+          "Fiscal Institutions : Fiscal Decentralization",
+          "Monetary Institutions and Development: Theoretical underpinnings",
+          "Central Bank Independence; Deficit and Inflation relationship",
+          "Currency Boards; Currency Unions; Inflation Targeting",
+          "Review and Mid-Term",
+          "Bank Regulation and Supervision; International Financial Institutions",
+          "Student Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Macroeconomic Institutions and Development, Bilin NEYAPTI, 2010, Edward Elgar"],
+        "outcomes": [
+          "Acquire critical thinking about the gaps in the neoclassical approach to macroeconomic outcomes by viewing the role of institutions",
+          "Ability to model and assess macroeconomic issues from the angle of new development theory.",
+          "Acquire proficiency in expressing a topic effectively via use of graphs and tables"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 205 and ECON 222",
+        "fetchedAt": "2026-12-14T21:29:45.538Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 458": {
+    "sections": {"1":"1a231e70a6"},
+    "variants": {
+      "1a231e70a6": {
+        "coordinator": "Çağla Ökten",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm II","count":1,"weight":25},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"Midterm I","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": "Those who fail to submit at least two assignments and/or who miss any of the midterm exams without a valid excuse will receive an FZ grade, they will not be allowed to take the final exam.",
+        "weekly": [
+          "Labor Market -Introduction (Chapter 1) -Overview of the Labor Market (Chapter 2)",
+          "Labor Demand -The Demand for Labor (Chapter 3) -Labor Demand Elasticity (Chapter 4) -Frictions in the Labor Market (Chapter 5)",
+          "Labor Demand -The Demand for Labor (Chapter 3) -Labor Demand Elasticity (Chapter 4) -Frictions in the Labor Market (Chapter 5)",
+          "Labor Supply -Supply of Labor to the Economy: The Decision to Work (Chapter 6) -Labor Supply: Household Production, the Family, and the Life Cycle (Chapter 7)",
+          "Labor Supply -Supply of Labor to the Economy: The Decision to Work (Chapter 6) -Labor Supply: Household Production, the Family, and the Life Cycle (Chapter 7)",
+          "Midterm Exam I (10 March 2015)",
+          "Compensation -Compensation and Wage Differentials (Chapter 8)",
+          "Human Capital -Investment in Human Capital: Education and Training (Chapter 9)",
+          "Labor Mobility -Worker Mobility: Migration, Immigration, and Turnover (Chapter 10)",
+          "Pay and Productivity -Pay and Productivity: Wage Determination within the Firm (Chapter 11)",
+          "Midterm Exam II (14 April 2015)",
+          "Discrimination -Gender, Race, and Ethnicity in the Labor Market (Chapter 12)",
+          "Unemployment (Chapter 14)",
+          "Inequality and Earnings (Chapter 15)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Modern Labor Economics: Theory and Public Policy, Ehrenberg, R. G. and Smith, R.S., 11th Ed., Pearson-Prentice Hall",
+          "Complementary - Textbook: Mostly Harmless Econometrics. An Empiricist's Companion., Angrist, J. and Pischke, J., 1st, Princeton University Press."
+        ],
+        "outcomes": [
+          "Explain the theory of labor supply (K1)",
+          "Explain the theory of labor demand(K1)",
+          "Analyse the labor market equilibrium by using the theory of labor supply and labor demand.(K1)",
+          "Analyse the effectiveness of the labor market policies by using the relevant techniques (S1)",
+          "Explain return to schooling, training, migration by using human capital theory. (K1)",
+          "Explain sources of measured and unmeasured sources of earnings differences. (K1)"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": "(ECON 204 or ECON 207) and (ECON 222 or IE 451)",
+        "fetchedAt": "2026-12-14T21:29:45.935Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 477": {
+    "sections": {"1":"991bed4523"},
+    "variants": {
+      "991bed4523": {
+        "coordinator": "Emin Karagözoğlu",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz: Essay/Written","count":5,"weight":30},
+          {"type":"Term project","label":"Term Project","count":1,"weight":30},
+          {"type":"Final","label":"Final Exam","count":1,"weight":40}
+        ],
+        "fzText": "No minimum requirement: all students can take the final exam.",
+        "weekly": [
+          "Understanding Key Concepts",
+          "Theories of Technological Change and Innovation",
+          "Measuring Digital Transformation",
+          "The Macroeconomy of the Future",
+          "Historical Perspective for Artificial Intelligence and Blockchain",
+          "Connecting Digital Technologies with Other Major Policy Areas",
+          "Mid-semester Discussions about Potential Research Questions on Disruptive Technologies: Term Project Information Session",
+          "Risks associated with Disruptive Technologies",
+          "Global Governance and Regulations",
+          "Turkish Public Policy Mix on Disruptive Technologies",
+          "Hands-on Experience in Designing Digital Transformation Projects",
+          "Guest speakers: Discussions with industry professionals",
+          "Guest speakers: Discussions with industry professionals continued",
+          "Review for the Final Exam"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The AI Economy: Work, Wealth and Welfare In The Robot Age, Roger Bootle",
+          "Recommended - Reading: The Economics of Industrial Innovation , C. Freeman and L. Soete",
+          "Recommended - Reading: OECD Digital Economy Papers",
+          "Recommended - Textbook: Innovation, Economic Development and Policy , Jan Fagerberg",
+          "Recommended - Textbook: AI Superpowers: China, Silicon Valley, and the New World Order , Kai-Fu Lee"
+        ],
+        "outcomes": [
+          "Know basic concepts of and developments in disruptive technologies and how to measure digitalisation",
+          "Know how to address real-life policy challenges by benefiting from disruptive Technologies",
+          "Know how technological developments will shape the macroeconomic indicators",
+          "Know how to identify risks and opportunities that technological developments bring and understand how policymakers and regulators respond, particularly in the Turkish context."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": "ECON 206 or ECON 207",
+        "fetchedAt": "2026-12-14T21:29:46.341Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 492": {
+    "sections": {"1":"ac647db9e3"},
+    "variants": {
+      "ac647db9e3": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":35},
+          {"type":"Final","label":"Final","count":1,"weight":40},
+          {"type":"Term project","label":"Term Paper","count":1,"weight":25}
+        ],
+        "fzText": "To qualify for the final exam; a student must satisfy both of the following conditions: a) Minimum of 20 points out of the sum of Midterm, Term paper , is required to be eligible for to be qualified to take final exam and b) Securing % 80 or more attendance to the classes",
+        "weekly": [
+          "Introduction to the course-World and Turkish Economy at 1940s- Bretton Woods New Monetary Order (Invited Speaker)",
+          "Early Years Of Democrat Party (1950-1954)",
+          "Years Of Democrat Party and Crisis (1955-1960)",
+          "Logic of Economic Planning and Welfare Society in the West (1950s)",
+          "Background of State Planning Organization-Turkish Planning Experience between 1960-1980",
+          "Monetary and Exchange Rate Policies between 1960-2000 and Onwards- History of Central Bank of Turkey and Story of Turkish Inflation- An Overview (Invited Speaker)",
+          "World Economy in-1960s- World Oil Crisis – Collapse of Bretton Woods System",
+          "Rise of Neoliberalism in the World vs Regulated Capitalism 1980s-An Institutional Analysis",
+          "Early History of Financial Crises-An Introduction",
+          "Financial Crises in 1980s-1990s (Jan 24 Economic Measures - History of Capital Account Liberalization in Turkey 1994 Turkish, South East and Latin American Crises-Years of Public Deficit and Muddling Through in Turkey",
+          "IMF Stand by Arrangements- 2001 Crisis Transition To Strong Economy-Structural Reforms",
+          "Rise of China as World Power - History of Chinese Economic Development",
+          "Recent Issues of Turkish Economy -Public Private Partnerships (Invited Speaker)",
+          "Recent Issues of Turkish Economy-Agricultural Policies-Inflation (Invited Speakers)"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "• Have advanced level of fundamental conceptual knowledge so as to consider its reflections in practice.",
+          "• Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "• Solve a field-related problem both as a team member and as an independent individual",
+          "• Communicate field related knowledge and skills in writing and speaking.",
+          "• Have the capacity to interpret events and improve views about social and behavioural facts by using the body of methodologies and information provided within. the field"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ECON 205",
+        "fetchedAt": "2026-12-14T21:29:46.739Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 504": {
+    "sections": {"1":"d5ef3ae508"},
+    "variants": {
+      "d5ef3ae508": {
+        "coordinator": "Arda Gitmez",
+        "assessments": [
+          {"type":"Quiz","label":"Only the five best quiz marks will be averaged into the final grade","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Normal form games. Pure strategy Nash equilibrium. Mixed strategy Nash equilibrium. Dominant strategies.",
+          "Kakutani fixed point theorem. Existence of Nash equilibrium.",
+          "Elimination of dominated strategies and Rationalizability, Correlated equilibrium.",
+          "Normal form games with incomplete information(Bayesian games), , Universal Type spaces (Mertens and Zamir'88), Bayesian Nash equilibrium.",
+          "Information and knowledge, Impossibility of agreeing to disagree.",
+          "Common knowledge, Electronic mail game.",
+          "Extensive form games with complete information , backwards induction, subgame perfection.",
+          "Modelling bargaining, Rubinstein alternating offer bargaining.",
+          "Repeated games, Nash reversion, optimal penal codes.",
+          "Dynamic programmimg approach in repeated games.",
+          "Mechanism design, Implementation theory, Nash Implementation.",
+          "Revelation principle, Myerson optimal auction design.",
+          "Extensive form games with incomplete information, Sequential equilibrium.",
+          "Spence education model, Akerlof's market for lemons"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Can formulate economic problems in mathematical terms and solve it",
+          "Can formulate economic problems as a normal form game and solve it.",
+          "Can formulate economic problems as an extensive form game and solve it"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:47.134Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 506": {
+    "sections": {"1":"ea2d3f5059"},
+    "variants": {
+      "ea2d3f5059": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Please consult with your course instructor.",
+        "weekly": [
+          "Introduction to Modern Macroeconomics",
+          "Real Business Cycle Models",
+          "Real Business Cycle Models",
+          "Real Business Cycle Models",
+          "New Keynesian Models",
+          "New Keynesian Models",
+          "New Keynesian Models",
+          "Solving Stochastic Difference Equations",
+          "Solving Stochastic Difference Equations",
+          "Solving Stochastic Difference Equations",
+          "Empirical Macroeconomics",
+          "Empirical Macroeconomics",
+          "Empirical Macroeconomics",
+          "A Topic"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Relate important macroeconomic events to emergence of different schools of thoughts in macroeconomics (F5)",
+          "Obtain latest methods for solving and estimating structural macroeconomic models (K6)",
+          "Compare and contrast how different views about shock amplification mechanisms lead to different modeling strategies and policy formulations (S1)",
+          "Develop a habit of working independently (W1)"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:47.535Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 510": {
+    "sections": {"1":"a3968fa2d1"},
+    "variants": {
+      "a3968fa2d1": {
+        "coordinator": "Taner Yiğit",
+        "assessments": [
+          {"type":"Midterm: Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":60},
+          {"type":"Quiz","label":"","count":5,"weight":0}
+        ],
+        "fzText": "Students should take the midterm exam in order to qualify for the final exam.",
+        "weekly": [
+          "Review of linear algebra",
+          "Linear regression models",
+          "Least squares estimation",
+          "Finite-sample and asymptotic properties of the least squares estimator",
+          "Hypothesis testing.",
+          "Heteroskedasticity, robust standard errors",
+          "(Feasible) generalised least squares method",
+          "Endogeneity, identification issues",
+          "Instrumental variable estimation",
+          "General estimation approaches, m-estimation, maximum likelihood method",
+          "Generalised method of moments",
+          "Basic time series models; AR, MA and ARMA processes",
+          "Linear panel data models (static and dynamic)",
+          "Discrete choice models"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Econometrics, Fumio Hayashi, Princeton University Press",
+          "Recommended - Textbook: Econometric Analysis of Cross Section and Panel Data, Jeffrey M Wooldridge, 2nd edition, MIT Press"
+        ],
+        "outcomes": [
+          "Can evaluate which econometric technique to use under varying conditions (K1)",
+          "Has the ability to use econometric techniques in order to understand the causal relationships between economic variables of interest and to draw inference about these variables (K6)",
+          "Can evaluate whether the theoretical assumptions underlying an econometric method are appropriate for the empirical question and the dataset at hand (S1)",
+          "Can interpret estimation output toward identifying the correct econometric model (L1)"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:47.933Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 516": {
+    "sections": {"1":"cff6752a99"},
+    "variants": {
+      "cff6752a99": {
+        "coordinator": "Kemal Yıldız",
+        "assessments": [
+          {"type":"Quiz","label":"Quiz","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Closed-book, Exam, Memory-aid-sheet","count":1,"weight":35},
+          {"type":"Final:Open-book","label":"Closed-book, Exam, Memory-aid-sheet","count":1,"weight":35}
+        ],
+        "fzText": "Any student will be qualified to take the final exam.",
+        "weekly": [
+          "Affine subspaces of Euclidean spaces",
+          "Separation theorems",
+          "Constrained optimization",
+          "Concave programming",
+          "Kuhn-Tucker theorem",
+          "Uniform continuity and contractions",
+          "Upper- and lower-semi-continuity of correspondences",
+          "Fixed point theorems",
+          "Existence and uniqueness theorems for initial value problems",
+          "The Wronskian and dimension of the solution space of a normal homogeneous linear differential equation",
+          "Difference and sum calculus",
+          "Linear difference equations: The Casorati and fundamental sets of solutions of homogeneous linear difference equations",
+          "Nonhomogeneous linear differential equations",
+          "Nonhomogeneous linear difference equations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The Elements of Real Analysis, R. G. Bartle, 1966, John Wiley & Sons, Inc.",
+          "Required - Textbook: A first course in optimization theory, R. K. Sundaram, 1996, Cambridge University Press",
+          "Recommended - Textbook: Convex Functions, A. W. Roberts, D. E. Varberg, Academic Press",
+          "Recommended - Textbook: Optimization in Economic Theory, A. K. Dixit, Oxford University Press"
+        ],
+        "outcomes": [
+          "Have an understanding of the interaction of different mathematical structures with a focus on Euclidean spaces",
+          "Creative and systematic thinking in problem solving",
+          "Master major mathematical tools and methods with a sharp distinction concerning where they are applicable and where not",
+          "Ability to communicate in formal mathematical language",
+          "Ability to use mathematical constructs in modeling economic and social situations"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "ECON 515",
+        "fetchedAt": "2026-12-14T21:29:48.334Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 520": {
+    "sections": {"1":"5344419478"},
+    "variants": {
+      "5344419478": {
+        "coordinator": "Kemal Yıldız",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":25},
+          {"type":"Presentations","label":"Paper Presentations","count":2,"weight":30},
+          {"type":"In-class participation","label":"Discussion","count":2,"weight":10},
+          {"type":"Paper Proposal","label":"Research Proposal","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Object (Re)Allocation Problems. Object allocation with and without initial ownership, the strict core, and strategy-proof exchange mechanisms. Possible readings: Ma (1994), Pápai (2000), Pycia and Ünver (2017), Abdulkadiroğlu and Sönmez (1999).",
+          "Marriage Problems: One-to-one Matching. Stability and deferred acceptance. Reading: Gale and Shapley (1962).",
+          "School Choice: One-to-many Matching. Priorities, efficiency, stability, and incentives. Possible readings: Abdulkadiroğlu and Sönmez (2003), Ergin and Sönmez (2006), Kesten (2010), Ergin (2002).",
+          "Applications: Affirmative Action and Distributional Goals. Distributional constraints and their effects on allocation and incentives. Possible readings: Kojima (2012), Hafalir, Yenmez, and Yildirim (2013), Doğan (2016), Kamada and Kojima (2015, 2026).",
+          "Local and Global Incentive Compatibility. When local incentive constraints imply global incentive compatibility. Possible readings: Carroll (2012), Sato (2013), Kumar et al. (2021).",
+          "Matching with Incomplete Information. The role of information in defining stable outcomes. Reading: Liu, Mailath, Postlewaite, and Samuelson (2014).",
+          "Extension: Probabilistic Assignment.",
+          "Probabilistic Matching: Efficiency and Stability. Instructor reading: Doğan, Doğan, and Yıldız (2018). Possible student readings: Bogomolnaia and Moulin (2001), Abdulkadiroğlu and Sönmez (1998).",
+          "Decomposition and Constrained Random Assignment. Integrality, polyhedral methods, and integer programming. Possible readings: Budish et al. (2013), Pycia and Ünver (2015).",
+          "Matching with Contracts, Salaries, and Incentive Properties. Possible readings: Kelso and Crawford (1982), Hatfield and Milgrom (2005), Echenique (2012).",
+          "Birkhoff Representation, Rotations, and Equitable Matchings. Instructor readings: Alkan and Yıldız (2023, 2026). Possible student reading: Teo and Sethuraman (1998).",
+          "Choice Architecture for Affirmative Action. Substitutability, path independence, capacity-filling, and the law of aggregate demand. Possible readings: Doğan, Doğan, and Yıldız (2021), Choice with Affirmative Action (2023), Çelebi and Flynn (2022).",
+          "Complementarities, Near-Feasible Stability, and Classical Equilibrium Approaches. Possible readings: Nguyen and Vohra (2018), Gul, Pesendorfer, and Zhang (2024), Hylland and Zeckhauser (1979), Gale (1984).",
+          "Obviously Strategy-Proof Mechanisms and Current Research. Obvious strategy-proofness, matching, and random priority. Possible readings: Li (2017), Ashlagi and Gonczarowski (2018), Pycia and Troyan (2026)."
+        ],
+        "textbooks": [
+          "Required - Textbook: Two-Sided Matching: A Study in Game-Theoretic Modeling and Analysis, Alvin E. Roth and Marilda A. O. Sotomayor, 1990, Cambridge University Press",
+          "Required - Textbook: Algorithmics of Matching Under Preferences, David F. Manlove, 2013, World Scientific",
+          "Required - Reading: Assigned journal articles and working papers listed in the weekly syllabus"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-14T21:29:48.732Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 564": {
+    "sections": {"1":"9c71424c86"},
+    "variants": {
+      "9c71424c86": {
+        "coordinator": "Hüseyin Çağrı Sağlam",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Research Proposal","count":1,"weight":40},
+          {"type":"Homework","label":"Assignments, quizzes and presentations","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"Final examination","count":1,"weight":50}
+        ],
+        "fzText": "FZ Grade: To be admitted to the final exam, a student must present the research proposal. Students not satisfying this criteria will not be admitted to the final exam and receive an FZ grade from the course. | FX Grade: Only the students who do not take the final exam will be given FX grades.",
+        "weekly": [
+          "Introduction and course description This course will cover selected topics at the frontier of research focusing on control theory, differential games, and complementarity and supermodularity in economic theory. The prerequisites are the macro courses as well as some familiarity with continuous-time and discrete-time dynamic optimization. Because of this, the students are encouraged to look at these references: Stokey, N. and R. E. Lucas, Jr. (1989), ”Recursive methods in Economic Dynamics”, Harvard University Press. Beavis B. and I. Dobbs (1990), ”Optimization and Stability Theory for Economic Analysis”, Cambridge University Press. Gandolfo, G. (1995), ”Economic Dynamics”, 3rd. ed., Springer-Verlag, Berlin.",
+          "Part I - Control Theory and Dynamic Games The main references for the first part of the course are: Dockner, E. J., Van Long, N., Sorger, G. and S. Jørgensen (2000), ”Differential Games in Economics and Management Science”, Cambridge University Press. Basar, T. and G.J. Olsder (1999), ”Dynamic Noncooperative Game Theory”, SIAM, Academic Press, 2nd edition. [1]. Introduction: Basic concepts of game theory (a) Axioms of game theory (b) Game theoretic models (c) Dynamic games",
+          "[2]. Control theoretic methods (a) The Hamilton-Jacobi-Bellman equation (b) Pontryagin’s maximum principle (c) Information, commitment, and strategies (d) Infinite time horizon (e) Conditions for non-smooth problems",
+          "[3]. Markovian equilibria with simultaneous play (a) The Nash equilibrium (b) Equilibrium conditions (c) Time consistency and subgame perfectness",
+          "[4]. Differential games with hierarchical play (a) Cournot and Stackelberg equilibria in one-shot games (i) The one-shot Cournot duopoly game (ii) The one-shot Stackelberg duopoly game (iii) Introduction to time inconsistency of Stackelberg equilibria (b) Open-loop Stackelberg equilibria (c) Non-degenerateMarkovian Stackelberg equilibria",
+          "[5]. Differential games with special structures (a) Linear quadratic games (b) Linear state games (c) Exponential games",
+          "[6]. Stochastic differential games (a) Piecewise deterministic games (i) A piecewise deterministic control model (ii) Stationary Markovian Nash equilibria (iii) Piecewise open-loopNash equilibria (b) Differential games with white noise (i) A control problem with white noise (ii) Markovian Nash equilibria",
+          "[7]. Capital accumulation games (a) The structure of capital accumulation games (b) Qualitative properties of equilibrium strategies (c) Stability properties of equilibria (d) Games without adjustment costs (e) Knowledge as a public good",
+          "[8]. Differential games in resources and environmental economics (a) Non-renewable resources (i) The cooperative case (ii) The non-cooperative case (b) Non-renewable resources: some variations (i) The doomsday problem (ii) Stock-dependent utility (c) Renewable resources (i) A fishery model (ii) A fishery model with capacity constraints",
+          "Recap: Part I",
+          "Part II - Complementarity and Supermodularity in Economic Theory The main references for the second part of the course are: Cooper W. R. (1999), ”Coordination Games”, Cambridge University Press Topkis (1998), ”Supermodularity and Complementarity”, Princeton University Press [1]. Pareto-Edgeworth Complementarity (a) Individual decision problems (b) Cardinal complementarity (c) The need of ordinal complementarity",
+          "[2]. Sensitivity solutions of optimal solutions (a) Monotone comparative statics on the real line (b) Monotone comparative statics on the plane (c) Complementarity on posets which are not the product of chains (d) Monotone comparative statics on lattices",
+          "[3]. Supermodular and Quasisupermodular Games (a) The best reply of a quasisupermodular game (b) Tarski-Zhou fixed point theorem (c) The structure of the Nash set (d) Extensions and applications",
+          "Recap: Part II"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Recursive methods in Economic Dynamics, Stokey, N. and R. E. Lucas, Jr., 1989, Harvard University Press",
+          "Recommended - Textbook: Optimization and Stability Theory for Economic Analysis, Beavis B. and I. Dobbs, 1990, Cambridge University Press",
+          "Recommended - Textbook: Economic Dynamics, Gandolfo, G., 1995, Springer-Verlag, Berlin",
+          "Required - Textbook: Differential Games in Economics and Management Science, Dockner, E. J., Van Long, N., Sorger, G. and S. Jørgensen, 2000, Cambridge University Press",
+          "Required - Textbook: Dynamic Noncooperative Game Theory, Basar, T. and G.J. Olsder, 1999, SIAM, Academic Press, 2nd edition",
+          "Required - Textbook: Coordination Games, Cooper W. R., 1999, Cambridge University Press",
+          "Required - Textbook: Supermodularity and Complementarity, Topkis, 1998, Princeton University Press"
+        ],
+        "outcomes": [
+          "Having a thorough understanding of fundamental and cutting edge methods in open economy macroeconomics.",
+          "Having a thorough understanding of the current state of the literature in open economy macroeconomics.",
+          "Having thorough understanding of current developments in the macroeconomy, especially in international finance."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 563",
+        "fetchedAt": "2026-12-14T21:29:49.135Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}
