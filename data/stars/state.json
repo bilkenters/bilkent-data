@@ -6216,25 +6216,25 @@
   "lastRun": {
     "live": {
       "tier": "live",
-      "at": "2026-12-14T23:52:31.000Z",
-      "requests": 224,
-      "statuses": {"200":224},
-      "durationMs": 90588,
+      "at": "2026-12-15T17:32:47.894Z",
+      "requests": 112,
+      "statuses": {"200":112},
+      "durationMs": 45282,
       "halted": null,
       "coverage": {
         "departments": 57,
         "departmentsOk": 57,
         "departmentsWithOfferings": 45,
-        "scheduleFetched": 162,
+        "scheduleFetched": 50,
         "schedulePending": 0,
         "scheduleMismatch": 0,
         "semester": "20262",
-        "sections": 1550,
-        "withSchedule": 1033,
-        "withKinds": 1033,
-        "withSpare": 777,
-        "courses": 893,
-        "coursesWithGpa": 732
+        "sections": 1607,
+        "withSchedule": 1075,
+        "withKinds": 1075,
+        "withSpare": 812,
+        "courses": 928,
+        "coursesWithGpa": 756
       }
     },
     "course": {

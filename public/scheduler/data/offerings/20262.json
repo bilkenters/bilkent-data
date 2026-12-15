@@ -4086,9 +4086,9 @@
           "instructors": [
             {"id":"13352","name":"Sinem Sav"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
-          "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.43,
@@ -4242,9 +4242,9 @@
           "instructors": [
             {"id":"13352","name":"Sinem Sav"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.81,
@@ -4629,9 +4629,9 @@
           "instructors": [
             {"id":"13352","name":"Sinem Sav"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.63,
@@ -4702,9 +4702,9 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Sinem Sav, Doruk Öner",
+          "instructor": "Ercüment Çiçek, Doruk Öner",
           "instructors": [
-            {"id":"13352","name":"Sinem Sav"},
+            {"id":"10875","name":"Ercüment Çiçek"},
             {"id":"13741","name":"Doruk Öner"}
           ],
           "schedule": {"49":"N/A","56":"N/A"},
@@ -4740,9 +4740,9 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Sinem Sav, Doruk Öner",
+          "instructor": "Ercüment Çiçek, Doruk Öner",
           "instructors": [
-            {"id":"13352","name":"Sinem Sav"},
+            {"id":"10875","name":"Ercüment Çiçek"},
             {"id":"13741","name":"Doruk Öner"}
           ],
           "schedule": {"49":"N/A","56":"N/A"},
@@ -5040,6 +5040,33 @@
           "instructors": [],
           "schedule": {},
           "quota": {"assigned":31,"total":31,"available":31},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "CTIS 255": {
+      "name": "Frontend Web Technologies",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.35,
+      "letterGrade": "B-",
+      "gpaSampleSize": 687,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6540,6 +6567,28 @@
         }
       }
     },
+    "ECON 440": {
+      "name": "Topics in Game Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.42,
+      "letterGrade": "B-",
+      "gpaSampleSize": 65,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":50,"total":50,"available":50},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "ECON 444": {
       "name": "Bargaining Theory and Experiments",
       "credits": 3,
@@ -6708,7 +6757,9 @@
           "instructors": [
             {"id":"12496","name":"Arda Gitmez"}
           ],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6757,7 +6808,9 @@
           "instructors": [
             {"id":"14371","name":"Shaheen Naseer"}
           ],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","36":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","36":"DR","51":"DY","58":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6777,7 +6830,8 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"43":"N/A"},
+          "kinds": {"43":"DR"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -6796,9 +6850,7 @@
             {"id":"10155","name":"Kemal Yıldız"},
             {"id":"14069","name":"Changwoo Park"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "schedule": {},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -7881,8 +7933,8 @@
           "instructors": [
             {"id":"11078","name":"Mehmet Alper Kutay"}
           ],
-          "schedule": {"14":"N/A","21":"N/A"},
-          "kinds": {"14":"DY","21":"DY"},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A","65":"N/A","72":"N/A"},
+          "kinds": {"14":"DY","21":"DY","51":"LL","58":"LL","65":"LL","72":"LL"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.47,
@@ -9918,6 +9970,85 @@
           "schedule": {"4":"EB-201","11":"EB-201"},
           "kinds": {"4":"DY","11":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "GE 400": {
+      "name": "Transdisciplinary Senior Project",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 3.76,
+      "letterGrade": "A",
+      "gpaSampleSize": 1588,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Bölükbaşı, Bengü Cilalı",
+          "instructors": [
+            {"id":"8580","name":"Tolga Bölükbaşı"},
+            {"id":"13335","name":"Bengü Cilalı"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","49":"N/A","50":"N/A","56":"N/A","57":"N/A"},
+          "kinds": {"18":"DY","25":"DY","49":"DR","50":"DY","56":"DR","57":"DY"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Bengü Yurtseven, Eliza Gheorghe",
+          "instructors": [
+            {"id":"4985","name":"Bengü Yurtseven"},
+            {"id":"11881","name":"Eliza Gheorghe"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","49":"N/A","50":"N/A","56":"N/A","57":"N/A"},
+          "kinds": {"18":"DY","25":"DY","49":"DR","50":"DY","56":"DR","57":"DY"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Türkan Mine Kara, Bengü Cilalı",
+          "instructors": [
+            {"id":"6786","name":"Türkan Mine Kara"},
+            {"id":"13335","name":"Bengü Cilalı"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","51":"N/A","57":"N/A","58":"N/A"},
+          "kinds": {"18":"DY","25":"DY","50":"DY","51":"DR","57":"DY","58":"DR"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Bengü Yurtseven, Meral Uğur Çınar",
+          "instructors": [
+            {"id":"4985","name":"Bengü Yurtseven"},
+            {"id":"10208","name":"Meral Uğur Çınar"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","51":"N/A","57":"N/A","58":"N/A"},
+          "kinds": {"18":"DY","25":"DY","50":"DY","51":"DR","57":"DY","58":"DR"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Katherine Halley Willcox Özsarı, Dain Yoo",
+          "instructors": [
+            {"id":"12490","name":"Katherine Halley Willcox Özsarı"},
+            {"id":"14082","name":"Dain Yoo"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","38":"N/A","45":"N/A","50":"N/A","57":"N/A"},
+          "kinds": {"18":"DY","25":"DY","38":"DR","45":"DR","50":"DY","57":"DY"},
+          "quota": {"assigned":30,"total":30,"available":30},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Türkan Mine Kara, Katherine Halley Willcox Özsarı",
+          "instructors": [
+            {"id":"6786","name":"Türkan Mine Kara"},
+            {"id":"12490","name":"Katherine Halley Willcox Özsarı"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","50":"N/A","51":"N/A","57":"N/A","58":"N/A"},
+          "kinds": {"14":"DY","21":"DY","50":"DR","51":"DY","57":"DR","58":"DY"},
+          "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -14751,6 +14882,22 @@
         }
       }
     },
+    "IR 399": {
+      "name": "Summer Training",
+      "credits": 0,
+      "ects": 6,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "IR 413": {
       "name": "Game Theory and International Politics",
       "credits": 3,
@@ -14825,6 +14972,24 @@
         }
       }
     },
+    "IR 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 66,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ekrem Taha Başer",
+          "instructors": [
+            {"id":"13787","name":"Ekrem Taha Başer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "IR 625": {
       "name": "Advanced Diplomatic History",
       "credits": 4,
@@ -14873,6 +15038,24 @@
           "instructorGpa": 3.8,
           "instructorLetterGrade": "A",
           "instructorGpaSampleSize": 29
+        }
+      }
+    },
+    "IR 690": {
+      "name": "Pre-Thesis Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ekrem Taha Başer",
+          "instructors": [
+            {"id":"13787","name":"Ekrem Taha Başer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -15034,9 +15217,7 @@
           "instructors": [
             {"id":"13040","name":"Ömer Zarplı"}
           ],
-          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
-          "spare": [2],
-          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "schedule": {},
           "quota": {"assigned":0,"total":20,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -16288,11 +16469,16 @@
           "instructorGpaSampleSize": 116
         },
         "8": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Hüseyin Güngör Şahin",
+          "instructors": [
+            {"id":"13668","name":"Hüseyin Güngör Şahin"}
+          ],
           "schedule": {},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.02,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 116
         }
       }
     },
@@ -16357,11 +16543,16 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yağmur Cevger Zorlu",
+          "instructors": [
+            {"id":"13048","name":"Yağmur Cevger Zorlu"}
+          ],
           "schedule": {},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.21,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 36
         }
       }
     },
@@ -16902,6 +17093,20 @@
           "instructorGpa": 2.72,
           "instructorLetterGrade": "B",
           "instructorGpaSampleSize": 245
+        },
+        "3": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":17,"total":17,"available":17},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":17,"total":17,"available":17},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -17511,6 +17716,785 @@
           "instructorGpa": 2.54,
           "instructorLetterGrade": "B-",
           "instructorGpaSampleSize": 515
+        }
+      }
+    },
+    "MAN 256": {
+      "name": "Introduction to Management Science",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.47,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1051,
+      "gpaSemesters": 12,
+      "sections": {
+        "1": {
+          "instructor": "Yasemin Limon",
+          "instructors": [
+            {"id":"12372","name":"Yasemin Limon"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.31,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 393
+        },
+        "2": {
+          "instructor": "Yasemin Limon",
+          "instructors": [
+            {"id":"12372","name":"Yasemin Limon"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.31,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 393
+        },
+        "3": {
+          "instructor": "Emre Berk",
+          "instructors": [
+            {"id":"3958","name":"Emre Berk"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.16,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 60
+        }
+      }
+    },
+    "MAN 262": {
+      "name": "Organizational Behavior",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.52,
+      "letterGrade": "B-",
+      "gpaSampleSize": 1070,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Zahide Karakitapoğlu Aygün",
+          "instructors": [
+            {"id":"6367","name":"Zahide Karakitapoğlu Aygün"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.55,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 647
+        },
+        "2": {
+          "instructor": "Oğuz Gençay",
+          "instructors": [
+            {"id":"14112","name":"Oğuz Gençay"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.6,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 127
+        },
+        "3": {
+          "instructor": "Oğuz Gençay",
+          "instructors": [
+            {"id":"14112","name":"Oğuz Gençay"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.6,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 127
+        }
+      }
+    },
+    "MAN 312": {
+      "name": "Managerial Accounting",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.22,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1026,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Banu Sultanoğlu",
+          "instructors": [
+            {"id":"6163","name":"Banu Sultanoğlu"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.15,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 563
+        },
+        "2": {
+          "instructor": "Banu Sultanoğlu",
+          "instructors": [
+            {"id":"6163","name":"Banu Sultanoğlu"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.15,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 563
+        },
+        "3": {
+          "instructor": "Banu Sultanoğlu",
+          "instructors": [
+            {"id":"6163","name":"Banu Sultanoğlu"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.15,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 563
+        }
+      }
+    },
+    "MAN 321": {
+      "name": "Corporate Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.25,
+      "letterGrade": "C+",
+      "gpaSampleSize": 1450,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Zeynep Önder",
+          "instructors": [
+            {"id":"3677","name":"Zeynep Önder"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.13,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 493
+        },
+        "2": {
+          "instructor": "Zeynep Önder",
+          "instructors": [
+            {"id":"3677","name":"Zeynep Önder"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.13,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 493
+        },
+        "3": {
+          "instructor": "Ahmet Şensoy",
+          "instructors": [
+            {"id":"11484","name":"Ahmet Şensoy"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.38,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 491
+        }
+      }
+    },
+    "MAN 333": {
+      "name": "Marketing Principles",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.66,
+      "letterGrade": "B-",
+      "gpaSampleSize": 534,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 335": {
+      "name": "Fundamentals of Marketing",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.64,
+      "letterGrade": "B-",
+      "gpaSampleSize": 823,
+      "gpaSemesters": 14,
+      "sections": {
+        "1": {
+          "instructor": "Onur Osmanoğlu",
+          "instructors": [
+            {"id":"13372","name":"Onur Osmanoğlu"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.59,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 40
+        },
+        "2": {
+          "instructor": "Hanife Armut",
+          "instructors": [
+            {"id":"14132","name":"Hanife Armut"}
+          ],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.49,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 74
+        }
+      }
+    },
+    "MAN 341": {
+      "name": "Production Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.5,
+      "letterGrade": "B-",
+      "gpaSampleSize": 964,
+      "gpaSemesters": 12,
+      "sections": {
+        "1": {
+          "instructor": "Feray Tunçalp",
+          "instructors": [
+            {"id":"13791","name":"Feray Tunçalp"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.69,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 238
+        },
+        "2": {
+          "instructor": "Emre Berk",
+          "instructors": [
+            {"id":"3958","name":"Emre Berk"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.24,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 306
+        }
+      }
+    },
+    "MAN 361": {
+      "name": "Organization Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.49,
+      "letterGrade": "B-",
+      "gpaSampleSize": 879,
+      "gpaSemesters": 11,
+      "sections": {
+        "1": {
+          "instructor": "Rasim Serdar Kurdoğlu",
+          "instructors": [
+            {"id":"12034","name":"Rasim Serdar Kurdoğlu"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 452
+        }
+      }
+    },
+    "MAN 364": {
+      "name": "Digital Innovation",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.96,
+      "letterGrade": "B",
+      "gpaSampleSize": 7,
+      "gpaSemesters": 1,
+      "sections": {
+        "1": {
+          "instructor": "Kutay Yurtsever",
+          "instructors": [
+            {"id":"14295","name":"Kutay Yurtsever"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 399": {
+      "name": "Summer Practice",
+      "credits": 0,
+      "ects": 7.5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":11,"total":11,"available":11},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 403": {
+      "name": "International Business",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.53,
+      "letterGrade": "B-",
+      "gpaSampleSize": 848,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Betül Altunsu",
+          "instructors": [
+            {"id":"14130","name":"Betül Altunsu"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 183
+        },
+        "2": {
+          "instructor": "Betül Altunsu",
+          "instructors": [
+            {"id":"14130","name":"Betül Altunsu"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 183
+        }
+      }
+    },
+    "MAN 406": {
+      "name": "Business Strategy",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.3,
+      "letterGrade": "C+",
+      "gpaSampleSize": 820,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 409": {
+      "name": "Sustainability and Social Impact in Business",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.79,
+      "letterGrade": "B",
+      "gpaSampleSize": 361,
+      "gpaSemesters": 6,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 421": {
+      "name": "Capital Markets and Institutions",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.92,
+      "letterGrade": "B",
+      "gpaSampleSize": 277,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ayşe Başak Tanyeri Günsür",
+          "instructors": [
+            {"id":"7907","name":"Ayşe Başak Tanyeri Günsür"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.92,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 277
+        }
+      }
+    },
+    "MAN 422": {
+      "name": "International Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.76,
+      "letterGrade": "B",
+      "gpaSampleSize": 250,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Süheyla Özyıldırım",
+          "instructors": [
+            {"id":"622","name":"Süheyla Özyıldırım"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.76,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 250
+        }
+      }
+    },
+    "MAN 424": {
+      "name": "Risk Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.62,
+      "letterGrade": "B-",
+      "gpaSampleSize": 232,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Ahmet Şensoy",
+          "instructors": [
+            {"id":"11484","name":"Ahmet Şensoy"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 232
+        }
+      }
+    },
+    "MAN 427": {
+      "name": "Behavioral Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.61,
+      "letterGrade": "B-",
+      "gpaSampleSize": 99,
+      "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Özgür Kıbrıs",
+          "instructors": [
+            {"id":"13980","name":"Özgür Kıbrıs"}
+          ],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.61,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 99
+        }
+      }
+    },
+    "MAN 431": {
+      "name": "Marketing Research",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.77,
+      "letterGrade": "B",
+      "gpaSampleSize": 113,
+      "gpaSemesters": 3,
+      "sections": {
+        "1": {
+          "instructor": "Hanife Armut",
+          "instructors": [
+            {"id":"14132","name":"Hanife Armut"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 432": {
+      "name": "Consumer Behavior",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.97,
+      "letterGrade": "B",
+      "gpaSampleSize": 384,
+      "gpaSemesters": 7,
+      "sections": {
+        "1": {
+          "instructor": "Saurabh Pandharinath Shinde",
+          "instructors": [
+            {"id":"13407","name":"Saurabh Pandharinath Shinde"}
+          ],
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.99,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 344
+        }
+      }
+    },
+    "MAN 434": {
+      "name": "Integrated Marketing Communications",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 2.56,
+      "letterGrade": "B-",
+      "gpaSampleSize": 252,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Onur Osmanoğlu",
+          "instructors": [
+            {"id":"13372","name":"Onur Osmanoğlu"}
+          ],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 252
+        }
+      }
+    },
+    "MAN 440": {
+      "name": "Revenue Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Feray Tunçalp",
+          "instructors": [
+            {"id":"13791","name":"Feray Tunçalp"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 444": {
+      "name": "Special Topics in Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "averageGpa": 3.02,
+      "letterGrade": "B+",
+      "gpaSampleSize": 160,
+      "gpaSemesters": 4,
+      "sections": {
+        "1": {
+          "instructor": "Oğuzhan Özbaş",
+          "instructors": [
+            {"id":"13770","name":"Oğuzhan Özbaş"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.02,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 160
+        }
+      }
+    },
+    "MAN 449": {
+      "name": "Brand Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Saurabh Pandharinath Shinde",
+          "instructors": [
+            {"id":"13407","name":"Saurabh Pandharinath Shinde"}
+          ],
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 495": {
+      "name": "Business Capstone Project",
+      "credits": 4,
+      "ects": 6.5,
+      "lectureHours": 4,
+      "labHours": 0,
+      "averageGpa": 3.54,
+      "letterGrade": "A-",
+      "gpaSampleSize": 774,
+      "gpaSemesters": 10,
+      "sections": {
+        "1": {
+          "instructor": "Gözde Esen",
+          "instructors": [
+            {"id":"13377","name":"Gözde Esen"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Tuğçe Özgen Genç",
+          "instructors": [
+            {"id":"14300","name":"Tuğçe Özgen Genç"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Ayşe Başak Tanyeri Günsür",
+          "instructors": [
+            {"id":"7907","name":"Ayşe Başak Tanyeri Günsür"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":45,"total":45,"available":45},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.68,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 37
         }
       }
     },
@@ -23713,7 +24697,7 @@
           "schedule": {"0":"N/A","4":"N/A","7":"N/A","11":"N/A","14":"N/A","21":"N/A","36":"N/A","43":"N/A"},
           "spare": [0,4],
           "kinds": {"0":"LL","4":"DY","7":"LL","11":"DY","14":"LL","21":"LL","36":"DY","43":"DY"},
-          "quota": {"assigned":16,"total":16,"available":16},
+          "quota": {"assigned":14,"total":14,"available":14},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -24238,9 +25222,9 @@
           "instructors": [
             {"id":"13439","name":"Şeref Anıl Kahvecioğlu"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":0,"total":55,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -24262,6 +25246,24 @@
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":0,"total":55,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 399": {
+      "name": "Summer Training",
+      "credits": 0,
+      "ects": 6,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "İlker Aytürk",
+          "instructors": [
+            {"id":"6396","name":"İlker Aytürk"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -24426,7 +25428,9 @@
           "instructors": [
             {"id":"8581","name":"Ioannis Grigoriadis"}
           ],
-          "schedule": {},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":0,"total":55,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.69,
@@ -24451,6 +25455,42 @@
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":0,"total":5,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 551": {
+      "name": "Pre-Thesis Seminar I",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Kerem Yıldırım",
+          "instructors": [
+            {"id":"13435","name":"Kerem Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 66,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Kerem Yıldırım",
+          "instructors": [
+            {"id":"13435","name":"Kerem Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -24529,6 +25569,42 @@
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":0,"total":5,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 651": {
+      "name": "Pre-Thesis Seminar I",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Kerem Yıldırım",
+          "instructors": [
+            {"id":"13435","name":"Kerem Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 194,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Kerem Yıldırım",
+          "instructors": [
+            {"id":"13435","name":"Kerem Yıldırım"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -24650,7 +25726,7 @@
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
-          "quota": {"assigned":0,"total":0,"available":0},
+          "quota": {"assigned":0,"total":20,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -25859,9 +26935,9 @@
           "instructors": [
             {"id":"12863","name":"Caner Hazar"}
           ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.42,
@@ -27434,7 +28510,7 @@
       }
     },
     "TRIN 474": {
-      "name": "Interpreting for Public Services",
+      "name": "Community Interpreting II",
       "credits": 3,
       "ects": 5,
       "lectureHours": 3,
