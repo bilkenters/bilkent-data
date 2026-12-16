@@ -1679,7 +1679,8 @@
           "instructors": [
             {"id":"8911","name":"Alipaşa Ayas"}
           ],
-          "schedule": {},
+          "schedule": {"57":"N/A","64":"N/A","71":"N/A"},
+          "kinds": {"57":"DY","64":"DY","71":"DY"},
           "quota": {"assigned":8,"total":8,"available":8},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.47,
@@ -1720,7 +1721,8 @@
           "instructors": [
             {"id":"14104","name":"Elanur Yılmaz Na"}
           ],
-          "schedule": {},
+          "schedule": {"59":"N/A","66":"N/A","73":"N/A"},
+          "kinds": {"59":"DY","66":"DY","73":"DY"},
           "quota": {"assigned":8,"total":8,"available":8},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -1758,7 +1760,8 @@
           "instructors": [
             {"id":"14114","name":"Sezai Kocabaş"}
           ],
-          "schedule": {},
+          "schedule": {"58":"N/A","65":"N/A","72":"N/A"},
+          "kinds": {"58":"DY","65":"DY","72":"DY"},
           "quota": {"assigned":8,"total":8,"available":8},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -1780,7 +1783,8 @@
           "instructors": [
             {"id":"6266","name":"Armağan Ateşkan"}
           ],
-          "schedule": {},
+          "schedule": {"56":"N/A","63":"N/A","70":"N/A"},
+          "kinds": {"56":"DY","63":"DY","70":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.69,
@@ -7427,13 +7431,18 @@
       "gpaSemesters": 11,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Vakur Ertürk",
+          "instructors": [
+            {"id":"5843","name":"Vakur Ertürk"}
+          ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.18,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 803
         },
         "2": {
           "instructor": "Staff",
@@ -7763,18 +7772,13 @@
       "gpaSemesters": 3,
       "sections": {
         "1": {
-          "instructor": "Vakur Ertürk",
-          "instructors": [
-            {"id":"5843","name":"Vakur Ertürk"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":35,"total":35,"available":35},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.98,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 26
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -8198,10 +8202,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Vakur Ertürk",
-          "instructors": [
-            {"id":"5843","name":"Vakur Ertürk"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
@@ -14972,6 +14974,24 @@
         }
       }
     },
+    "IR 509": {
+      "name": "Pre-thesis Seminar",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ekrem Taha Başer",
+          "instructors": [
+            {"id":"13787","name":"Ekrem Taha Başer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "IR 599": {
       "name": "Master's Thesis",
       "credits": 0,
@@ -15030,9 +15050,9 @@
           "instructors": [
             {"id":"10861","name":"Seçkin Köstem"}
           ],
-          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
-          "spare": [16],
-          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":0,"total":20,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.8,
@@ -15045,6 +15065,24 @@
       "name": "Pre-Thesis Seminar",
       "credits": 0,
       "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ekrem Taha Başer",
+          "instructors": [
+            {"id":"13787","name":"Ekrem Taha Başer"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "IR 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 172.5,
       "lectureHours": 0,
       "labHours": 0,
       "sections": {
@@ -15157,6 +15195,24 @@
         }
       }
     },
+    "IR 4137": {
+      "name": "Policy Studio: Al, Diplomacy & Decision-Making",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":0,"total":20,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "IR 5012": {
       "name": "Gender in Global Politics",
       "credits": 3,
@@ -15217,7 +15273,9 @@
           "instructors": [
             {"id":"13040","name":"Ömer Zarplı"}
           ],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":0,"total":20,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -15826,6 +15884,22 @@
         }
       }
     },
+    "LAW 310": {
+      "name": "Legal Design (in Turkish)",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "LAW 313": {
       "name": "Business Law (in Turkish)",
       "credits": 3,
@@ -16189,6 +16263,22 @@
       "letterGrade": "B+",
       "gpaSampleSize": 85,
       "gpaSemesters": 2,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "LAW 479": {
+      "name": "Climate Law",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
       "sections": {
         "1": {
           "instructor": "Staff",
@@ -17209,10 +17299,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Mahmut Kalkan",
-          "instructors": [
-            {"id":"14325","name":"Mahmut Kalkan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -17231,10 +17319,8 @@
       "gpaSemesters": 1,
       "sections": {
         "1": {
-          "instructor": "Mahmut Kalkan",
-          "instructors": [
-            {"id":"14325","name":"Mahmut Kalkan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -27030,7 +27116,8 @@
           "instructors": [
             {"id":"14468","name":"Ufuk Balaman"}
           ],
-          "schedule": {},
+          "schedule": {"59":"N/A","66":"N/A","73":"N/A"},
+          "kinds": {"59":"DY","66":"DY","73":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -27048,7 +27135,8 @@
           "instructors": [
             {"id":"14402","name":"Mehmet Sak"}
           ],
-          "schedule": {},
+          "schedule": {"57":"N/A","64":"N/A","71":"N/A"},
+          "kinds": {"57":"DY","64":"DY","71":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -27066,7 +27154,8 @@
           "instructors": [
             {"id":"14315","name":"Duygu Fatma Şafak"}
           ],
-          "schedule": {},
+          "schedule": {"57":"N/A","64":"N/A","71":"N/A"},
+          "kinds": {"57":"DY","64":"DY","71":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -27084,7 +27173,8 @@
           "instructors": [
             {"id":"14315","name":"Duygu Fatma Şafak"}
           ],
-          "schedule": {},
+          "schedule": {"59":"N/A","66":"N/A","73":"N/A"},
+          "kinds": {"59":"DY","66":"DY","73":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -27106,7 +27196,8 @@
           "instructors": [
             {"id":"14402","name":"Mehmet Sak"}
           ],
-          "schedule": {},
+          "schedule": {"56":"N/A","63":"N/A","70":"N/A"},
+          "kinds": {"56":"DY","63":"DY","70":"DY"},
           "quota": {"assigned":27,"total":27,"available":27},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
