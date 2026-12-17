@@ -2324,6 +2324,18 @@
     ],
     "fetchedAt": "2026-09-25T20:25:19.916Z"
   },
+  "LAW 310": {
+    "name": "Legal Design (in Turkish)",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [],
+    "fetchedAt": "2026-12-17T09:54:51.923Z"
+  },
   "LAW 313": {
     "name": "Business Law (in Turkish)",
     "description": "Introduction to law, basic concepts of civil law, rights, acquisition of rights via good faith, the principle of good faith, abuse of right, law of persons, capacity to have rights, capacity to act, the origins of obligation, the formation of contracts, validity requirements of contracts, invalidity of contracts, performance of obligations, performance modalities, legal consequences of non-performance, the concept of commercial enterprise and its legal structure, commercial affair and its legal consequences, legal consequences of being a merchant, selected topics concerning business and commercial law. (in Turkish)",
@@ -4414,6 +4426,18 @@
       ["20172","1",["11347"],20,3.41,3.41]
     ],
     "fetchedAt": "2026-09-25T20:47:52.677Z"
+  },
+  "LAW 479": {
+    "name": "Climate Law",
+    "description": null,
+    "prerequisite": "LAW 308",
+    "prerequisiteTree": {"course":"LAW 308"},
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [],
+    "fetchedAt": "2026-12-17T09:54:52.310Z"
   },
   "LAW 482": {
     "name": "European and International Migration Law (in Turkish)",
