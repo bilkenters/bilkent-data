@@ -17423,16 +17423,6 @@
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "3": {
-          "instructor": "Tuba Demirhan",
-          "instructors": [
-            {"id":"14150","name":"Tuba Demirhan"}
-          ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
-          "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -19103,6 +19093,24 @@
         }
       }
     },
+    "MAN 494": {
+      "name": "Introduction to Independent Research",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Ceren Aydoğmuş",
+          "instructors": [
+            {"id":"6107","name":"Ceren Aydoğmuş"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "MAN 495": {
       "name": "Business Capstone Project",
       "credits": 4,
@@ -20004,8 +20012,8 @@
           "instructors": [
             {"id":"7612","name":"Özgün Ünlü"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.74,
