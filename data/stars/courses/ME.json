@@ -2095,6 +2095,18 @@
     ],
     "fetchedAt": "2026-09-25T20:26:36.360Z"
   },
+  "ME 573": {
+    "name": "Flexible Robotics",
+    "description": "Design and manufacturing of flexible mechanisms. Biomechanics and bioinspiration. Kinematics and dynamics of robots and mechanisms. Mechanics and the effects of compliance on robot dynamics. Design optimization and system identification for flexible robots. Experimental validation of flexible robots.",
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [],
+    "fetchedAt": "2026-12-18T09:39:45.578Z"
+  },
   "ME 574": {
     "name": "Mobile Robots",
     "description": "The course is designed as an introductory course on mobile robotics fundamentals. Legged and wheel locomotion will be covered during the lectures with an emphasis on mobile robot kinematics. Kinematic models, mobile robot maneuverability, holonomicity, and motion control of mobile robots will be discussed in detail. Perception in mobile robots will be covered while introducing different sensors and their uses and issues such as sensor uncertainty. Localization of mobile robots will be discussed with a focus on probabilistic techniques. Path planning and obstacle avoidance strategies will be covered.",
