@@ -411,7 +411,7 @@
       }
     },
     "AMER 358": {
-      "name": "American Intellectual History II",
+      "name": "American Cultural and Intellectual History II",
       "credits": 3,
       "ects": 5,
       "lectureHours": 3,
@@ -6743,9 +6743,9 @@
           "instructors": [
             {"id":"3998","name":"Tarık Kara"}
           ],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
-          "spare": [18],
-          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -7014,8 +7014,8 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"43":"N/A"},
-          "kinds": {"43":"DR"},
+          "schedule": {"15":"N/A","22":"N/A","38":"N/A","43":"N/A","45":"N/A"},
+          "kinds": {"15":"DY","22":"DY","38":"DY","43":"DR","45":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -7034,7 +7034,8 @@
             {"id":"10155","name":"Kemal Yıldız"},
             {"id":"14069","name":"Changwoo Park"}
           ],
-          "schedule": {},
+          "schedule": {"1":"N/A","8":"N/A","52":"N/A","59":"N/A"},
+          "kinds": {"1":"DY","8":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -16288,8 +16289,10 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Abdurrahman Kayıklık",
+          "instructors": [
+            {"id":"14125","name":"Abdurrahman Kayıklık"}
+          ],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
@@ -16297,13 +16300,18 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Çağlar Manavgat",
+          "instructors": [
+            {"id":"7063","name":"Çağlar Manavgat"}
+          ],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.07,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 291
         }
       }
     },
@@ -16716,11 +16724,18 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Çağlar Manavgat",
+          "instructors": [
+            {"id":"7063","name":"Çağlar Manavgat"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.65,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 67
         }
       }
     },
@@ -16783,7 +16798,9 @@
           "instructors": [
             {"id":"14125","name":"Abdurrahman Kayıklık"}
           ],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -16870,7 +16887,9 @@
           "instructors": [
             {"id":"13942","name":"Çağrı Gürkanlı"}
           ],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -19127,6 +19146,26 @@
         }
       }
     },
+    "MAN 520": {
+      "name": "General Equilibrium and Contract Theory",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Süheyla Özyıldırım, Oğuzhan Özbaş",
+          "instructors": [
+            {"id":"622","name":"Süheyla Özyıldırım"},
+            {"id":"13770","name":"Oğuzhan Özbaş"}
+          ],
+          "schedule": {"50":"N/A","57":"N/A","64":"N/A"},
+          "kinds": {"50":"DY","57":"DY","64":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "MAN 525": {
       "name": "Financial Economics",
       "credits": 3,
@@ -19145,6 +19184,26 @@
           ],
           "schedule": {"49":"N/A","56":"N/A","63":"N/A"},
           "kinds": {"49":"DY","56":"DY","63":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "MAN 542": {
+      "name": "Advanced Topics in Operations Management",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Fehmi Tanrısever, Sichen Guo",
+          "instructors": [
+            {"id":"10175","name":"Fehmi Tanrısever"},
+            {"id":"14450","name":"Sichen Guo"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A"},
+          "kinds": {"38":"DY","45":"DY","52":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -19409,12 +19468,17 @@
           "instructorGpaSampleSize": 1017
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Konstantinos Maronikolakis",
+          "instructors": [
+            {"id":"13730","name":"Konstantinos Maronikolakis"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.15,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 189
         },
         "3": {
           "instructor": "Staff",
@@ -19544,17 +19608,12 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "14": {
-          "instructor": "Konstantinos Maronikolakis",
-          "instructors": [
-            {"id":"13730","name":"Konstantinos Maronikolakis"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.15,
-          "instructorLetterGrade": "C+",
-          "instructorGpaSampleSize": 189
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -21049,7 +21108,8 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"73":"N/A","80":"N/A","87":"N/A"},
+          "kinds": {"73":"DY","80":"DY","87":"DY"},
           "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
