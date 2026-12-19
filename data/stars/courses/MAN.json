@@ -4297,6 +4297,26 @@
     ],
     "fetchedAt": "2026-09-25T20:48:46.281Z"
   },
+  "MAN 520": {
+    "name": "General Equilibrium and Contract Theory",
+    "description": null,
+    "prerequisite": "ECON 503 or MAN 557",
+    "prerequisiteTree": {
+      "or": [
+        {"course":"ECON 503"},
+        {"course":"MAN 557"}
+      ]
+    },
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [
+      ["19883","1",[],36,3.48,3.48],
+      ["19873","1",[],31,4,4]
+    ],
+    "fetchedAt": "2026-12-19T09:16:22.619Z"
+  },
   "MAN 525": {
     "name": "Financial Economics",
     "description": "This course covers the theoretical foundations of modern financial economics. The focus is on financial markets and the valuation of financial claims traded in those markets, under discrete time models. Topics analyzed include models of consumption and investment decisions under uncertainty; risk aversion; stochastic dominance; mean variance theory; equilibrium models of asset pricing (CAPM, ICAPM, APT); linear multifactor models; and incomplete markets.",
@@ -4332,6 +4352,45 @@
       ["19883","1",[],20,3.45,3.45]
     ],
     "fetchedAt": "2026-09-25T20:48:46.687Z"
+  },
+  "MAN 542": {
+    "name": "Advanced Topics in Operations Management",
+    "description": "Principles and decision analysis related to the effective utilization of the factors of production in manufacturing and non-manufacturing activities. The design, operation and control of production systems using mathematical, computational and other modern analytical techniques.",
+    "prerequisite": "ECON 503 or IE 500 or MAN 556",
+    "prerequisiteTree": {
+      "or": [
+        {"course":"ECON 503"},
+        {"course":"IE 500"},
+        {"course":"MAN 556"}
+      ]
+    },
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [
+      ["20052","1",["3958"],32,3.09,3.09],
+      ["20042","1",["3958"],32,3.15,3.15],
+      ["20032","1",["3958"],32,3.1,3.1],
+      ["20022","1",["404"],47,2.82,2.82],
+      ["20012","1",["3958"],47,3.13,3.13],
+      ["20002","1",["3958"],43,3.17,3.17],
+      ["19992","1",["3958"],55,3.13,3.13],
+      ["19982","1",["3958"],56,3.13,3.13],
+      ["19972","1",["404"],40,3.13,3.13],
+      ["19962","1",["3958"],31,3.04,3.04],
+      ["19952","31",["404"],24,3.03,3.03],
+      ["19942","31",["2423"],45,2.98,2.98],
+      ["19932","31",["2423"],57,3.27,3.27],
+      ["19922","1",[],43,2.77,2.77],
+      ["19912","1",[],34,2.87,2.87],
+      ["19902","1",[],40,3,3],
+      ["19892","1",[],30,3.06,3.06],
+      ["19882","1",[],38,2.52,2.52],
+      ["19872","1",[],32,3.03,3.03],
+      ["19862","1",[],5,2.84,2.84]
+    ],
+    "fetchedAt": "2026-12-19T09:16:22.812Z"
   },
   "MAN 555": {
     "name": "Probability and Statistics",

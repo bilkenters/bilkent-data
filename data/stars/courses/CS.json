@@ -4372,7 +4372,7 @@
   },
   "CS 472": {
     "name": "Computer Systems Performance Analysis",
-    "description": "Introduction to modeling and evaluation of computer systems. Introduction to queueing theory. Little's law and other operational laws. Discrete time Markov Chains. Ergodicity theory. Real-world applications of discrete time Markov Chains. Poisson process. Continuous time Markov Chains. M/M/1 queue. Server farms. Networks of queues. M/G/1 queue. Smart scheduling.",
+    "description": "Review of probability. Poisson process. Random variate generation and event-driven simulation. Tail bounds and their applications. Discrete time Markov chains. Ergodicity. Absorption and ruin probabilities. Continuous time Markov chains. Little’s law and other operational laws. Queueing models. Priority queueing. Case studies.",
     "prerequisite": "MATH 230 or MATH 250 or MATH 255",
     "prerequisiteTree": {
       "or": [
@@ -4386,7 +4386,7 @@
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
     "inCatalog": true,
     "history": [],
-    "fetchedAt": "2026-09-25T20:30:11.284Z"
+    "fetchedAt": "2026-12-19T09:16:55.597Z"
   },
   "CS 473": {
     "name": "Algorithms I",
@@ -5232,7 +5232,7 @@
   },
   "CS 504": {
     "name": "Computer Systems Performance Analysis",
-    "description": "Introduction to modeling and evaluation of computer systems. Introduction to queueing theory. Little's law and other operational laws. Discrete time Markov Chains. Ergodicity theory. Real-world applications of discrete time Markov Chains. Poisson process. Continuous time Markov Chains. M/M/1 queue. Server farms. Networks of queues. M/G/1 queue. Smart scheduling.",
+    "description": "Review of probability. Poisson process. Random variate generation and event-driven simulation. Tail bounds and their applications. Discrete time Markov chains. Ergodicity. Absorption and ruin probabilities. Continuous time Markov chains. Little’s law and other operational laws. Queueing models. Priority queueing. Case studies.",
     "prerequisite": null,
     "prerequisiteTree": null,
     "credits": 3,
@@ -5240,7 +5240,7 @@
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
     "inCatalog": true,
     "history": [],
-    "fetchedAt": "2026-09-25T20:30:17.282Z"
+    "fetchedAt": "2026-12-19T09:17:01.605Z"
   },
   "CS 513": {
     "name": "Implications of the Internet",
