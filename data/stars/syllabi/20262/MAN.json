@@ -201,6 +201,1183 @@
     },
     "fetched": ["1","3"]
   },
+  "MAN 216": {
+    "sections": {"1":"0854537747","2":"0854537747"},
+    "variants": {
+      "0854537747": {
+        "coordinator": "Tolga Demir",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":45},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "An FZ grade will be given to those students who have accumulated a percentage grade point of less than 5 out of a total of 15 on the assignments and have a midterm exam grade of less than 25 out of 100.",
+        "weekly": [
+          "Finance as a Profession, Governance and Agency Problems in Corporations",
+          "Financial Markets & Financial Institutions",
+          "Accounting and Finance",
+          "Time Value of Money",
+          "Time Value of Money (continued)",
+          "Bond Valuation",
+          "Firm (Stock) Valuation",
+          "Capital Budgeting",
+          "Capital Budgeting (continued)",
+          "Introduction to Risk and Return",
+          "Risk and Return (continued)",
+          "Introduction to Corporate Financing",
+          "Mergers and Acquisitions",
+          "International Finance"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Corporate Finance, Brealey, Richard A., Stewart C. Myers, and Alan J. Marcus, 11th Edition, 2022, McGraw-Hill"],
+        "outcomes": [
+          "Students will be able to understand investment and financing decisions that financial managers make.",
+          "Students will be able to define agency problems and specify ways to mitigate this problem in corporations.",
+          "Students will be able to explain the functions of financial markets and financial institutions and how they work.",
+          "Students will be able to apply the time value of money to calculate the value of bonds, common stocks and real investments.",
+          "Students will be able to measure and interpret different types of risk and rate of return.",
+          "Students will be able to understand capital budgeting techniques, such as net present value and internal rate of return .",
+          "Students will be able to describe ways that companies change their ownership or management.",
+          "Students will be able to understand basic concepts in international finance.",
+          "Students will be able to follow financial media in English."
+        ],
+        "ectsWorkloadTotal": 145,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:16.109Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MAN 256": {
+    "sections": {"1":"9d813565c0","2":"9d813565c0","3":"9d813565c0"},
+    "variants": {
+      "9d813565c0": {
+        "coordinator": "Yasemin Limon",
+        "assessments": [
+          {"type":"Homework","label":"Homework","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm 2","count":1,"weight":25},
+          {"type":"Lab exam","label":"In-class exercise & Participation","count":1,"weight":10},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Management Science & Modelling (Chapter 1)",
+          "Modelling, cont. (Chapter 1)",
+          "Linear Programming (LP): Graphical Solution Methods (Chapter 2)",
+          "Linear Programming (LP): Computer Solution (Chapter 2)",
+          "Using Excell Solver to solve LP problems (Chapter 2)",
+          "LP Applications (Chapter 3)",
+          "LP Applications cont. (Chapter 3)",
+          "LP Sensitivity Analysis (Chapter 4)",
+          "Mathematical Programming Models (Chapter 6)",
+          "IP, NLP, Goal Programming Models (Chapter 6)",
+          "Network models (Chapter 5)",
+          "Project Management (Chapter 7)",
+          "Simulation (Chapter 10)",
+          "Simulation cont.(Chapter 10)"
+        ],
+        "textbooks": [
+          "Required - Textbook: Managerial Decison Modeling with Spreadsheets , Render, B., Stair R. M., and Balakrishnan, N. , 2003, Prentice Hall",
+          "Recommended - Textbook: An Introduction to MANAGEMENT SCIENCE: Quantitative Approach , Anderson, Sweeney and Williams , 2001, West",
+          "Recommended - Software: Excel Solver and its Manual , ,"
+        ],
+        "outcomes": [
+          "Students will be able to identify the need for quantitative managerial decision making tools to improve decision making in a business context and apply the appropriate tools.",
+          "Students will be able to demonstrate an understanding of building blocks of quantitative managerial decision making models.",
+          "Students will be able to build quantitative managerial decision making models which allow you to get maximum values from business strategies, recognize inherent assumptions, interpret the data and evaluate arguments when the firm has a single or multiple objectives and faces various constraints .",
+          "Students will be able to solve and analyze quantitative decision making models using spreadsheets.",
+          "Students will be able to analyze the best solution with respect to changes in the parameters of the problem, and evaluate solutions.",
+          "Students will be able to produce short and long reports in English and deliver an oral presentation suited for a professional audience.",
+          "Students will be able to show an awareness of ethical and diversity related issues."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ECON 225 or MATH 227",
+        "fetchedAt": "2026-12-21T12:16:16.507Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "MAN 262": {
+    "sections": {"1":"9d0e3ab7d6","2":"9d0e3ab7d6","3":"9d0e3ab7d6"},
+    "variants": {
+      "9d0e3ab7d6": {
+        "coordinator": "Zahide Karakitapoğlu Aygün",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final exam","count":1,"weight":20},
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":20},
+          {"type":"Case study","label":"Case study team discussions","count":1,"weight":20},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "What is organizational behavior?",
+          "Diversity & ethics",
+          "Attitudes & Job satisfaction",
+          "Personality",
+          "Values",
+          "Perception & individual decision making",
+          "Midterm",
+          "Motivation-1",
+          "Motivation-2",
+          "Teams & groups-1",
+          "Teams & groups-2",
+          "Leadership",
+          "Semester wrap-up"
+        ],
+        "textbooks": ["Required - Textbook: Organizational Behavior, Robbins, S. P. & Judge, T. A., 18th Edition/Global Edition, Pearson"],
+        "outcomes": [
+          "Define organizational behavior, i.e., how people behave in organizations and what causes them to behave the way they do as well as how organizational behavior impacts organizations, and why organizational behavior determines the effectiveness of an organization.",
+          "Identify a variety of behavioral phenomena in organizations including the role of individual differences, values, attitudes, moods and emotions, perception and attribution, learning, the nature of work motivation, interpersonal relationships, group dynamics and leadership.",
+          "Apply the knowledge of organizational behavior to critically analyze real life situations, evaluating various real world situations and suggesting constructive recommendations based on your behavioral science knowledge.",
+          "Produce written reports in English and deliver an oral presentation suited for a professional audience.",
+          "Assess organizational scenarios in terms of ethical and diversity related issues.",
+          "Better function in team settings.",
+          "Students should be able to think critically.",
+          "Students should be able to show awareness of the ethical components of a business decision.",
+          "Students should be able to show awareness of and commitment to respect for others' opinions and beliefs, and equal treatment of individuals regardless of gender and other characteristics."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "PSYC 100",
+        "fetchedAt": "2026-12-21T12:16:17.707Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MAN 312": {
+    "sections": {"1":"b51ca98d64","2":"b51ca98d64","3":"b51ca98d64"},
+    "variants": {
+      "b51ca98d64": {
+        "coordinator": "Gözde Esen",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40},
+          {"type":"Homework","label":"Homeworks","count":1,"weight":15},
+          {"type":"Quiz","label":"Quizzes","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Cost terms concepts and classifications (Appendix included)",
+          "Job order costing",
+          "Job Order and Process Costing",
+          "Holiday",
+          "Cost Behavior Analysis",
+          "Cost Behavior Analysis and Use",
+          "Cost-Volume-Profit Relations",
+          "Variable Costing",
+          "Activity Based Costing and Pricing",
+          "Profit Planning",
+          "Standard costs",
+          "Flexible Budgets and Overhead Analysis",
+          "Relevant Costs for Decision Making"
+        ],
+        "textbooks": ["Required - Textbook: , , Financial and Managerial Accounting, Wild 2025, McGraw Hill ,"],
+        "outcomes": [
+          "Students will be able to differentiate the financial and managerial accounting.",
+          "Students will be able to state the work of management in an organization.",
+          "Students will be able to recognize the importance of ethical standards issued by Union of Chambers of Certified Public Accountants of Turkey and identify ethical issues within a situation in a business environment.",
+          "Students wil be able to ıdentify costs in terms of cost behaviour (variable vs fixed costs) and relevance (opportunity costs vs sunk costs).",
+          "Students will be able to distinguish between product/manufacturing (material, labor and overhead costs) and period costs",
+          "Students will be able to calculate and prepare schedule of cost of goods manufactured and cost of goods sold.",
+          "Students will be able to distinguish between different costing systems. e.g. Job Order Costing, Process Costing.",
+          "Students will be able to apply decision making concepts in cost volume analysis scenarios and calculate break-even points in quantity and monetary value, margin of safety, & degree of operating leverage.",
+          "Students will be able to adopt knowledge and skills of managerial accounting though spreadsheets.",
+          "Students will be able to identify and compute the types of standard costs and interpret them for decision making purpose.",
+          "Students will be able to infer, deduce and recognize some assumptions for identifying relevant cost information at different environments and making CVP Analysis.",
+          "Students will be able to produce quality professional written document on an ethical issue of a business decision."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 213",
+        "fetchedAt": "2026-12-21T12:16:17.310Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 321": {
+    "sections": {"1":"47166d1339","2":"47166d1339","3":"47166d1339"},
+    "variants": {
+      "47166d1339": {
+        "coordinator": "Ahmet Şensoy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Midterm: Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Quiz, homeworks","label":"","count":1,"weight":15},
+          {"type":"Participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": "To have 8 out of a total of 20 on the homeworks, quizzes and participation and have an average midterm exam grade of 25 and attend 70% of classes.",
+        "weekly": [
+          "Overview and Financial Environment",
+          "Measuring Financial Performance",
+          "Measuring Financial Performance",
+          "Time Value of Money",
+          "Time Value of Money",
+          "Time Value of Money & Mid-term Exam I",
+          "Bond Valuation",
+          "Bond Valuation",
+          "Stock Valuation",
+          "Stock Valuation & Mid-term Exam II",
+          "Risk and Return",
+          "Risk and Return",
+          "Capital Budgeting",
+          "Capital Budgeting"
+        ],
+        "textbooks": ["Required - Textbook: Fundamentals of Corporate Finance , Stephen A. Ross, Randolph W. Westerfield, and Bradford D. Jordan , 2022, McGraw-Hill Irwin"],
+        "outcomes": [
+          "Students will be able to identify the goal of the corporation.",
+          "Students will be able to measure and analyze the financial performance of a firm’s management.",
+          "Students will be able to apply the time value of money in order to solve related problems and to value financial and real asset investments.",
+          "Students will be able to define and measure risk and rate of return.",
+          "Students will be able to calculate values of bonds and common stocks.",
+          "Students will be able to apply capital budgeting techniques, such as net present value and internal rate of return to evaluate projects.",
+          "Students will be able to interpret and evaluate the results of ratio analysis.",
+          "Students will be able to follow financial press in English.",
+          "Students will be able to calculate and interpret the weighted average cost of capital."
+        ],
+        "ectsWorkloadTotal": 153.25,
+        "prerequisiteText": "MAN 211 or MAN 213",
+        "fetchedAt": "2026-12-21T12:16:18.910Z"
+      }
+    },
+    "fetched": ["1","3"]
+  },
+  "MAN 333": {
+    "sections": {"1":"c97d0adb87"},
+    "variants": {
+      "c97d0adb87": {
+        "coordinator": "Tuğçe Özgen Genç",
+        "assessments": [
+          {"type":"In-class participation","label":"In-class activities","count":1,"weight":10},
+          {"type":"Project","label":"Marketing Project","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":5},
+          {"type":"Homework","label":"Mylab Assignments","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Defining Marketing and Marketing Process",
+          "Company and Marketing Strategy",
+          "Analyzing the Marketing Environment",
+          "Managing Marketing Information",
+          "Consumer Markets and Buyer Behavior",
+          "Business Markets and Business Buyer Behavior",
+          "Customer Value-Driven Marketing Strategy",
+          "Midterm",
+          "Products, Services, and Brands",
+          "Pricing",
+          "Marketing Channels",
+          "Integrated Marketing Communications Strategy",
+          "Advertising, Public Relations, Personal Selling and Sales Promotion",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Principles of Marketing , P. Kotler & G. Armstrong , 2014, Pearson"],
+        "outcomes": [
+          "Students will be able to demonstrate an understanding of the fundamental concepts and terminology used in marketing.",
+          "Students will be able to identify and apply appropriate marketing tools.",
+          "Students will be able to make marketing strategy decisions by using your critical thinking skills.",
+          "Students will be able to develop analytical reasoning in a marketing management setting, especially with respect to understanding social, political, economic and competitive environments, their inter-relationships, and their influences on marketing actions.",
+          "Students will be able to produce qualified marketing plans.",
+          "Students will be able to improve your presentation skills."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:18.506Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 335": {
+    "sections": {"1":"f92fefe302","2":"f92fefe302"},
+    "variants": {
+      "f92fefe302": {
+        "coordinator": "Hanife Armut",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":25},
+          {"type":"Project","label":"Team Project","count":1,"weight":25},
+          {"type":"In-class participation","label":"Individual or Group Work","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz","count":4,"weight":10}
+        ],
+        "fzText": "No minimum requirement for the final exam.",
+        "weekly": [
+          "Lecture 1: Defining Marketing; Overview of the course Required readings: Chapters 1",
+          "Lecture 2: Marketing Basics and Strategy Required Readings: Chapters 2",
+          "Lecture 3: Marketing Research Required Readings: Chapter 4",
+          "Lecture 4: Consumer Markets Required Readings: Chapter 5",
+          "Lecture 5: Business-Organizational Markets Required Readings: Chapter 6",
+          "Lecture 6: Marketing Strategy Required Readings: Chapter 7",
+          "Midterm",
+          "Lecture 7: Product/Service Decisions ) Required Readings: Chapter 8",
+          "Lecture 8: New Product Development Required Readings: Chapter 9",
+          "Lecture 11: Pricing Decisions Required Readings: Chapters 10 and 11; Appendix 2",
+          "Lecture 9: Distribution Decisions Required Readings: Chapter 12 and 13",
+          "Lecture 10: Promotion Decisions Required Readings: Chapters 14 and 15",
+          "Course wrap-up",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Principles of Marketing, Philip Kotler; Gary Armstrong; Sridhar Balasubramanian, 19th Edition, Pearson"],
+        "outcomes": [
+          "Students will be able to demonstrate an understanding of the fundamental concepts and terminology used in marketing.",
+          "Students will be able to identify and apply appropriate marketing tools.",
+          "Students will be able to make marketing decisions by critically thinking the information provided to them (i.e. by evaluating arguments).",
+          "Students will be able to develop their analytical reasoning and problem solving skills in a marketing management setting, especially with respect to understanding social, political, economic and competitive environments, their inter-relationships, and their influences on marketing actions, and evaluating marketing decision variables in the design of marketing strategies, and showing awareness of the ethical components of marketing decision making.",
+          "Students will be able to develop a foundation for further study in marketing and other business areas.",
+          "Students will be able to practice interpersonal communication and writing skills consistent with contemporary marketing management and business practices. More specifically, students will be able top produce quality marketing plans, and deliver a quality professional presentation of their marketing plan to the class using appropriate technology."
+        ],
+        "ectsWorkloadTotal": 144,
+        "prerequisiteText": "ECON 101 and ENG 206 and MAN 102",
+        "fetchedAt": "2026-12-21T12:16:20.106Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MAN 341": {
+    "sections": {"1":"c4ee673318","2":"c4ee673318"},
+    "variants": {
+      "c4ee673318": {
+        "coordinator": "Feray Tunçalp",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"","count":1,"weight":0}
+        ],
+        "fzText": "Attaining the minimum satisfactory score computed and announced by the instructor, and attending with active participation in at least 75% of classes.",
+        "weekly": [
+          "Introduction What is P/OM?",
+          "Productivity, Competitiveness and Strategy",
+          "Productivity, Competitiveness and Strategy",
+          "Process Selection and Capacity Planning",
+          "Location Planning",
+          "Facilities Layout",
+          "Design of Work Systems & Facilities Layout (revisited)",
+          "Learning Curves",
+          "Quality Management",
+          "Quality Assurance and Process Improvement",
+          "Quality Control",
+          "Product and Service Design",
+          "Reliability, Maintenance and Warranties",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Production/Operations Management , W. J. Stevenson , 14the Ed., McGrawHill","Required - Reading: Selected readings on reserve , ,"],
+        "outcomes": [
+          "Students should be able to identify, define and formulate operations management problems.",
+          "Students should be able to identify the available solution alternatives and/or develop novel alternatives.",
+          "Students should be able to apply mainly quantitative techniques (sometimes using spreadsheet applications) to solve some of these problems.",
+          "Students will be able to identify the strategic issues in operations management.",
+          "Students will be able to identify the issues in quality management and apply the seven tools of TQM.",
+          "Sudents will be able to identify the issues in product/service design and compare the possible alternatives for design and development.",
+          "Studenyts will be able to identify the issues in production/service system design and apply the basic analysis and solution tools in this area.",
+          "Students will be able to identify the cost issues in supply chain management and apply the basic decision models to problems in this area.",
+          "Students will be able to identify the ethical issues at hand in operations management decisions and those parties impacted.",
+          "Students will be able to identify, formulate and solve OM problems that you may encounter in their professional career.",
+          "Students will be able to enhance their key skills in time management, taking initiative and responsibility, communicating ideas especially in written form."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "ECON 225 or MAN 256",
+        "fetchedAt": "2026-12-21T12:16:20.505Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "MAN 361": {
+    "sections": {"1":"f6b7702adf"},
+    "variants": {
+      "f6b7702adf": {
+        "coordinator": "Rasim Serdar Kurdoğlu",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
+          {"type":"Term project","label":"Individual project","count":1,"weight":20},
+          {"type":"In-class participation","label":"Team discussions","count":1,"weight":10},
+          {"type":"In-class participation","label":"Active Participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "What is organization theory?",
+          "Perspectives on organizations",
+          "Strategy, organization design & effectiveness",
+          "Fundamentals of organization structure",
+          "The external environment",
+          "Interorganizational relationships",
+          "Midterm 1",
+          "Manufacturing and Service Organizations",
+          "Organization size, life cycle & decline",
+          "Organizational culture & ethical values",
+          "Innovation & change",
+          "Decision-making",
+          "AI, Management and Organization Theory",
+          "Semester wrap up and additional cases"
+        ],
+        "textbooks": ["Required - Textbook: Organization Theory & Design: An International Perspective , R. L. Daft, J. Murphy & H. Willmott, 2020/4th Edition, Cengage Learning"],
+        "outcomes": [
+          "Compare different perspectives in organization theory, and be able to apply them in analysing and solving organizational problems.",
+          "Elucidate intra-organizational processes, including politics, conflict, decision-making, innovation, and culture.",
+          "Evaluate organizational structures and strategies, and investigate the interplay between different organizational choices.",
+          "Conduct environmental and organizational analysis.",
+          "Identify stakeholders, relationships between organizations and the environments and assess the outcomes and implications of the possible relationships on one another.",
+          "Evaluate and facilitate innovation and change processes in organizations.",
+          "Assess the effects of size, life cycle, technology and information control processes on organizations.",
+          "Show awareness of the ethical components of an organizational design.",
+          "Improve oral and written communication skills."
+        ],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": "MAN 262",
+        "fetchedAt": "2026-12-21T12:16:20.911Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 364": {
+    "sections": {"1":"577810606d"},
+    "variants": {
+      "577810606d": {
+        "coordinator": "Rasim Serdar Kurdoğlu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":1,"weight":10},
+          {"type":"In-class participation","label":"Particiation","count":1,"weight":10},
+          {"type":"Project","label":"Team Project","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Digital Innovation",
+          "Digital Technologies Overview 1",
+          "Digital Technologies Overview 2 – AI focused",
+          "Digital Product, Service and Business Innovations",
+          "Customer Experience & Engagement Innovations",
+          "Digital Process & Operations Innovations",
+          "Digitally Enhancing Existing Products & Services",
+          "Digital Innovation Framework & Strategy",
+          "Organizing for Digital Innovation",
+          "Digital Innovation Process & Methodologies",
+          "Digital Innovation - Case Study 1",
+          "Digital Innovation - Case Study 2",
+          "Digital Innovation with AI PROJECT PRESENTATIONS",
+          "Leadership in Innovation & Digital Age Emerging Technologies"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Competitive Digital Innovation, Amit Basu and Steve Muylle, 2023, Springer",
+          "Recommended - Textbook: The Secrets of Big Business Innovation, Daniel Taylor, 2015, Harriman House"
+        ],
+        "outcomes": [],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "MAN 361",
+        "fetchedAt": "2026-12-21T12:16:21.306Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 399": {
+    "sections": {"1":"0f4add3a5c"},
+    "variants": {
+      "0f4add3a5c": {
+        "coordinator": "Gözde Esen",
+        "assessments": [
+          {"type":"Reports about an internship","label":"Summer internship report","count":1,"weight":70},
+          {"type":"Reports about an internship","label":"Supervisor evaluation","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Fill out the Company Description and Approval Form and get it approved",
+          "Complete the summer internship",
+          "Complete the summer internship",
+          "Complete the summer internship",
+          "Complete the summer internship",
+          "Complete the \"Student Evaluation Form\" and ensure the completion of \"Supervisor Evaluation Form\"",
+          "Write the \"Summer Practice Report\"",
+          "\"Summer Practice Report\"s assigned to faculty members for evaluation",
+          "Faculty members evaluate the \"Summer Practice Reports\"",
+          "Faculty members evaluate the \"Summer Practice Reports\"",
+          "Feedback and possible revisions are provided on \"Summer Practice Report\"s",
+          "Students revise and resubmit \"Summer Practice Report\"s based on feedback provided",
+          "Faculty members re-evaluate the revised \"Summer Practice Report\"s",
+          "Final assessment"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Observe a professional/business environment in a company/organization through working in a department that has direct relevance to business issues (e.g., procurement, production, accounting, finance, sales, marketing, human resource management, etc.)",
+          "Apply business knowledge and skills in a company/organization setting",
+          "Observe and/or utilize new tools and technologies in relation to real life business problems",
+          "Be an effective team player",
+          "Function/behave in a professional business environment",
+          "Display oral and written communication skills acceptable in a professional business context",
+          "Produce written reports suitable for a professional audience"
+        ],
+        "ectsWorkloadTotal": 224,
+        "prerequisiteText": "MAN 262 and MAN 335",
+        "fetchedAt": "2026-12-21T12:16:21.706Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 403": {
+    "sections": {"1":"996a366eee","2":"996a366eee"},
+    "variants": {
+      "996a366eee": {
+        "coordinator": "Betül Altunsu",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":32},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":28},
+          {"type":"Quiz","label":"MHC Online Qıizzes","count":1,"weight":30},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":5},
+          {"type":"In-class attendance","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to the course and Understanding Globalization",
+          "National Differences in Political, Economic & Legal Systems and Institutional Development",
+          "Differences in Culture",
+          "International Trade Theories",
+          "Government Policy and International Trade",
+          "Foreign Direct Investment",
+          "Midterm Exam Review & Midterm Exam",
+          "International Finance & Foreign Exchange Market",
+          "Strategy of International Business",
+          "Entry Strategy & Alliances",
+          "Exporting & Importing",
+          "Global Production, Outsourcing and Logistics",
+          "Global Marketing",
+          "Final Exam Review"
+        ],
+        "textbooks": ["Required - Textbook: Global Business Today, Charles W.L. Hill, 12. edition , McGraw-Hill Irwin."],
+        "outcomes": [
+          "Students will be able to understand the Pros and Cons of Globalization and Modes of Entry.",
+          "Students will be able to understand the Role of Economic, Political, and Cultural Environments in IB.",
+          "Students will be able to understand the Role of International Trade & Regional Economic Integration.",
+          "Students will be able to understand the strategies of internationalization (Multi-domestic, Global, Transnational, International).",
+          "Students will be able to understand the Role of Ethics/CSR in IB."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 335",
+        "fetchedAt": "2026-12-21T12:16:22.108Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 406": {
+    "sections": {"1":"3e27e2e547","2":"3e27e2e547"},
+    "variants": {
+      "3e27e2e547": {
+        "coordinator": "Örsan Örge",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Project","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":15},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Business strategy: Introduction, overview and key concepts",
+          "Analysis of a firm's resources, competences and strategic position",
+          "Analysis of a firm's resources, competences and strategic position (cont'd)",
+          "Strategic analysis of the external environment and stakeholders",
+          "Strategic analysis of the external environment and stakeholders (cont'd)",
+          "Business-level competitive strategy options",
+          "Business-level competitive strategy options (cont'd) | MIDTERM",
+          "Corporate-level strategy options",
+          "Corporate-level strategy options (cont'd)",
+          "Evaluating strategic effectiveness",
+          "Evaluating strategic effectiveness (cont'd)",
+          "Strategy development process",
+          "Course synopsis and team presentations",
+          "Course synopsis and team presentations"
+        ],
+        "textbooks": [
+          "Required - Textbook: Exploring Strategy: Text and Cases, Johnson, G. et. al. , 2017, Pearson",
+          "Required - Reading: Various business case studies (some to be purchased)",
+          "Required - Reading: Various business articles and book excerpts"
+        ],
+        "outcomes": [
+          "Students will be able to consider the business enterprise as a total system in a global environment.",
+          "Students will be able to analyse and evaluate the problems, opportunities, and ethical responsibilities which face the chief executive of a business firm.",
+          "Students will be able to formulate and implement various strategies.",
+          "Students will have gained experience in using the technique of case problem analysis."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 321 and MAN 335 and MAN 341",
+        "fetchedAt": "2026-12-21T12:16:22.508Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 409": {
+    "sections": {"1":"78360cad7d"},
+    "variants": {
+      "78360cad7d": {
+        "coordinator": "Rasim Serdar Kurdoğlu",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"In-class participation","label":"Attendance and Classroom Contribution","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Module Assignments","count":1,"weight":10},
+          {"type":"Project","label":"Term Project","count":1,"weight":25},
+          {"type":"Final","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "Students who fail to collect 40% from the learning activities by the last day of classes will receive an FZ grade from the course.",
+        "weekly": [
+          "Introduction",
+          "What is Sustainability and Why does it matter? Overview of top Sustainability Issues that the World is Facing? ESG Concepts",
+          "Environmental Sustainability in Business - Measuring and Reporting Carbon Footprint of Companies - European Green Deal and expected impact on Business",
+          "Supply Chain Sustainability Class Discussion on Reflection Paper Topic and beyond What is the role of the Business in the Society?",
+          "Sustainability & Business Strategy Could Business serve the base of the pyramid?: Inclusive Capitalism",
+          "Could the Shareholders drive the Sustainability Agenda? Beyond Shareholders: Stakeholder Capitalism and Social Impact",
+          "Measuring Impact Midterm",
+          "Sustainability in Turkish Business World",
+          "Case Discussion: Analyzing Sustainability in Business for a Turkish Company listed on BIST",
+          "Guest Speaker",
+          "Does Sustainability Efforts in Business yield Business Success? Overview of the Term Project",
+          "Term Project Presentations",
+          "Term Project Presentations",
+          "Term Wrap-up: Final Exam"
+        ],
+        "textbooks": ["Required - Reading: Articles and Supportive Materials"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": "MAN 211 or MAN 213",
+        "fetchedAt": "2026-12-21T12:16:22.902Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 421": {
+    "sections": {"1":"5330d3dad3"},
+    "variants": {
+      "5330d3dad3": {
+        "coordinator": "Ayşe Başak Tanyeri Günsür",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Project","label":"","count":1,"weight":20},
+          {"type":"Case study","label":"Cases and in class exercises","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Overview of the Financial System",
+          "Why are financial institutions special?",
+          "Commercial banks overview",
+          "Regulation and recent developments in Turkish commercial banking",
+          "Regulation and recent developments in Turkish commercial banking",
+          "Case Discussion",
+          "Project Presentations",
+          "Financial Markets in Turkey 1. The Historical Background of Financial Markets 2. The Structure of Capital Markets 3. Regulation in Markets",
+          "Financial Statement Analysis of Financial Institutions",
+          "Risks that financial institutions face",
+          "Interest rate risk",
+          "Managing interest rate risk",
+          "Derivative Securities and off-balance sheet risk",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Financial Markets and Institutions Management, Anthony Saunders and Marcia M. Cornett"],
+        "outcomes": [
+          "Students will be able to analyze how changing economic conditions and regulations are affecting financial institutions in the world and Turkey.",
+          "Students will be able to read and interpret financial statements of commercial banks.",
+          "Students will be able to recognize and analyze the risks that financial institutions face.",
+          "Students will be able to recognize how money markets, bond markets, stock markets and foreign exchange markets work."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 321",
+        "fetchedAt": "2026-12-21T12:16:23.306Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 422": {
+    "sections": {"1":"106f208b97"},
+    "variants": {
+      "106f208b97": {
+        "coordinator": "Süheyla Özyıldırım",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Short essay","label":"Currency Report","count":1,"weight":15},
+          {"type":"Performance","label":"Case/Artcile Discussions","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "What is \"Special About International Finance\"?",
+          "Exchange Rate Systems and Impossibility of Trinity",
+          "Balance of Payments and Exchange Rate Systems",
+          "Foreign Currency Market",
+          "Exchange Rate Determination",
+          "International Parity Conditions and Carry Trade",
+          "Review and Midterm Exam",
+          "Economic Exposure",
+          "Transaction Exposure and Financial Hedging Alternatives",
+          "Lufthansa Case, Voyages Soleil Case and Richard May's Option Case",
+          "Operational Exposure",
+          "Operational Exposure",
+          "International Capital Budgeting and Groupe Ariel Case",
+          "International Capital Budgeting and Centralia Case"
+        ],
+        "textbooks": ["Required - Textbook: International Finance , Cheol S. Eun, Bruce G. Resnick (Author) , 2015, McGraw Hill"],
+        "outcomes": [
+          "Students are expected to analyze, interpret and understand the fundamentals of forecasting foreign exchange (FX) movements.",
+          "Students are expected to define purchasing power parity (PPP) and interest rate parity (IRP).",
+          "Students are expected to analyze financial and strategic impact of FX risk on the corporations.",
+          "Students are expected to calculate transnational and economic (transactional and operational) risk exposures.",
+          "Students are expected to define the fundamentals of FX risk management.",
+          "Students are expected to identify international investment risks."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 321",
+        "fetchedAt": "2026-12-21T12:16:23.719Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 424": {
+    "sections": {"1":"d199215521"},
+    "variants": {
+      "d199215521": {
+        "coordinator": "Ahmet Şensoy",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Term project","label":"","count":1,"weight":20},
+          {"type":"Case study","label":"","count":1,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Basic Concepts in Risk Management",
+          "Futures and Forwards Trading",
+          "Forward Pricing",
+          "Volatility Estimation",
+          "Risk Management through Hedging with Futures and Forwards",
+          "Swaps",
+          "Option Trading",
+          "Review and Midterm",
+          "Spring Break",
+          "Binomial Option Pricing",
+          "Black-Scholes Option Pricing",
+          "Risk Management through Hedging with Options",
+          "Introduction to Value at Risk (VAR)",
+          "VAR Calculations with Derivatives"
+        ],
+        "textbooks": [
+          "Required - Textbook: Fundamentals of Futures and Options Markets , John C.Hull , 2005, Prentice Hull",
+          "Recommended - Textbook: An introduction to Derivatives , Don M. Chance , 1998, Dryden",
+          "Recommended - Textbook: Value at Risk : The New Benchmark for Controlling Derivative , Phillippe Jorion , 2000, Irvine Professional Publishers",
+          "Recommended - Textbook: Risk Management , Michel Crouhy,R. Mark,and D. Galai , 2000, McGraw-Hill Trade",
+          "Required - Reading: Return to RiskMetrics - the Evolution of a Standard, , Jorge Mina and, Jerry Y. Xiao , 2001, RiskMetrics Group,(Downloadable from www.riskmetrics.com)"
+        ],
+        "outcomes": [
+          "Students will develop an ability to define and understand financial derivatives like futures, forwards, options.",
+          "Students will be able to develop hedging strategies",
+          "Students will develop an ability to define and understand the concepts of speculation, hedging and arbitrage.",
+          "Students will develop an ability to understand basic investment strategies involving derivative instruments.",
+          "Students will be able to understand the composition and structure of an investment or a risk management strategy.",
+          "Students will be able to collect or find data for analysis.",
+          "Students will be able to analyse the situation using the relevant tools for the purpose.",
+          "Students will be able to suggest a hedging or investment strategy using the analysis and the solutions.",
+          "Students will develop teamwork skills such as taking responsibility within the group, working in harmony with team members, time management skills and motivation and taking initiative within the group."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 321",
+        "fetchedAt": "2026-12-21T12:16:24.108Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 427": {
+    "sections": {"1":"f9cdc302bf"},
+    "variants": {
+      "f9cdc302bf": {
+        "coordinator": "Özgür Kıbrıs",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":7,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":35},
+          {"type":"Final","label":"","count":1,"weight":45}
+        ],
+        "fzText": "Attendance to more than 60% of lectures",
+        "weekly": [
+          "Introduction",
+          "Expected Utility Theory",
+          "Asset Pricing, Market Efficiency, and Agency Problems",
+          "Prospect Theory, Framing, and Mental Accounting",
+          "Challenges to Market Efficiency",
+          "Heuristics and Biases",
+          "Midterm",
+          "Overconfidence",
+          "Emotional Foundations",
+          "Implications of Heuristics and Biases for Financial Decision-Making",
+          "Implications of Overconfidence for Financial Decision-Making",
+          "Individual Investors and the Force of Emotion",
+          "Social Forces: Selfishness or Altruism?",
+          "Social Forces at Work: The Collapse of an American Corporation"
+        ],
+        "textbooks": ["Required - Textbook: Behavioral Finance: Psychology, Decision-Making, and Markets, Ackert, L., & Deaves, R, 2010, Cengage"],
+        "outcomes": [
+          "Understand the foundations and motivations behind behavioral finance.",
+          "Identify key cognitive biases and their influence on financial decision-making.",
+          "Analyze financial market anomalies from a behavioral perspective.",
+          "Evaluate how behavioral factors impact investor portfolios and corporate financial decisions.",
+          "Apply behavioral insights to real-world cases in finance and management."
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": "MAN 321",
+        "fetchedAt": "2026-12-21T12:16:24.509Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 431": {
+    "sections": {"1":"f9a1c39d65"},
+    "variants": {
+      "f9a1c39d65": {
+        "coordinator": "Hanife Armut",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":20},
+          {"type":"Project","label":"","count":1,"weight":50},
+          {"type":"Homework","label":"","count":6,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Using research to inform managerial decisions & research ethics",
+          "What is knowledge? How do we know what we know?",
+          "What do I need to know & how to do the research – research objectives, concepts/theory, operationalization & research design",
+          "Desk research & sampling",
+          "Quantitative Research methods: The mindset, measurement, sampling",
+          "Quantitative Research methods: Surveys & questionnaire design",
+          "Quantitative Research methods: Experiments",
+          "Qualitative research methods: The mindset & sampling",
+          "Qualitative research methods: Focus groups",
+          "Qualitative research methods: In Depth-Interviews",
+          "Qualitative research methods: Projective techniques and & visual-elicitation",
+          "Qualitative research methods: Observation & ethnography",
+          "What does all the data & information mean? Analysis & Interpretation",
+          "Reporting and communicating findings & recommendations: identify the links between the findings and the problem"
+        ],
+        "textbooks": ["Required - Textbook: • Any open access basic market research (qualitative and quantitative) book","Required - Reading: • Assigned readings & videos"],
+        "outcomes": [],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "MAN 335",
+        "fetchedAt": "2026-12-21T12:16:24.910Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 432": {
+    "sections": {"1":"aa93f4b0eb"},
+    "variants": {
+      "aa93f4b0eb": {
+        "coordinator": "Saurabh Pandharinath Shinde",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":25},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":25},
+          {"type":"Project","label":"Project - Report and Presentation","count":1,"weight":30},
+          {"type":"Quiz","label":"Quiz","count":12,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction_Syllabus",
+          "Consumer Behavior and Value - Critical thinking & Perspective",
+          "Consumer Research - Consumer Learning: Perception",
+          "Consumer Learning: Memory - Consumer Motivation and Emotion",
+          "Attitudes and Attitude Change",
+          "Personality and Consumer Lifestyles - Construction of The Self",
+          "Group and Interpersonal Influence",
+          "Written Progress Report & Presentation - Culture",
+          "Consumer Culture and Globalization",
+          "Microcultures",
+          "Social Stratification",
+          "Consumer Decision Making, Value and Satisfaction",
+          "Consumer Insight & Wrap up & discussion of project related Qs",
+          "Exam _Research Project Work"
+        ],
+        "textbooks": [
+          "Required - Textbook: Consumer Behavior: Buying, Having, Being, 14th edition (Global Edition), Michael R. Solomon, 2024, Pearson",
+          "Recommended - Textbook: CB (Consumer Behavior) 7th ed. , Babin, B. and Harris, E. G.,, 2015, Cengage Learning",
+          "Recommended - Textbook: Principles of Marketing, Philip T. Kotler & Gary Armstrong, 2024, Pearson"
+        ],
+        "outcomes": [
+          "Students will be able to identify and explain the psychological and sociological theoretical underpinnings that contribute to and shape the behavior of people as consumers.",
+          "Students will be able to analyze the complexities of external and internal influences on consumers' behavior and related them to strategic implicants for marketers.",
+          "Students will be able to assess and apply the principles of consumer segmentation, positioning and targeting for effective marketing management.",
+          "Students will be able to critically and ethically evaluate market offerings and campaigns as relating to consumers.",
+          "Students will be able to investigate a consumer-related issue and develop a strategic initiative to address that issue to benefit consumers and a busines entity or a policy-making institution."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 335",
+        "fetchedAt": "2026-12-21T12:16:25.314Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 434": {
+    "sections": {"1":"eae0d5bee8"},
+    "variants": {
+      "eae0d5bee8": {
+        "coordinator": "Onur Osmanoğlu",
+        "assessments": [
+          {"type":"Term project","label":"Group project","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Quiz","label":"","count":4,"weight":10},
+          {"type":"In-class participation","label":"","count":1,"weight":10}
+        ],
+        "fzText": "No minimum requirement for the final exam",
+        "weekly": [
+          "Introduction/Course Overview & Integrated Marketing Communications",
+          "IMC Program Situation Analysis",
+          "Analyzing the Communication Process",
+          "Creative Strategy",
+          "Media Planning & Strategy",
+          "Advertising Media Selection",
+          "Direct Marketing",
+          "Digital Marketing & Social Media",
+          "Sales Promotion",
+          "Public Relations & Sponsorship",
+          "Measuring the Effectiveness of the Promotional Program",
+          "IMC Ethics / Evaluating an Integrated Marketing Program",
+          "Project Presentations",
+          "Project Presentations"
+        ],
+        "textbooks": ["Required - Textbook: Advertising and Promotion, Belch & Belch, 13, McGraw Hill"],
+        "outcomes": [
+          "Understand the consumer’s perspective including the consumer decision making process and how marketing communications influence this process.",
+          "Understand the different types of communication tools and how they are combined into an integrated communications campaign.",
+          "Analyse the key drivers for successful marketing communications programs.",
+          "Critically evaluate various media channels and identify their uses, benefits, and drawbacks.",
+          "Apply specific tools and approaches to evaluate the effectiveness of communication campaigns from the business, regulatory, social & ethical points of view.",
+          "Get familiar with the advertising industry and the structure and functions of the organizations involved.",
+          "Design an effective marketing communication campaign; learn how to write a client brief, strategy report, media planning report; and identify the strengths and weaknesses of alternative strategies.",
+          "Promote critical and analytical thinking, enhance decision-making and communication skills (vocally, visually, and written) and encourage students to get practical with their creative skills."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "MAN 335",
+        "fetchedAt": "2026-12-21T12:16:25.715Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 440": {
+    "sections": {"1":"abea0bab36"},
+    "variants": {
+      "abea0bab36": {
+        "coordinator": "Feray Tunçalp",
+        "assessments": [
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":2,"weight":30},
+          {"type":"In-class participation","label":"Learning activities","count":1,"weight":15},
+          {"type":"Homework","label":"Learning activities","count":4,"weight":15},
+          {"type":"Term project","label":"Team project","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Pricing & Revenue Management",
+          "Pricing & Revenue Management: historical background & context, definitions of PRM Basic Pricing & Revenue Management Concepts: setting prices: cost+ pricing, market based pricing, value based pricing, static vs. dynamic pricing, introduction to market segmentation",
+          "Pricing in a Segmented Market: how to segment your market: tactics for price differentiation, limits to market segmentation: cannibalization & arbitrage Pricing in a Segmented Market: market segmentation & consumer welfare, market segmentation & customer acceptance",
+          "Pricing with Capacity Constraints: how to apply price differentiation when capacity is limited: variable pricing, applications of variable pricing Pricing with Capacity Constraints: how to apply price differentiation when capacity is limited: variable pricing, applications of variable pricing",
+          "Pricing with Capacity Constraints: establishing the relationship between price and demand: the price response function, measures of price sensitivity Pricing with Capacity Constraints: establishing the relationship between price and demand: the price response function, measures of price sensitivity",
+          "Pricing with Capacity Constraints: how to set optimal prices with capacity constraints, measuring the value of capacity",
+          "Pricing with Capacity Constraints: how to set optimal prices with capacity constraints, measuring the value of capacity",
+          "MIDTERM I",
+          "Price vs. Capacity Based PRM Capacity Management with Uncertain Demand: the vocabulary of capacity management: defining booking limits, protection levels and a nested structure, how to allocate capacity between two market segments: Littlewood’s Rule",
+          "Capacity Management with Uncertain Demand: the vocabulary of capacity management: defining booking limits, protection levels and a nested structure, how to allocate capacity between two market segments: Littlewood’s Rule Capacity Management with Uncertain Demand: the vocabulary of capacity management: defining booking limits, protection levels and a nested structure, how to allocate capacity between two market segments: Littlewood’s Rule",
+          "Capacity Management with Uncertain Demand: extensions of the basic capacity management problem, relationship between the two-class model and the newsvendor problem Capacity Management with Uncertain Demand: rule of thumb methods for multi-class capacity management: EMSR-a, EMSR-b, imperfect market segmentation: buy-up models",
+          "Capacity Management with Uncertain Demand: rule of thumb methods for multi-class capacity management: EMSR-a, EMSR-b, imperfect market segmentation: buy-up models Advanced PRM: When Customers Collide - PRM Methods in a Network Structure: when does a network structure arise?, the complexity of network structures, approaches to optimally allocate capacity within a network structure",
+          "MIDTERM II",
+          "Further Topics in PRM: organizational challenges, steps for a successful PRM implementation, legal challenges of adopting PRM approaches, new directions for PRM FINAL EXAM"
+        ],
+        "textbooks": ["Recommended - Textbook: The Theory and Practice of Revenue Management, Talluri, Kalyan, van Ryzin, Garrett , 2004/1, Springer"],
+        "outcomes": [
+          "Identify pricing and revenue opportunities.",
+          "Understand the critical differences among different types of opportunities and the approaches needed to address them.",
+          "Understand key concepts including the impact of constrained capacity, opportunity costs, customer response, demand uncertainty, and market segmentation.",
+          "Be able to formulate and solve pricing and revenue optimization decisions as constrained optimization problems at the level necessary to estimate potential benefits."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "(ECON 101 and ECON 225) or (ECON 101 and MAN 256)",
+        "fetchedAt": "2026-12-21T12:16:26.110Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 444": {
+    "sections": {"1":"2bec943a5d"},
+    "variants": {
+      "2bec943a5d": {
+        "coordinator": "Oğuzhan Özbaş",
+        "assessments": [
+          {"type":"In-class participation","label":"Class participation","count":1,"weight":20},
+          {"type":"Case study","label":"Case write-ups","count":15,"weight":40},
+          {"type":"Final","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction",
+          "Module 1: Banking Basics",
+          "Module 1: Banking Basics",
+          "Module 1: Banking Basics",
+          "Module 1: Banking Basics",
+          "Module 2: The Global Financial Crisis, COVID-19 Pandemic, Government Response & Implications for Banks",
+          "Module 2: The Global Financial Crisis, COVID-19 Pandemic, Government Response & Implications for Banks",
+          "Module 2: The Global Financial Crisis, COVID-19 Pandemic, Government Response & Implications for Banks",
+          "Module 3: Fintech and Lending",
+          "Module 3: Fintech and Lending",
+          "Module 4: Fintech and Payments",
+          "Module 4: Fintech and Payments",
+          "Module 5: Insurance",
+          "Module 5: Insurance"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to explain and discuss the critical role of financial services firms, ranging from large banks to small fintech startups.",
+          "Students will be able to articulate the fundamentals of banking.",
+          "Students will be able to assess critically the unprecedented response of governments to stabilize the financial system during the Global Financial Crisis and COVID-19 Pandemic.",
+          "Students will be able to explain the use of technology and data analytics in consumer and business lending.",
+          "Students will be able to compare alternative architectures for facilitating payments to support the real economy.",
+          "Students will be able to develop knowledge and skills to navigate and shape the future of financial services."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "MAN 321",
+        "fetchedAt": "2026-12-21T12:16:26.508Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 449": {
+    "sections": {"1":"c9ec9351c4"},
+    "variants": {
+      "c9ec9351c4": {
+        "coordinator": "Saurabh Pandharinath Shinde",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 145.5,
+        "prerequisiteText": "MAN 335",
+        "fetchedAt": "2026-12-21T12:16:26.919Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 494": {
+    "sections": {"1":"254e95741b"},
+    "variants": {
+      "254e95741b": {
+        "coordinator": "Ceren Aydoğmuş",
+        "assessments": [
+          {"type":"Paper Proposal","label":"Project Proposal","count":1,"weight":10},
+          {"type":"Papers(s)/Reports","label":"Project Report","count":1,"weight":70},
+          {"type":"Oral presentation","label":"Project Presentation","count":1,"weight":20}
+        ],
+        "fzText": "As the course is research-based, no final exam is required.",
+        "weekly": [
+          "Problem Definition",
+          "Problem Definition",
+          "Literature Review",
+          "Literature Review",
+          "Project Proposal",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Independent Research Study",
+          "Final Report & Presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop an understanding of and appreciation for scholarly research",
+          "Review library and internet based resources to identify the literature",
+          "Analyze a given problem, and investigate and evaluate different solution approaches",
+          "Demonstrate and improve critical thinking abilities in business related problems",
+          "Develop the students’ writing and presentation skills including data presentations and usage of computers"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "MAN 321 and MAN 335 and MAN 341 and MAN 361",
+        "fetchedAt": "2026-12-21T12:16:27.309Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 495": {
+    "sections": {"1":"cb6f894ea4","2":"cb6f894ea4","3":"cb6f894ea4"},
+    "variants": {
+      "cb6f894ea4": {
+        "coordinator": "Gözde Esen",
+        "assessments": [
+          {"type":"Report on Field Work","label":"Problem Definition Assignment","count":1,"weight":5},
+          {"type":"Term project","label":"Problem Identification","count":1,"weight":22},
+          {"type":"Presentations","label":"Presentation #1","count":1,"weight":12},
+          {"type":"Term project","label":"Problem Solution","count":1,"weight":22},
+          {"type":"Presentations","label":"Presentation #2","count":1,"weight":12},
+          {"type":"Papers(s)/Reports","label":"Booklet","count":1,"weight":9},
+          {"type":"Poster Presentation","label":"Poster Presentation","count":1,"weight":9},
+          {"type":"Homework","label":"Team Work Assessment","count":1,"weight":4},
+          {"type":"Performance","label":"Academic Advisor Assessment","count":1,"weight":5}
+        ],
+        "fzText": "As the course structure is project-based, no final exam is applied.",
+        "weekly": [
+          "Syllabus and Course Introduction",
+          "Written and Oral Communication Requirements",
+          "Team-work",
+          "Company visits",
+          "Problem definition assignment",
+          "Report writing (Problem Analysis)",
+          "Report writing (Problem Analysis)",
+          "Report writing (Problem Analysis)",
+          "Report writing (Problem Analysis)",
+          "Team Presentations",
+          "Problem Solution",
+          "Problem Solution",
+          "Problem Solution",
+          "Presentations to the Faculty members and the company representatives"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Students will be able to develop the skill set to engage with an actual company, identify and frame a business problem, and articulate it in a contextualized fashion.",
+          "Students will be able to develop the skill set to analyze and provide a solution for the business problem and communicate the proposed solution in professional forms (report writing, presentation and poster preparation) to the business world."
+        ],
+        "ectsWorkloadTotal": 198,
+        "prerequisiteText": "MAN 321 and MAN 335 and MAN 341 and MAN 361",
+        "fetchedAt": "2026-12-21T12:16:29.307Z"
+      }
+    },
+    "fetched": ["1","2","3"]
+  },
+  "MAN 520": {
+    "sections": {"1":"f41e852132"},
+    "variants": {
+      "f41e852132": {
+        "coordinator": "Oğuzhan Özbaş",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [
+          "1.Students should be able to solve for the competitive equilibrium of an exchange economy, using the Edgeworth box and Lagrangian methods.",
+          "2.Students should be able to explain Walras' law and the first and second welfare theorems.",
+          "3.Students should be able to derive the interest rate as an equilibrium price.",
+          "4.Students should be able to compute state prices under uncertainty and relate them to risk sharing and the stochastic discount factor.",
+          "5.Students should be able to use the competitive model as a benchmark to interpret puzzles in asset and currency markets.",
+          "6.Students should be able to explain when markets fail to deliver efficient outcomes.",
+          "7.Students should be able to set up a principal-agent problem.",
+          "8.Students should be able to solve standard screening and moral-hazard models and interpret the trade-off between giving the agent rents and achieving efficiency.",
+          "9.Students should be able to find and refine equilibria of signaling games.",
+          "10.Students should be able to use the revelation principle to design mechanisms.",
+          "11.Students should be able to explain how incomplete contracts and the allocation of ownership shape incentives and decisions.",
+          "12.Students should be able to apply these tools to insurance, employment, regulation, auctions and the organization of firms."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "ECON 503 or MAN 557",
+        "fetchedAt": "2026-12-21T12:16:28.111Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MAN 525": {
     "sections": {"1":"815cedd39f"},
     "variants": {
@@ -240,6 +1417,23 @@
         "ectsWorkloadTotal": 154.25,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:07:24.873Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MAN 542": {
+    "sections": {"1":"500c7668ed"},
+    "variants": {
+      "500c7668ed": {
+        "coordinator": "Fehmi Tanrısever",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "ECON 503 or IE 500 or MAN 556",
+        "fetchedAt": "2026-12-21T12:16:28.907Z"
       }
     },
     "fetched": ["1"]

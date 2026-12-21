@@ -62,5 +62,55 @@
       }
     },
     "fetched": ["1"]
+  },
+  "GE 400": {
+    "sections": {"1":"1c63f7617d","2":"1c63f7617d","3":"1c63f7617d","4":"1c63f7617d","5":"1c63f7617d","6":"1c63f7617d"},
+    "variants": {
+      "1c63f7617d": {
+        "coordinator": "Türkan Mine Kara",
+        "assessments": [
+          {"type":"Research Prospectus Content","label":"Research Prospectus Content","count":1,"weight":5},
+          {"type":"Research Prospectus Language","label":"Research Prospectus Language","count":1,"weight":5},
+          {"type":"Research Prospectus Presentation","label":"Research Prospectus Presentation","count":1,"weight":5},
+          {"type":"Draft Report Content","label":"Draft Report Content","count":1,"weight":10},
+          {"type":"Draft Report Language","label":"Draft Report Language","count":1,"weight":10},
+          {"type":"Poster Presentation","label":"Poster Presentation","count":1,"weight":5},
+          {"type":"Final Report Content","label":"Final Report Content","count":1,"weight":20},
+          {"type":"Final Report Language","label":"Final Report Language","count":1,"weight":10},
+          {"type":"Final Report Panel Rehearsal","label":"Final Report Panel Rehearsal","count":1,"weight":5},
+          {"type":"Final Report Panel Presentation","label":"Final Report Panel Presentation","count":1,"weight":10},
+          {"type":"Individual Development","label":"Individual Development","count":1,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to GE 400, distribution of syllabi, team formation forms, suggested reading list, possible topics form, mechanics of the course and challenges with transdisciplinary collaborative research. Collecting team formation forms, lecturers may talk about their own research to give an idea about how research is done, etc.",
+          "Lecture on ''Research Design'' / Lecture on ''Quantitative Research Methods''",
+          "Lecture on ''Qualitative Methods’’ / Submission of 300-word research prospectus via Turnitin",
+          "Lectures on themes/ or content supervision meetings to give feedback on research proposals",
+          "Lectures on themes/ or content supervision meetings to give feedback of research proposals",
+          "Guest Lecture/ Documentary Movie / discussion",
+          "Guest Lecture/ Submission of literature review via Turnitin",
+          "Content supervision meetings to give feedback on literature review",
+          "Content supervision meetings to give feedback on literature review",
+          "Guest Lecture/ Documentary movie, discussion",
+          "Guest Lecture/ Submission of First Draft via Turnitin /supervision meetings to give feedback on first draft",
+          "Poster presentations / Content supervision meetings to give feedback on first draft",
+          "Panel rehearsals",
+          "Panel presentations / submission of final projects via Turnitin"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Plan the process and schedule of team projects, and execute assigned duties at the required level within deadlines.",
+          "Evaluate field-related issues in a transdisciplinary manner.",
+          "Analyze theoretical knowledge and evaluate its reflections in practice.",
+          "Communicate research results in writing and speaking.",
+          "Obtain, assess, and classify data."
+        ],
+        "ectsWorkloadTotal": 256,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:57.314Z"
+      }
+    },
+    "fetched": ["1","2","3","4","5","6"]
   }
 }

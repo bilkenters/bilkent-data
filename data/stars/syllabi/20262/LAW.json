@@ -50,7 +50,7 @@
         "fetchedAt": "2026-12-07T16:07:09.667Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","3","4"]
   },
   "LAW 105": {
     "sections": {"1":"89fd3b8637"},
@@ -153,7 +153,7 @@
         "fetchedAt": "2026-12-07T16:07:10.469Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "LAW 201": {
     "sections": {"1":"fcebe4014a"},
@@ -255,7 +255,7 @@
         "fetchedAt": "2026-12-07T16:07:11.266Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "LAW 204": {
     "sections": {"1":"977d2fd016","2":"977d2fd016","3":"977d2fd016"},
@@ -299,7 +299,7 @@
         "fetchedAt": "2026-12-07T16:07:11.667Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","3"]
   },
   "LAW 206": {
     "sections": {"1":"1a563de196","2":"1a563de196"},
@@ -393,7 +393,7 @@
         "fetchedAt": "2026-12-07T16:07:12.465Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2","3"]
   },
   "LAW 211": {
     "sections": {"1":"5cd16cce45"},
@@ -485,7 +485,7 @@
         "fetchedAt": "2026-12-07T16:07:13.263Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "LAW 306": {
     "sections": {"1":"4d86ab9883","2":"4d86ab9883"},
@@ -535,7 +535,7 @@
         "fetchedAt": "2026-12-07T16:07:13.665Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "LAW 308": {
     "sections": {"1":"363c9e652c","2":"363c9e652c"},
@@ -584,6 +584,42 @@
         "ectsWorkloadTotal": 145,
         "prerequisiteText": "LAW 307",
         "fetchedAt": "2026-12-07T16:07:14.063Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "LAW 310": {
+    "sections": {"1":"e0acd94416"},
+    "variants": {
+      "e0acd94416": {
+        "coordinator": "Pınar Çağlayan Aksoy",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation","count":1,"weight":15},
+          {"type":"Midterm:Practical (skills)","label":"Jury","count":1,"weight":25},
+          {"type":"Final:Practical(skills)","label":"Final Jury","count":1,"weight":60}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Legal Design and Legal Information Design",
+          "Design thinking and human centred design",
+          "Legal Design and Artificial Intelligence Case study: A tax administration chatbot. How can taxpayers receive more understandable, reliable and helpful answers to their questions?",
+          "Designing legal rules and procedures",
+          "Legal Design and Access to Justice Case study: How can a courthouse become easier to navigate and more accessible to individuals unfamiliar with judicial procedures?",
+          "Introduction to Practical Legal Design Tools-- basic principles of clear writing, visual communication and the organisation of information.",
+          "Legal Design Workshop I: Group Formation and Project Selection",
+          "Legal Design Workshop II: Research and Project Planning",
+          "Midterm Jury: Presentation of Proposals",
+          "Legal Design WOrkshop III: Developing Solutions",
+          "Legal Design Workshop IV: Preparing the Projects",
+          "Legal Design Workshop V: Discussion and Feedback",
+          "Legal Design Workshop VI: Fİnalising the Projects",
+          "Final Jury: Presentation of Legal Design Projects"
+        ],
+        "textbooks": [],
+        "outcomes": ["Recognizing and summarizing the basic concepts of design","Recognizing and summarizing the basic concepts of legal design","Gaining the ability to develop legal design solutions"],
+        "ectsWorkloadTotal": 147,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:58.912Z"
       }
     },
     "fetched": ["1"]
@@ -636,7 +672,7 @@
         "fetchedAt": "2026-12-07T16:07:14.472Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "LAW 315": {
     "sections": {"1":"6fde272a71"},
@@ -1373,6 +1409,52 @@
         "ectsWorkloadTotal": 153,
         "prerequisiteText": "LAW 206",
         "fetchedAt": "2026-12-07T16:07:20.870Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "LAW 479": {
+    "sections": {"1":"cb74bb5b7a"},
+    "variants": {
+      "cb74bb5b7a": {
+        "coordinator": "Abdurrahman Kayıklık",
+        "assessments": [
+          {"type":"Presentations","label":"Individual/Team Presentation","count":1,"weight":25},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":25},
+          {"type":"Final","label":"Final examination","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and Clarification: Climate Change, Sustainability and ESG",
+          "Climate Change and the Role of Law: An Overview",
+          "Climate Litigation I",
+          "Climate Litigation II",
+          "Climate Change & Corporate Law and Governance I",
+          "Climate Change & Corporate Law and Governance II",
+          "Climate Change & Corporate Law and Governance III",
+          "Climate Change & Corporate Law and Governance IV",
+          "Sustainable Finance",
+          "Greenwashing",
+          "Carbon Markets",
+          "Other Salient Issues in Climate Law I",
+          "Other Salient Issues in Climate Law II",
+          "Looking ahead"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: The Oxford Handbook of Climate Change and Private Law, Douglas A Kysar (ed.), Ernest Lim (ed.), 2026, Oxford University Press",
+          "Recommended - Textbook: İklim Hukuku, Başak Baysal et al. (ed.), 2026, On İki Levha",
+          "Recommended - Reading: Global Trends in Climate Change Litigation: 2026 Snapshot, Setzer J and Higham C, 2026, Grantham Research Institute on Climate Change and the Environment"
+        ],
+        "outcomes": [
+          "Differentiate the concepts of climate change, sustainability, and ESG and explain their interactions and tensions through a legal lens.",
+          "Identify and explain the principal private law mechanisms, including tort liability, fiduciary duties, disclosure obligations, and due diligence requirements, through which climate change and sustainability concerns are regulated and litigated.",
+          "Critically analyze leading climate litigation cases and corporate governance frameworks, assessing their doctrinal foundations, limitations, and trajectories.",
+          "Apply private law concepts to practical scenarios involving corporate climate strategy, greenwashing claims, sustainable finance instruments, and litigation risk.",
+          "Evaluate the adequacy and coherence of the current private law response to climate change and engage with emerging debates on reform and future directions."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "LAW 308",
+        "fetchedAt": "2026-12-21T12:15:59.314Z"
       }
     },
     "fetched": ["1"]

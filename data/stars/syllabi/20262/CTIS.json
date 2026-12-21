@@ -363,6 +363,47 @@
     },
     "fetched": ["1"]
   },
+  "CTIS 255": {
+    "sections": {"1":"1a0c0fa2d9","2":"1a0c0fa2d9"},
+    "variants": {
+      "1a0c0fa2d9": {
+        "coordinator": "Serkan Genç",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":25},
+          {"type":"Project","label":"Project","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final","count":1,"weight":35}
+        ],
+        "fzText": "You should not miss more than 15 lecture hours.",
+        "weekly": [
+          "HTML Part 1: Tagging, Text, Linking, Image, Video, List",
+          "HTML Part 2: Table, Web Form UI Elements",
+          "CSS Part 1: Style Types, Conflict Cases, Core Properties",
+          "CSS Part 2: Box Model and Positioning",
+          "CSS Part 3: Layout, Flexbox, Responsive Design",
+          "CSS Part 4: Use-cases",
+          "Javascript Part 1: Core Syntax ( variables, expression, logical and loop statements, function, parameter passing)",
+          "Javascript Part 2: Array Types and Functions, Predefined Objects ( Math, String, Date), Form Processing",
+          "Javascript Part 3: Object Oriented Programming",
+          "DOM API: DOM Tree, Accessing, Managing CSS and Text Content,",
+          "DOM API: HTML and Image Content, Element Attributes and Properties,",
+          "DOM API: Web Storage API, Traversing DOM, Timer and Animation",
+          "DOM API: Event Handling, Mouse Events, Event Propagation, Event Delegation",
+          "DOM API: Keyboard, and Form Events"
+        ],
+        "textbooks": [
+          "Required - Lecture Notes: Fundamentals of Web Frontend, Serkan Genç, 2026",
+          "Recommended - Textbook: Internet and World Wide Web - How to program, Deitel, Deitel, Nieto, 2011/5th Ed., Prentice Hall",
+          "Recommended - Textbook: Javascript : The Definitive Guide, David Flanagan, 2006/5th Ed., O'Reilly"
+        ],
+        "outcomes": ["Develop responsive web interfaces with HTML and CSS.","Use Javascript to create event-based interactive web interfaces.","Integrate third-party web components, libraries and plugins."],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "CTIS 151",
+        "fetchedAt": "2026-12-21T12:15:49.373Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "CTIS 256": {
     "sections": {"1":"d5beba5a51","2":"d5beba5a51","3":"d5beba5a51"},
     "variants": {
@@ -783,6 +824,56 @@
     },
     "fetched": ["1"]
   },
+  "CTIS 363": {
+    "sections": {"1":"ac3732b10f"},
+    "variants": {
+      "ac3732b10f": {
+        "coordinator": "Erkan Uçar",
+        "assessments": [
+          {"type":"Homework","label":"Homework-Assignment","count":3,"weight":15},
+          {"type":"Quiz","label":"Quiz","count":4,"weight":20},
+          {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":20},
+          {"type":"Project","label":"Project","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":25},
+          {"type":"Performance","label":"Participation and Attendance","count":1,"weight":5}
+        ],
+        "fzText": "Do not miss more than 12 hrs of lecture AND collect minimum 20/70 points before the final exam.",
+        "weekly": [
+          "Information about the course: Objective, Textbook, Grading",
+          "Introduction to IT and Computer Ethics - Why Ethics Are Important in Information Technology - Information Systems Ethics",
+          "Introduction to Ethical Theories",
+          "Ethical Theories",
+          "Objectivity and Knowledge",
+          "Codes of Ethics",
+          "Cyber Security",
+          "Malware and Cyber Crimes",
+          "Data and Privacy",
+          "Intellectual Property",
+          "Software Reliability, Risks, and Liability",
+          "Ethical Aspects of Emerging and Converging Technologies",
+          "Ethics of AI",
+          "Ethics of AI"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Ethics for the Information Age, Michael J. Quinn, 9th Edition, Pearson",
+          "Recommended - Textbook: Ethical and Social Issues in the Information Age, Joseph Migga Kizza, Seventh Edition, Springer",
+          "Recommended - Textbook: A Gift of Fire: Social, Legal, and Ethical Issues for Computing Technology, Sara Baase, 5th Edition, Prentice Hall"
+        ],
+        "outcomes": [
+          "Through a survey of computing history analyze the problems associated with information technology.",
+          "Discuss ethical dilemmas based on ethical theories.",
+          "Compare the existing professional codes of ethics.",
+          "Characterize the concepts of intellectual property.",
+          "Analyze the conflict among privacy protection mechanisms with security mechanisms.",
+          "Through an analysis of current global issues of computing and the Internet implement actions to raise awareness."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CTIS 165 and CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:50.320Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "CTIS 365": {
     "sections": {"1":"74f3708197"},
     "variants": {
@@ -833,6 +924,47 @@
         "ectsWorkloadTotal": 202,
         "prerequisiteText": "CTIS 152",
         "fetchedAt": "2026-12-07T16:06:45.267Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 417": {
+    "sections": {"1":"5b15b992cf"},
+    "variants": {
+      "5b15b992cf": {
+        "coordinator": "Cüneyt Sevgi",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quiz","count":1,"weight":15},
+          {"type":"In-class participation","label":"Attendance and Performance","count":1,"weight":5},
+          {"type":"Project","label":"Team Project","count":1,"weight":20}
+        ],
+        "fzText": "[Attend at least 50% of all the lecture hours] AND [Collect min. 15 out of 40 points from the weighted average of the quiz and midterm examinations to be eligible to attend the final exam].",
+        "weekly": [
+          "Course Introduction & Chapter-1: Introduction To Design Patterns.",
+          "Chapter-2: Observer.",
+          "Chapter-3: Decorator.",
+          "Chapter-4: Simple Factory & Factory Method.",
+          "Chapter-4: Abstract Factory.",
+          "Chapter-5: Singleton.",
+          "Chapter-6: Command.",
+          "Chapter-7: Adapter.",
+          "Chapter-7: Facade.",
+          "Chapter-8: Template Method.",
+          "Chapter-9: Iterator.",
+          "Chapter-9: Composite.",
+          "Chapter-10: State.",
+          "Course Wrap-up."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Head First Design Patterns, Building Extensible and Maintainable Object-Oriented Software, Eric Freeman & Elisabeth Robson, 2020, O'Reilly Media",
+          "Recommended - Textbook: Java Design Patterns A Hands-On Experience with Real-World Examples, Third edition, Vaskaran Sarcar, 2022, Apress"
+        ],
+        "outcomes": ["Design a software system by applying various design patterns.","Identify fundamental design patterns.","Compare the advantages & disadvantages of applying a pattern to a specific design problem."],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "(CTIS 222 OR CTIS 252) AND CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:49.724Z"
       }
     },
     "fetched": ["1"]
@@ -902,6 +1034,236 @@
     },
     "fetched": ["1"]
   },
+  "CTIS 465": {
+    "sections": {"1":"c2e5c4027f"},
+    "variants": {
+      "c2e5c4027f": {
+        "coordinator": "Neşe Şahin Özçelik",
+        "assessments": [
+          {"type":"Project","label":"Project First Increment and Presentation","count":1,"weight":20},
+          {"type":"Project","label":"Project End Product and Demo with Presentation","count":1,"weight":35},
+          {"type":"Final","label":"Final: Practical (skills)","count":1,"weight":40},
+          {"type":"In-class participation","label":"In-class participation & Performance","count":1,"weight":5}
+        ],
+        "fzText": "In order to qualify for the final exam, students should [have less than 19 lecture hours of absence] AND [collect at least 15 points from the First Increment and End Product of the project].",
+        "weekly": [
+          "Introduction to .NET, C# and Entity Framework.",
+          "Introduction to Clean Architecture, SOLID Principles and .NET Aspire.",
+          "Entities and database contexts in Domain and Persistence layers.",
+          "One-to-many and many-to-many relationships and creation of the database using Entity Framework Code.",
+          "Creation and explanation of the Application layer using classes of Clean Architecture. Dependency Injection.",
+          "Request, response and handler classes in the Application layer. Creation of the Presentation layer.",
+          "Scaffolding in WebApi and managing CRUD operations.",
+          "Explanation and management of Inversion of Control (IoC).",
+          "Development of the first Microservices with one-to-many database relationship CRUD operations.",
+          "Modification of the requests, responses and handlers in the Application layer for many-to-many relationships.",
+          "Development of other Microservices with many-to-many database relationship CRUD operations.",
+          "User authentication and authorization with JSON Web Token. Authorization in Microservices.",
+          "Introduction to Docker with container creation and management.",
+          "Introduction to Ocelot Gateway."
+        ],
+        "textbooks": [
+          "Required - Lecture Notes: Lecture notes and example codes provided by course instructor.",
+          "Required - Lecture Notes: Papers and videos provided by course instructor.",
+          "Recommended - Textbook: Microservices in .NET, C. H. Gammelgaard, 2021 / 2nd edition, Manning",
+          "Recommended - Web Link: .NET Microservices: Architecture for Containerized .NET Applications, Microsoft"
+        ],
+        "outcomes": [
+          "Manage database with entity framework.",
+          "Apply CRUD operations using requests and responses with handlers in clean architecture.",
+          "Manage data through microservices.",
+          "Develop user authentication and authorization with JSON web token and manage microservices by a gateway."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CTIS 221 and CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:50.111Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 471": {
+    "sections": {"1":"ad9ec3965a"},
+    "variants": {
+      "ad9ec3965a": {
+        "coordinator": "Seyid Amjad Ali",
+        "assessments": [
+          {"type":"Homework","label":"Homeworks","count":7,"weight":28},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":20},
+          {"type":"Term project","label":"Project","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":27}
+        ],
+        "fzText": "In order to qualify for the final exam, students should (i) earn at least 14/28 from the homeworks AND (ii) earn at least 12/25 from the term project.",
+        "weekly": [
+          "Introduction to machine learning.",
+          "Linear regression. (Homework 1)",
+          "Decision tree learning. (Homework 2)",
+          "Support vector machines. (Homework 3)",
+          "KNN. (Homework 4)",
+          "Neural networks. (Homework 5)",
+          "Learning theory. (Term project submission 1)",
+          "MIDTERM EXAM",
+          "Clustering algorithms I.",
+          "Clustering algorithms II. (Homework 6)",
+          "Dimensionality reduction techniques.",
+          "Performance metrics. (Homework 7)",
+          "Term project presentations. (Term project submission 2)",
+          "Review."
+        ],
+        "textbooks": ["Required - Textbook: Pattern Recognition and Machine Learning, C. M. Bishop, 2011, Springer","Required - Lecture Notes: Lecture examples on Moodle, 2024"],
+        "outcomes": [
+          "For a given machine learning related problem, clearly identify the taxonomy of the problem.",
+          "Choose a machine learning algorithm to solve a given problem by comparing possible methods.",
+          "Select a metric to measure the performance of a machine learning algorithm.",
+          "Given the problem and dataset, build and evaluate a machine learning pipeline."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:50.511Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 474": {
+    "sections": {"1":"586ace1dd9"},
+    "variants": {
+      "586ace1dd9": {
+        "coordinator": "Hamdi Murat Yıldırım",
+        "assessments": [
+          {"type":"Case study","label":"Case Study 1","count":1,"weight":18},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Case study","label":"Case Study 2","count":1,"weight":18},
+          {"type":"Final","label":"Final","count":1,"weight":30},
+          {"type":"Homework","label":"Homework","count":1,"weight":10},
+          {"type":"In-class participation","label":"Performance","count":1,"weight":4}
+        ],
+        "fzText": "20 out of 70 points from the midterm, homework, participation and the case studies. Do not miss more than 20 hours of lecture without excuse.",
+        "weekly": [
+          "Definitions of the Information Systems (IS) technologies and auditing process encompasses the standards, principles, methods, guidelines, practices and techniques based on the ISACA CISA domains and ISO 27001/27701 objectives. General roadmap of CTIS-474 course content and studies. Introduction to Information Systems Auditing, the auditor’s mindset, professional ethics, and the global standards and frameworks governing IS audits.",
+          "Global IS Audit Standards, Frameworks and Certifications. Describe and discuss on IS Audit Global Standards and Frameworks; IS related Professional Certifications; ISACA Frameworks and Certifications; ISO Standards and Certifications; AICPA SOC 1-2-3 Reports; NIST, DORA, NIS2, CMMI, GDPR, Turkish Information and Communication Security (Audit) Guide, etc.",
+          "IS Audit Planning and Execution. Planning: IS Audit Standards, Guidelines and Codes of Ethics, Business Processes, Types of Controls, Risk-Based Audit Planning, Types of Audits and Assessments. Execution: Audit Project Management, Sampling Methodology, Audit Evidence Collection Techniques, Data Analytics, AI/ML Effects on Audit, Reporting and Communication Techniques, Quality Assurance and Improvement of the Audit Process",
+          "Audit on IT Governance: IT Governance and IT Strategy, IT-Related Frameworks, IT Standards, Policies, and Procedures, Organizational Structure, Enterprise Architecture, Enterprise Risk Management, Maturity Models Laws, Regulations, and Industry Standards Affecting the Organization. Audit on IT Management, IT Resource Management, IT Service Provider Acquisition and Management, IT Performance Monitoring and Reporting, Quality Assurance and Quality Management of IT.",
+          "Audit on IT Management: IT Resource Management, IT Service Provider Acquisition and Management, IT Performance Monitoring and Reporting, Quality Assurance and Quality Management of IT",
+          "Audit on Information Systems Acquisition and Development: Project Governance and Management, Business Case and Feasibility Analysis, System Development Methodologies, Control Identification and Design",
+          "Audit on Information System Implementation: Testing Methodologies, Configuration and Release Management, System Migration, Infrastructure Deployment, and Data Conversion, Post-Implementation Review. Describe the key features of Computer Assisted Audit Techniques (CAAT). Review on the audit objectives of the CAATs and the use of CAATs in the performance of an IS Audit.",
+          "--MIDTERM--",
+          "CASE STUDY – 1: As a team of 3 participants, Examine the related IS auditing standards and guidelines; Preparing the audit checklists on the topics, frameworks and methodology previously discussed in class then apply techniques necessary to conduct an IS audit.",
+          "Audit on Information Security: Security Awareness Training and Programs, Information System Attack Methods and Techniques, Vulnerability Analysis and Penetration Testing Methods, Security Testing Tools and Techniques, Security Monitoring Tools and Techniques, Incident Response Management, Evidence Collection and Forensics",
+          "Audit on Information Asset Security and Control: Privacy Principles, Physical Access and Environmental Controls, Identity and Access Management, Network and End-point Security, Data Classification, Data Encryption and Encryption-related Techniques, Public Key Infrastructure (PKI), Web-based Communication Technologies, Virtualized Environments, Mobile, Wireless, and Internet-of-Things (IOT) Devices",
+          "Audit on Information System Operations. Computer Hardware Components and Architectures, IT Asset Management, System Interfaces, Systems Performance Management, Problem and Incident Management, Change, Configuration, Release, and Patch Management, IT Service Level Management. Evaluating the opportunities and risks created by disruptive technologies (AI, ML, BigData, etc.) for IS auditing.",
+          "Audit on Information Security and Privacy: Privacy Principles and Practices, Security Awareness Training and Programs, Information System Attack Methods and Techniques, Vulnerability Analysis and Penetration Testing Methods, Security Testing Tools and Techniques, Security Monitoring Tools and Techniques, Incident Response Management, Evidence Collection and Forensics",
+          "Audit on Business Resilience: Business Impact Analysis (BIA), System Resiliency, Data Backup, Storage, and Restoration, Business Continuity Plan (BCP), Disaster Recovery Plans (DRPs) Week 15: CASE STUDY – 2: : As a team of 3 participants, Plan and conduct information systems audits on the specific scenarios related to different organizational structures, technological infrastructures and business sectors given by instructor based on topics previously discussed in class."
+        ],
+        "textbooks": ["Recommended - Textbook: CISA® Review Manual, ISACA, 28th Edition, ISACA","Recommended - Textbook: CISA® : Certified Information Systems Auditor Study Guide, ISACA, 4th Edition, ISACA"],
+        "outcomes": [
+          "Prepare and assess audit checklists and audit processes.",
+          "Examine and apply IS auditing standards and guidelines.",
+          "Apply techniques necessary to conduct an IS audit.",
+          "Demonstrate learning, critical thinking, and problem-solving skills and development of the analytical skills necessary to solve complex business problems and support the conduct of effective information systems audits.",
+          "Plan and conduct information systems audits that vary according to the nature of the business and the types of information systems employed.",
+          "Understand the IS audit process; as well as IS processes, information security, privacy, business processes and controls designed to achieve organizational objectives and protect organizational assets.",
+          "Evaluate and determine the technology risk throughout the organization from the perspective of internal and external auditing.",
+          "Recognize the legislation, frameworks, standards, rules and regulations related to information systems auditing.",
+          "Understand and be able to evaluate IS management practices, emerging/distruptive technologies (i.e. AI/ML), IS organizational structures and responsibilities.",
+          "Understand and be able to assess how the nature of IS, e.g., infrastructure, processes, systems, networks, DBMS, information security, privacy, cloud computing, etc., affect risk and audit procedures."
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": "CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:50.906Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 485": {
+    "sections": {"1":"a86cad8f09"},
+    "variants": {
+      "a86cad8f09": {
+        "coordinator": "Seyid Amjad Ali",
+        "assessments": [
+          {"type":"In-class participation","label":"Class Participation","count":1,"weight":2},
+          {"type":"Homework","label":"Homework","count":2,"weight":8},
+          {"type":"Quiz","label":"Quiz","count":3,"weight":10},
+          {"type":"Midterm","label":"Midterm:Essay/written","count":1,"weight":30},
+          {"type":"Team Project","label":"Team Project","count":1,"weight":10},
+          {"type":"Final: Multiple choice","label":"Final: Multiple choice","count":1,"weight":10},
+          {"type":"Final","label":"Final:Essay/written","count":1,"weight":30}
+        ],
+        "fzText": "A student who will fail to collect a total of 25/100 points from the weighted sum of midterm exam, homework assignments, quizzes AND attend less than 70% of all the lectures will get FZ grade i.e., he/she will be not be eligible to enter the final exam.",
+        "weekly": [
+          "Introduction to Information Storage",
+          "Data Center Environment",
+          "Data Protection: RAID",
+          "Intelligent Storage Systems",
+          "Fibre Channel Storage Area Networks",
+          "IP SAN and FCoE",
+          "Network-Attached Storage",
+          "Object-Based and Unified Storage",
+          "Introduction to Business Continuity",
+          "Backup and Archive",
+          "Local Replication",
+          "Remote Replication",
+          "Cloud Computing",
+          "Securing the Storage Infrastructure"
+        ],
+        "textbooks": ["Required - Textbook: Information Storage and Management: Storing, Managing, and Protecting Digital Information, EMC Education Services, 2012, Wiley"],
+        "outcomes": [
+          "Demonstrate a thorough knowledge of intelligent storage systems architectures, features and benefits, storage networking technologies, business continuity solutions, information security and management and Cloud computing.",
+          "Show consciousness about the contemporary issues related to intelligent storage systems along with the best practices, standards and their applications."
+        ],
+        "ectsWorkloadTotal": 198.5,
+        "prerequisiteText": "CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:51.309Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 486": {
+    "sections": {"1":"bffc81347d"},
+    "variants": {
+      "bffc81347d": {
+        "coordinator": "Nimet Ceren Serim",
+        "assessments": [
+          {"type":"Project","label":"Installation Project","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":15},
+          {"type":"Final:Practical(skills)","label":"Final:Practical(skills)","count":1,"weight":25},
+          {"type":"Homework","label":"Daily Homework","count":1,"weight":20},
+          {"type":"Project","label":"Troubleshoot Project","count":1,"weight":10},
+          {"type":"Class Participation","label":"Class Participation","count":1,"weight":5}
+        ],
+        "fzText": "In order to qualify for the FINAL exam, the students should get at least 30 points (out of 75) from midterm, projects and class participation.",
+        "weekly": [
+          "Basic commands. User management and file permissions.",
+          "File systems and directory structure. Process and service management.",
+          "Package management. Logging.",
+          "GRUB, Kernel and the Boot Process. Basics of networking.",
+          "Basics of networking. Bash programming.",
+          "Bash programming.",
+          "SSH",
+          "DNS",
+          "Web Service",
+          "Web Service",
+          "Web Service",
+          "RDBMS and Non-Relational Databases",
+          "Security",
+          "Overview of Several Other Services."
+        ],
+        "textbooks": [
+          "Recommended - Textbook: How Linux Works, Brian Ward",
+          "Recommended - Textbook: Linux Troubleshooting for System Administrators and Power Users, James Kirkland, David Carmichael, Christopher L. Tinker, Gregory L. Tinker"
+        ],
+        "outcomes": [
+          "Install, configure and use server applications",
+          "Manage Linux users and groups.",
+          "Use a range of standard and advanced Linux commands;",
+          "Manage files, directories and their access permissions;",
+          "Write advance shell scripts to automate jobs on Linux;"
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": "CTIS 166 and CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:51.709Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "CTIS 487": {
     "sections": {"1":"339168bc22"},
     "variants": {
@@ -946,6 +1308,96 @@
         "ectsWorkloadTotal": 197,
         "prerequisiteText": "CTIS 221 or CTIS 251",
         "fetchedAt": "2026-12-07T16:06:46.076Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 489": {
+    "sections": {"1":"e3909b9650"},
+    "variants": {
+      "e3909b9650": {
+        "coordinator": "Serkan Genç",
+        "assessments": [
+          {"type":"Midterm:Practical (skills)","label":"Midterm 1","count":1,"weight":35},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final:Practical(skills)","label":"Final","count":1,"weight":35}
+        ],
+        "fzText": "Do not miss more than 21 hours",
+        "weekly": [
+          "a: Introduction to Computer Graphics, basic C++ b: Event-based Programming, freeGLUT windowing system.",
+          "a: Review of 2D graphics programming b: Introduction to 3D geometry",
+          "a: Geometric Transformations and Matrix Operations, Translate, Rotate, Scale b: Animations, Double Buffers",
+          "a: Projection: Orthogonal and Perspective b: 3D Models and importing models",
+          "a: Virtual Camera ( extrinsic and intrinsic parameters, movement) b: First Person, Third Person, and Multiple Camera Systems",
+          "Exercises and Midterm #1",
+          "a: Texture Mapping - theory b: Texture Mapping - application",
+          "a: Lighting, Phong Shading, Ambient, Diffuse and Specular Reflections b: Lighting - application",
+          "a: Directional, Point and Spotlights b: Use case",
+          "Exercises and Midterm #2",
+          "a: Shader-based Rendering Pipeling b: VBO, VAO",
+          "a: Attribs, Uniforms b: Basic shader based application",
+          "a: Introduction to GLSL b: Vertex and Fragment Shaders with GLSL",
+          "a: Shader Examples (Normal, specular, bump mapping, cartoon shading, etc)"
+        ],
+        "textbooks": [
+          "Required - Lecture Notes: OpenGL Programming Lecture Notes, Serkan GENÇ, 2021",
+          "Recommended - Textbook: OpenGL Programming Guide, Mason Woo, 2009/7th Ed., Addison Wesley",
+          "Recommended - Textbook: OpenGL SuperBible , Richard S. Wright, 2010/5th Ed., Addison Wesley",
+          "Recommended - Textbook: Interactive Computer Graphics, Edward Angel, 2011/6th Ed., Addison Wesley"
+        ],
+        "outcomes": [
+          "Apply computer graphics concepts using a contemporary graphics library.",
+          "Create a 3D virtual environment and interact with the objects",
+          "Use basic graphics effects (lighting, texture mapping, blending )",
+          "Apply artificial intelligence algorithms to simulate real world behaviours"
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": "CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:52.109Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "CTIS 491": {
+    "sections": {"1":"be777bd9a9"},
+    "variants": {
+      "be777bd9a9": {
+        "coordinator": "Serpil Tın",
+        "assessments": [
+          {"type":"Midterm Exam","label":"Midterm Exam","count":1,"weight":20},
+          {"type":"Laboratory","label":"Laboratory","count":6,"weight":50},
+          {"type":"Performance","label":"performance","count":1,"weight":5},
+          {"type":"Final:Essay/written","label":"Final Exam","count":1,"weight":25}
+        ],
+        "fzText": "attend at least 50% of all the lectures",
+        "weekly": [
+          "Information about the Course, Introduction to Validation, Verification and Testing Concepts",
+          "Testing through software lifecycle: Software Development Models",
+          "Testing through software lifecycle Test Levels: Types of Testing",
+          "Testing through software lifecycle: Testing Quality Characteristics",
+          "Lifecycle of Testing",
+          "Static Testing Techniques",
+          "Test Design Techniques Categories of Test Design Techniques Blackbox Test Design Techniques",
+          "Test Design Techniques: Whitebox Test Design Techniques Experience Based Test Design Techniques Selecting the Correct Testing Technique Defect Management",
+          "Laboratory (Requirement Analysis and Test Planning)",
+          "Laboratory (Test Means Analysis, Test Procedure Preparation)",
+          "Laboratory (Test Procedure Preparation)",
+          "Laboratory (Test Procedure Preparation)",
+          "Laboratory (Test Execution, Test Procedure Update and Reporting Bugs)",
+          "Laboratory (Test Execution, Test Reporting)"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Foundations of Software Testing ISTQB Certification, Rex BLACK, Eric Van VEENENDAAL and Dorothy GRAHAM, 3rd Edition, ISBN-13: 978-1408044056",
+          "Recommended - Textbook: Software Testing Principles, Practices, and Pattern, Stephan Vance, December 2013, ISBN-13: 9780321832986"
+        ],
+        "outcomes": [
+          "Design a framework for understanding software validation and verification concepts.",
+          "Demonstrate knowledge of test planning, test case design, defect reporting, tracking, and control of testing process",
+          "Examine software inspections and reviews, requirements tracing, and system and component testing, research verification and testing tools and methods."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "CTIS 310",
+        "fetchedAt": "2026-12-21T12:15:52.511Z"
       }
     },
     "fetched": ["1"]

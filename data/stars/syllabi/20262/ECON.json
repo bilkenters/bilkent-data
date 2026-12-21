@@ -805,6 +805,53 @@
     },
     "fetched": ["1"]
   },
+  "ECON 440": {
+    "sections": {"1":"c50daf5251"},
+    "variants": {
+      "c50daf5251": {
+        "coordinator": "Tarık Kara",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Quiz","label":"Quiz or Homework","count":1,"weight":1},
+          {"type":"Quiz","label":"Quiz or Homework","count":1,"weight":1},
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Homework","label":"Homeworks","count":8,"weight":8},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":30}
+        ],
+        "fzText": "Any student will be eligible to take the final exam (no FZ grade will be given).",
+        "weekly": [
+          "Allocation in claims and bankruptcy problems.",
+          "Allocation in claims and bankruptcy problems.",
+          "Allocation in claims and bankruptcy problems.",
+          "Allocation in claims and bankruptcy problems.",
+          "Allocation when preferences are single-peaked.",
+          "Allocation when preferences are single-peaked.",
+          "Allocation when preferences are single-peaked.",
+          "Allocation when preferences are single-peaked.",
+          "Social choice/voting.",
+          "Social choice/voting.",
+          "Social choice/voting.",
+          "Coalitional form games.",
+          "Coalitional form games.",
+          "Coalitional form games."
+        ],
+        "textbooks": ["Required - Textbook: An Introduction to Game Theory, M.J. Osborne, 2009, Oxford University Press","Recommended - Lecture Notes:"],
+        "outcomes": [
+          "• Have advanced level of fundamental conceptual knowledge so as to consider its reflections in practice.",
+          "• Analyze theoretical knowledge and evaluate its reflections in practice.",
+          "• Solve a field-related problem both as a team member and as an independent individual",
+          "• Aware of what and how to learn.",
+          "• Communicate field related knowledge and skills in writing and speaking.",
+          "• Have command of fundamental concepts in social and behavioral sciences and relationships between concepts.",
+          "• Use field related knowledge to make decisions, implement and apply them."
+        ],
+        "ectsWorkloadTotal": 146,
+        "prerequisiteText": "ECON 204 or ECON 207 or MATH 223 or MATH 225 or MATH 242",
+        "fetchedAt": "2026-12-21T12:15:52.915Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "ECON 444": {
     "sections": {"1":"96ec1d6678"},
     "variants": {
@@ -1239,9 +1286,9 @@
     "fetched": ["1"]
   },
   "ECON 520": {
-    "sections": {"1":"5344419478"},
+    "sections": {"1":"06af797e26"},
     "variants": {
-      "5344419478": {
+      "06af797e26": {
         "coordinator": "Kemal Yıldız",
         "assessments": [
           {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":25},
@@ -1273,9 +1320,9 @@
           "Required - Reading: Assigned journal articles and working papers listed in the weekly syllabus"
         ],
         "outcomes": [],
-        "ectsWorkloadTotal": 0,
+        "ectsWorkloadTotal": 150,
         "prerequisiteText": null,
-        "fetchedAt": "2026-12-14T21:29:48.732Z"
+        "fetchedAt": "2026-12-21T12:18:30.105Z"
       }
     },
     "fetched": ["1"]

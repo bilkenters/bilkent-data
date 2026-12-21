@@ -499,9 +499,9 @@
     "fetched": ["1"]
   },
   "ME 464": {
-    "sections": {"1":"958ac5aa9d"},
+    "sections": {"1":"3063028dd9"},
     "variants": {
-      "958ac5aa9d": {
+      "3063028dd9": {
         "coordinator": "Mehmet Selim Hanay",
         "assessments": [
           {"type":"Midterm","label":"Midterm","count":2,"weight":50},
@@ -535,23 +535,23 @@
           "The students will understand basic programming concepts for dynamics in computer games."
         ],
         "ectsWorkloadTotal": 163,
-        "prerequisiteText": "ME 341",
-        "fetchedAt": "2026-11-30T16:05:39.982Z"
+        "prerequisiteText": "EEE 342 or ME 341 or PHYS 218",
+        "fetchedAt": "2026-12-21T12:21:47.311Z"
       }
     },
     "fetched": ["1"]
   },
   "ME 473": {
-    "sections": {"1":"f432226bdc"},
+    "sections": {"1":"b649768d3b"},
     "variants": {
-      "f432226bdc": {
+      "b649768d3b": {
         "coordinator": "Evren Samur",
         "assessments": [
           {"type":"Midterm","label":"Midterm Exam","count":1,"weight":20},
-          {"type":"Quiz","label":"Quizzes / HWs","count":6,"weight":20},
+          {"type":"Final","label":"Final Exam","count":1,"weight":20},
+          {"type":"Homework","label":"Homework assignments and quizzes","count":6,"weight":20},
           {"type":"Project","label":"Project 1","count":1,"weight":20},
-          {"type":"Project","label":"Project 2","count":1,"weight":20},
-          {"type":"Final","label":"Final Exam","count":1,"weight":20}
+          {"type":"Project","label":"Project 2","count":1,"weight":20}
         ],
         "fzText": null,
         "weekly": [
@@ -580,9 +580,9 @@
           "The basics of data collection and experiment design",
           "How to use optimization approaches in solving a robotics design problem."
         ],
-        "ectsWorkloadTotal": 159,
+        "ectsWorkloadTotal": 153,
         "prerequisiteText": "CS 115 and ME 341",
-        "fetchedAt": "2026-11-30T16:05:40.382Z"
+        "fetchedAt": "2026-12-21T12:21:47.705Z"
       }
     },
     "fetched": ["1"]
@@ -915,6 +915,52 @@
         "ectsWorkloadTotal": 156,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:07:44.472Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ME 573": {
+    "sections": {"1":"139575c2d4"},
+    "variants": {
+      "139575c2d4": {
+        "coordinator": "Evren Samur",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm exam","count":1,"weight":20},
+          {"type":"Final","label":"Final exam","count":1,"weight":20},
+          {"type":"Homework","label":"Homework assignments and quizzes","count":6,"weight":20},
+          {"type":"Project","label":"Project 1","count":1,"weight":20},
+          {"type":"Project","label":"Project 2","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, flexible robot history, flexible robot fabrication methods",
+          "Biomechanics: muscles, workloops, inverted pendulum vs. SLIP, gaits, scaling laws. Manufacturing introduction",
+          "Biomechanics: bioinspiration in robotics. Kinematics: introduction, DoF, joints, linkages, mechanisms",
+          "Project I topics discussions. Kinematics: Jacobians, vectors and vector operations, loop closure equations",
+          "Kinematics: rotations and reference frames, constraints.",
+          "Dynamics: dyads, dyadics, mass and inertia, energy",
+          "Dynamics: forces, mass and inertia, triple pendulum example, project I presentations",
+          "Dynamics: modeling",
+          "Mechanics and compliance.",
+          "Fabrication tutorial. Manufacturing.",
+          "Manufacturing computation and algorithms in Python.",
+          "Tutorials (Tracker, FEA, Mass and inertia and Solidworks, Pseudo-rigid body modeling)",
+          "Design optimization and final prototyping.",
+          "Experimental validation. Student demonstrations."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Using bio-inspired approaches in the development and design of mechanisms",
+          "Understanding the kinematic relationships between forces and motion for rigid mechanical systems",
+          "Understanding the relationships between force and deflection in flexible systems",
+          "Being able to build and use physics-based models for understanding the dynamic motion of robotic systems",
+          "Understanding how the limitations of fabrication processes translate to design constraints and guidelines for flexible systems.",
+          "The basics of data collection and experiment design",
+          "How to use optimization approaches in solving a robotics design problem."
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:30.508Z"
       }
     },
     "fetched": ["1"]

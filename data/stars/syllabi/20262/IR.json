@@ -611,6 +611,30 @@
     },
     "fetched": ["1"]
   },
+  "IR 399": {
+    "sections": {"1":"1bbb9c23b1"},
+    "variants": {
+      "1bbb9c23b1": {
+        "coordinator": "Ekrem Taha Başer",
+        "assessments": [
+          {"type":"Reports about an internship","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": ["Orientation and Initial Assignments by Host Institution","Assignments by Host Institution","Assignments by Host Institution","Evaluation by Host Institution and Internship Report by Intern"],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate the ability to work in a company or research laboratory",
+          "Write a summary of the activities in which they participated",
+          "Take responsibility, both individually and as a team member",
+          "Evaluate the difference originating from own theoretical foundations to individual career development when joining the professional life"
+        ],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:55.307Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "IR 413": {
     "sections": {"1":"9e68d6be2c"},
     "variants": {
@@ -741,6 +765,73 @@
     },
     "fetched": ["1"]
   },
+  "IR 509": {
+    "sections": {"1":"9683e4bab1"},
+    "variants": {
+      "9683e4bab1": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [],
+        "fzText": "There is no final exam for this course",
+        "weekly": [
+          "M.A. THESIS PRELIMINARY RESEARCH",
+          "M.A. THESIS PRELIMINARY RESEARCH",
+          "M.A. THESIS PRELIMINARY RESEARCH",
+          "M.A. THESIS PRELIMINARY RESEARCH",
+          "M.A. THESIS DRAFT PROPOSAL",
+          "M.A. THESIS DRAFT PROPOSAL",
+          "M.A. THESIS DRAFT PROPOSAL",
+          "M.A. THESIS DRAFT PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL",
+          "M.A. THESIS REVISED PROPOSAL"
+        ],
+        "textbooks": [],
+        "outcomes": ["Ability to plan a research project."],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:56.113Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 599": {
+    "sections": {"1":"3bb144a995"},
+    "variants": {
+      "3bb144a995": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Preliminary Meeting and Consultation",
+          "Finalizing Research Question and Methodology",
+          "Finalizing Research Question and Methodology",
+          "Literature Survey",
+          "Literature Survey",
+          "Literature Survey",
+          "Literature Survey",
+          "Writing Draft Chapters",
+          "Writing Draft Chapters",
+          "Writing Draft Chapters",
+          "Analytical Assessment and Data Management",
+          "Analytical Assessment and Data Management",
+          "Revision and Presentation",
+          "Revision and Presentation"
+        ],
+        "textbooks": [],
+        "outcomes": ["Competence of designing and conducting an independent research project.","Ability to orally communicate and defend conducted research."],
+        "ectsWorkloadTotal": 1975,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:56.905Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "IR 625": {
     "sections": {"1":"1f24cebb6c"},
     "variants": {
@@ -812,6 +903,82 @@
         "ectsWorkloadTotal": 154,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-14T21:30:57.139Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 690": {
+    "sections": {"1":"9db83a223f"},
+    "variants": {
+      "9db83a223f": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Reflection Paper","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "IRSS SEMINAR AND/OR ADVISORY MEETING",
+          "REFLECTION PAPER PROPOSAL",
+          "REFLECTION PAPER PROPOSAL",
+          "REFLECTION PAPER OUTLINE & BLUEPRINTS",
+          "REFLECTION PAPER OUTLINE & BLUEPRINTS",
+          "REFLECTION PAPER: FIRST DRAFT DUE",
+          "REFLECTION PAPER: FEEDBACK & REVISIONS",
+          "REFLECTION PAPER: FEEDBACK & REVISIONS",
+          "REFLECTION PAPER: FINAL DRAFT DUE"
+        ],
+        "textbooks": [],
+        "outcomes": ["The students are expected to write a report critically evaluating the lectures and seminars they have attended."],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:57.703Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "IR 699": {
+    "sections": {"1":"8865aa0fa5"},
+    "variants": {
+      "8865aa0fa5": {
+        "coordinator": "Crystal Marie Whetstone",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Preliminary Meeting and Consultation",
+          "Finalizing Research Question and Methodology",
+          "Finalizing Research Question and Methodology",
+          "Literature Survey",
+          "Literature Survey",
+          "Literature Survey",
+          "Literature Survey",
+          "Writing Draft Chapters",
+          "Writing Draft Chapters",
+          "Writing Draft Chapters",
+          "Writing Draft Chapters",
+          "Analytical Assessment and Data Management",
+          "Revision and Presentation",
+          "Revision and Presentation"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Competence of designing and conducting an independent research project.",
+          "Contribute to the development of the discipline through original research.",
+          "Expand the boundaries of knowledge in the discipline by preparing and publishing at least one article in a SSCI-indexed journal.",
+          "Ability to orally communicate and defend conducted research."
+        ],
+        "ectsWorkloadTotal": 5180,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:58.106Z"
       }
     },
     "fetched": ["1"]
@@ -950,6 +1117,13 @@
     "sections": {"1":"afe88d38d5"},
     "variants": {
       "afe88d38d5": {"coordinator":"Çağla Demir","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":152,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:30:58.743Z"}
+    },
+    "fetched": ["1"]
+  },
+  "IR 4137": {
+    "sections": {"1":"06ba86a659"},
+    "variants": {
+      "06ba86a659": {"coordinator":"Seçkin Köstem","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-21T12:15:58.510Z"}
     },
     "fetched": ["1"]
   },

@@ -128,6 +128,54 @@
     },
     "fetched": ["1"]
   },
+  "HART 208": {
+    "sections": {"1":"3c91d6ef34"},
+    "variants": {
+      "3c91d6ef34": {
+        "coordinator": "Peter Louis M. Talloen",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Essay","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":30},
+          {"type":"Quiz","label":"","count":2,"weight":10},
+          {"type":"Presentations","label":"","count":1,"weight":10}
+        ],
+        "fzText": "A minimum ‘D’ Grade in the Mid-term Exam and/or 80% attendance of the scheduled classes.",
+        "weekly": [
+          "Course Introduction: Italy - the land & Italy before Rome",
+          "The Art and Archaeology of the Etruscans",
+          "The Origins and Early History of Rome",
+          "Republican Rome",
+          "Republican Rome - 2",
+          "The Age of Augustus",
+          "Rome under the Early Julio-Claudian Emperors",
+          "Midterm",
+          "The Roman World of the Flavians",
+          "The Roman World under Trajan and Hadrian",
+          "Roman Art and Archaeology under the Antonines",
+          "Roman Art and Archaeology during the Third Century",
+          "The Roman World from Diocletian to Constantine",
+          "Conclusion"
+        ],
+        "textbooks": [
+          "Required - Textbook: Roman Art , Nancy H.Ramage, Andrew Ramage , 2015 (6th Edition), Pearson",
+          "Recommended - Reading: A History of Roman Art, Steven L. Tuck, 2015, Wiley-Blackwell",
+          "Recommended - Reading: A Companion to the Archaeology of the Roman Republic, Jane DeRose Evans, 2013, Wiley-Blackwell",
+          "Recommended - Reading: A Companion to the Archaeology of the Roman Empire (2 vols.), B. Burrell, 2024, Wiley-Blackwell",
+          "Recommended - Reading: Imperial Rome and Christian Triumph, Jas Elsner, 1998, OUP"
+        ],
+        "outcomes": [
+          "Analyse and explain a specific example of art or architecture from the Etruscan or Roman periods in its present form",
+          "Analyse a specific example of art or architecture from the Etruscan or Roman periods in its historical and/or cultural context",
+          "Describe and assess in their historical and cultural context a selection of example of art and architecture from the Etruscan and Romans as discussed in class and in the required and in the recommended course readings"
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:53.715Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "HART 219": {
     "sections": {"1":"9c5426c7ec"},
     "variants": {
@@ -176,7 +224,7 @@
     "fetched": ["1"]
   },
   "HART 221": {
-    "sections": {"1":"f6fe801a10"},
+    "sections": {"1":"f6fe801a10","2":"f6fe801a10"},
     "variants": {
       "f6fe801a10": {
         "coordinator": "Emma Louise Baysal",
@@ -215,7 +263,7 @@
         "fetchedAt": "2026-12-14T21:30:17.147Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "HART 225": {
     "sections": {"1":"d438e15e75"},
@@ -647,6 +695,51 @@
         "ectsWorkloadTotal": 150,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-14T21:30:21.133Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "HART 436": {
+    "sections": {"1":"519678803d"},
+    "variants": {
+      "519678803d": {
+        "coordinator": "Emma Louise Baysal",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Oral presentation","label":"","count":1,"weight":20},
+          {"type":"Midterm","label":"","count":1,"weight":30},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": "To qualify for the final exam, a student must attend a minimum 80% of class hours",
+        "weekly": [
+          "Introduction to the course",
+          "History of the Discipline",
+          "Culture-Historical Approach",
+          "Processual Archaeology",
+          "Post-Processual Archaeology",
+          "Current Trends in Archaeological Thought I",
+          "Current Trends in Archaeological Thought II",
+          "Oral presentations",
+          "Documenting Place",
+          "Documenting Time I",
+          "Documenting Time II",
+          "Documenting Humans I",
+          "Documenting Humans II",
+          "Conclusive remarks"
+        ],
+        "textbooks": [
+          "Required - Reading: Archaeology The Key Concepts, C. Renfrew and P. Bahn, editors, 2005, Routledge",
+          "Required - Textbook: A History of Archaeological Thought, B.G. Trigger, 2006/2nd, Cambridge UP",
+          "Required - Reading: Various readings, on reserve and listed in syllabus"
+        ],
+        "outcomes": [
+          "Master the ability to identify and define technical terminology and concepts in archaeological research.",
+          "Grasp and discuss broad issues in archaeological research and analytical paradigms",
+          "Discern theoretical perspectives embedded in archaeological discourse, and evaluate their impact."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:15:54.513Z"
       }
     },
     "fetched": ["1"]

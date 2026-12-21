@@ -1,0 +1,1316 @@
+{
+  "POLS 101": {
+    "sections": {"1":"30c348a039","2":"30c348a039"},
+    "variants": {
+      "30c348a039": {
+        "coordinator": "Başak İnce",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Midterm: essay / written","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"Final: essay / written","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz I","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz II","count":1,"weight":10}
+        ],
+        "fzText": "Students are required to obtain at least 15 points combined from the midterm exam and quizzes in order not to receive an FZ grade.",
+        "weekly": [
+          "Class Meeting and Introduction; Begin Discussion on ‘What is Politics?’ (Chapter 1)",
+          "What is Politics? Basic Concepts and Approaches (Chapter 1 continued) Political Ideologies: Liberalism, Conservatism (Chapter 2)",
+          "Political Ideologies: Liberalism, Conservatism (Chapter 2 continued)",
+          "Political Ideologies: Socialism and other ideologies (Chapter 2 continued)",
+          "Politics and the State (Chapter 3)",
+          "Politics and the State (Chapter 3 continued)",
+          "Democracy and Legitimacy (Chapter 4)",
+          "Regimes of the Modern World (Chapter 5)",
+          "Nations and Nationalism (Chapter 6)",
+          "Nations and Nationalism (Chapter 6-continued)",
+          "Political Economy and Globalization (Chapter 7)",
+          "Politics, Society, and Identity (Chapter 8)",
+          "Politics, Society, and Identity (Chapter 8 continued)",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: POLITICS, Andrew Heywood and Matthew Laing , 6th Edition, Bloomsbury Academic, 2025"],
+        "outcomes": [
+          "Have command of fundamental concepts in political science.",
+          "Identify deficiencies in knowledge and practice related to the field",
+          "Have awareness for lifelong learning and questioning",
+          "Communicate field related knowledge and skills in writing",
+          "Analyze theoretical knowledge and evaluate its reflection in practice",
+          "Learn how to receive feedback and make progress accordingly"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:37.719Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 104": {
+    "sections": {"1":"f9252b2439","2":"f9252b2439","3":"f9252b2439","4":"f9252b2439"},
+    "variants": {
+      "f9252b2439": {
+        "coordinator": "Esra İşsever Ekinci",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Quiz","label":"Quiz I","count":1,"weight":10},
+          {"type":"Quiz","label":"Quiz II","count":1,"weight":10}
+        ],
+        "fzText": "Students are required to obtain at least 15 points combined from the midterm exam and quizzes in order not to receive an FZ grade.",
+        "weekly": [
+          "Chapter 1: What is science? What is politics? What is political science?",
+          "Chapter 9: Political Culture and The Media",
+          "Chapter 9: Political Culture and The Media (continued)",
+          "Chapter 10: Representation, Elections and Voting",
+          "Chapter 11: Parties and Party Systems",
+          "Chapter 11: Parties and Party Systems (continued)",
+          "Chapter 12: Groups, Interests and Movements",
+          "Chapter 12: Groups, Interests and Movements (continued)",
+          "Chapter 13: Constitutions, Law and Judges",
+          "Chapter 14: Political Executives/Presidential Systems",
+          "Chapter 15: Assemblies/Parliamentary Systems",
+          "Chapter 16: Public Policy and Bureaucracy",
+          "Chapter 20: Is Politics Broken?",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: POLITICS, Andrew Heywood, 5th Edition, Macmillan Red Globe Press, 2019"],
+        "outcomes": [
+          "Have command of fundamental concepts in political science",
+          "Identify deficiencies in knowledge and practice related to the field.",
+          "Have raised awareness for lifelong learning and questioning",
+          "Communicate field related knowledge and skills in writing and speaking.",
+          "Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "Learn how to receive feedback and make progress accordingly"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:38.110Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 201": {
+    "sections": {"1":"6b72458932","2":"6b72458932"},
+    "variants": {
+      "6b72458932": {
+        "coordinator": "Nedim Karakayalı",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Assignments about readings and class topics.","count":1,"weight":30},
+          {"type":"Midterm","label":"Written exam","count":1,"weight":30},
+          {"type":"Final","label":"Written exam","count":1,"weight":40}
+        ],
+        "fzText": "In order to be eligible for taking the final exam the simple average of a student’s midterm and assignment grades should be no less than 30/100. Non-qualified students will be given an FZ grade.",
+        "weekly": [
+          "Course Introduction and Overview",
+          "Science and Research (Chapter 1)",
+          "Science and Research (Chapter 1) - continued",
+          "Basic Methodological Approaches in Social Research (Chapter 4)",
+          "Basic Methodological Approaches in Social Research (Chapter 4) - continued",
+          "Beginning the Research Process: Research Question and the Literature Review. (Chapter 5) + Qualitative and Quantitative Research Designs. (Chapter 6)",
+          "Survey Research (Chapter 10)",
+          "Survey Research (Chapter 10) + Experimental Research (Chapter 9)",
+          "Non-reactive Research and Secondary Analysis (Chapter 11)",
+          "Content Analysis (Chapter 11)",
+          "Field Research (Chapter 13)",
+          "Ethnography, Ethnomethodology and Focus Groups (Chapter 13)",
+          "Quantitative and Qualitative Data Analysis (Chapter 12)",
+          "Review"
+        ],
+        "textbooks": ["Required - Textbook: Social Research Methods, 7th edition., W. Lawrence Neuman, 2011, Pearson","Required - Reading: SUPPLEMENTARY READINGS WILL BE AVAILABLE ON MOODLE"],
+        "outcomes": ["Have command of fundamental concepts in social research and of relationships between concepts.","Communicate field related knowledge in writing and speaking."],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:39.309Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "POLS 303": {
+    "sections": {"1":"f23d60449a"},
+    "variants": {
+      "f23d60449a": {
+        "coordinator": "Kerem Yıldırım",
+        "assessments": [
+          {"type":"In-class participation","label":"Active participation in class discussions","count":1,"weight":10},
+          {"type":"Case study","label":"In-class Assignment","count":1,"weight":5},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Case study","label":"In-class Assignment","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "Please note that taking the final examination will be conditional upon having taken the quiz, the midterm examination and at least one of the assignments. Students who fail to do so will automatically be receiving the grade FZ.",
+        "weekly": [
+          "Introduction",
+          "The Modern State",
+          "Democracy",
+          "Politics in Britain in Comparative Perspective",
+          "Politics in Britain in Comparative Perspective",
+          "Politics in France in Comparative Perspective",
+          "Politics in France in Comparative Perspective",
+          "Politics in Germany in Comparative Perspective",
+          "Politics in Germany in Comparative Perspective",
+          "Politics in Japan in Comparative Perspective",
+          "Politics in Japan in Comparative Perspective",
+          "Politics in the United States in Comparative Perspective",
+          "Politics in the United States in Comparative Perspective",
+          "Conclusions and Review"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Demonstrate knowledge of field-related concepts and theories.",
+          "Reflect upon and critically discuss causes and consequences of transformations of polities, economies and societies both as a team member and as an independent individual",
+          "Apply course concepts to empirical cases"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "POLS 104",
+        "fetchedAt": "2026-12-21T12:16:38.906Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 304": {
+    "sections": {"1":"64adc03112","2":"64adc03112"},
+    "variants": {
+      "64adc03112": {
+        "coordinator": "Aida Just",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Assignment #1","label":"","count":1,"weight":5},
+          {"type":"Assignment #2","label":"","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":40}
+        ],
+        "fzText": "In order to qualify for the final exam, students need to have taken the midterm exam and at least one of the assignments. Failing to do so will automatically result in an FZ grade.",
+        "weekly": [
+          "DEMOCRACY, Chapter 3",
+          "INDIA, Chapter 8",
+          "INDIA, Chapter 8 (cont.)",
+          "INDIA, Chapter 8 (cont.)",
+          "CHINA, Chapter 14",
+          "CHINA, Chapter 14 (cont.)",
+          "CHINA, Chapter 14 (cont.)",
+          "--- MIDTERM EXAM ---",
+          "RUSSIA, Chapter 12",
+          "RUSSIA, Chapter 12 (cont.)",
+          "RUSSIA, Chapter 12 (cont.)",
+          "MEXICO, Chapter 10",
+          "MEXICO, Chapter 10 (cont.)",
+          "MEXICO, Chapter 10 (cont.)"
+        ],
+        "textbooks": ["Required - Textbook: Introduction to Comparative Politics: Political Challenges and Changing Agendas, Kesselman M, Krieger J, Joseph WA, Brown C, and Bauer K , 2025 (9th edition), Cengage"],
+        "outcomes": [
+          "Demonstrate knowledge of field-related concepts and theories (e)",
+          "Reflect upon and critically discuss causes and consequences of the key aspects of polities, economies, and societies both as a team member and as an independent individual (e) (c)",
+          "Apply course concepts to empirical cases (a)"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": "POLS 104",
+        "fetchedAt": "2026-12-21T12:16:39.707Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 305": {
+    "sections": {"1":"876da753c6"},
+    "variants": {
+      "876da753c6": {
+        "coordinator": "İlker Aytürk",
+        "assessments": [
+          {"type":"Homework","label":"Assignment I","count":1,"weight":15},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":40},
+          {"type":"Homework","label":"Assignment II","count":1,"weight":15},
+          {"type":"Final:Essay/written","label":"Final Examination","count":1,"weight":30}
+        ],
+        "fzText": "Those students who collect less than 20 points from two book reviews and the midterm exam (20 out of 70) will be automatically assigned an FZ grade and will not be allowed to take the final exam.",
+        "weekly": [
+          "Introduction",
+          "Ottoman Empire I",
+          "Ottoman Empire II",
+          "Early Republic I",
+          "Early Republic II",
+          "Multiparty Politics I",
+          "Multiparty Politics II",
+          "Multiparty Politics III",
+          "Multiparty Politics IV",
+          "Special Themes I",
+          "Special Themes II",
+          "Special Themes III",
+          "The 1980 Coup",
+          "Wrap-Up Session"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have basic knowledge of causes and consequences of transformations of societies",
+          "Analyze theoretical knowledge and evaluate its reflections in practice.",
+          "Have the capacity to share knowledge and learn collectively."
+        ],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:40.131Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 306": {
+    "sections": {"1":"a624629086","2":"a624629086"},
+    "variants": {
+      "a624629086": {
+        "coordinator": "Zeki Sarıgil",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":40},
+          {"type":"Quiz","label":"","count":4,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":40}
+        ],
+        "fzText": "To be eligible to take the final exam, a student must earn at least 15 points in total from the midterm and quizzes. Otherwise, the student will receive an FZ grade and lose the right to take the final exam.",
+        "weekly": [
+          "Introduction to Politics in the Third Republic",
+          "Elections and Voting Behavior",
+          "Party Politics and Party System",
+          "Civil-Military Relations in the Third Republic",
+          "A New Era in Turkish Civil-Military Relations: Civilian Supremacy",
+          "Islam and Politics I",
+          "Islam and Politics II: The Case of the AKP",
+          "MIDTERM",
+          "Ethnic Minority Politics I: Historical Perspective",
+          "Ethnic Minority Politics II: Contemporary Issues and Developments",
+          "Religious Minority Politics",
+          "Migration Politics",
+          "EU-Turkey Relations and Its Implications for Domestic Politics",
+          "Concluding Remarks: The Fault Lines of Contemporary Turkish Politics"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have basic knowledge of causes and consequences of transformations of societies",
+          "Analyse theoretical knowledge and evaluate its reflections in practice",
+          "Have the capacity to share knowledge and learn collectively"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": "POLS 305",
+        "fetchedAt": "2026-12-21T12:16:41.326Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "POLS 309": {
+    "sections": {"1":"cc77eeca67"},
+    "variants": {
+      "cc77eeca67": {
+        "coordinator": "Berrak Burçak Della Fave",
+        "assessments": [
+          {"type":"Attendance and participation","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Quiz","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Those students who collect less than 20 points from the quizzes and the midterm exam will be automatically assigned an FZ grade and will not be permitted to take the final exam.",
+        "weekly": [
+          "General Introduction to the Course",
+          "Classical Ottoman Institutions and 'Traditional' Ottoman Reform",
+          "From 'Traditional' to 'Modern Ottoman Reform",
+          "Sultan Selim III, The New Order and Sultan Mahmud II",
+          "The Tanzimat Era",
+          "The Tanzimat Era continued",
+          "The Hamidian Era",
+          "Midterm Examination",
+          "The Hamidian Era continued",
+          "The Second Constitutional Era, Westernism",
+          "The Second Constitutional Era, Islamism",
+          "The Second Constitutional Era, Turkism",
+          "The Second Constitutional Era, Materialism",
+          "The Second Constitutional Era, Feminism"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Attain basic understanding of causes and consequences of historical transformation.",
+          "Acquire basic knowledge pertaining to the field.",
+          "Organize, evaluate and express information in a systematic and analytical manner.",
+          "Asses/evaluate primary material with a critical approach."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:40.928Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 338": {
+    "sections": {"1":"714d56137c"},
+    "variants": {
+      "714d56137c": {
+        "coordinator": "James Alexander",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Final:Take-home","label":"","count":1,"weight":30}
+        ],
+        "fzText": "Take both midterm exams.",
+        "weekly": [
+          "INTRODUCTION. Philosophical ideals of polis, imperium, cosmopolis.",
+          "Objective geography. On the geography of the fertile crescent. Garth Fowden, part of ch. 1 of Empire to Commonwealth: Consequences of Monotheism in Late Antiquity (Princeton: Princeton University Press, 1993), pp. 12-19. Miscellaneous maps and an account of Eratosthenes’s calculation of the size of the earth. Transition: languages. Nicholas Ostler, sect. on Turkish etc in Empires of the Word (Harper Collins, 2005), pp. 105-112.",
+          "Subjective geography. On Roman and Greek geography. Claude Nicolet, ch. 3 of Geography and Politics in Early Roman Empire (Ann Arbor: University of Michigan Press, 1991), pp. 57-84. Carl Schmitt, The Nomos of the Earth trans. G.L.Ulmen (New York: Telos Press, 2003), pp. 42-55, 86-100. Historical consciousness. G.W.F. Hegel, ‘The Natural Context of the Geographical Basis of World History’, Lectures on the Philosophy of World History: Introduction trans. H.B. Nisbet (Cambridge: Cambridge University Press, 1975), pp. 152-196.",
+          "From polis to what? Hans Kelsen, ‘The Philosophy of Aristotle and the Hellenic-Macedonian Policy’, The International Journal of Ethics 48 (1937), p. 1-64. Peter Green, ‘The Metamorphosis of the Barbarian: Athenian Panhellenism in a Changing World’ in Transitions to Empire: Essays in Greco-Roman History 360-146 BC eds. Wallace and Harris (Norman: University of Oklahoma Press, 1996), pp. 5-36.",
+          "Cosmopolis: Cynics and Stoics. Excerpts from texts on Alexander, Zeno etc in Ernest Barker, From Alexander to Constantine (Oxford: Clarendon, 1956), pp. 1-19, 22-23, 40-43. ‘Diogenes Cosmopolitanism’, Appendix H from Malcolm Schofield, The Stoic Idea of the City (Cambridge: Cambridge University Press, 1991), pp. 141-45. Malcolm Schofield, ‘Social and Political Thought’ in The Cambridge History of Hellenistic Philosophy ed. Schofield, Burnyeat, Barnes (Cambridge: Cambridge University Press, 1989), pp. 739-70.",
+          "Imperium: Roman Republic and imperium. Richard Koebner, ch 1 from Imperium (Cambridge: Cambridge University Press, 1961), pp. 1-17. Ernest Barker, ‘The Conception of Empire’ in The Legacy of Rome ed. Cyril Bailey (Oxford: Oxford University Press, 1951), pp. 45-89. Imperium: Roman Empire. Augustus, Res Gestae.",
+          "Imperium/Cosmopolis: The Israelite tradition. Various texts (Daniel, the Gospel of John, Pauls’ Letter to the Romans) Christianity. Reinhold Niebuhr, ‘Augustine’s Political Realism’, The Essential Reinhold Niebuhr: Selected Essays and Addresses ed. R.M. Brown (New Haven: Yale University Press, 1976), pp. 123-41. Byzantium, Islam, Russia etc.",
+          "Imperium: Holy Roman Empire. Walter Ullmann, ‘Reflections on the Medieval Empire’, Transactions of the Royal Historical Society 14 (1964), pp. 89-108. States and Overseas Empires. G.V. Scammell, ‘The New Worlds and Europe in the Sixteenth Century’ Historical Journal 12 (1969), pp. 389-412. *** jstor ***",
+          "Imperium: The shift in the meaning of ‘empire’. Richard Koebner, ‘From Imperium to Empire’, in Imperium, pp. 18-60 Robert Lowe, ‘Imperialism’, The Fortnightly Review 24 (1878), pp. 453-65.",
+          "Cosmopolis: Enlightenment and Kant. Immanuel Kant, ‘Perpectual Peace (1795) in Philosophical Writings ed. Behler (1986), pp. 270-311. Modernity. Carl Schmitt, ‘The New Nomos of the Earth’ in The Nomos of the Earth, pp. 351-55. Danilo Zolo, ‘Hans Kelsen: International Peace through International Law’.",
+          "Imperium: Modern Imperialism. Richard Koebner, ‘The Concept of Economic Imperialism’, The Economic History Review 2nd ser. 2 (1949), pp. 1-29 *** jstor **** Chapters from Koebner and Schmidt, Imperialism, pp. 250-300.",
+          "Lenin, ‘Imperialism: The Highest Stage of Capitalism (Moscow, 1934), pp. 73-83. Niall Ferguson, ‘The Limits of American Empire’ in Colossus: The Rise and Fall of American Empire (London: penguin, 2004), pp. 34-104. Samuel Huntington, Who are we? (2004), pp. 366-70.",
+          "Cosmopolis: Modern Cosmopolitanism. ‘Cosmopolitanism’ in International Encyclopaedia of the Social Sciences. David Held, ‘Principles of Cosmopolitan Order’ in The Political Philosophy of Cosmopolitanism (2005).",
+          "Jeremy Waldron, ‘What is Cosmopolitan?’ The Journal of Political Philosophy 8 (2000), pp. 227-243."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have knowledge of fundamental concepts of imperial and cosmopolitan thought.",
+          "Have knowledge of the historical developments of concepts.",
+          "Have a philosophical grasp of the shape of political concepts, their variations, and the difficulties of applying them to the world",
+          "Have the ability to relate a complicated sense of conceptual development to modern situations."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:41.711Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 344": {
+    "sections": {"1":"0ac45f4800"},
+    "variants": {
+      "0ac45f4800": {
+        "coordinator": "İlker Aytürk",
+        "assessments": [
+          {"type":"In-class participation","label":"In-class Participation","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":30},
+          {"type":"Papers(s)/Reports","label":"Case Study Report","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":40}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Explaining the Syllabus: The Scope of the Course; Topics and Reading Material; Assessment Methods; Objectives. Students Respond: Expectations.",
+          "Who is a Turk? Debate on Turkish Identity from a Historical Perspective.",
+          "Turkish Identity before the Republic--I",
+          "Turkish Identity before the Republic--II",
+          "Turkic Immigration from Tsarist Russia. Ziya Gökalp.",
+          "Early Republic--I",
+          "Early Republic--II",
+          "Turkish Racism",
+          "Turkish Nationalism and Conservatism Intersect: Mukaddesatçılık",
+          "Ideologues of Turkish Nationalism: 1950s, 1960s and 1970s",
+          "Milliyetçi Hareket Partisi until 1980",
+          "MHP and Other Nationalist Parties after 1980",
+          "New Faces of Turkish Nationalism",
+          "Wrap-up Session"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have basic knowledge of causes and consequences of transformations of societies.",
+          "Access to authentic resources for information in the fields of social and behavioural sciences using written and visual records.",
+          "Provide interdisciplinary interpretation by establishing relationships between subfields of the major and other fields of social sciences, have interdisciplinary analysis skills of these.",
+          "Have awareness to fulfill undertaken duties and responsibilities.",
+          "Have the capacity to interpret events and improve views about social and behavioural facts by using the body of methodologies and information provided."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:42.113Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 352": {
+    "sections": {"1":"b348f22a82"},
+    "variants": {
+      "b348f22a82": {
+        "coordinator": "Şeref Anıl Kahvecioğlu",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Quiz","label":"","count":2,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":35},
+          {"type":"In-class participation","label":"","count":2,"weight":10}
+        ],
+        "fzText": "Students whose midterm scores total less than 9 out of 25 points will receive an FZ grade. Students who receive an FZ grade are not eligible to take the Final Exam.",
+        "weekly": [
+          "Introduction to Science, Technology and Society (STS)",
+          "Critical Approaches to Science and Technology",
+          "Philosophy of Science: Popper, Kuhn and Feyerabend",
+          "Social Construction of Technology and Technological Momentum",
+          "Do Artifacts Have Politics? Actor-Network Theory",
+          "Political Technologies: Design, Use, Nature",
+          "Ethics, Politics and Technology",
+          "Gender and Race in STS",
+          "Surveillance and Control (I): Disciplinary Societies",
+          "Surveillance and Control (II): Societies of Control and Surveillance Capitalism",
+          "Governmentality and Technology: Cybernetic Revolutionaries",
+          "Techno-Feudalism and Techno-Nationalism",
+          "Artificial Intelligence and Politics",
+          "Science, Environment and Politics"
+        ],
+        "textbooks": [
+          "Required - Textbook: An Introduction to Science and Technology Studies , Sergio Sismondo, 2010, Wiley-Blackwell Publishing",
+          "Required - Textbook: Technology and Society: Building Our Sociotechnical Future , Deborah Johnson and Jameson M. Wetmore, 2008, MIT Press"
+        ],
+        "outcomes": [
+          "Explain the main theoretical approaches that analyze the relationship between politics, science, and technology.",
+          "Analyze how political processes interact with scientific and technological developments.",
+          "Critically evaluate how scientific knowledge and technological artifacts are socially and politically constructed.",
+          "Critically reflect on and identify how power operates through everyday design and use of technologies.",
+          "Evaluate the ethical dimensions and value-laden assumptions embedded in technological design.",
+          "Assess the role that different political stakeholders (including governments, experts and citizens) play in shaping technology and science.",
+          "Apply theoretical concepts to contemporary case studies including artificial intelligence, algorithms, surveillance technologies, climate technologies, and digital platforms."
+        ],
+        "ectsWorkloadTotal": 143,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:42.507Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 358": {
+    "sections": {"1":"66740d3def"},
+    "variants": {
+      "66740d3def": {
+        "coordinator": "Gökhan Şensönmez",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"In-class assignment 1","count":1,"weight":10},
+          {"type":"Quiz","label":"In-class assignment 2","count":1,"weight":10},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course Introduction",
+          "Collective Memory",
+          "Forgetting",
+          "Memory Distortion",
+          "History and Power",
+          "Society and Culture",
+          "Nation and Tradition",
+          "Midterm",
+          "Nostalgia",
+          "Difficult Pasts",
+          "Facing, Reckoning, Coming to Terms With or Working Through the Past",
+          "Cosmopolitan and Multidirectional Memory",
+          "Competitive Memory",
+          "Social Movements and Transnational Memory"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Understand and critically apply core concepts in memory studies, including collective memory, sites of memory, cultural/prosthetic memory, nostalgia, and postmemory.",
+          "Engage with classical and contemporary theories to analyze the dynamic relationship between recollection, social frameworks, and politics.",
+          "Evaluate the distinction between history and collective memory, examining how political actors and state institutions use, shape, or silence the past to construct national identities.",
+          "Analyze how societies confront, reckon with, or work through difficult pasts, official silences, and human rights discourses.",
+          "Evaluate competing paradigms of transnational memory by comparing cosmopolitan memory models with agonistic memory critiques and arguments regarding the limitations of human rights memory mandates.",
+          "Examine how grassroots movements, counter-memories, and transnational activism use memory as a site of political struggle and social transformation.",
+          "Critically interpret cultural artifacts, films, and commemorative practices to examine how narratives of the past sustain and challenge individual and collective identities.",
+          "Identify the social mechanisms shaping specific situations, evaluate evidence to compare competing explanations, and formulate informed policies or action plans grounded in both theory and empirical data."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:42.906Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 399": {
+    "sections": {"1":"ffecfabc1c"},
+    "variants": {
+      "ffecfabc1c": {
+        "coordinator": "Zeki Sarıgil",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["Orientation and Initial Assignments by Host Institution","Assignments by Host Institution","Assignments by Host Institution","Evaluation by Host Institution and Internship Report by Intern"],
+        "textbooks": [],
+        "outcomes": ["Demonstrate the ability to work in a company or research laboratory.","Reflect on the need for life-long learning through work and research"],
+        "ectsWorkloadTotal": 185,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:43.302Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 420": {
+    "sections": {"1":"27e83a6251"},
+    "variants": {
+      "27e83a6251": {
+        "coordinator": "Nedim Karakayalı",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"Written exam","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"Written exam","count":1,"weight":30},
+          {"type":"In-class participation","label":"Throughout the semester, students will write short assignments/quizzes based on weekly readings.","count":1,"weight":20},
+          {"type":"Term project","label":"Comparison paper","count":1,"weight":20}
+        ],
+        "fzText": "In order to be eligible for taking the final exam: 1. the simple average of a student’s participation grade should be no less than 50/100. 2. The student should hand in the first draft of his/her comparison paper. Failing in ANY of these two requirements will lead to an FZ grade.",
+        "weekly": [
+          "Introduction: an overview of the course.",
+          "The Enlightenment and the Birth of Modern Social Theory.",
+          "Working definitions: Modernization, Modernity and Modernism.",
+          "The birth of modern technologies of social control and a brief introduction to Michel Foucault’s re-conceptualization of “power relations.”",
+          "Power/Knowledge: Techniques of normalization and the formation of knowledge on human subjects in modern society.",
+          "TBA: Film and Discussion of the film. // Guidelines for final papers.",
+          "From technologies of power to technologies and practices of the self.",
+          "Review for Midterm#1",
+          "Transformations in work life in the modern and late modern era.",
+          "Transformations in culture and social thought in the twentieth century: Modernism and Postmodernism.",
+          "New Theoretical Issues in the Twentieth Century: Actor-network theory: a new look at the interactions between nature, science, technology and society.",
+          "Understanding the impact of modern communication technologies and the Internet on social relations.",
+          "Algorithms, AI and the Future of Society",
+          "Review of the Course/Guest Lecture"
+        ],
+        "textbooks": ["Required - Readings: AVAILABLE ON MOODLE"],
+        "outcomes": [
+          "K2.Have command of fundamental concepts in Social and Behavioural Sciences and of relationships between concepts.",
+          "S1.Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "L1.Evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships.",
+          "C1.Communicate the field-related knowledge and skills in writing and speaking."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:43.705Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 437": {
+    "sections": {"1":"a83c8986b4"},
+    "variants": {
+      "a83c8986b4": {
+        "coordinator": "Daniel Just",
+        "assessments": [
+          {"type":"Final","label":"Exam","count":1,"weight":25},
+          {"type":"Midterm","label":"Exam","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"Paper","count":1,"weight":20},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Minimum 70% attendance and 10 or more points from the midterm exam.",
+        "weekly": [
+          "Introduction",
+          "Literature and Politics",
+          "Realism",
+          "Realism (cont.) and Modernism",
+          "Modernism (cont.)",
+          "Realism vs. Modernism",
+          "Realism vs. Modernism (cont.)",
+          "MIDTERM EXAM",
+          "Surrealism",
+          "Existentialism",
+          "Colonialism",
+          "Postmodernism",
+          "Minimalism",
+          "Project: final essay"
+        ],
+        "textbooks": ["Required - Reading: All readings have been prepared as Pdf files and made available on the Moodle page of the course."],
+        "outcomes": [
+          "Have advanced level of fundamental conceptual knowledge so as to consider its reflections in practice.",
+          "Have basic knowledge on the operation of interpersonal and inter societal relations.",
+          "Have basic knowledge of causes and consequences of transformations of societies.",
+          "Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "Access to authentic resources for information in the fields of social and behavioural sciences using written and visual records.",
+          "Have awareness to fulfill undertaken duties and responsibilities.",
+          "Plan the process and schedule of team projects in the field and related sub fields, and execute assigned duties at the required level within deadlines.",
+          "Aware of what and how to learn.",
+          "Have the capacity to share knowledge and learn collectively.",
+          "Communicate field related knowledge and skills in writing and speaking.",
+          "Have sufficient awareness about the issues of universality of social rights, social justice, quality and cultural values, together with environmental protection, and occupational health and safety."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:44.109Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 463": {
+    "sections": {"1":"6de52dd626"},
+    "variants": {
+      "6de52dd626": {
+        "coordinator": "Hatice Pınar Bilgin",
+        "assessments": [
+          {"type":"In-class participation","label":"weekly assignments","count":14,"weight":20},
+          {"type":"Research essay","label":"","count":1,"weight":30},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Paper draft","label":"","count":1,"weight":20}
+        ],
+        "fzText": "submission of research paper draft and research essay by the deadline indicated in the syllabus",
+        "weekly": [
+          "What is/not a security issue?",
+          "Security, the concept",
+          "Human mobility: Who counts as ‘us’?",
+          "Identity: Contesting ‘us’ from within",
+          "Political economy: Whose material interests",
+          "Popular culture: Manufacturing consent for security",
+          "Securitization: Speech acts and framing",
+          "Beyond securitization: The politics of security",
+          "Democracy: The costs of security?",
+          "Nuclear politics: Constructing the enemy",
+          "Gendered security: Expertise is gendered?",
+          "Inside/outside: Security through culture",
+          "International politics: Whose ‘international’?",
+          "workshop"
+        ],
+        "textbooks": ["Required - Reading: FULL syllabus on Moodle"],
+        "outcomes": [
+          "Communicate advanced level of knowledge on the politics of security.",
+          "Apply security theories to empirical cases.",
+          "Obtain basic knowledge about theoretical discussions on the politics of security."
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:44.890Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 465": {
+    "sections": {"1":"115dffdd71","2":"115dffdd71"},
+    "variants": {
+      "115dffdd71": {
+        "coordinator": "Tolga Bölükbaşı",
+        "assessments": [
+          {"type":"Assignment","label":"","count":2,"weight":10},
+          {"type":"Participation","label":"","count":1,"weight":10},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35},
+          {"type":"Quiz","label":"","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to Public Policy",
+          "The State of the Sub-discipline",
+          "Policy Types and Dimensions",
+          "Institutions in Public Policy I",
+          "Institutions in Public Policy II",
+          "Approaches to Public Policy I",
+          "Approaches to Public Policy II",
+          "Politics of the Policy Process I",
+          "Politics of the Policy Process II",
+          "Politics of the Policy Process III",
+          "Politics of the Policy Process IV",
+          "Politics of Policy Change",
+          "Domestic-level and International-level Interaction",
+          "Conclusions"
+        ],
+        "textbooks": [],
+        "outcomes": ["Demonstrate knowledge of field-related concepts and theories","Solve a field-related problem both as a team member and as an independent individual.","Apply course concepts to empirical cases"],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:46.112Z"
+      }
+    },
+    "fetched": ["1","2"]
+  },
+  "POLS 467": {
+    "sections": {"1":"a42005ba81"},
+    "variants": {
+      "a42005ba81": {
+        "coordinator": "Esra Çuhadar",
+        "assessments": [
+          {"type":"In-class participation","label":"Weekly question submissions and discussion participation","count":14,"weight":20},
+          {"type":"Case study","label":"Term paper","count":1,"weight":45},
+          {"type":"Final:Open-book","label":"Exam","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Defining social and political conflict: political and economic approaches",
+          "Nature and sources of conflict: psychology of human needs",
+          "Nature and sources of conflict: Culture",
+          "Group dynamics and inter-group conflict",
+          "On Violence",
+          "Gender and violence",
+          "Dynamics of conflict escalation and intractability",
+          "Modes of conflict: Non-violence as a conflict strategy",
+          "Peace negotiations",
+          "Peacebuilding",
+          "Dialogue and interactive conflict resolution",
+          "Recovering from war: Reconciliation",
+          "Bottom-up peacebuilding: Local ownership and inclusivity",
+          "presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "K2. Have command of fundamental concepts in social and behavioral sciences and of relationships between concepts.",
+          "K4.Have basic knowledge of causes and consequences of transformations of societies",
+          "S5.Provide interdisciplinary interpretation by establishing relationships between subfields of the major and other fields of social sciences, have interdisciplinary analysis skills of these",
+          "S1.Analyse theoretical knowledge and evaluate its reflections in practice."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:45.312Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 480": {
+    "sections": {"1":"ce3d9ecde7"},
+    "variants": {
+      "ce3d9ecde7": {
+        "coordinator": "Ioannis Grigoriadis",
+        "assessments": [
+          {"type":"Short essay","label":"","count":1,"weight":5},
+          {"type":"Short essay","label":"","count":1,"weight":5},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"Active participation in class discussions","count":1,"weight":10},
+          {"type":"Term essay","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25}
+        ],
+        "fzText": "To qualify for participation in the final examination, students must attend at least 50 percent of the lectures, participate in at least three of the four in-class examinations, as well as collect a minimum of 30 points according to the following equation: 0.1*Quiz+0.25*Midterm+0.2*Term Paper+0.1*Attendance-Participation Students who fail to fulfil the aforementioned criteria will be given an FZ grade and will not be allowed to participate in the final term paper examination.",
+        "weekly": [
+          "Introduction-The Origins of the European Union",
+          "European States and Societies: Models of Democracy",
+          "(European) Models of Governance",
+          "Changing Forms of Policy-making",
+          "Welfare States in Europe",
+          "Euro and the Financial Crisis",
+          "European Integration",
+          "Liberty, Security and Immigration",
+          "European Citizen and Democracy",
+          "Enlargement of the EU: Why and How?",
+          "Economic and Social Governance in the EU",
+          "Towards EU Foreign Policy",
+          "Debating Europe's Future",
+          "Conclusions and Review"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Analyse theoretical knowledge and evaluate its reflections in practice in European Politics(S1)",
+          "Have command of fundamental concepts in European politics and of relationships between concepts in European politics(K2)",
+          "Have awareness to fulfill undertaken duties and responsibilities by preparing for class requirements and active participation. (W1)",
+          "Act according to social, cultural, scientific, and ethical values during the process associated with the accumulation of European politics related (field-related) knowledge and expertise (data collection and analysis, interpretation and dissemination of results).(F1)",
+          "Communicate field related knowledge and skills in writing and speaking through participation in requirements covering themes in European politics. (C1)"
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:45.703Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 510": {
+    "sections": {"1":"93329f90e6"},
+    "variants": {
+      "93329f90e6": {
+        "coordinator": "Tolga Bölükbaşı",
+        "assessments": [],
+        "fzText": null,
+        "weekly": [],
+        "textbooks": [],
+        "outcomes": [
+          "in addition to regular attendance, active and effective participation of all participants is essential. As part of your participation, you (as a team) will summarize and discuss an assigned reading.",
+          "a policy analysis design layout will be submitted. The design layout (1500 words) will provide a layout of the research design for a given public policy of your choice. It is due on the last day of classes. Further details on the format and content of the essay will be provided in class. Please note that all written work must be submitted as hard copies and late submissions will be penalized.",
+          "there will be a series of quizzes. These quizzes will not be announced in advance. The purpose of the quizzes is to keep you focused on the readings and class discussions.",
+          "the course incorporates two critical review essays. Critical Review Essay I (1000 words) will compare and contrast two approaches discussed under Part II. Critical Review Essay II (1000 words) will compare two of the theories of the policy process based on the three case studies on Turkey. Further details on the format and content of the essays will be provided in class."
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:46.510Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 551": {
+    "sections": {"1":"88f3089945"},
+    "variants": {
+      "88f3089945": {
+        "coordinator": "Meral Uğur Çınar",
+        "assessments": [
+          {"type":"Departmental Seminar","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work"
+        ],
+        "textbooks": ["Recommended - Textbook: Academic conference presentations: A step-by-step guide, Freiermuth, M. R., 2022, Springer"],
+        "outcomes": [
+          "Attain professionalization.",
+          "Comprehend the field-related interdisciplinary interactions.",
+          "Monitor the developments in the field and communicate with peers by using a foreign language at a level of academic proficiency.",
+          "Attain raised awareness for lifelong learning and questioning.",
+          "Follow national and international publications regarding the field."
+        ],
+        "ectsWorkloadTotal": 24,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:46.901Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 599": {
+    "sections": {"1":"33878319d9"},
+    "variants": {
+      "33878319d9": {
+        "coordinator": "Meral Uğur Çınar",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Meet with Advisor. Prepare background",
+          "Committee meetings: finalization of thesis topic; analytical methodology; data requirements",
+          "Committee meetings: finalization of thesis topic; analytical methodology; data requirements",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Presentation of thesis work",
+          "Presentation of thesis work"
+        ],
+        "textbooks": ["Recommended - Textbook: How to Write a Better Thesis, David Evans, Paul Gruba, Justin Zobel , 2014, Springer Cham"],
+        "outcomes": [
+          "Delivering assigned duties at the required level within deadlines.",
+          "Analyzing theoretical knowledge and evaluate its reflections in practice.",
+          "Acquiring advanced scholarly knowledge.",
+          "Obtaining, assessing, and classifying data"
+        ],
+        "ectsWorkloadTotal": 1974,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:47.307Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 601": {
+    "sections": {"1":"48a20ffb6c"},
+    "variants": {
+      "48a20ffb6c": {
+        "coordinator": "Zeki Sarıgil",
+        "assessments": [
+          {"type":"Short essay","label":"Reaction papers on readings","count":6,"weight":30},
+          {"type":"In-class participation","label":"Participating in class discussions","count":14,"weight":10},
+          {"type":"Research essay","label":"Research design paper","count":1,"weight":40},
+          {"type":"Annotated bibliography","label":"","count":1,"weight":10},
+          {"type":"Discussion leadership","label":"Leading in-class discussions","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course Introduction; Some Theoretical Perspectives on the Study of Turkish Politics",
+          "Some Theoretical Perspectives on the Study of Turkish Politics",
+          "Elections and Voting Behavior",
+          "Political Parties and Party System",
+          "Politics and Military",
+          "Politics and Religion I",
+          "Politics and Religion II",
+          "Ethnic Minority Politics",
+          "Religious Minority Politics",
+          "State and Civil Society",
+          "Democracy-Autocracy Debate I",
+          "Democracy-Autocracy Debate II",
+          "Politics and Gender",
+          "Public Opinion, Attitudes, and Behavior"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have field-related conceptual knowledge so as to better understand Turkish Politics",
+          "Increase basic knowledge on couses and consequences of political dynamics in Turkey",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating claimed cousal relationships",
+          "Have the skill of improving and deeping the updated and advanced knowledge on Turkish politics, and providing original definitions that can innovate the field through original thinking and/or research at expert level"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:47.712Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 606": {
+    "sections": {"1":"302d2f77c0"},
+    "variants": {
+      "302d2f77c0": {
+        "coordinator": "James Alexander",
+        "assessments": [
+          {"type":"Short essay","label":"","count":1,"weight":25},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":35}
+        ],
+        "fzText": "B average in class participation and B average in your previous two written assignments. Those who fail to fulfil these minimum requirements will receive a FZ grade at the end of the last class and will not be qualified to write the final assignment.",
+        "weekly": [
+          "Introduction: Boundaries of Political Theory",
+          "Are we Enlightened Yet?",
+          "Enlightenment 2",
+          "Conceptualization of Politics 1",
+          "Conceptualization of Politics 2",
+          "The Constitution of Modern Politics: State, Society and ‘Individuality’",
+          "Modern Politics continued",
+          "What is Freedom?",
+          "Freedom continued",
+          "The Contested terrains of the Modern State I",
+          "The Contested Terrains of the Modern State II",
+          "The Contested Terrains on Individual",
+          "On Rights",
+          "Rights continued"
+        ],
+        "textbooks": [],
+        "outcomes": ["W1 contribute to the field","S1 analysis","C1 writing and speaking skills","F4 open attitude to change and innovation"],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:48.109Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 637": {
+    "sections": {"1":"76e23d40b8"},
+    "variants": {
+      "76e23d40b8": {
+        "coordinator": "Onur Özgöde",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Weekly Memos","count":12,"weight":20},
+          {"type":"Paper Proposal","label":"Paper Proposal","count":1,"weight":10},
+          {"type":"Final Essay","label":"Final Research Paper","count":1,"weight":50},
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentations","count":1,"weight":0}
+        ],
+        "fzText": "Students that miss more than 9 hours of class will receive FZ.",
+        "weekly": [
+          "State I: Classical Approaches: Weber, Max. 1958. “Politics as Vocation.” In From Max Weber: Essays in Sociology, edited by H. H. Gerth and C. Wright Mills, 77¬–128. Oxford University Press; Althusser, L. (1971). “Ideological State Apparatuses”, in Lenin and Philosophy and Other Essays. Monthly Review Press.",
+          "State II: Critics: Skocpol, Theda. 1985. “Bringing the State Back In: Strategies of Analysis in Current Research.” In Bringing the State Back In, edited by Peter Evans, Dietrich Rueschemeyer, and Theda Skocpol. 3-37. Cambridge University Press. Tilly, Charles. 1985. “War Making and State Making as Organized Crime.” In Bringing the State Back In, edited by Peter B. Evans, Dietrich Rueschemeyer, and Theda Skocpol. 169-91. Cambridge University Press. Mitchell, Timothy. 1991. “The Limits of the State: Beyond Statist Approaches and Their Critics.” American Political Science Review 85(1):77-96. Steinmetz, George. 1999. “Introduction: Culture and the State.” In State/Culture: State-Formation after the Cultural Turn, edited by George Steinmetz. 1¬–49. Cornell University Press.",
+          "Knowledge and Power: • Foucault, Michel. 1972. “The Discourse on Language.” In The Archeology of Knowledge, 215-237. Pantheon. • Foucault, Michel 1977. “Two Lectures.” In Power/Knowledge. Colin Gordon, ed. Pantheon Books: 78-108. • Foucault, Michel. 1979. \"Panopticism.\" Discipline and Punish: The Birth of the Prison. 195-228. Vintage.",
+          "State and Power: Foucault, Michel. 2007. Security, Territory, Population. Picador. (Lectures 1–4) Collier, Stephen J. 2009. “Topologies of Power Foucault’s Analysis of Political Government beyond ‘Governmentality.’” Theory, Culture & Society 26 (6): 78–108.",
+          "State as a Field of Struggle: Bourdieu, Pierre. 1999. “Rethinking the State: Genesis and the Structure of the Bureaucratic Field.” In State/Culture, edited by George Steinmetz. 53–75. Cornell University Press. Bourdieu, Pierre. 2015. On the State: Lectures at the Collège de France, 1989–1992. Polity. (Lectures of 10 & 17 January, 1990, 7¬–21 February and 14 March, 1991; Pp. 105–35, 162¬–205 & 220-34)",
+          "No Classes – Spring Break",
+          "State as Actor-Network I: Callon, Michel, and Bruno Latour. 1981. “Unscrewing the Big Leviathan: How Actors Macro-Structure Reality and Sociologists Help Them to Do So.” In Advances in Social Theory and Methodology: Toward an Integration of Micro- and Macro-Sociologies, 277–303. Routledge. Latour, Bruno. 1987. “Centres of Calculation.” In Science in Action. 215¬–257. Harvard University Press.",
+          "Week 8. State and Sovereignty: Bodin, J. 1992 [1593]. “Book 1, Chapter 8: On Sovereignty.” In On Sovereignty. Erlenbusch, Verena. 2013. “The Place of Sovereignty.” Critical Horizons 14 (1): 44–69.",
+          "State as Actor-Network II: Latour, Bruno. 2009. The Making of Law: An Ethnography of the Conseil d’Etat. Polity. Latour, Bruno. 2007. “How to Think Like a State.” P-133 La Haye. 1¬–8",
+          "State and the Market I: Polanyi, Karl. 2001. The Great Transformation: The Political and Economic Origins of Our Time. MA: Beacon Press.",
+          "State and the Market II: Callon, Michel. 2021. Markets in the Making: Rethinking Competition, Goods, and Innovation. Zone Books. (Introduction, Chapters 1, 2, 7, and 8)",
+          "State, Gender, and Race: Brown, Wendy. (1992). Finding the man in the state. Feminist Studies, 18(1), 7–34. Bowker, Geoffrey C., and Susan Leigh Star. 2000. “The Case of Race Classification and Reclassification under Apartheid.” In Sorting Things Out: Classification and Its Consequences. Pp. 195¬–227. MIT Press.",
+          "State and Nature: Jasanoff, Sheila. 2005. Designs on Nature: Science and Democracy in Europe and the United States. Princeton University Press. • Latour, Bruno. 2004. “Exploring Common Worlds.” In Politics of Nature. Harvard University Press.",
+          "State and the Polycrisis of Climate, Viruses, and Democracy: Tooze, Adam. 2021. Shutdown: How Covid Shook the World’s Economy. Viking. Latour, Bruono. 2021. After Lockdown: A Metamorphosis. Polity"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Evaluate the knowledge acquired in the study of power, state-building and the functioning of the state with a critical approach by investigating causal relationships (L1)",
+          "Have command of fundamental concepts in the study of state, theories of power and state-building (K2)",
+          "Develop new ideas and methods in the field through using advanced level of intellectual processes such as creative and critical thinking, analysis and discussion (L5)",
+          "Have the skill of improving and deepening the updated and advanced knowledge in the study of theories of power, social contract theories, legitimacy of the state, and state-building, and of providing original definitions that can innovate the field through original thinking and/or research at expert level (K7)",
+          "Follow national and international publications in the field (L6)"
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:48.510Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 651": {
+    "sections": {"1":"88f3089945"},
+    "variants": {
+      "88f3089945": {
+        "coordinator": "Meral Uğur Çınar",
+        "assessments": [
+          {"type":"Departmental Seminar","label":"","count":1,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Individual and group work",
+          "Departmental Seminar",
+          "Individual and group work"
+        ],
+        "textbooks": ["Recommended - Textbook: Academic conference presentations: A step-by-step guide, Freiermuth, M. R., 2022, Springer"],
+        "outcomes": [
+          "Attain professionalization.",
+          "Comprehend the field-related interdisciplinary interactions.",
+          "Monitor the developments in the field and communicate with peers by using a foreign language at a level of academic proficiency.",
+          "Attain raised awareness for lifelong learning and questioning.",
+          "Follow national and international publications regarding the field."
+        ],
+        "ectsWorkloadTotal": 24,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:48.913Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 699": {
+    "sections": {"1":"1625790b9f"},
+    "variants": {
+      "1625790b9f": {
+        "coordinator": "Meral Uğur Çınar",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Meet with Advisor. Prepare background",
+          "Committee meetings: finalization of thesis topic; analytical methodology; data requirements",
+          "Committee meetings: finalization of thesis topic; analytical methodology; data requirements",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Literature survey",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Analytical work: Data management",
+          "Presentation of thesis work",
+          "Presentation of thesis work"
+        ],
+        "textbooks": ["Recommended - Textbook: Writing for social scientists: How to start and finish your thesis, book, or article , Becker, H. S., P. Richards, 1986, University of Chicago Press"],
+        "outcomes": [
+          "Effectively communicate original views during the discussions with experts about the subjects in the field.",
+          "Demonstrate command of fundamental concepts in social and behavioural sciences and of relationships between concepts.",
+          "Act according to social, cultural, scientific, and ethical values during the process associated with the accumulation of field related knowledge and expertise (gathering and analysis of data, interpretation and dissemination of results)",
+          "Demonstrate necessary conceptual and practical knowledge in processing data at advanced level.",
+          "Expand the boundaries of knowledge in the field of the thesis by learning how to publish scientific articles related to the field individually or through teamwork.",
+          "Improve the knowledge in the field by collecting qualitative and/or quantitative data.",
+          "Identify the problematiques encountered in the field and develop solutions for them.",
+          "Gain awareness about the issues of universality of social rights, social justice, quality and cultural values, together with environmental protection and occupational health and safety.",
+          "Acquire the competence of designing a scientific project and process it independently."
+        ],
+        "ectsWorkloadTotal": 5820,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:49.303Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 4637": {
+    "sections": {"1":"8d01d9f6fa"},
+    "variants": {
+      "8d01d9f6fa": {
+        "coordinator": "Onur Özgöde",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Weekly Memos","count":12,"weight":15},
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Final","label":"","count":1,"weight":40},
+          {"type":"In-class participation","label":"Participation","count":1,"weight":20},
+          {"type":"Poster Presentation","label":"Presentation","count":1,"weight":0}
+        ],
+        "fzText": "Students that miss more than 9 hours of class will receive FZ.",
+        "weekly": [
+          "State I: Classical Approaches: Weber, Max. 1958. “Politics as Vocation.” In From Max Weber: Essays in Sociology, edited by H. H. Gerth and C. Wright Mills, 77¬–128. Oxford University Press; Althusser, L. (1971). “Ideological State Apparatuses”, in Lenin and Philosophy and Other Essays. Monthly Review Press.",
+          "State II: Critics: Skocpol, Theda. 1985. “Bringing the State Back In: Strategies of Analysis in Current Research.” In Bringing the State Back In, edited by Peter Evans, Dietrich Rueschemeyer, and Theda Skocpol. 3-37. Cambridge University Press. Tilly, Charles. 1985. “War Making and State Making as Organized Crime.” In Bringing the State Back In, edited by Peter B. Evans, Dietrich Rueschemeyer, and Theda Skocpol. 169-91. Cambridge University Press. Mitchell, Timothy. 1991. “The Limits of the State: Beyond Statist Approaches and Their Critics.” American Political Science Review 85(1):77-96. Steinmetz, George. 1999. “Introduction: Culture and the State.” In State/Culture: State-Formation after the Cultural Turn, edited by George Steinmetz. 1¬–49. Cornell University Press.",
+          "Week 3. Knowledge and Power: • Foucault, Michel. 1972. “The Discourse on Language.” In The Archeology of Knowledge, 215-237. Pantheon. • Foucault, Michel 1977. “Two Lectures.” In Power/Knowledge. Colin Gordon, ed. Pantheon Books: 78-108. • Foucault, Michel. 1979. \"Panopticism.\" Discipline and Punish: The Birth of the Prison. 195-228. Vintage.",
+          "Week 4. State and Power: Foucault, Michel. 2007. Security, Territory, Population. Picador. (Lectures 1–4) Collier, Stephen J. 2009. “Topologies of Power Foucault’s Analysis of Political Government beyond ‘Governmentality.’” Theory, Culture & Society 26 (6): 78–108.",
+          "State as a Field of Struggle: Bourdieu, Pierre. 1999. “Rethinking the State: Genesis and the Structure of the Bureaucratic Field.” In State/Culture, edited by George Steinmetz. 53–75. Cornell University Press. Bourdieu, Pierre. 2015. On the State: Lectures at the Collège de France, 1989–1992. Polity. (Lectures of 10 & 17 January, 1990, 7¬–21 February and 14 March, 1991; Pp. 105–35, 162¬–205 & 220-34)",
+          "No Classes – Spring Break",
+          "State as Actor-Network I: Callon, Michel, and Bruno Latour. 1981. “Unscrewing the Big Leviathan: How Actors Macro-Structure Reality and Sociologists Help Them to Do So.” In Advances in Social Theory and Methodology: Toward an Integration of Micro- and Macro-Sociologies, 277–303. Routledge. Latour, Bruno. 1987. “Centres of Calculation.” In Science in Action. 215¬–257. Harvard University Press.",
+          "State as Actor-Network II: Latour, Bruno. 2009. The Making of Law: An Ethnography of the Conseil d’Etat. Polity. Latour, Bruno. 2007. “How to Think Like a State.” P-133 La Haye. 1¬–8.",
+          "State as Infrastructure: Mann, Michael. 1984. “The Autonomous Power of the State : Its Origins, Mechanisms and Results.” European Journal of Sociology 25 (2): 185–213. Mitchell, Timothy. 2009. “Carbon Democracy.” Economy and Society 38 (3): 399–432.",
+          "State and the Market I: Polanyi, Karl. 2001. The Great Transformation: The Political and Economic Origins of Our Time. MA: Beacon Press.",
+          "State and the Market II: Callon, Michel. 2021. Markets in the Making: Rethinking Competition, Goods, and Innovation. Zone Books. (Introduction, Chapters 1, 2, 7, and 8)",
+          "State, Gender, and Race: Brown, Wendy. (1992). Finding the man in the state. Feminist Studies, 18(1), 7–34. Bowker, Geoffrey C., and Susan Leigh Star. 2000. “The Case of Race Classification and Reclassification under Apartheid.” In Sorting Things Out: Classification and Its Consequences. Pp. 195¬–227. MIT Press.",
+          "State and Nature: Jasanoff, Sheila. 2005. Designs on Nature: Science and Democracy in Europe and the United States. Princeton University Press. • Latour, Bruno. 2004. “Exploring Common Worlds.” In Politics of Nature. Harvard University Press.",
+          "State and the Polycrisis of Climate, Viruses, and Democracy: Tooze, Adam. 2021. Shutdown: How Covid Shook the World’s Economy. Viking. Latour, Bruono. 2021. After Lockdown: A Metamorphosis. Polity"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Evaluate the knowledge acquired in the study of the state’s relationship to modern forms of power under capitalism through a critical investigation of causal relationship.",
+          "Have command of fundamental concepts in the study of state, theories of power and capitalism",
+          "Develop new ideas and methods in the field through using advanced level of intellectual processes such as creative and critical thinking, analysis, and discussion",
+          "Have the skill of improving and deepening the updated and advanced knowledge in the study of theories of power, state and market formation, and the transformation of capitalism; provision of original definitions that can innovate the field through original thinking and/or research at expert level (K7)",
+          "Follow national and international publications in the field (L6)"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:49.709Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 5437": {
+    "sections": {"1":"11b878df34"},
+    "variants": {
+      "11b878df34": {
+        "coordinator": "Daniel Just",
+        "assessments": [
+          {"type":"Final","label":"Exam","count":1,"weight":20},
+          {"type":"Midterm","label":"Exam","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"Paper","count":1,"weight":30},
+          {"type":"In-class participation","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":10}
+        ],
+        "fzText": "Minimum attendance of 70% and minimum of 10 points from the midterm exam.",
+        "weekly": [
+          "Introduction",
+          "Literature and Politics",
+          "Realism",
+          "Realism (cont.) and Modernism",
+          "Modernism (cont.)",
+          "Realism vs. Modernism",
+          "Realism vs. Modernism (cont.)",
+          "MIDTERM EXAM",
+          "Surrealism",
+          "Existentialism",
+          "Colonialism",
+          "Postmodernism",
+          "Minimalism",
+          "Individual work on the final paper"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have advanced level of fundamental conceptual knowledge so as to consider its reflections in practice.",
+          "Have basic knowledge on the operation of interpersonal and inter societal relations.",
+          "Have basic knowledge of causes and consequences of transformations of societies.",
+          "Analyse theoretical knowledge and evaluate its reflections in practice.",
+          "Access to authentic resources for information in the fields of social and behavioural sciences using written and visual records.",
+          "Have awareness to fulfill undertaken duties and responsibilities.",
+          "Plan the process and schedule of team projects in the field and related sub fields, and execute assigned duties at the required level within deadlines.",
+          "Aware of what and how to learn.",
+          "Have the capacity to share knowledge and learn collectively."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:50.109Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 5463": {
+    "sections": {"1":"f3a1913645"},
+    "variants": {
+      "f3a1913645": {
+        "coordinator": "Hatice Pınar Bilgin",
+        "assessments": [
+          {"type":"In-class participation","label":"seminar discussions","count":13,"weight":30},
+          {"type":"Paper Proposal","label":"research paper proposal and outline","count":1,"weight":10},
+          {"type":"Research essay","label":"Research paper","count":1,"weight":40},
+          {"type":"Oral presentation","label":"workshop presentation and participation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "What is/not a security issue?",
+          "Security, the concept",
+          "Identity and the politics of security",
+          "What is securitization?",
+          "Securitizing politics, politicizing security",
+          "Democracy and the politics of security",
+          "International/political economy of security",
+          "Popular culture and the politics of security",
+          "Inside/outside cultural politics of security",
+          "International politics of security",
+          "Women, gender and the politics of security",
+          "Immigration and the politics of security",
+          "Nuclear politics of security",
+          "Workshop"
+        ],
+        "textbooks": ["Required - Reading: FULL Syllabus on Moodle"],
+        "outcomes": [
+          "Communicate advanced level of knowledge on the politics of security.",
+          "Apply security theories to empirical cases.",
+          "Obtain basic knowledge about theoretical discussions on the politics of security."
+        ],
+        "ectsWorkloadTotal": 149,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:50.500Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 5467": {
+    "sections": {"1":"f3cc3d1ae4"},
+    "variants": {
+      "f3cc3d1ae4": {
+        "coordinator": "Esra Çuhadar",
+        "assessments": [
+          {"type":"In-class participation","label":"Index card questions and weekly discussion","count":14,"weight":20},
+          {"type":"Essay","label":"Reflection essay","count":1,"weight":20},
+          {"type":"Term project","label":"Research paper","count":1,"weight":40},
+          {"type":"Oral presentation","label":"presentation","count":1,"weight":10},
+          {"type":"Final:Open-book","label":"final exam","count":1,"weight":10}
+        ],
+        "fzText": "In order to qualify, students are expected to complete at least 30 points and are not allowed to miss more than one third of the classes.",
+        "weekly": [
+          "Defining Social and Political Conflict: Political and Economic approaches",
+          "Nature and sources of conflict: psychology of needs",
+          "Nature and sources of conflict: Culture",
+          "Group dynamics and inter-group conflict",
+          "On Violence",
+          "Gender and violence",
+          "Dynamics of conflict escalation and intractability",
+          "Modes of conflict: non-violence as a conflict strategy",
+          "Peace negotiations",
+          "Peacebuilding",
+          "Dialogue and interactive conflict resolution",
+          "Recovering from war: reconciliation",
+          "Bottom-up peacebuilding: local ownership and inclusivity",
+          "presentations"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "K2.Have command of fundamental concepts in Social and Behavioural Sciences and of relationships between concepts.",
+          "K4.Have basic knowledge on causes and consequences of transformations of societies.",
+          "S2. Have command of basic concepts in the field and have the knowledge of producing works compatible with academic rules by using these concepts.",
+          "L1.Evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships."
+        ],
+        "ectsWorkloadTotal": 157,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:50.913Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "POLS 5513": {
+    "sections": {"1":"d57e8238eb"},
+    "variants": {
+      "d57e8238eb": {
+        "coordinator": "Kerem Yıldırım",
+        "assessments": [
+          {"type":"In-class participation","label":"Attendance and participation","count":1,"weight":15},
+          {"type":"Quiz","label":"Weekly questions","count":13,"weight":15},
+          {"type":"Papers(s)/Reports","label":"Paper assignment 1","count":1,"weight":35},
+          {"type":"Papers(s)/Reports","label":"Paper assignment 2","count":1,"weight":35}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction: Nature of Qualitative Inquiry",
+          "Causal Mechanisms",
+          "Conceptualization and Typologies",
+          "Case Studies I: Logics of Case Selection",
+          "Case Studies II: Designs and Inference",
+          "Process Tracing",
+          "Interviewing and Focus Groups",
+          "Ethnography and Participant Observation",
+          "Comparative Historical Analysis",
+          "Textual Analysis I: Discourse and Content Analysis",
+          "Textual Analysis II: Applied Approaches and Reliability",
+          "Multi-method Research I: Nested and Mixed Designs",
+          "Multi-method Research II: Case Selection after Regression",
+          "Ethics, Transparency, and Challenges in Qualitative Research"
+        ],
+        "textbooks": ["Required - Textbook: Various articles and book chapters are assigned, see the detailed syllabus on Moodle for all readings."],
+        "outcomes": [],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:51.306Z"
+      }
+    },
+    "fetched": ["1"]
+  }
+}

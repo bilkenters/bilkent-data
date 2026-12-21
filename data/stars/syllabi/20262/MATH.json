@@ -87,7 +87,7 @@
         "fetchedAt": "2026-11-30T16:05:29.586Z"
       }
     },
-    "fetched": ["1","2","5","6","8","9","10","11"]
+    "fetched": ["1","2","3","6","8","9","10","11"]
   },
   "MATH 103": {
     "sections": {"1":"79d9edea56","2":"79d9edea56","3":"79d9edea56","4":"79d9edea56","5":"79d9edea56"},
@@ -618,9 +618,9 @@
     "fetched": ["1","2"]
   },
   "MATH 241": {
-    "sections": {"1":"bb974f64b7"},
+    "sections": {"1":"fda044d76e"},
     "variants": {
-      "bb974f64b7": {
+      "fda044d76e": {
         "coordinator": "Tolga Çukur",
         "assessments": [
           {"type":"Midterm:Essay/written","label":"Midterm 1","count":1,"weight":35},
@@ -660,9 +660,9 @@
           "(i) Solve linear constant coefficient diferential equations. (ii) Compute Laplace/inverse Laplace transforms of functions. (iii) Use Laplace transforms to solve differential equations",
           "Use linear algebra to solve a system of linear differential equations."
         ],
-        "ectsWorkloadTotal": 200,
+        "ectsWorkloadTotal": 194,
         "prerequisiteText": "MATH 102",
-        "fetchedAt": "2026-11-30T16:05:32.384Z"
+        "fetchedAt": "2026-12-21T12:21:15.706Z"
       }
     },
     "fetched": ["1"]
@@ -1199,9 +1199,9 @@
     "fetched": ["1"]
   },
   "MATH 473": {
-    "sections": {"1":"675b7573c9"},
+    "sections": {"1":"b55cd616d7"},
     "variants": {
-      "675b7573c9": {
+      "b55cd616d7": {
         "coordinator": "Mehmet Fatihcan Atay",
         "assessments": [],
         "fzText": "Mastering the martingale convergence and optimal stopping theorems during the presentation of the research paper, which open to the public.",
@@ -1227,8 +1227,8 @@
           "Demonstrate a good understanding of stochastic differential equations and their solution methods, and the Black-Scholes model."
         ],
         "ectsWorkloadTotal": 154,
-        "prerequisiteText": "MATH 250 or MATH 314",
-        "fetchedAt": "2026-12-07T16:07:30.069Z"
+        "prerequisiteText": "MATH 213 and (MATH 230 or MATH 250 or MATH 255)",
+        "fetchedAt": "2026-12-21T12:21:22.509Z"
       }
     },
     "fetched": ["1"]
@@ -1432,6 +1432,92 @@
         "ectsWorkloadTotal": 153,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-14T21:31:08.338Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 548": {
+    "sections": {"1":"1bfa4207b7"},
+    "variants": {
+      "1bfa4207b7": {
+        "coordinator": "Türker Özsarı",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":25},
+          {"type":"Final","label":"Final","count":1,"weight":35},
+          {"type":"Quiz","label":"Quizzes","count":5,"weight":15}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Hölder spaces; weak derivatives; definition of Sobolev spaces; basic properties",
+          "Approximation by smooth functions; interior and global approximation; extensions",
+          "Traces; Sobolev inequalities; Gagliardo-Nirenberg-Sobolev inequality",
+          "Morrey's inequality; general Sobolev inequalities; compactness; Rellich-Kondrachov theorem",
+          "Second-order elliptic equations; weak solutions; Lax-Milgram theorem; energy estimates",
+          "Fredholm alternative; interior H2 regularity; higher interior regularity",
+          "Boundary regularity; higher regularity up to the boundary; review of elliptic regularity",
+          "Weak and strong maximum principles; Harnack's inequality",
+          "Eigenvalues of symmetric elliptic operators; principal eigenvalues of nonsymmetric elliptic operator",
+          "Second-order parabolic equations; weak solutions; existence and uniqueness",
+          "Parabolic regularity; maximum principles; introduction to second-order hyperbolic equations",
+          "Hyperbolic weak solutions; existence; regularity",
+          "Propagation of disturbances; first-order hyperbolic systems; definitions and existence",
+          "First-order hyperbolic systems with constant coefficients; introduction to semigroup theory"
+        ],
+        "textbooks": ["Required - Textbook: Partial Differential Equations, Lawrence C. Evans, 2010, AMS"],
+        "outcomes": [
+          "Build a basic functional analytic background for doing PDE analysis",
+          "Extend the notion of classical differentiability to differentiability in weak and distributional senses",
+          "Define weak solutions of linear second order elliptic, parabolic and hyperbolic equations and establish regularity properties for their solutions",
+          "Use operator theoretic tools to represent solutions of linear evolutions PDEs"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:29.711Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MATH 551": {
+    "sections": {"1":"46e31a1763"},
+    "variants": {
+      "46e31a1763": {
+        "coordinator": "Enis Kaya",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Oral presentation","label":"Presentation (oral presentation & written report)","count":1,"weight":50},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": "A student who earns less than 20 out of 100 on the midterm examination will receive an FZ grade.",
+        "weekly": [
+          "Modular forms for SL₂(Z): definitions, Eisenstein series, the discriminant function; congruence subgroups; complex tori (1.1–1.3)",
+          "Complex tori as elliptic curves; modular curves and moduli spaces; topology and charts on modular curves (1.4–1.5, 2.1–2.2)",
+          "Elliptic points and cusps; modular curves as compact Riemann surfaces; review of compact Riemann surfaces: holomorphic maps, ramification, Riemann–Hurwitz formula; first version of Modularity (2.3–2.5)",
+          "The genus of modular curves; automorphic forms; meromorphic differentials; divisors and the Riemann–Roch theorem (3.1–3.4)",
+          "Dimension formulas for even and odd weight; more on elliptic points and cusps; Eisenstein series for SL₂(Z) (3.5–3.9, 4.1)",
+          "Eisenstein series for congruence subgroups and the Eisenstein space; double coset operators; the diamond and T_p operators (4.2, 4.5, 5.1–5.2)",
+          "The T_n operators; the Petersson inner product; adjoints of Hecke operators; oldforms and newforms (5.3–5.6)",
+          "The Main Lemma; eigenforms; L-functions of modular forms and functional equations (5.7–5.10)",
+          "Homology of compact Riemann surfaces and the Abel–Jacobi theorem; Jacobians of modular curves; maps between Jacobians; Hecke operators on modular Jacobians (6.1–6.3)",
+          "Algebraic numbers and algebraic eigenvalues; eigenforms, abelian varieties, and Modularity; elliptic curves as algebraic curves (6.4–6.6, 7.1)",
+          "Affine and projective varieties; algebraic curves and their function fields; divisors on curves; the Weil pairing algebraically; function fields over C (7.2–7.5)",
+          "Galois theory of function fields; function fields over Q; modular curves as algebraic curves over Q and the moduli interpretation; isogenies and Hecke operators algebraically (7.6–7.9)",
+          "Elliptic curves and algebraic curves in arbitrary characteristic; elliptic curves over Q and their reductions; decomposition groups and Frobenius elements; reduction of algebraic curves and maps (8.1–8.5)",
+          "Modular curves in characteristic p and Igusa’s theorem; the Eichler–Shimura relation; Fourier coefficients and Modularity; Galois representations attached to modular forms (8.6–8.8, 9.3–9.6)"
+        ],
+        "textbooks": [
+          "Required - Textbook: A First Course in Modular Forms, Fred Diamond, Jerry Shurman, 2005, Springer, Graduate Texts in Mathematics",
+          "Recommended - Textbook: Modular forms, Toshitsune Miyake, 1989, Springer Monographs in Mathematics"
+        ],
+        "outcomes": [
+          "Demonstrate an understanding of modular forms via their Fourier series",
+          "Identify the modular group the multiplier systems and use valance formula or the structure of the modular group to prove identities among modular functions",
+          "Given a modular identity interpret it as an identity among generating functions when possible and make deductions about the relevant number theoretic functions",
+          "Demonstrate ability to undertake independent research and communicate mathematics either in writing or by presentation"
+        ],
+        "ectsWorkloadTotal": 153,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:30.107Z"
       }
     },
     "fetched": ["1"]

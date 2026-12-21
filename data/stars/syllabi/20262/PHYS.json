@@ -1,6 +1,6 @@
 {
   "PHYS 101": {
-    "sections": {"1":"64a387ef3b","2":"64a387ef3b","3":"64a387ef3b","4":"64a387ef3b","5":"64a387ef3b"},
+    "sections": {"1":"64a387ef3b","2":"64a387ef3b","3":"64a387ef3b","4":"64a387ef3b","5":"64a387ef3b","6":"64a387ef3b"},
     "variants": {
       "64a387ef3b": {
         "coordinator": "Sevilay Sevinçli",
@@ -55,7 +55,9 @@
       "9": "84b3feb17f",
       "10": "84b3feb17f",
       "11": "84b3feb17f",
-      "12": "84b3feb17f"
+      "12": "84b3feb17f",
+      "13": "84b3feb17f",
+      "14": "84b3feb17f"
     },
     "variants": {
       "84b3feb17f": {
@@ -138,6 +140,50 @@
         "ectsWorkloadTotal": 104,
         "prerequisiteText": null,
         "fetchedAt": "2026-11-30T16:05:47.181Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 180": {
+    "sections": {"1":"f09f4dc860","2":"f09f4dc860","3":"f09f4dc860"},
+    "variants": {
+      "f09f4dc860": {
+        "coordinator": "Deniz Aybaş",
+        "assessments": [
+          {"type":"Homework","label":"Homework Total","count":1,"weight":10},
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":30},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":30},
+          {"type":"Final","label":"Final","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "About Science, Kinematics",
+          "Kinematics",
+          "Matter",
+          "Matter",
+          "Thermodynamics",
+          "Thermodynamics",
+          "Sound and waves",
+          "Electricity",
+          "Magnetism",
+          "Light",
+          "Quantum Physics",
+          "Nuclear Physics",
+          "Special Relativity",
+          "General Relativity"
+        ],
+        "textbooks": ["Required - Textbook: Conceptual Physics, Alyssa Pasquale, David Fazzini, and Carley Bennett, 2024, College of DuPage Digital Press"],
+        "outcomes": [
+          "Recognize the underlying physical laws leading to various phenomena in basic mechanical systems.",
+          "Identify specific examples demonstrating the relevance of the knowledge of physics for everyday life",
+          "Use universal physical laws to qualitatively describe the basic physics of many events in daily life.",
+          "Estimate the order-of-magnitude of physical quantities to help make decisions",
+          "Differentiate between scientific and unscientific approaches to problems",
+          "Show relationship of scientific decision making to ethics and environmental issues"
+        ],
+        "ectsWorkloadTotal": 148,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:35.306Z"
       }
     },
     "fetched": ["1"]
@@ -503,6 +549,89 @@
     },
     "fetched": ["1"]
   },
+  "PHYS 491": {
+    "sections": {"1":"290280e469"},
+    "variants": {
+      "290280e469": {
+        "coordinator": "Haldun Sevinçli",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Progress Report","count":1,"weight":20},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":40},
+          {"type":"Papers(s)/Reports","label":"Final Report","count":1,"weight":40}
+        ],
+        "fzText": "attendance to at least 6 Physics Colloquia",
+        "weekly": [
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Initial report and intermediate meeting",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Intermediate report and intermediate meeting",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Final report. You should also prepare a report in the format of a scientific article (e.g., PRB format)."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Assess the of sources of information necessary for performing a project.",
+          "Design and manage an experimental or theoretical project.",
+          "Participate in scientific discussions on the project, with supervisor and/or research group.",
+          "Implement a time management workplan for the project",
+          "Engage in oral and written scientific communication."
+        ],
+        "ectsWorkloadTotal": 196,
+        "prerequisiteText": "MATH 242 and PHYS 218 and PHYS 242",
+        "fetchedAt": "2026-12-21T12:16:35.703Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 492": {
+    "sections": {"1":"290f5cef2b"},
+    "variants": {
+      "290f5cef2b": {
+        "coordinator": "Haldun Sevinçli",
+        "assessments": [
+          {"type":"Papers(s)/Reports","label":"Progress Report","count":1,"weight":20},
+          {"type":"Papers(s)/Reports","label":"Final Report","count":1,"weight":40},
+          {"type":"Presentations","label":"Presentation","count":1,"weight":40}
+        ],
+        "fzText": "Students will receive an automatic F grade if they don’t show up at the scheduled time of their presentation.",
+        "weekly": [
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor",
+          "Work with respective advisor"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Assess the of sources of information necessary for performing a project.",
+          "Design and manage an experimental or theoretical project.",
+          "Participate in scientific discussions on the project, with supervisor and/or research group.",
+          "Implement a time management workplan for the project",
+          "Engage in oral and written scientific communication."
+        ],
+        "ectsWorkloadTotal": 196,
+        "prerequisiteText": "PHYS 315 and PHYS 325",
+        "fetchedAt": "2026-12-21T12:16:36.108Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "PHYS 542": {
     "sections": {"1":"7596cc3ac7"},
     "variants": {
@@ -589,6 +718,95 @@
         "ectsWorkloadTotal": 156,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-07T16:08:16.887Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 584": {
+    "sections": {"1":"3a6394d36b"},
+    "variants": {
+      "3a6394d36b": {
+        "coordinator": "Bayram Tekin",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm 1","count":1,"weight":25},
+          {"type":"Midterm","label":"Midterm 2","count":1,"weight":25},
+          {"type":"Final","label":"Final exam","count":1,"weight":40},
+          {"type":"Homework","label":"","count":3,"weight":10}
+        ],
+        "fzText": "At least 70% attendance to the courses",
+        "weekly": [
+          "Quantize free scalar, spinor, and vector fields using canonical and covariant approaches, and construct their Fock space representations.",
+          "Apply perturbation theory and the S-matrix formalism to compute scattering amplitudes and interpret Feynman diagrams.",
+          "Employ the path-integral formulation for scalar, fermionic, and gauge fields, including gauge fixing and Faddeev–Popov procedures.",
+          "Analyze advanced topics such as non-Abelian gauge theories, discrete symmetries (C, P, T), and tunneling phenomena in quantum field theory.",
+          "Quantization of the Dirac Field: Massive Dirac field, Spin sums and Fock space, Covariant anti-commutators, Conserved currents",
+          "Electromagnetic Field Quantization I: Canonical quantization of A field, Fock space and angular momentum of the field",
+          "Electromagnetic Field Quantization II: Finite-temperature field theory, Covariant quantization of Maxwell theory",
+          "Massive Maxwell (Proca) Theory: Lagrangian formulation, Physical implications and additional remarks",
+          "Perturbation Theory I: Dirac–Tomonaga (Interaction) picture, Time-evolution operators",
+          "Perturbation Theory II: S-matrix formulation, Perturbative expansion and diagrammatic interpretation",
+          "Path Integral Formulation I: Grassmann variables and path integrals for fermions, Dirac propagator",
+          "Path Integral Formulation II: Abelian gauge field path integrals, Faddeev–Popov procedure and gauge fixing",
+          "Non-Abelian Gauge Theories and Applications: Group theory and adjoint representation, instantons, tunneling, and vacuum energy",
+          "Advanced Topics and Summary: Discrete symmetries (C, P, T) and parity puzzles, QFT and critical phenomena"
+        ],
+        "textbooks": [
+          "Required - Textbook: A Modern Introduction to Quantum Field Theory , Michele Maggiore , 2004, Oxford Master Series in Physics",
+          "Recommended - Lecture Notes: Lectures On Quantum Field Theory, Bayram Tekiin, 2023"
+        ],
+        "outcomes": [
+          "Understand the S-matrix formulation of Quantum Field Theory.",
+          "Derive and draw the Feynman diagrams; understand the path-integral approach to quantum field theory.",
+          "Understand the basics of non-Abelian gauge theories and discrete symmetries.",
+          "Compute the instanton effects in non-Abelian theories."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:36.506Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 591": {
+    "sections": {"1":"3386dadad3"},
+    "variants": {
+      "3386dadad3": {
+        "coordinator": "Deniz Aybaş",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["Paper Presentations – in Journal Club format (same for all weeks, according to number of students)"],
+        "textbooks": [],
+        "outcomes": [
+          "Acquire top level knowledge and skills; form a synthesis of the ideas from cross-disciplines",
+          "Develop scientific vision and independence in various research topics in physics",
+          "Recognize key milestones and concepts in the progress of various research topics in physics as well as the main contributing scientists and groups",
+          "Present and defend novel ideas and methods at an advanced level against experts"
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:36.902Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "PHYS 592": {
+    "sections": {"1":"3386dadad3"},
+    "variants": {
+      "3386dadad3": {
+        "coordinator": "Deniz Aybaş",
+        "assessments": [],
+        "fzText": null,
+        "weekly": ["Paper Presentations – in Journal Club format (same for all weeks, according to number of students)"],
+        "textbooks": [],
+        "outcomes": [
+          "Acquire top level knowledge and skills; form a synthesis of the ideas from cross-disciplines",
+          "Develop scientific vision and independence in various research topics in physics",
+          "Recognize key milestones and concepts in the progress of various research topics in physics as well as the main contributing scientists and groups",
+          "Present and defend novel ideas and methods at an advanced level against experts"
+        ],
+        "ectsWorkloadTotal": 30,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:37.311Z"
       }
     },
     "fetched": ["1"]

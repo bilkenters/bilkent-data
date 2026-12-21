@@ -1,4 +1,177 @@
 {
+  "MSN 501": {
+    "sections": {"1":"62672c1648"},
+    "variants": {
+      "62672c1648": {
+        "coordinator": "Cüneyt Şahin",
+        "assessments": [
+          {"type":"Midterm:Take-home","label":"Midterm","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"-","count":1,"weight":0},
+          {"type":"Final:Essay/written","label":"Final","count":1,"weight":26},
+          {"type":"Homework","label":"Homework","count":4,"weight":24},
+          {"type":"Quiz","label":"Quiz","count":10,"weight":30}
+        ],
+        "fzText": "%75 Attendance",
+        "weekly": [
+          "Symmetry Description of Solids",
+          "Crystal Structures",
+          "The Reciprocal Lattice and XRD",
+          "Cohesion of Solids I",
+          "Cohesion of Solids II",
+          "Phonons: Crystal Vibrations",
+          "Thermal Properties I",
+          "Thermal Properties II",
+          "Electronic structure",
+          "Electronic structure",
+          "Band Theory",
+          "Band Theory II",
+          "Many-body Systems",
+          "Semiconductors"
+        ],
+        "textbooks": ["Supplementary - Textbook: Solid State Physics, Ashcroft & Mermin","Required - Textbook: Introduction to Solid State Physics, Charles Kittel"],
+        "outcomes": [
+          "Demonstrate understanding of crystal structure, symmetry, wave diffraction and XRD. Demonstrate understanding of advanced electronic structure models and its applications. Demonstrate understanding of cohesion of solids, phonon and optical excitations and their applications.Able to apply knowledge of science, and engineering. Able to communicate effectively. Able to demonstrate an understanding of professional and ethical responsibility."
+        ],
+        "ectsWorkloadTotal": 154,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:30.906Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 511": {
+    "sections": {"1":"6e263e0606"},
+    "variants": {
+      "6e263e0606": {
+        "coordinator": "Won Mi Ahn",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Project","label":"","count":1,"weight":50}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction and General Background Concepts of Surface Science",
+          "Introduction and Principles of Surface Science Techniques",
+          "Macroscopic Techniques: Contact Angle and Wetting Property Measurement",
+          "Optical Techniques: Infrared Spectroscopy for Surfaces and Thin Films",
+          "Optical Techniques: Spectroscopic Ellipsometry",
+          "X-Ray Techniques: Surface X-Ray Diffraction (XRD)",
+          "X-Ray Techniques: X-Ray Photoelectron Spectroscopy (XPS)",
+          "Neutral Particle Techniques: Neutron Reflectometry",
+          "Charged Particle Techniques: High-Resolution Electron Energy Loss Spectroscopy (HREELS)",
+          "Scanning Probe Techniques: Scanning Tunneling Microscopy (STM)",
+          "Scanning Probe Techniques: Atomic Force Microscopy (AFM)",
+          "Methods for Determining Surface Electronic Structures",
+          "Term Project Presentations",
+          "Term Project Presentations"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Surface Science Techniques, G. Bracco and B. Holst, 2013, Springer",
+          "Recommended - Textbook: Modern Techniques of Surface Science, D. P. Woodruff, 2016, Cambridge University Press",
+          "Recommended - Textbook: Surface Science – An Introduction, K. Oura, V.G. Lifshits, A.A. Saranin, A.V. Zotov, M. Katayama, 2003, Springer-Verlag"
+        ],
+        "outcomes": [
+          "Demonstrate undestanding of electrochemical concepts and methods. Demonstrate understanding of various energy conversion and storage systems and ability to propose solutions for the common problems in these fields. Gain comprehensive knowledge on the current status of a selected energy conversion or storage system and review the advancements in this field."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:31.306Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 513": {
+    "sections": {"1":"2668462bae"},
+    "variants": {
+      "2668462bae": {
+        "coordinator": "Fatih İnci",
+        "assessments": [
+          {"type":"Midterm","label":"Midterm","count":1,"weight":20},
+          {"type":"Final Exam","label":"Final Exam","count":1,"weight":25},
+          {"type":"Term Project","label":"Term Project","count":1,"weight":25},
+          {"type":"Quiz","label":"Quiz","count":2,"weight":20},
+          {"type":"In-class participation","label":"In-class participation","count":1,"weight":10}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Course overview. Introductory concepts on sensors and transducers, historical development, and recent advances. Fundamental aspects of transduction: throughput, dynamic range, limit of detection, limit of quantitation, labelling/label-free strategies, and signal enhancement.",
+          "Bioreceptors and molecular recognition: enzymes, antibodies, carbohydrates, nucleic acids, aptamers, lipids, and molecularly imprinting polymers.",
+          "Surface chemistry approaches: surface functionalization, immobilization of biologically and chemically active groups.",
+          "Characterization tools and analysis.",
+          "Nanoparticle-based sensing and imaging strategies: paper-based assays, lateral flow assays, targeted imaging particles, and so on.",
+          "Optical sensing modalities: surface plasmon resonance, photonic crystals, SERS, whispering gallery mode, etc.",
+          "Electrochemical sensing strategies: amperometric, voltammetric, conductometric, impedimetric, and potentiometric sensors.",
+          "Mechanical/Acoustic sensing strategies: cantilever-based systems, quartz crystal microbalance, and so on.",
+          "Integrative systems: microfluidics and lab-on-chip systems.",
+          "Integrative systems: smart materials and whole-cell machinery",
+          "Application: medical diagnostics (point-of-care, point-of-need, non-invasive and rapid tests).",
+          "Application: sensing strategies for environmental monitoring, food/water safety and allergens.",
+          "Application: sensors for security.",
+          "Future perspective on sensors: miniaturizing and simplifying sensors for daily-use."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop the concept of a sensor, and other related fundamental concepts such as signal to noise ratio, resolution, sensitivity, linearity and limit of detection",
+          "Develop basic understanding of MEMS fabrication processes",
+          "Learn about mechanical design elements, and lumped models. Learn about piezoelectric, capacitive and piezoresistive sensing.",
+          "Develop basic understanding of waveguide and resonant optical sensors, such as microrings, toroids",
+          "Develop basic understanding and state of the art in plasmonic nanosensing",
+          "Learn about miscalleneous methods, such as electrochemical, fluorescence based, nanoelectronic sensors.",
+          "Able to design and conduct experiments, as well as to analyze and interpret data. Able to design an experiment, system, component, or a process to meet desired needs."
+        ],
+        "ectsWorkloadTotal": 150,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:31.714Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 514": {
+    "sections": {"1":"aed4f98611"},
+    "variants": {
+      "aed4f98611": {
+        "coordinator": "Seymur Jahangirov",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":1,"weight":10},
+          {"type":"Homework","label":"","count":6,"weight":60},
+          {"type":"Project","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction to modelling and coding.",
+          "Linear and nonlinear systems.",
+          "Time dependent systems, heat and wave equation.",
+          "Time independent systems, the eigenvalue problem.",
+          "Computational morphogenesis, signaling, reaction diffusion systems.",
+          "Stochastic modelling, Brownian motion, fluctuation dissipation.",
+          "Monte Carlo simulation, phase transition, self-organized criticality.",
+          "Spiking neuron models.",
+          "Genetic algorithm, swarm optimization.",
+          "Energetics and Structure from Empirical Potentials.",
+          "Molecular dynamics.",
+          "Model Hamiltonians.",
+          "Ab initio calculations.",
+          "Review and discussion of term projects."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop advanced understanding in modelling and coding of various systems.",
+          "Develop understanding of linear and nonlinear systems",
+          "Develop understanding of time dependent and time independent systems",
+          "Develop understanding in computational morphogenesis, reaction diffusion systems and stochastic modelling",
+          "Develop understanding of spiking neuron models, genetic algorithms and swarm optimization",
+          "Develop understanding of force fields and their use in molecular dynamics simulations",
+          "Develop understanding of model Hamiltonians and tight-binding calculations",
+          "Demonstrate creative thinking by building a simple but descriptive model of a chosen system and writing an efficient program to simulate the system"
+        ],
+        "ectsWorkloadTotal": 152,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:32.113Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MSN 518": {
     "sections": {"1":"8da06c8acd"},
     "variants": {
@@ -51,6 +224,51 @@
     },
     "fetched": ["1"]
   },
+  "MSN 541": {
+    "sections": {"1":"6a4dc55af2"},
+    "variants": {
+      "6a4dc55af2": {
+        "coordinator": "Gürkan Yeşilöz",
+        "assessments": [
+          {"type":"Lab work","label":"Lab Report","count":2,"weight":15},
+          {"type":"Term project","label":"","count":1,"weight":20},
+          {"type":"In-class attendance","label":"","count":1,"weight":20},
+          {"type":"Final","label":"","count":1,"weight":25},
+          {"type":"Oral presentation","label":"In-class Presentation","count":3,"weight":10},
+          {"type":"Homework","label":"","count":2,"weight":10}
+        ],
+        "fzText": "If more than 3 courses are missed without excuse, the students can not take the final exam. The average of other assessments must be over 70/100 to be able attend the final exam",
+        "weekly": [
+          "Biotechnology, nanotechnology: An introduction",
+          "Proteins, Lipids and Carbohydrates",
+          "Self Assembly of Biological Molecules : Supramolecular Interactions",
+          "Protein Based Nanobiotechnology 1: Structure, Design and Assembly",
+          "Protein Based Nanobiotechnology 2: Self Assembled Nanobio-structures : Protein based Materials",
+          "Protein Based Nanobiotechnology 3: Self Assembled Nanobio-structures : Protein based Materials",
+          "Interaction of Nanomaterials with Biological Molecules",
+          "Interaction of Nanomaterials with Cells",
+          "Utilization of Nanomaterials for Biomedicine : Nanoparticles for Drug Delivery",
+          "Utilization of Nanomaterials for Biomedicine : Nnaomaterials for Tissue Engineering",
+          "How to control Cell fate using nanomaterials",
+          "Nanobiosensors for biomedicine",
+          "Nanomaterials used for Theranostics",
+          "Nanomaterials triggered toxicity"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Nanobiotechnology: Concepts, Applications and Perspectives, Edited by Christof M. Niemeyer & Chad A. Mirkin — Wiley-VCH (2004)",
+          "Recommended - Text: Introduction to Nanomedicine and Nanobioengineering, By Paras N. Prasad — Wiley (2012)",
+          "Recommended - Textbook: Nanotechnology: Principles and Practices, By Sulabha K. Kulkarni (2015)"
+        ],
+        "outcomes": [
+          "Demonstrate undestanding of use of biological phenomena for materials and device design Demonstrate knowledge on drug delivery platforms, biosensor design, and effects of nanotechnology on environment Gain hands-on experience in fabrication and characterization methods. Improve scientific writing and presentation skills. Demonstrage a general understanding of biological systems at nanoscales. Demonstrate knowledge of contemporary issues"
+        ],
+        "ectsWorkloadTotal": 155,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:32.507Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "MSN 551": {
     "sections": {"1":"9af9fc1816","2":"9af9fc1816"},
     "variants": {
@@ -87,6 +305,257 @@
         "ectsWorkloadTotal": 153,
         "prerequisiteText": null,
         "fetchedAt": "2026-12-14T21:31:11.142Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 555": {
+    "sections": {"1":"57775bd350"},
+    "variants": {
+      "57775bd350": {
+        "coordinator": "Abdullah Demir",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Presentations","label":"","count":1,"weight":20},
+          {"type":"Homework","label":"","count":2,"weight":15},
+          {"type":"Quiz","label":"","count":2,"weight":15},
+          {"type":"Lab work","label":"","count":1,"weight":15},
+          {"type":"In-class attendance","label":"","count":1,"weight":5},
+          {"type":"In-class participation","label":"","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction & Wave Optics",
+          "Light-Matter Interaction",
+          "Optical Amplification",
+          "Resonators & Waveguides",
+          "Laser beams",
+          "Semiconductor basics",
+          "Recombination and efficiency",
+          "Quantum Structures and Gain",
+          "Waveguide design and mode control",
+          "Advanced laser architectures",
+          "Laboratory Demonstration",
+          "Pulsed operation, Fiber/Solid-State Lasers",
+          "Applications for Materials Science",
+          "Student presentations on emerging technologies"
+        ],
+        "textbooks": [
+          "Recommended - Reading: Principles of Lasers, O. Svelto, 2007, Springer",
+          "Recommended - Textbook: Diode Lasers and Photonic Integrated Circuits , L. A. Coldren, S. W. Corzine, Wiley",
+          "Recommended - Textbook: Fundamentals of Photonics, B. E. A. Saleh and M. C. Teich, Wiley"
+        ],
+        "outcomes": [
+          "Demonstrate understanding of laser physics. Demonstrate knowledge the laser materials interactions and process. Gain hands-on experience in characterization methods. Improve scientific writing and presentation skills. Able to use the techniques, skills, and modern engineering tools necessary for scientific and engineering practice."
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:32.908Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 556": {
+    "sections": {"1":"d084e46e66"},
+    "variants": {
+      "d084e46e66": {
+        "coordinator": "Mustafa Ordu",
+        "assessments": [
+          {"type":"Midterm","label":"","count":1,"weight":25},
+          {"type":"Lab work","label":"","count":3,"weight":30},
+          {"type":"Homework","label":"","count":3,"weight":15},
+          {"type":"Presentations","label":"","count":1,"weight":30}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Introduction, Fiber optics – a review of the state of the art",
+          "Review of elementary optics (propagation, fiber index profiles, dispersion etc.)",
+          "Fiber optics: types, modes, guidance mechanism and source of losses",
+          "Photonic crystal fibers",
+          "Hollow-core photonic crystal fibers",
+          "Infrared fibers & applications",
+          "Review & Midterm",
+          "Lab 1: Fiber design and fabrication/preparation of preforms",
+          "Fiber optic network & components",
+          "Lab 2: Fiber drawing",
+          "Fiber optic applications: telecom & sensor",
+          "Lab 3: Optical/mechanical characterization of fibers",
+          "Emerging trends in optical fibers",
+          "Project presentation"
+        ],
+        "textbooks": [
+          "Recommended - Reading: Optical Fiber Communications: Principles and Practice, J. Senior, 2008, Prentice Hall",
+          "Recommended - Textbook: Infrared fibers and their applications, J. A. Harrington, 2003, SPIE-International Society for Optical Engineering",
+          "Recommended - Lecture Notes: Specialty optical fibers handbook, A. Méndez and T. F. Morse, 2011, Elsevier",
+          "Recommended - Textbook: Fundamentals of Photonics, Saleh & Teich, 2007/2nd edition, Wiley"
+        ],
+        "outcomes": [
+          "•Develop a working knowledge of fundamental light guidance in fibers •Gain a knowledge on different types of fibers and fiber materials •Experience the development and characterization of optical fibers in laboratories •Comprehend emerging trends and applications of optical fibers •Gain an ability to give oral presentations and write review papers on scientific sub-fields •Develop an ability to critically examine and understand recent scientific literature"
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:33.303Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 598": {
+    "sections": {"1":"18ad2626f0"},
+    "variants": {
+      "18ad2626f0": {
+        "coordinator": "Engin Durgun",
+        "assessments": [
+          {"type":"In-class participation","label":"assesment methods","count":14,"weight":100},
+          {"type":"In-class participation","label":"","count":14,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Participating in the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop an understanding of state-of-the-art techniques in the field of nanoscience and nanoengineering. Adapt to discussions in areas that are outside their specific field of research. Improve communication skills. Able to communicate effectively"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:33.704Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 599": {
+    "sections": {"1":"e64b99995d"},
+    "variants": {
+      "e64b99995d": {
+        "coordinator": "Hilmi Volkan Demir",
+        "assessments": [
+          {"type":"Thesis","label":"MS Thesis","count":1,"weight":80},
+          {"type":"Presentations","label":"MS Presentation","count":1,"weight":20}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic.",
+          "Independent research on the MS thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of materials science and nanotechnology",
+          "Able to design and conduct experiments, as well as to analyze and interpret data",
+          "Able to fucntion on multidisciplinary teams",
+          "Able to identify, formulate, and solve scientific problems",
+          "Able to demonstrate and understanding of professional and ethical responsibility",
+          "Able to communicate effectively"
+        ],
+        "ectsWorkloadTotal": 2132,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:34.105Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 698": {
+    "sections": {"1":"f9a5a97b16"},
+    "variants": {
+      "f9a5a97b16": {
+        "coordinator": "Engin Durgun",
+        "assessments": [
+          {"type":"In-class participation","label":"","count":14,"weight":100}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties.",
+          "Attending the seminars/colloquiums organized by UNAM-MSN/Science and Engineering Faculties."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Develop an understanding of state-of-the-art techniques in the field of nanoscience and nanoengineering. Adapt to discussions in areas that are outside their specific field of research. Able to communicate effectively Improve communication skills."
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:34.502Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "MSN 699": {
+    "sections": {"1":"1685a67692"},
+    "variants": {
+      "1685a67692": {
+        "coordinator": "Hilmi Volkan Demir",
+        "assessments": [
+          {"type":"Thesis","label":"PhD Dissertation","count":1,"weight":80},
+          {"type":"Oral Exam","label":"PhD Dissertation Defense","count":1,"weight":10},
+          {"type":"Qualification Exam (PhD)","label":"PhD Qualification Exam","count":1,"weight":5},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"Thesis Monitoring Committee Meetings","count":1,"weight":5}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic.",
+          "Independent research on the PhD thesis topic."
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Able to apply knowledge of materials science and nanotechnology",
+          "Able to design and conduct experiments, as well as to analyze and interpret data",
+          "Able to function on multidisciplinary teams",
+          "Able to identify, formulate, and solve scientific problems",
+          "Able to demonstrate and understanding of professional and ethical responsibility",
+          "Able to communicate effectively enviromental, and societal context",
+          "Demonstrate knowledge of contemporary issues",
+          "Understand the impact of scientific discoveries and engineering solutions in a global, economic, environmental, and societal context"
+        ],
+        "ectsWorkloadTotal": 6085,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-21T12:16:34.910Z"
       }
     },
     "fetched": ["1"]
