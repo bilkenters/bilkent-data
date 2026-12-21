@@ -1980,8 +1980,10 @@
       "gpaSemesters": 1,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Andreas Treske",
+          "instructors": [
+            {"id":"5147","name":"Andreas Treske"}
+          ],
           "schedule": {"2":"N/A","9":"N/A","16":"N/A","23":"N/A"},
           "spare": [2],
           "kinds": {"2":"LL","9":"LL","16":"LL","23":"LL"},
@@ -2216,18 +2218,13 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Colleen Bevin Kennedy-Karpat",
-          "instructors": [
-            {"id":"8558","name":"Colleen Bevin Kennedy-Karpat"}
-          ],
-          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.57,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 450
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -2319,20 +2316,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
-          "spare": [17],
-          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "instructor": "Andreas Treske",
+          "instructors": [
+            {"id":"5147","name":"Andreas Treske"}
+          ],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.55,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 36
         }
       }
     },
@@ -6707,6 +6702,22 @@
         }
       }
     },
+    "ECON 399": {
+      "name": "Summer Training",
+      "credits": 0,
+      "ects": 9,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "ECON 420": {
       "name": "Policy and Equity",
       "credits": 3,
@@ -6722,7 +6733,7 @@
           "schedule": {"4":"N/A","11":"N/A","21":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","21":"DR","36":"DY","43":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6746,7 +6757,7 @@
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":60,"total":60,"available":60},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6768,7 +6779,7 @@
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
-          "quota": {"assigned":50,"total":50,"available":50},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6792,7 +6803,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.46,
           "instructorLetterGrade": "B-",
@@ -6819,7 +6830,7 @@
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
-          "quota": {"assigned":60,"total":60,"available":60},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.99,
           "instructorLetterGrade": "B",
@@ -6846,7 +6857,7 @@
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.49,
           "instructorLetterGrade": "B-",
@@ -6873,7 +6884,7 @@
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "spare": [0],
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.85,
           "instructorLetterGrade": "B",
@@ -6898,7 +6909,7 @@
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
-          "quota": {"assigned":50,"total":50,"available":50},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6920,7 +6931,7 @@
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
-          "quota": {"assigned":50,"total":50,"available":50},
+          "quota": {"assigned":42,"total":42,"available":42},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -7065,6 +7076,116 @@
           "instructorGpa": 3.65,
           "instructorLetterGrade": "A-",
           "instructorGpaSampleSize": 23
+        }
+      }
+    },
+    "ECON 592": {
+      "name": "Masters Pre-Thesis Seminar II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Burçin Kısacıkoğlu",
+          "instructors": [
+            {"id":"11225","name":"Burçin Kısacıkoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ECON 596": {
+      "name": "Research Paper II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Burçin Kısacıkoğlu",
+          "instructors": [
+            {"id":"11225","name":"Burçin Kısacıkoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ECON 599": {
+      "name": "Master's Thesis",
+      "credits": 0,
+      "ects": 53,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Burçin Kısacıkoğlu",
+          "instructors": [
+            {"id":"11225","name":"Burçin Kısacıkoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ECON 692": {
+      "name": "Ph.D. Pre-Thesis Seminar II",
+      "credits": 0,
+      "ects": 1,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Burçin Kısacıkoğlu",
+          "instructors": [
+            {"id":"11225","name":"Burçin Kısacıkoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ECON 696": {
+      "name": "Research Methods in Economics II",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 0,
+      "labHours": 0,
+      "averageGpa": 4,
+      "letterGrade": "A",
+      "gpaSampleSize": 7,
+      "gpaSemesters": 5,
+      "sections": {
+        "1": {
+          "instructor": "Burçin Kısacıkoğlu",
+          "instructors": [
+            {"id":"11225","name":"Burçin Kısacıkoğlu"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ECON 699": {
+      "name": "Ph.D. Dissertation",
+      "credits": 0,
+      "ects": 173,
+      "lectureHours": 0,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     }
@@ -25653,9 +25774,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
-          "spare": [3],
-          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -25697,9 +25818,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":0,"total":0,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -29528,6 +29649,58 @@
         }
       }
     },
+    "TRIN 420": {
+      "name": "Technology-Mediated Translation",
+      "credits": 6,
+      "ects": 8.5,
+      "lectureHours": 6,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A","51":"N/A","58":"N/A"},
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":0,"total":0,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A","51":"N/A","58":"N/A"},
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY","51":"DY","58":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "TRIN 430": {
+      "name": "Accessibility and Translation",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "TRIN 473": {
       "name": "Advanced Turkish Communication",
       "credits": 1,
@@ -29550,8 +29723,8 @@
         "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"38":"N/A","45":"N/A"},
-          "kinds": {"38":"DY","45":"DY"},
+          "schedule": {"18":"N/A","25":"N/A"},
+          "kinds": {"18":"DY","25":"DY"},
           "quota": {"assigned":25,"total":26,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -29575,49 +29748,6 @@
           "spare": [15],
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":4,"total":4,"available":4},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        }
-      }
-    },
-    "TRIN 477": {
-      "name": "Advanced Terminology Studies",
-      "credits": 3,
-      "ects": 5,
-      "lectureHours": 3,
-      "labHours": 0,
-      "averageGpa": 3.22,
-      "letterGrade": "B+",
-      "gpaSampleSize": 77,
-      "gpaSemesters": 2,
-      "sections": {
-        "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
-          "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
-          "quota": {"assigned":35,"total":35,"available":35},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        }
-      }
-    },
-    "TRIN 480": {
-      "name": "Audiovisual Translation",
-      "credits": 6,
-      "ects": 8.5,
-      "lectureHours": 6,
-      "labHours": 0,
-      "averageGpa": 3.22,
-      "letterGrade": "B+",
-      "gpaSampleSize": 71,
-      "gpaSemesters": 2,
-      "sections": {
-        "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"2":"N/A","9":"N/A","17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
-          "kinds": {"2":"DY","9":"DY","17":"DY","24":"DY","49":"DY","56":"DY"},
-          "quota": {"assigned":35,"total":35,"available":35},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
