@@ -224,10 +224,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Onur Tümtürk",
-          "instructors": [
-            {"id":"13778","name":"Onur Tümtürk"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
           "spare": [4],
           "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
@@ -4783,32 +4781,60 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"15":"CE-106","22":"CE-106","52":"CE-106","59":"CE-106"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.75,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 496
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
+          "schedule": {"4":"CE-104","11":"CE-104","36":"CE-104","43":"CE-104"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.68,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 31
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"15":"CE-106","22":"CE-106","52":"CE-106","59":"CE-106"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":10,"total":10,"available":10},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.75,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 496
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
+          "schedule": {"4":"CE-104","11":"CE-104","36":"CE-104","43":"CE-104"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":10,"total":10,"available":10},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.68,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 31
         }
       }
     },
@@ -4824,46 +4850,88 @@
       "gpaSemesters": 15,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"14":"CE-106","21":"CE-106","51":"CE-106","58":"CE-106"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"3":"CE-106","10":"CE-106","35":"CE-106","42":"CE-106"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"17":"CE-106","24":"CE-106","49":"CE-106","56":"CE-106"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"14":"CE-106","21":"CE-106","51":"CE-106","58":"CE-106"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         },
         "5": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"3":"CE-106","10":"CE-106","35":"CE-106","42":"CE-106"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":6,"total":6,"available":6},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         },
         "6": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
+          "schedule": {"17":"CE-106","24":"CE-106","49":"CE-106","56":"CE-106"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":6,"total":6,"available":6},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.66,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 473
         }
       }
     },
@@ -4879,18 +4947,32 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
+          "schedule": {"4":"CE-Z04","11":"CE-Z04","36":"CE-Z04","43":"CE-Z04"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":23,"total":23,"available":23},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.74,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 146
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
+          "schedule": {"2":"CE-Z04","9":"CE-Z04","39":"CE-Z04","46":"CE-Z04"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":23,"total":23,"available":23},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.74,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 146
         }
       }
     },
@@ -4906,18 +4988,46 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
+          "schedule": {"3":"CE-104","10":"CE-104","35":"CE-104","42":"CE-104"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.27,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 210
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
+          "schedule": {"17":"CE-104","24":"CE-104","49":"CE-104","56":"CE-104"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.27,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 210
+        },
+        "3": {
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
+          "schedule": {"15":"CE-107","22":"CE-107","52":"CE-107","59":"CE-107"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.27,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 210
         }
       }
     },
@@ -4933,25 +5043,46 @@
       "gpaSemesters": 8,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
+          "schedule": {"3":"C-CTISL7","10":"C-CTISL7","35":"C-CTISL7","42":"C-CTISL7"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":23,"total":23,"available":23},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.4,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 590
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
+          "schedule": {"0":"C-CTISL7","7":"C-CTISL7","37":"C-CTISL7","44":"C-CTISL7"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":23,"total":23,"available":23},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.4,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 590
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
+          "schedule": {"14":"C-CTISL7","21":"C-CTISL7","51":"C-CTISL7","58":"C-CTISL7"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":23,"total":23,"available":23},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.4,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 590
         }
       }
     },
@@ -4994,18 +5125,32 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
+          "schedule": {"14":"CE-104","21":"CE-104","51":"CE-104","58":"CE-104"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 177
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
+          "schedule": {"0":"CE-104","7":"CE-104","37":"CE-104","44":"CE-104"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 177
         }
       }
     },
@@ -5021,25 +5166,46 @@
       "gpaSemesters": 7,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
+          "schedule": {"18":"CE-106","25":"CE-106","50":"CE-106","57":"CE-106"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 483
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
+          "schedule": {"2":"CE-106","9":"CE-106","39":"CE-106","46":"CE-106"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 483
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
+          "schedule": {"1":"CE-106","8":"CE-106","38":"CE-106","45":"CE-106"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.56,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 483
         }
       }
     },
@@ -5055,18 +5221,32 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
+          "schedule": {"18":"C-CTISL4","25":"C-CTISL4","50":"C-CTISL4","57":"C-CTISL4"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.58,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 244
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
+          "schedule": {"2":"C-CTISL4","9":"C-CTISL4","39":"C-CTISL4","46":"C-CTISL4"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.58,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 244
         }
       }
     },
@@ -5082,25 +5262,46 @@
       "gpaSemesters": 13,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
+          "schedule": {"4":"C-CTISL3","11":"C-CTISL3","36":"C-CTISL3","43":"C-CTISL3"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":21,"total":21,"available":21},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.41,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 403
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
+          "schedule": {"15":"C-CTISL3","22":"C-CTISL3","52":"C-CTISL3","59":"C-CTISL3"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":21,"total":21,"available":21},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.41,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 403
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
+          "schedule": {"18":"C-CTISL3","25":"C-CTISL3","50":"C-CTISL3","57":"C-CTISL3"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":21,"total":21,"available":21},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.41,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 403
         }
       }
     },
@@ -5116,18 +5317,32 @@
       "gpaSemesters": 12,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
+          "schedule": {"15":"CE-104","22":"CE-104","52":"CE-104","59":"CE-104"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.96,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 401
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
+          "schedule": {"15":"CE-104","22":"CE-104","52":"CE-104","59":"CE-104"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.96,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 401
         }
       }
     },
@@ -5143,18 +5358,32 @@
       "gpaSemesters": 11,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
+          "schedule": {"0":"C-CTISL3","7":"C-CTISL3","37":"C-CTISL3","44":"C-CTISL3"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":24,"total":24,"available":24},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.17,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 173
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
+          "schedule": {"3":"C-CTISL3","10":"C-CTISL3","35":"C-CTISL3","42":"C-CTISL3"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":24,"total":24,"available":24},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.17,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 173
         }
       }
     },
@@ -5170,25 +5399,46 @@
       "gpaSemesters": 8,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Erkan Uçar",
+          "instructors": [
+            {"id":"3315","name":"Erkan Uçar"}
+          ],
+          "schedule": {"3":"CE-Z04","10":"CE-Z04","35":"CE-Z04","42":"CE-Z04"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.64,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 382
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Erkan Uçar",
+          "instructors": [
+            {"id":"3315","name":"Erkan Uçar"}
+          ],
+          "schedule": {"1":"CE-Z04","8":"CE-Z04","38":"CE-Z04","45":"CE-Z04"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.64,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 382
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Erkan Uçar",
+          "instructors": [
+            {"id":"3315","name":"Erkan Uçar"}
+          ],
+          "schedule": {"15":"CE-Z04","22":"CE-Z04","52":"CE-Z04","59":"CE-Z04"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":31,"total":31,"available":31},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.64,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 382
         }
       }
     },
@@ -5200,9 +5450,13 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
+          "schedule": {"0":"CE-106","7":"CE-106","37":"CE-106","44":"CE-106"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5364,11 +5618,18 @@
       "gpaSemesters": 13,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
+          "schedule": {"4":"C-216","11":"C-216","36":"C-216","43":"C-216"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.42,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 282
         }
       }
     },
@@ -5384,9 +5645,13 @@
       "gpaSemesters": 7,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serhat Sağdıçoğlu",
+          "instructors": [
+            {"id":"14290","name":"Serhat Sağdıçoğlu"}
+          ],
+          "schedule": {"0":"C-216","7":"C-216","37":"C-216","44":"C-216"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5404,11 +5669,18 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
+          "schedule": {"14":"CE-Z04","21":"CE-Z04","49":"C-CTISL7","51":"CE-Z04","56":"C-CTISL7","58":"CE-Z04"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","49":"LL","51":"DY","56":"LL","58":"DY"},
           "quota": {"assigned":29,"total":29,"available":29},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.54,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 405
         }
       }
     },
@@ -5424,11 +5696,18 @@
       "gpaSemesters": 6,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
+          "schedule": {"4":"CE-106","11":"CE-106","36":"CE-106","43":"CE-106"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.62,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 67
         }
       }
     },
@@ -5444,144 +5723,232 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.42,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 37
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.88,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 49
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Serpil Tın",
+          "instructors": [
+            {"id":"4356","name":"Serpil Tın"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Erkan Uçar",
+          "instructors": [
+            {"id":"3315","name":"Erkan Uçar"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "6": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.83,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 49
         },
         "7": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.97,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 48
         },
         "8": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.71,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 24
         },
         "9": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
           "schedule": {},
           "quota": {"assigned":4,"total":4,"available":4},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.42,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 37
         },
         "10": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.88,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 49
         },
         "11": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "12": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.97,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 48
         },
         "13": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cüneyt Sevgi",
+          "instructors": [
+            {"id":"7062","name":"Cüneyt Sevgi"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.97,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 48
         },
         "14": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.81,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 35
         },
         "15": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.71,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 24
         },
         "16": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.83,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 49
         },
         "17": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
           "schedule": {},
           "quota": {"assigned":5,"total":5,"available":5},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.81,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 35
         },
         "18": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Oumout Chousein Oglou",
+          "instructors": [
+            {"id":"12634","name":"Oumout Chousein Oglou"}
+          ],
           "schedule": {},
           "quota": {"assigned":4,"total":4,"available":4},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.71,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 24
         },
         "19": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
           "schedule": {},
           "quota": {"assigned":4,"total":4,"available":4},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.69,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 45
         },
         "20": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
           "schedule": {},
           "quota": {"assigned":4,"total":4,"available":4},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.69,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 45
         }
       }
     },
@@ -5599,7 +5966,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"C-CTISL2","21":"C-CTISL2","51":"C-CTISL2","58":"C-CTISL2"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5617,11 +5986,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Burak Akdemir",
+          "instructors": [
+            {"id":"13583","name":"Burak Akdemir"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":22,"available":0},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.28,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 126
         }
       }
     },
@@ -5639,7 +6013,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"3":"CE-107","10":"CE-107","35":"CE-107","42":"CE-107"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5657,11 +6033,17 @@
       "gpaSemesters": 1,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Seyid Amjad Ali",
+          "instructors": [
+            {"id":"7450","name":"Seyid Amjad Ali"}
+          ],
+          "schedule": {"17":"CE-Z04","24":"CE-Z04","49":"CE-Z04","56":"CE-Z04"},
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.48,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 41
         }
       }
     },
@@ -5679,7 +6061,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"C-CTISL7","22":"C-CTISL7","52":"C-CTISL7","59":"C-CTISL7"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5697,11 +6081,18 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
+          "schedule": {"3":"C-CTISL4","10":"C-CTISL4","17":"C-CTISL4","24":"C-CTISL4","35":"C-CTISL4","42":"C-CTISL4"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","17":"LL","24":"LL","35":"DY","42":"DY"},
           "quota": {"assigned":22,"total":22,"available":22},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.68,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 110
         }
       }
     },
@@ -5717,11 +6108,18 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
+          "schedule": {"2":"C-CTISL3","9":"C-CTISL3","39":"C-CTISL3","46":"C-CTISL3"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.61,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 34
         }
       }
     },
@@ -5739,7 +6137,9 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"1":"CE-104","8":"CE-104","38":"CE-104","45":"CE-104"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -5757,11 +6157,18 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Hamdi Murat Yıldırım",
+          "instructors": [
+            {"id":"7070","name":"Hamdi Murat Yıldırım"}
+          ],
+          "schedule": {"1":"CD-B01","8":"CD-B01","38":"CD-B01","45":"CD-B01"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.79,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 391
         }
       }
     }
@@ -6672,6 +7079,24 @@
           "instructorGpa": 2.39,
           "instructorLetterGrade": "B-",
           "instructorGpaSampleSize": 432
+        }
+      }
+    },
+    "ECON 332": {
+      "name": "International Macroeconomics and Finance",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "quota": {"assigned":42,"total":42,"available":42},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -16676,7 +17101,7 @@
       }
     },
     "LAW 402": {
-      "name": "Insurance Law (in Turkish)",
+      "name": "Insurance Law",
       "credits": 3,
       "ects": 5,
       "lectureHours": 3,
@@ -16787,7 +17212,7 @@
       }
     },
     "LAW 409": {
-      "name": "Intellectual Property Law (in Turkish)",
+      "name": "Intellectual Property Law",
       "credits": 3,
       "ects": 5,
       "lectureHours": 3,
@@ -17597,10 +18022,8 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Merve Yıldırım",
-          "instructors": [
-            {"id":"14327","name":"Merve Yıldırım"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
@@ -17622,7 +18045,8 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -17696,8 +18120,8 @@
           "instructors": [
             {"id":"13580","name":"Nilay Kanarya"}
           ],
-          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.16,
@@ -20580,8 +21004,10 @@
       "gpaSemesters": 11,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Tuğba Kapucu",
+          "instructors": [
+            {"id":"14536","name":"Tuğba Kapucu"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
@@ -20603,8 +21029,10 @@
           "instructorGpaSampleSize": 438
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Tuğba Kapucu",
+          "instructors": [
+            {"id":"14536","name":"Tuğba Kapucu"}
+          ],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
@@ -27932,7 +28360,9 @@
           "instructors": [
             {"id":"14116","name":"Tuğba Uzer Yıldız"}
           ],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -28017,7 +28447,9 @@
           "instructors": [
             {"id":"14452","name":"Murat Kezer"}
           ],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
