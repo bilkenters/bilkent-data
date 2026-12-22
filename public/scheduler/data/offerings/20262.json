@@ -16905,7 +16905,7 @@
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
-          "quota": {"assigned":40,"total":40,"available":40},
+          "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -17028,6 +17028,24 @@
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
+          "quota": {"assigned":40,"total":40,"available":40},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "LAW 373": {
+      "name": "International Tax Law",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Alara Efsun Yazıcıoğlu",
+          "instructors": [
+            {"id":"14107","name":"Alara Efsun Yazıcıoğlu"}
+          ],
+          "schedule": {},
           "quota": {"assigned":40,"total":40,"available":40},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
