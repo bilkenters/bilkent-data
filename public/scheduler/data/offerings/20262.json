@@ -224,15 +224,6 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"4":"N/A","11":"N/A","18":"N/A","25":"N/A"},
-          "spare": [4],
-          "kinds": {"4":"LL","11":"LL","18":"LL","25":"LL"},
-          "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "2": {
           "instructor": "Serra Çağatay",
           "instructors": [
             {"id":"14526","name":"Serra Çağatay"}
@@ -2511,7 +2502,7 @@
         "13": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "schedule": {"18":"CD-B01","25":"CD-B01","50":"CD-B01","57":"CD-B01"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
@@ -12475,9 +12466,9 @@
           "instructors": [
             {"id":"12603","name":"Berke Torunoğlu"}
           ],
-          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
-          "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.41,
@@ -12529,9 +12520,9 @@
           "instructors": [
             {"id":"13762","name":"Filip Malesevic"}
           ],
-          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
-          "spare": [0],
-          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.85,
@@ -12556,9 +12547,9 @@
           "instructors": [
             {"id":"9050","name":"Kenneth Weisbrode"}
           ],
-          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
-          "spare": [2],
-          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.66,
@@ -12620,9 +12611,9 @@
           "instructors": [
             {"id":"11879","name":"Owen Robert Miller"}
           ],
-          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
-          "spare": [16],
-          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -17595,108 +17586,68 @@
       "gpaSemesters": 14,
       "sections": {
         "1": {
-          "instructor": "Yağmur Cevger Zorlu",
-          "instructors": [
-            {"id":"13048","name":"Yağmur Cevger Zorlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.9,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 334
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Yağmur Cevger Zorlu",
-          "instructors": [
-            {"id":"13048","name":"Yağmur Cevger Zorlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.9,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 334
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
-          "instructor": "Yağmur Cevger Zorlu",
-          "instructors": [
-            {"id":"13048","name":"Yağmur Cevger Zorlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.9,
-          "instructorLetterGrade": "B",
-          "instructorGpaSampleSize": 334
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "4": {
-          "instructor": "Özlem Doğan",
-          "instructors": [
-            {"id":"7109","name":"Özlem Doğan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.06,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 313
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
-          "instructor": "Özlem Doğan",
-          "instructors": [
-            {"id":"7109","name":"Özlem Doğan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.06,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 313
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "6": {
-          "instructor": "Hüseyin Güngör Şahin",
-          "instructors": [
-            {"id":"13668","name":"Hüseyin Güngör Şahin"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.02,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 116
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "7": {
-          "instructor": "Hüseyin Güngör Şahin",
-          "instructors": [
-            {"id":"13668","name":"Hüseyin Güngör Şahin"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.02,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 116
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "8": {
-          "instructor": "Hüseyin Güngör Şahin",
-          "instructors": [
-            {"id":"13668","name":"Hüseyin Güngör Şahin"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.02,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 116
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -17712,43 +17663,28 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Yağmur Cevger Zorlu",
-          "instructors": [
-            {"id":"13048","name":"Yağmur Cevger Zorlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.06,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 47
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Özlem Doğan",
-          "instructors": [
-            {"id":"7109","name":"Özlem Doğan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.02,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 90
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
-          "instructor": "Hüseyin Güngör Şahin",
-          "instructors": [
-            {"id":"13668","name":"Hüseyin Güngör Şahin"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.5,
-          "instructorLetterGrade": "A-",
-          "instructorGpaSampleSize": 57
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -17764,17 +17700,12 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Yağmur Cevger Zorlu",
-          "instructors": [
-            {"id":"13048","name":"Yağmur Cevger Zorlu"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 3.21,
-          "instructorLetterGrade": "B+",
-          "instructorGpaSampleSize": 36
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -17790,10 +17721,8 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Özlem Doğan",
-          "instructors": [
-            {"id":"7109","name":"Özlem Doğan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
@@ -17925,63 +17854,44 @@
       "gpaSemesters": 14,
       "sections": {
         "1": {
-          "instructor": "Merve Yıldırım",
-          "instructors": [
-            {"id":"14327","name":"Merve Yıldırım"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.53,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 64
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Tuba Demirhan",
-          "instructors": [
-            {"id":"14150","name":"Tuba Demirhan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
-          "instructor": "Merve Yıldırım",
-          "instructors": [
-            {"id":"14327","name":"Merve Yıldırım"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.53,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 64
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "4": {
-          "instructor": "Tuba Demirhan",
-          "instructors": [
-            {"id":"14150","name":"Tuba Demirhan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
-          "instructor": "Merve Yıldırım",
-          "instructors": [
-            {"id":"14327","name":"Merve Yıldırım"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
-          "enrollment": {"mandatory":0,"elective":0,"total":0},
-          "instructorGpa": 2.53,
-          "instructorLetterGrade": "B-",
-          "instructorGpaSampleSize": 64
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
     },
@@ -17997,20 +17907,16 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Tuba Demirhan",
-          "instructors": [
-            {"id":"14150","name":"Tuba Demirhan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Merve Yıldırım",
-          "instructors": [
-            {"id":"14327","name":"Merve Yıldırım"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
@@ -18030,10 +17936,8 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Tuba Demirhan",
-          "instructors": [
-            {"id":"14150","name":"Tuba Demirhan"}
-          ],
+          "instructor": "Staff",
+          "instructors": [],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":17,"total":17,"available":17},
@@ -26837,9 +26741,9 @@
           "instructors": [
             {"id":"6396","name":"İlker Aytürk"}
           ],
-          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
-          "spare": [2],
-          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":0,"total":55,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.09,
