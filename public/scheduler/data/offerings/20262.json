@@ -28204,16 +28204,7 @@
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
-          "quota": {"assigned":20,"total":20,"available":20},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
-          "spare": [18],
-          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
-          "quota": {"assigned":20,"total":20,"available":20},
+          "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
