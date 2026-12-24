@@ -5464,9 +5464,10 @@
   "MATH 443": {
     "name": "Partial Differential Equations",
     "description": "Pfaffian systems, linear and nonlinear PDE's of first order. Second order PDE, characteristic curves and characteristic equations. Laplace equation, wave equation, heat equation. Method of integral transforms, Fourier series, Green's function.",
-    "prerequisite": "MATH 240 or MATH 242",
+    "prerequisite": "MATH 225 or MATH 240 or MATH 242",
     "prerequisiteTree": {
       "or": [
+        {"course":"MATH 225"},
         {"course":"MATH 240"},
         {"course":"MATH 242"}
       ]
@@ -5498,7 +5499,7 @@
       ["20041","1",["1870"],24,2.28,2.28],
       ["20031","1",["1260"],13,2.48,2.48]
     ],
-    "fetchedAt": "2026-09-25T20:49:05.482Z"
+    "fetchedAt": "2026-12-24T10:27:39.903Z"
   },
   "MATH 445": {
     "name": "Analysis on Manifolds",
@@ -5641,12 +5642,18 @@
   },
   "MATH 473": {
     "name": "Introduction to Financial Mathematics",
-    "description": "Basic knowledge and techniques in financial mathematics: basic Black and Scholes model and its sophistications. Theory of discrete and continuous martingales, semimartingales. Stochastic integral, Ito formula, construction and solution of stochastic differential equations. Applications to option pricing and hedging problems for the European options. American options and the numerical problems of the solutions of second order elliptic equations.",
-    "prerequisite": "MATH 250 or MATH 314",
+    "description": "Discrete-time models of financial markets. The binomial no-arbitrage pricing model, arbitrage, replication, self-financing portfolios, hedging, and risk-neutral valuation. Finite probability spaces, conditional expectation, martingales, Markov processes, change of measure, state prices, and expected-utility maximization. American derivative securities, stopping times, and optimal exercise. Random walks, first-passage times, and the reflection principle. Discrete-time interest-rate models, fixed-income derivatives, forward measures, and futures. Computational implementation of pricing and hedging algorithms.",
+    "prerequisite": "MATH 213 and (MATH 230 or MATH 250 or MATH 255)",
     "prerequisiteTree": {
-      "or": [
-        {"course":"MATH 250"},
-        {"course":"MATH 314"}
+      "and": [
+        {"course":"MATH 213"},
+        {
+          "or": [
+            {"course":"MATH 230"},
+            {"course":"MATH 250"},
+            {"course":"MATH 255"}
+          ]
+        }
       ]
     },
     "credits": 3,
@@ -5664,18 +5671,13 @@
       ["20151","1",["7863"],3,4,4],
       ["20143","1",["7863"],0,0,0]
     ],
-    "fetchedAt": "2026-09-25T20:49:07.082Z"
+    "fetchedAt": "2026-12-24T10:27:41.503Z"
   },
   "MATH 474": {
     "name": "Financial Mathematics",
-    "description": "Calculations practiced in option marketing. Fundamentals of Ito Calculus, and its applications to calculations.",
-    "prerequisite": "MATH 250 or MATH 314",
-    "prerequisiteTree": {
-      "or": [
-        {"course":"MATH 250"},
-        {"course":"MATH 314"}
-      ]
-    },
+    "description": "Continuous-time models of financial markets. Brownian motion, filtrations, martingales, quadratic variation, stochastic integration, the Itô-Doeblin formula, Itô processes, and multidimensional stochastic calculus. The Black-Scholes-Merton model, self-financing portfolios, replication, hedging, and Greeks. Change of measure, Girsanov's theorem, risk-neutral pricing, martingale representation, market completeness, and the fundamental theorems of asset pricing. Stochastic differential equations, Markov processes, infinitesimal generators, the Feynman-Kac theorem, and pricing partial differential equations. Computational implementation of simulation, pricing, and hedging algorithms.",
+    "prerequisite": "MATH 473",
+    "prerequisiteTree": {"course":"MATH 473"},
     "credits": 3,
     "ects": 5,
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
@@ -5688,7 +5690,7 @@
       ["20162","1",["7863"],2,2.2,2.2],
       ["20152","1",["7863"],1,1,1]
     ],
-    "fetchedAt": "2026-09-25T20:49:07.480Z"
+    "fetchedAt": "2026-12-24T10:27:41.903Z"
   },
   "MATH 490": {
     "name": "Project in Mathematics",
