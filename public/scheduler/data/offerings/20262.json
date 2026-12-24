@@ -20352,20 +20352,30 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Kamer Rodoplu",
+          "instructors": [
+            {"id":"79","name":"Kamer Rodoplu"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 1.86,
+          "instructorLetterGrade": "C",
+          "instructorGpaSampleSize": 867
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Kamer Rodoplu",
+          "instructors": [
+            {"id":"79","name":"Kamer Rodoplu"}
+          ],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 1.86,
+          "instructorLetterGrade": "C",
+          "instructorGpaSampleSize": 867
         },
         "4": {
           "instructor": "Staff",
