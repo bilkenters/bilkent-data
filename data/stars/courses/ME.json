@@ -1355,8 +1355,14 @@
   "ME 464": {
     "name": "Topics in Modern Dynamics",
     "description": "Phase Space, Equilibrium and Stability, Geometric Dynamics, Analytical Dynamics, Nonlinear Dynamics and Chaos, Coupled Oscillators and Synchronization, Neurodynamics, Economic Dynamics: Game Theory, Network Dynamics, Evolutionary Dynamics, Dynamics of Microswimmer Robots, Dynamics of Computer Games: Physics Engine.",
-    "prerequisite": "ME 341",
-    "prerequisiteTree": {"course":"ME 341"},
+    "prerequisite": "EEE 342 or ME 341 or PHYS 218",
+    "prerequisiteTree": {
+      "or": [
+        {"course":"EEE 342"},
+        {"course":"ME 341"},
+        {"course":"PHYS 218"}
+      ]
+    },
     "credits": 3,
     "ects": 5,
     "hours": {"lectureOnline":0,"lectureF2F":3,"recitation":0,"labF2F":0,"labOnline":0},
@@ -1365,7 +1371,7 @@
       ["20242","1",["10196"],11,3.47,3.47],
       ["20232","1",["10196"],22,2.97,2.97]
     ],
-    "fetchedAt": "2026-09-25T20:49:57.477Z"
+    "fetchedAt": "2026-12-25T10:38:48.653Z"
   },
   "ME 471": {
     "name": "Advanced System Modeling",
