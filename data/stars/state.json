@@ -6361,24 +6361,24 @@
   "lastRun": {
     "live": {
       "tier": "live",
-      "at": "2026-12-24T22:19:29.399Z",
-      "requests": 62,
-      "statuses": {"200":62},
-      "durationMs": 24916,
+      "at": "2026-12-25T03:48:20.052Z",
+      "requests": 63,
+      "statuses": {"200":63},
+      "durationMs": 25697,
       "halted": null,
       "coverage": {
         "departments": 57,
         "departmentsOk": 57,
         "departmentsWithOfferings": 45,
-        "scheduleFetched": 0,
+        "scheduleFetched": 1,
         "schedulePending": 0,
         "scheduleMismatch": 0,
         "semester": "20262",
-        "sections": 1649,
-        "withSchedule": 1274,
-        "withKinds": 1274,
+        "sections": 1650,
+        "withSchedule": 1275,
+        "withKinds": 1275,
         "withSpare": 960,
-        "courses": 970,
+        "courses": 971,
         "coursesWithGpa": 773
       }
     },

@@ -736,22 +736,32 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Alp Giray Köse",
+          "instructors": [
+            {"id":"12247","name":"Alp Giray Köse"}
+          ],
           "schedule": {"4":"N/A","11":"N/A","15":"N/A","22":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","15":"LL","22":"LL","36":"DY","43":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.25,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 21
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Alp Giray Köse",
+          "instructors": [
+            {"id":"12247","name":"Alp Giray Köse"}
+          ],
           "schedule": {"18":"N/A","25":"N/A","39":"N/A","46":"N/A","50":"N/A","57":"N/A"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","39":"LL","46":"LL","50":"DY","57":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.25,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 21
         }
       }
     },
@@ -843,8 +853,10 @@
           "instructorGpaSampleSize": 60
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Ayça Ayaz Erdağ",
+          "instructors": [
+            {"id":"14478","name":"Ayça Ayaz Erdağ"}
+          ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
@@ -975,6 +987,25 @@
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "ARCH 518": {
+      "name": "Tectonics Studio",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 2,
+      "labHours": 2,
+      "sections": {
+        "1": {
+          "instructor": "Valentina Beatini",
+          "instructors": [
+            {"id":"14403","name":"Valentina Beatini"}
+          ],
+          "schedule": {"36":"N/A","43":"N/A","50":"N/A","57":"N/A"},
+          "kinds": {"36":"DY","43":"DY","50":"LL","57":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
