@@ -20194,8 +20194,10 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mustafa Kerem Yüksel",
+          "instructors": [
+            {"id":"8671","name":"Mustafa Kerem Yüksel"}
+          ],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
@@ -20327,20 +20329,27 @@
       "gpaSemesters": 12,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yağmur Yılmaz",
+          "instructors": [
+            {"id":"14496","name":"Yağmur Yılmaz"}
+          ],
           "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
           "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mustafa Kerem Yüksel",
+          "instructors": [
+            {"id":"8671","name":"Mustafa Kerem Yüksel"}
+          ],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":45,"total":45,"available":45},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.16,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 712
         },
         "3": {
           "instructor": "Müfit Sezer",
@@ -20356,12 +20365,17 @@
           "instructorGpaSampleSize": 60
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mustafa Kerem Yüksel",
+          "instructors": [
+            {"id":"8671","name":"Mustafa Kerem Yüksel"}
+          ],
           "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
           "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.16,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 712
         },
         "5": {
           "instructor": "Yaghoub Heydarzade",
@@ -20374,12 +20388,17 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "6": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mustafa Kerem Yüksel",
+          "instructors": [
+            {"id":"8671","name":"Mustafa Kerem Yüksel"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.16,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 712
         }
       }
     },
@@ -20395,8 +20414,10 @@
       "gpaSemesters": 14,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yağmur Yılmaz",
+          "instructors": [
+            {"id":"14496","name":"Yağmur Yılmaz"}
+          ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -20429,16 +20450,20 @@
           "instructorGpaSampleSize": 867
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yağmur Yılmaz",
+          "instructors": [
+            {"id":"14496","name":"Yağmur Yılmaz"}
+          ],
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yağmur Yılmaz",
+          "instructors": [
+            {"id":"14496","name":"Yağmur Yılmaz"}
+          ],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":65,"total":65,"available":65},
@@ -21162,9 +21187,9 @@
           "instructors": [
             {"id":"6978","name":"Bülent Ünal"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
-          "spare": [17],
-          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -21210,9 +21235,9 @@
           "instructors": [
             {"id":"11979","name":"Muhammet Yasir Kızmaz"}
           ],
-          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
-          "spare": [1],
-          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":25,"total":30,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
