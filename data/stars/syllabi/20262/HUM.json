@@ -1,24 +1,24 @@
 {
   "HUM 111": {
     "sections": {
-      "1": "9852c65790",
-      "2": "9852c65790",
-      "3": "9852c65790",
-      "4": "9852c65790",
-      "5": "9852c65790",
-      "6": "9852c65790",
-      "7": "9852c65790",
-      "8": "9852c65790",
-      "9": "9852c65790",
-      "10": "9852c65790",
-      "11": "9852c65790",
-      "12": "9852c65790",
-      "13": "9852c65790",
-      "14": "9852c65790",
-      "15": "9852c65790"
+      "1": "9fe65021a0",
+      "2": "9fe65021a0",
+      "3": "9fe65021a0",
+      "4": "9fe65021a0",
+      "5": "9fe65021a0",
+      "6": "9fe65021a0",
+      "7": "9fe65021a0",
+      "8": "9fe65021a0",
+      "9": "9fe65021a0",
+      "10": "9fe65021a0",
+      "11": "9fe65021a0",
+      "12": "9fe65021a0",
+      "13": "9fe65021a0",
+      "14": "9fe65021a0",
+      "15": "9fe65021a0"
     },
     "variants": {
-      "9852c65790": {
+      "9fe65021a0": {
         "coordinator": "Nathan Paul Leidholm",
         "assessments": [
           {"type":"Quizzes","label":"Number of quizzes is variable total 30%","count":1,"weight":30},
@@ -26,7 +26,7 @@
           {"type":"In-class participation","label":"","count":1,"weight":10},
           {"type":"Final Examination","label":"Final Examination","count":1,"weight":30}
         ],
-        "fzText": "No more that 8 hours absence and 30/70 on assignments before the final.",
+        "fzText": "No more than 8 hours absence and 30/70 on assignments before the final.",
         "weekly": [
           "Course Introduction. What is \"culture\" and \"civilization\" and why should we study them? What is an Epic?",
           "Epic of Gilgamesh",
@@ -59,54 +59,54 @@
         ],
         "ectsWorkloadTotal": 144,
         "prerequisiteText": "ENG 101",
-        "fetchedAt": "2026-11-30T16:05:06.786Z"
+        "fetchedAt": "2026-12-28T13:40:53.541Z"
       }
     },
     "fetched": ["1"]
   },
   "HUM 112": {
     "sections": {
-      "1": "92f9630bf2",
-      "2": "92f9630bf2",
-      "3": "92f9630bf2",
-      "4": "92f9630bf2",
-      "5": "92f9630bf2",
-      "6": "92f9630bf2",
-      "7": "92f9630bf2",
-      "8": "92f9630bf2",
-      "9": "92f9630bf2",
-      "10": "92f9630bf2",
-      "11": "92f9630bf2",
-      "12": "92f9630bf2",
-      "13": "92f9630bf2",
-      "14": "92f9630bf2",
-      "15": "92f9630bf2",
-      "16": "92f9630bf2",
-      "17": "92f9630bf2",
-      "18": "92f9630bf2",
-      "19": "92f9630bf2",
-      "20": "92f9630bf2",
-      "21": "92f9630bf2",
-      "22": "92f9630bf2",
-      "23": "92f9630bf2",
-      "24": "92f9630bf2",
-      "25": "92f9630bf2",
-      "26": "92f9630bf2",
-      "27": "92f9630bf2",
-      "28": "92f9630bf2",
-      "29": "92f9630bf2",
-      "30": "92f9630bf2",
-      "31": "92f9630bf2",
-      "32": "92f9630bf2",
-      "33": "92f9630bf2",
-      "34": "92f9630bf2",
-      "35": "92f9630bf2",
-      "36": "92f9630bf2",
-      "37": "92f9630bf2",
-      "38": "92f9630bf2"
+      "1": "5060101961",
+      "2": "5060101961",
+      "3": "5060101961",
+      "4": "5060101961",
+      "5": "5060101961",
+      "6": "5060101961",
+      "7": "5060101961",
+      "8": "5060101961",
+      "9": "5060101961",
+      "10": "5060101961",
+      "11": "5060101961",
+      "12": "5060101961",
+      "13": "5060101961",
+      "14": "5060101961",
+      "15": "5060101961",
+      "16": "5060101961",
+      "17": "5060101961",
+      "18": "5060101961",
+      "19": "5060101961",
+      "20": "5060101961",
+      "21": "5060101961",
+      "22": "5060101961",
+      "23": "5060101961",
+      "24": "5060101961",
+      "25": "5060101961",
+      "26": "5060101961",
+      "27": "5060101961",
+      "28": "5060101961",
+      "29": "5060101961",
+      "30": "5060101961",
+      "31": "5060101961",
+      "32": "5060101961",
+      "33": "5060101961",
+      "34": "5060101961",
+      "35": "5060101961",
+      "36": "5060101961",
+      "37": "5060101961",
+      "38": "5060101961"
     },
     "variants": {
-      "92f9630bf2": {
+      "5060101961": {
         "coordinator": "Nathan Paul Leidholm",
         "assessments": [
           {"type":"Quizzes","label":"Number of quizzes is variable total 30%","count":1,"weight":30},
@@ -114,7 +114,7 @@
           {"type":"Final:Essay/written","label":"Final","count":1,"weight":30},
           {"type":"Project","label":"Project","count":1,"weight":30}
         ],
-        "fzText": "No more that 8 hours absence and 30/70 on assignments before the final.",
+        "fzText": "No more than 8 hours absence and 30/70 on assignments before the final.",
         "weekly": [
           "Course Introduction",
           "Francesco Petrarch, \"Letter to Posterity\" and \"Ascent of Mount Ventoux\" Christine de Pizan, \"Treasure of the City of Ladies\"",
@@ -146,7 +146,7 @@
         ],
         "ectsWorkloadTotal": 144,
         "prerequisiteText": "HUM 111 or HUM 121",
-        "fetchedAt": "2026-11-30T16:05:07.183Z"
+        "fetchedAt": "2026-12-28T13:40:53.942Z"
       }
     },
     "fetched": ["1"]

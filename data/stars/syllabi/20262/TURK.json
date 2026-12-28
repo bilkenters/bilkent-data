@@ -1,10 +1,14 @@
 {
   "TURK 101": {
-    "sections": {"100":"66a3218e71"},
+    "sections": {"100":"3bac5680fe"},
     "variants": {
-      "66a3218e71": {
+      "3bac5680fe": {
         "coordinator": "Seda Uyanık Tanrıverdi",
-        "assessments": [],
+        "assessments": [
+          {"type":"Homework","label":"Ödev-Deneme Yazısı","count":2,"weight":20},
+          {"type":"Midterm","label":"Ara Sınav","count":2,"weight":50},
+          {"type":"Final","label":"Dönem Sonu Sınavı","count":1,"weight":30}
+        ],
         "fzText": "İki yazının ve iki ara sınavın her biri için asgari %50 başarı sağlanmalıdır.",
         "weekly": [
           "İzlencenin tanıtılması, dersin yükümlülüklerinin açıklanması",
@@ -32,17 +36,21 @@
         ],
         "ectsWorkloadTotal": 102,
         "prerequisiteText": null,
-        "fetchedAt": "2026-12-14T21:31:47.537Z"
+        "fetchedAt": "2026-12-28T13:45:27.174Z"
       }
     },
     "fetched": ["100"]
   },
   "TURK 102": {
-    "sections": {"100":"5a27b103d7"},
+    "sections": {"100":"df577e3aaf"},
     "variants": {
-      "5a27b103d7": {
+      "df577e3aaf": {
         "coordinator": "Seda Uyanık Tanrıverdi",
-        "assessments": [],
+        "assessments": [
+          {"type":"Homework","label":"Ödev-Eleştiri Yazısı","count":2,"weight":20},
+          {"type":"Midterm","label":"Ara Sınav","count":2,"weight":50},
+          {"type":"Final","label":"Dönem Sonu Sınavı","count":1,"weight":30}
+        ],
         "fzText": "İki yazının ve iki ara sınavın her biri için asgari %50 başarı sağlanmalıdır.",
         "weekly": [
           "İzlencenin tanıtılması, dersin yükümlülüklerinin açıklanması",
@@ -70,7 +78,7 @@
         ],
         "ectsWorkloadTotal": 102,
         "prerequisiteText": null,
-        "fetchedAt": "2026-12-14T21:31:47.935Z"
+        "fetchedAt": "2026-12-28T13:45:27.570Z"
       }
     },
     "fetched": ["100"]

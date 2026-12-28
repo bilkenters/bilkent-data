@@ -91,10 +91,10 @@
     "fetched": ["1"]
   },
   "IAED 244": {
-    "sections": {"1":"099b91f4cc","2":"099b91f4cc","3":"099b91f4cc"},
+    "sections": {"1":"bf16bb9268","2":"bf16bb9268","3":"bf16bb9268"},
     "variants": {
-      "099b91f4cc": {
-        "coordinator": "Nilgün Olguntürk",
+      "bf16bb9268": {
+        "coordinator": "Merve Öner",
         "assessments": [
           {"type":"Midterm","label":"","count":1,"weight":30},
           {"type":"Quiz","label":"","count":2,"weight":20},
@@ -123,7 +123,7 @@
         "outcomes": ["Designing a lighting project for an interior space.","Apply theoretical and technical knowledge of artificial and natural lighting to given conditions of interior spaces within one to two hours."],
         "ectsWorkloadTotal": 156,
         "prerequisiteText": null,
-        "fetchedAt": "2026-12-14T21:30:38.341Z"
+        "fetchedAt": "2026-12-28T13:40:57.551Z"
       }
     },
     "fetched": ["1","2","3"]

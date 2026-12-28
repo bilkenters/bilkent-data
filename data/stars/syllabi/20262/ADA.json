@@ -180,10 +180,10 @@
     "fetched": ["1","3","4"]
   },
   "ADA 401": {
-    "sections": {"1":"2590592d3f","2":"2590592d3f"},
+    "sections": {"1":"03cde0a87a"},
     "variants": {
-      "2590592d3f": {
-        "coordinator": "Segah Sak",
+      "03cde0a87a": {
+        "coordinator": "Serra Çağatay",
         "assessments": [
           {"type":"Project","label":"Project","count":1,"weight":50},
           {"type":"Presentations","label":"Charettes (including 2 reports)","count":3,"weight":20},
@@ -211,9 +211,9 @@
         "outcomes": [],
         "ectsWorkloadTotal": 151,
         "prerequisiteText": "COMD 102 or FA 102 or FA 106",
-        "fetchedAt": "2026-12-07T16:06:35.668Z"
+        "fetchedAt": "2026-12-28T13:37:50.757Z"
       }
     },
-    "fetched": ["1","2"]
+    "fetched": ["1"]
   }
 }

@@ -1349,14 +1349,37 @@
     "fetched": ["1","2","3"]
   },
   "MAN 520": {
-    "sections": {"1":"f41e852132"},
+    "sections": {"1":"1f965aa1bc"},
     "variants": {
-      "f41e852132": {
+      "1f965aa1bc": {
         "coordinator": "Oğuzhan Özbaş",
-        "assessments": [],
-        "fzText": null,
-        "weekly": [],
-        "textbooks": [],
+        "assessments": [
+          {"type":"Final","label":"Final Exam","count":1,"weight":35},
+          {"type":"Midterm","label":"Midterm Exam","count":1,"weight":35},
+          {"type":"Problem Sets","label":"Problem Sets","count":4,"weight":20},
+          {"type":"In-class participation","label":"Class participation","count":1,"weight":10}
+        ],
+        "fzText": "Midterm Exam",
+        "weekly": [
+          "Power, property and prices",
+          "The exchange economy",
+          "From partial to general equilibrium; welfare and time",
+          "Uncertainty, state prices and risk sharing",
+          "Application I, asset markets",
+          "Application II, exchange rate markets",
+          "Limits of the competitive model and review",
+          "Risk sharing and the principal-agent framework",
+          "Moral hazard",
+          "Adverse selection I, screening",
+          "Adverse selection II, the lemons problem and signaling",
+          "Mechanism design",
+          "Incomplete contracts and the theory of the firm",
+          "Extensions and review"
+        ],
+        "textbooks": [
+          "Recommended - Textbook: Models in Microeconomic Theory, Martin J. Osborne and Ariel Rubinstein, Open Book Publishers",
+          "Recommended - Textbook: Contract Theory, Patrick Bolton and Mathias Dewatripont, MIT Press"
+        ],
         "outcomes": [
           "1.Students should be able to solve for the competitive equilibrium of an exchange economy, using the Edgeworth box and Lagrangian methods.",
           "2.Students should be able to explain Walras' law and the first and second welfare theorems.",
@@ -1373,7 +1396,7 @@
         ],
         "ectsWorkloadTotal": 150,
         "prerequisiteText": "ECON 503 or MAN 557",
-        "fetchedAt": "2026-12-21T12:16:28.111Z"
+        "fetchedAt": "2026-12-28T13:42:32.768Z"
       }
     },
     "fetched": ["1"]
@@ -1422,18 +1445,69 @@
     "fetched": ["1"]
   },
   "MAN 542": {
-    "sections": {"1":"500c7668ed"},
+    "sections": {"1":"a467282325"},
     "variants": {
-      "500c7668ed": {
+      "a467282325": {
         "coordinator": "Fehmi Tanrısever",
-        "assessments": [],
-        "fzText": null,
-        "weekly": [],
-        "textbooks": [],
-        "outcomes": [],
+        "assessments": [
+          {"type":"In-class participation","label":"Preparation and participation","count":1,"weight":10},
+          {"type":"Homework","label":"","count":8,"weight":10},
+          {"type":"Presentations","label":"","count":2,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":25},
+          {"type":"Term project","label":"Final Research Proposal","count":1,"weight":35}
+        ],
+        "fzText": "Not applicable (the course has no final exam)",
+        "weekly": [
+          "Processes, flow and variability (Tanrisever): Flow conservation, bottlenecks, throughput, work in process, utilization and stability. Distinguish an exact flow identity from a heavy-traffic approximation. Required readings: R01 Little (1961); R02 Kingman (1961).",
+          "Newsvendor, pooling and coordination foundations (Tanrisever): Critical fractile, marginal expected cost, service measures, pooling and correlated demand. Introduce the integrated supply chain benchmark that supports the coordination models in week 3. Required readings: R03 Arrow, Harris and Marschak (1951); R04 Eppen (1979).",
+          "Supply chain management and coordination (Tanrisever): Supply chain structure, decision sequence, double marginalization, integrated benchmarks, contract design and incentive alignment. Required readings: R05 Lariviere and Porteus (2001); R06 Cachon and Lariviere (2005).",
+          "Dynamic and multiechelon inventory (Tanrisever): Bellman recursion, state variables, setup costs, base-stock policies and echelon inventory. Required readings: R07 Scarf (1960); R08 Clark and Scarf (1960).",
+          "Capacity flexibility and operational hedging (Tanrisever): Capacity portfolios, dedicated and flexible resources, correlated demand, flexibility configuration and operational risk mitigation. Required readings: R09 Jordan and Graves (1995); R10 Van Mieghem (2003).",
+          "Information and the bullwhip effect (Tanrisever): Forecast updating, order versus demand variation, lead times, batching and incentives. Required readings: R11 Lee, Padmanabhan and Whang (1997); R12 Chen et al. (2000).",
+          "Midterm examination (Tanrisever): Integrating foundational OM models, explaining assumptions, deriving decisions and evaluating extensions. Required readings: Review weeks 1–6.",
+          "Statistical learning and data-driven decisions (Guo): Empirical risk minimization; approximation, estimation and optimization errors; nonparametric estimation and convergence rates; from estimates to decisions. Instructor-led; no student paper presentations. Required readings: R13 von Luxburg and Schölkopf (2008); R14 Tsybakov (2009), chapter 1, selected sections.",
+          "Data-driven optimization (Guo): Decisions with covariates, sample-based and kernel-based decision rules, approximating the cost function versus the decision rule, and generalization guarantees. Use synthetic examples only. Required readings: R15 Ban and Rudin (2019); R16 Bertsimas and Koduri (2022).",
+          "Online convex optimization and multi-armed bandits (Guo): Regret, online gradient descent and mirror descent, exploration versus exploitation, upper confidence bounds and lower bounds. Instructor-led; no student paper presentations. Required readings: R17 Hazan (2023), selected chapters; R18 Slivkins (2019), selected chapters.",
+          "Online inventory decisions (Guo): Censored demand, learning from sales, stochastic gradient updates of base-stock levels, lost sales and lead times, and handling constraints. Use synthetic examples only. Required readings: R19 Huh and Rusmevichientong (2009); R20 Zhang, Chao and Shi (2020).",
+          "Online pricing decisions (Guo): Learning and earning, model misspecification, nonconcave and multimodal revenue functions, regret, and competition among learning sellers. Required readings: R21 Besbes and Zeevi (2015); R22 Wang, Chen and Simchi-Levi (2021).",
+          "Proposal presentations 1 (Both): Research question, analytical contribution, model, proposed method and feasibility. Required readings: Assigned peer drafts.",
+          "Proposal presentations 2 (Both): Research contribution, analytical reasoning, limitations and a feasible research plan. Required readings: Assigned peer drafts."
+        ],
+        "textbooks": [
+          "Required - Reading: A Proof for the Queuing Formula: L = λW. Operations Research, 9(3), 383–387., Little, J. D. C. , 1961",
+          "Required - Reading: The single server queue in heavy traffic. , Kingman, J. F. C. , 1961, Mathematical Proceedings of the Cambridge Philosophical Society, 57(4), 902–904",
+          "Required - Reading: Optimal Inventory Policy. Econometrica, 19(3), 250–272., Arrow, K. J., Harris, T., and Marschak, J., 1951",
+          "Required - Reading: Note—Effects of Centralization on Expected Costs in a Multi-Location Newsboy Problem. , Eppen, G. D., 1979, Management Science, 25(5), 498–501.",
+          "Required - Reading: Selling to the Newsvendor: An Analysis of Price-Only Contracts. , Lariviere, M. A., and Porteus, E. L., 2001, Manufacturing & Service Operations Management, 3(4), 293–305.",
+          "Required - Reading: Supply Chain Coordination with Revenue-Sharing Contracts: Strengths and Limitations. , Cachon, G. P., and Lariviere, M. A., 2005, Management Science, 51(1), 30–44.",
+          "Required - Reading: The Optimality of (S, s) Policies in the Dynamic Inventory Problem., Scarf, H. E. , 1960, In K. J. Arrow, S. Karlin and P. Suppes (eds.),",
+          "Required - Reading: Optimal Policies for a Multi-Echelon Inventory Problem. , Clark, A. J., and Scarf, H., 1960, Management Science, 6(4), 475–490.",
+          "Required - Reading: Principles on the Benefits of Manufacturing Process Flexibility. , Jordan, W. C., and Graves, S. C. , 1995, Management Science, 41(4), 577–594.",
+          "Required - Reading: Commissioned Paper: Capacity Management, Investment, and Hedging: Review and Recent Developments. , Van Mieghem, J. A. , 2003, Manufacturing & Service Operations Management, 5(4), 269–302.",
+          "Required - Reading: Information Distortion in a Supply Chain: The Bullwhip Effect. , Lee, H. L., Padmanabhan, V., and Whang, S. , 1997, Management Science, 43(4), 546–558.",
+          "Required - Reading: Quantifying the Bullwhip Effect in a Simple Supply Chain: The Impact of Forecasting..., Chen, F. [Frank], Drezner, Z., Ryan, J. K., and Simchi-Levi, D., 2000, Management Science, 46(3), 436–443.",
+          "Required - Reading: Statistical Learning Theory: Models, Concepts, and Results. , von Luxburg, U., and Schölkopf, B, 2008, arXiv:0810.4752.",
+          "Required - Reading: Introduction to Nonparametric Estimation. Springer Series in Statistics. , Tsybakov, A. B., 2009, Springer, New York.Chapter 1, sections named in the schedule.",
+          "Required - Reading: The Big Data Newsvendor: Practical Insights from Machine Learning. , Ban, G.-Y., and Rudin, C., 2019, Operations Research, 67(1), 90–108.",
+          "Required - Reading: Data-Driven Optimization: A Reproducing Kernel Hilbert Space Approach. , Bertsimas, D., and Koduri, N., 2022, Operations Research, 70(1), 454–471.",
+          "Required - Reading: Introduction to Online Convex Optimization,2nd ed, Hazan, E., 2023, arXiv:1909.05207 (version 3, August 2023). Selected chapters.",
+          "Required - Reading: Introduction to Multi-Armed Bandits. Foundations and Trends in Machine Learning, 12(1–2), 1–286., Slivkins, A., 2019, arXiv:1904.07272. Selected chapters.",
+          "Required - Reading: A Nonparametric Asymptotic Analysis of Inventory Planning with Censored Demand. , Huh, W. T., and Rusmevichientong, P., 2009, Mathematics of Operations Research, 34(1), 103–123.",
+          "Required - Reading: Closing the Gap: A Learning Algorithm for Lost-Sales Inventory Systems with Lead Times, Zhang, H., Chao, X., and Shi, C., 2020, Management Science, 66(5), 1962 –1980.",
+          "Required - Reading: On the (Surprising) Sufficiency of Linear Models for Dynamic Pricing with Demand Learning., Besbes, O., and Zeevi, A., 2015, Management Science, 61(4), 723–739.",
+          "Required - Reading: Multimodal Dynamic Pricing, Wang, Y., Chen, B., and Simchi-Levi, D., 2021, Management Science, 67(10), 6136–6152."
+        ],
+        "outcomes": [
+          "Being able to formulate an operational problem by identifying decisions, information, uncertainty, constraints, and performance measures.",
+          "Being able to apply foundational flow, queueing, inventory, coordination, capacity flexibility, operational hedging and pricing concepts, together with regret-based online learning and data-driven optimization.",
+          "Being able to reconstruct a central result or algorithm and explain which assumptions support it.",
+          "Being able to compare policies using analytical benchmarks and, where helpful, synthetic numerical examples.",
+          "Being able to present and critically discuss research papers, identifying a feasible extension rather than merely a limitation.",
+          "Being able to develop and defend an analytical research proposal with a clear contribution, model and solution plan."
+        ],
         "ectsWorkloadTotal": 149,
         "prerequisiteText": "ECON 503 or IE 500 or MAN 556",
-        "fetchedAt": "2026-12-21T12:16:28.907Z"
+        "fetchedAt": "2026-12-28T13:42:34.338Z"
       }
     },
     "fetched": ["1"]

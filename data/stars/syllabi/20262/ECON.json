@@ -665,6 +665,45 @@
     },
     "fetched": ["1"]
   },
+  "ECON 332": {
+    "sections": {"1":"f3072935b9"},
+    "variants": {
+      "f3072935b9": {
+        "coordinator": "Refet Gürkaynak",
+        "assessments": [
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Midterm:Essay/written","label":"","count":1,"weight":20},
+          {"type":"Final:Essay/written","label":"","count":1,"weight":30},
+          {"type":"Homework","label":"","count":1,"weight":15},
+          {"type":"Quiz","label":"","count":1,"weight":12},
+          {"type":"In-class participation","label":"","count":1,"weight":3}
+        ],
+        "fzText": null,
+        "weekly": [
+          "Chapter 1: Introduction Looking into Turkey's Balance of Payments (BOP) data",
+          "Chapter 2: The market for Foreign Exchange The Big Mac Index from The Economist",
+          "Chapter 3: Exchange Rate Systems, Past to Present",
+          "Chapter 4: The Forward Currency Market and International Financial Arbitrage",
+          "First Midterm Exam (March 15) Chapter 6: International Financial Market Integration",
+          "Chapter 6: International Financial Market Integration (cont'd)",
+          "Chapter 8: Traditional Approaches to BOP and exchange rate determination.",
+          "Chapter 9: Monetary and Portfolio Approaches to Balance-of-Payments and Exchange-Rate determination.",
+          "Chapter 10: An Open Economy Framework",
+          "Chapter 11: Economic Policy with Fixed Exchange Rate",
+          "Second Midterm Exam (April 19) Chapter 12: Economic Policy with Floating Exchange Rate",
+          "Chapter 12: Economic Policy with Floating Exchange Rate (cont'd)",
+          "Chapter 13: the Price Level, Real Output and Economic Policymaking",
+          "Chapter 15: Financial Crises, Multinational Policymaking, International Financial Structure"
+        ],
+        "textbooks": ["Required - Textbook: International Monetary and Financial Economics , Joseph P. Daniels and David VanHoose , Southwestern"],
+        "outcomes": ["Can analyze theoretical knowledge on 'Open Economy Macroeconomics' and evaluate its reflections in practice.","Evaluate developments in the international economy over the last two centuries"],
+        "ectsWorkloadTotal": 151,
+        "prerequisiteText": "ECON 202 or ECON 206",
+        "fetchedAt": "2026-12-28T13:37:42.747Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "ECON 363": {
     "sections": {"1":"5db962629a"},
     "variants": {
@@ -710,6 +749,33 @@
         "ectsWorkloadTotal": 152,
         "prerequisiteText": "ECON 203 and ECON 206",
         "fetchedAt": "2026-12-14T21:29:43.545Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 399": {
+    "sections": {"1":"0f7753e61f"},
+    "variants": {
+      "0f7753e61f": {
+        "coordinator": "Arda Gitmez",
+        "assessments": [],
+        "fzText": "To receive a passing grade from ECON 399, the Summer Training is, - to be done by the end of 3rd year for a minimum of 20 consequent working days, - to take place after the Spring finals end and to end before the beginning of Fall classes – if student is taking Summer School courses, it should begin after the completion of Summer School finals. Summer Training cannot take place during term time, - to be completely and properly documented. Read carefully all the links provided in this syllabus.",
+        "weekly": [
+          "Orientation & Assignments by Host Institution",
+          "Assignments by Host Institution",
+          "Assignments by Host Institution",
+          "Assignments by Host Institution",
+          "Assignments by Host Institution",
+          "Evaluation by Host Institution and Internship Report by Intern"
+        ],
+        "textbooks": [
+          "Required - Web Link: Summer Training & Voluntary Internship web page, FEASS [Hande Kutlugün, Betül Esmer], FEASS at Bilkent University",
+          "Required - Web Link: ECON 399 Guidelines for Students, Eray Yucel, Department of Economics at Bilkent University"
+        ],
+        "outcomes": ["Demonstrate the ability to work in a company or research laboratory","Write a summary of the activities in which they participated."],
+        "ectsWorkloadTotal": 270,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:43.137Z"
       }
     },
     "fetched": ["1"]
@@ -1286,9 +1352,9 @@
     "fetched": ["1"]
   },
   "ECON 520": {
-    "sections": {"1":"06af797e26"},
+    "sections": {"1":"a3d86f8d2c"},
     "variants": {
-      "06af797e26": {
+      "a3d86f8d2c": {
         "coordinator": "Kemal Yıldız",
         "assessments": [
           {"type":"Midterm:Essay/written","label":"Midterm Exam","count":1,"weight":25},
@@ -1319,10 +1385,17 @@
           "Required - Textbook: Algorithmics of Matching Under Preferences, David F. Manlove, 2013, World Scientific",
           "Required - Reading: Assigned journal articles and working papers listed in the weekly syllabus"
         ],
-        "outcomes": [],
+        "outcomes": [
+          "Understanding the axiomatic approach to market design, including the criteria of efficiency, fairness, and incentive-compatibility",
+          "Knowledge of object allocation with ownership structures, including housing markets and Top Trading Cycles",
+          "Analysis of one-to-one and one-to-many matching problems, including stability and the deferred acceptance algorithm.",
+          "Understanding of matching with choice functions and contracts, including the conditions (such as substitutability) that guarantee the existence of stable matchings.",
+          "Applications on institutional design problems involving affirmative action, quotas, reserves, and distributional goals.",
+          "Ability to critically evaluate a research paper and real-world matching mechanism, identify open questions, and communicate findings in written and oral form."
+        ],
         "ectsWorkloadTotal": 150,
         "prerequisiteText": null,
-        "fetchedAt": "2026-12-21T12:18:30.105Z"
+        "fetchedAt": "2026-12-28T13:39:32.336Z"
       }
     },
     "fetched": ["1"]
@@ -1371,6 +1444,236 @@
         "ectsWorkloadTotal": 153,
         "prerequisiteText": "ECON 563",
         "fetchedAt": "2026-12-14T21:29:49.135Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 592": {
+    "sections": {"1":"5fdca1800d"},
+    "variants": {
+      "5fdca1800d": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation (Up to 14)","count":1,"weight":100}
+        ],
+        "fzText": "No final exam.",
+        "weekly": ["Seminar I","Seminar II","Seminar III","Seminar IV","Seminar V","Seminar VI","Seminar VII","Seminar VIII","Seminar IX","Seminar X","Seminar XI","Seminar XII","Seminar XIII","Seminar XIV"],
+        "textbooks": [],
+        "outcomes": [
+          "Comprehend the field-related interdisciplinary interactions (K2)",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating casual relationships (L1)",
+          "Monitor the developments in the field and communicate with peers by using a foreign language at least at a level of European Language Portfolio B2 (C7)",
+          "Have raised awareness for lifelong learning and questioning (L7)",
+          "Follow national and international publications regarding the field (L5)"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:43.539Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 596": {
+    "sections": {"1":"5c9c629afd"},
+    "variants": {
+      "5c9c629afd": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Paper Proposal","label":"Paper proposal (Up to 2)","count":1,"weight":50},
+          {"type":"Oral presentation","label":"Oral presentation","count":1,"weight":50}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Lecture I",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "Lecture II + One-on-one meetings with the research mentor and the second-reader",
+          "First Draft Submission",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "Lecture III + One-on-one meetings with the research mentor and the second-reader",
+          "Presentations + One-on-one meetings with the research mentor and the second-reader",
+          "Presentations + One-on-one meetings with the research mentor and the second-reader",
+          "Second Draft Submission + Presentations + One-on-one meetings with the research mentor and the second-reader"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have command of fundamental concepts in social and behavioral sciences and of relationships between concepts (K3)",
+          "Have ability to perform research, information to plan research, and skills to conduct research that are required by Social and Behavioural Sciences (K6)",
+          "Have necessary conceptual and practical knowledge that is required by Social and Behavioural Sciences in order to obtain information by processing data at advanced level (K7)",
+          "Have command of theories of Social and Behavioural Sciences, have the ability to convert these theories into a report, and the knowledge to prepare works compatible with academic rules. (S2)",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating casual relationships (L1)",
+          "Identify deficiencies in knowledge and practice related to the field (L2)",
+          "Communicate field related knowledge and skills in writing and speaking (C1)",
+          "Identify the problematiques encountered in the field and develop solutions for them or solve them by using research methods (S7)"
+        ],
+        "ectsWorkloadTotal": 32.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:43.940Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 599": {
+    "sections": {"1":"cd280b44a8"},
+    "variants": {
+      "cd280b44a8": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Thesis","label":"","count":1,"weight":80},
+          {"type":"Verbal Presentation","label":"Defence - including presentation","count":1,"weight":20}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have command of fundamental concepts in social and behavioral sciences and of relationships between concepts (K3)",
+          "Have ability to perform research, information to plan research, and skills to conduct research that are required by Social and Behavioural Sciences (K6)",
+          "Have necessary conceptual and practical knowledge that is required by Social and Behavioural Sciences in order to obtain information by processing data at advanced level (K7)",
+          "Have command of theories of Social and Behavioural Sciences, have the ability to convert these theories into a report, and the knowledge to prepare works compatible with academic rules. (S2)",
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating casual relationships (L1)",
+          "Identify deficiencies in knowledge and practice related to the field (L2)",
+          "Communicate field related knowledge and skills in writing and speaking (C1)",
+          "Identify the problematiques encountered in the field and develop solutions for them or solve them by using research methods (S7)",
+          "Share field-related solutions supported by scientific data with competent peers (C2)"
+        ],
+        "ectsWorkloadTotal": 1588,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:44.339Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 692": {
+    "sections": {"1":"68dd81cd72"},
+    "variants": {
+      "68dd81cd72": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"In-class participation","label":"Participation (Up to 14)","count":1,"weight":100}
+        ],
+        "fzText": "No final exam.",
+        "weekly": ["Seminar I","Seminar II","Seminar III","Seminar IV","Seminar V","Seminar VI","Seminar VII","Seminar VIII","Seminar IX","Seminar X","Seminar XI","Seminar XII","Seminar XIII","Seminar XIV"],
+        "textbooks": [],
+        "outcomes": [
+          "Evaluate the knowledge acquired in the field with a critical approach by investigating causal relationships (L1)",
+          "Identify deficiencies in knowledge and in practice related to the field (L2)",
+          "Defend original views during the discussions with experts about the subjects in the field and establish effective communication to show competence in the field (C5)",
+          "Follow national and international publications in the field (L6)",
+          "Monitor the developments in the field and communicate with peers by using a foreign language at least at a level of European Language Portfolio C1 (C6)"
+        ],
+        "ectsWorkloadTotal": 28,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:44.743Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 696": {
+    "sections": {"1":"c1f393c17c"},
+    "variants": {
+      "c1f393c17c": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Paper Proposal","label":"Paper Proposal (Up to 2)","count":1,"weight":50},
+          {"type":"Oral presentation","label":"Oral presentation","count":1,"weight":50}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Lecture I",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "Presentations + One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "Lecture II + One-on-one meetings with the research mentor and the second-reader",
+          "First Draft Submission + One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "One-on-one meetings with the research mentor and the second-reader",
+          "Lecture III + One-on-one meetings with the research mentor and the second-reader",
+          "Presentations + One-on-one meetings with the research mentor and the second-reader",
+          "Presentations + One-on-one meetings with the research mentor and the second-reader",
+          "Second Draft Submission + Presentations + One-on-one meetings with the research mentor and the second-reader"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have command of fundamental concepts in Social and Behavioural Sciences and of relationships between concepts (K2)",
+          "Have command of statistical knowledge and logical reasoning processes required by Social and Behavioural Sciences (K6)",
+          "Have command of basic concepts in the field and have the knowledge of producing works compatible with academic rules by using these concepts (S2)",
+          "Have the competence of designing a scientific project and process it independently (S3)",
+          "Improve the knowledge in the field by conducting field research (L4)",
+          "Communicate the field-related knowledge and skills in writing and speaking (C1)"
+        ],
+        "ectsWorkloadTotal": 156.5,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:45.130Z"
+      }
+    },
+    "fetched": ["1"]
+  },
+  "ECON 699": {
+    "sections": {"1":"c7096fa7de"},
+    "variants": {
+      "c7096fa7de": {
+        "coordinator": "Burçin Kısacıkoğlu",
+        "assessments": [
+          {"type":"Dissertation (PhD)","label":"","count":1,"weight":80},
+          {"type":"Defence Including Presentation (PhD)","label":"","count":1,"weight":10},
+          {"type":"Thesis Monitoring Committees (PhD)","label":"","count":1,"weight":5},
+          {"type":"Qualification Exam (PhD)","label":"","count":1,"weight":5}
+        ],
+        "fzText": "No final exam.",
+        "weekly": [
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis",
+          "Meeting with the thesis adviser; developing/writing the thesis"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Have command of statistical knowledge and logical reasoning processes required by Social and Behavioural Sciences (K6)",
+          "Have the skill of improving and deepening the updated and advanced knowledge from the field and sub-fields, and of providing original definitions that can innovate the field through original thinking and/or research at expert level (K7)",
+          "Have command of basic concepts in the field and have the knowledge of producing works compatible with academic rules by using these concepts (S2)",
+          "Have the competence of designing a scientific project and process it independently (S3)",
+          "Expand the boundaries of knowledge in the field by preparing at least one scientific article related to the field individually or through teamwork and publishing it in national and/or international peer-reviewed journals and/or producing or interpreting an original work (W3)",
+          "Give original, written and oral, presentations in national and/or international conventions (W5)",
+          "Identify deficiencies in knowledge and in practice related to the field (L2)",
+          "Show capacity to keep interest and motivation in the field continuous and alive (L3)",
+          "Develop new ideas and methods in the field through using advanced level of intellectual processes such as creative and critical thinking, problem-solving and decision-making (L5)",
+          "Communicate the field-related knowledge and skills in writing and speaking (C1)",
+          "Share field-related solutions supported by scientific data with competent peers (C2)"
+        ],
+        "ectsWorkloadTotal": 5196,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:45.542Z"
       }
     },
     "fetched": ["1"]

@@ -852,9 +852,51 @@
     "fetched": ["1","2"]
   },
   "GRA 424": {
-    "sections": {"1":"24ccabcc81"},
+    "sections": {"1":"5512032294"},
     "variants": {
-      "24ccabcc81": {"coordinator":"Serra Çağatay","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-14T21:30:13.942Z"}
+      "5512032294": {
+        "coordinator": "Serra Çağatay",
+        "assessments": [
+          {"type":"Project","label":"Project 1: Research & Worldview Development","count":1,"weight":5},
+          {"type":"Project","label":"Project 2: Persona & Needs Exploration","count":1,"weight":20},
+          {"type":"Project","label":"Project 3: Speculative Design Development","count":1,"weight":20},
+          {"type":"Project","label":"Project 4: Collective Worldbuilding","count":1,"weight":10},
+          {"type":"Project","label":"Project 5: Narrative Development","count":1,"weight":10},
+          {"type":"Presentations","label":"Final Presentations.","count":1,"weight":25}
+        ],
+        "fzText": "A minimum of 80% attendance is mandatory. Students who do not meet this requirement will receive an FZ grade. Failure to submit the final project will result in an FX grade.",
+        "weekly": [
+          "Worldbuilding and Speculative Futures.",
+          "Futures Thinking and Imagining Alternative Worlds.",
+          "Worldbuilding Foundations and Worldview Statements.",
+          "Character Development and Personas.",
+          "Everyday Life and Narrative Perspectives.",
+          "Identifying User Needs and Framing Design Opportunities.",
+          "Ideation and Speculative Design Concepts.",
+          "Concept Development and Design Exploration.",
+          "Design Fiction and Tomorrow's Headlines.",
+          "User Journeys and Speculative Artifacts.",
+          "Building Coherent Worlds.",
+          "Storytelling as a Worldbuilding Method.",
+          "Worldbuilding and Narrative Elaboration.",
+          "Final Presentations. Final Project: Final Worldbuilding Project & Presentation"
+        ],
+        "textbooks": [
+          "Required - Reading: Storytelling Shapes the Future, Alex McDowell, 2019, Journal of Futures Studies",
+          "Required - Reading: Speculative Everything: Design, Fiction, and Social Dreaming, Anthony Dunne and Fiona Raby, 2013, MIT Press"
+        ],
+        "outcomes": [
+          "Analyze historical, cultural, social, and technological transformations to develop informed perspectives on possible futures through visual research and scenario exploration.",
+          "Develop fictional personas and investigate their everyday lives, social relationships, motivations, and experiences within imagined worlds.",
+          "Construct coherent speculative worlds by defining their historical backgrounds, social structures, cultural values, technological conditions, and internal logic.",
+          "Identify and articulate character-specific needs and translate them into design opportunities through user-centered and speculative design methods.",
+          "Conceptualize, visualize, and elaborate speculative artifacts, spaces, systems, services, and experiences that respond to the conditions and needs of imagined worlds.",
+          "Integrate individual design concepts into collaborative narratives and communicate speculative worlds through visual, written, and oral storytelling."
+        ],
+        "ectsWorkloadTotal": 0,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:40:31.143Z"
+      }
     },
     "fetched": ["1"]
   },

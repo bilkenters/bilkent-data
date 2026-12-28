@@ -385,6 +385,50 @@
     },
     "fetched": ["1"]
   },
+  "ARCH 462": {
+    "sections": {"1":"b355a460a3"},
+    "variants": {
+      "b355a460a3": {
+        "coordinator": "Ayşe Henry",
+        "assessments": [
+          {"type":"Homework","label":"Assignment 1","count":1,"weight":15},
+          {"type":"Homework","label":"Assignment 2","count":1,"weight":15},
+          {"type":"Midterm","label":"Midterm","count":1,"weight":15},
+          {"type":"Final","label":"Final Exam","count":1,"weight":20},
+          {"type":"Research essay","label":"Term Project","count":1,"weight":20},
+          {"type":"In-class participation","label":"Participation activities","count":5,"weight":15}
+        ],
+        "fzText": "30% participation by the final exam",
+        "weekly": [
+          "Introduction",
+          "A general survey of Late Roman and Imperial Architecture and its characteristics",
+          "The development of Christianity and its early architecture",
+          "Late Antique/Byzantine construction",
+          "Constantinople: A New Capital",
+          "Church Architecture and Experimentation: 4th and 5th centuries",
+          "Pilgrimage Architecture 4th-6th centuries",
+          "Justinian and the 6th century",
+          "Transitional Period (7th to 9th centuries) A: Umayyad, Armenian, Carolingian",
+          "Transitional Period (7th to 9th centuries) B: Transition into \"Byzantine\"",
+          "Middle Byzantine Period",
+          "9th-13th Centuries through cultural interactions",
+          "Late Byzantine Period",
+          "The Post-Byzantine Impact"
+        ],
+        "textbooks": [],
+        "outcomes": [
+          "Obtain a general and contextual knowledge on the Byzantine architectural heritage:",
+          "Obtain contextual knowledge on other architectural developments of the Medieval period and on their relation with the Byzantine architectural culture:",
+          "Develop a critical perspective on Byzantine architectural culture:",
+          "Develop strengthen skills of academic research and writing:"
+        ],
+        "ectsWorkloadTotal": 156,
+        "prerequisiteText": null,
+        "fetchedAt": "2026-12-28T13:37:42.588Z"
+      }
+    },
+    "fetched": ["1"]
+  },
   "ARCH 465": {
     "sections": {"1":"532cd19253"},
     "variants": {
@@ -471,6 +515,13 @@
         "prerequisiteText": null,
         "fetchedAt": "2026-12-14T21:29:29.538Z"
       }
+    },
+    "fetched": ["1"]
+  },
+  "ARCH 518": {
+    "sections": {"1":"9fc6b0d9be"},
+    "variants": {
+      "9fc6b0d9be": {"coordinator":"Valentina Beatini","assessments":[],"fzText":null,"weekly":[],"textbooks":[],"outcomes":[],"ectsWorkloadTotal":0,"prerequisiteText":null,"fetchedAt":"2026-12-28T13:37:42.328Z"}
     },
     "fetched": ["1"]
   },

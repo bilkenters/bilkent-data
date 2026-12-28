@@ -210,7 +210,7 @@
         "fetchedAt": "2026-11-30T16:05:29.987Z"
       }
     },
-    "fetched": ["1","3","5"]
+    "fetched": ["1","2","3","5"]
   },
   "MATH 106": {
     "sections": {"1":"9b0696b147","2":"9b0696b147","3":"9b0696b147","4":"9b0696b147","5":"9b0696b147"},
@@ -246,7 +246,7 @@
         "fetchedAt": "2026-12-14T21:31:05.570Z"
       }
     },
-    "fetched": ["1"]
+    "fetched": ["1","2"]
   },
   "MATH 124": {
     "sections": {"1":"f0f4d04762"},
@@ -576,9 +576,9 @@
     "fetched": ["1","2"]
   },
   "MATH 240": {
-    "sections": {"1":"0d51901135","2":"0d51901135"},
+    "sections": {"1":"89d1b8b3d0","2":"89d1b8b3d0"},
     "variants": {
-      "0d51901135": {
+      "89d1b8b3d0": {
         "coordinator": "Mehmet Fatihcan Atay",
         "assessments": [
           {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":42},
@@ -600,9 +600,9 @@
           "Higher order linear DEs (Ch. 4)",
           "The Laplace transform (6.1, 6.2)",
           "Laplace transform method for solving DEs (6.3-6.5)",
-          "The convolution integral (6.6). Equations with non-constant coefficients. Euler equations (5.4)",
-          "Power series (5.1). Series solutions of DEs (5.2-5.3)",
-          "Series solutions of DEs (5.3-5.5)"
+          "The convolution integral (6.6).",
+          "Equations with non-constant coefficients. Euler equations (5.4). Power series (5.1)",
+          "Series solutions of DEs (5.2-5.3)"
         ],
         "textbooks": ["Required - Textbook: Elementary Differential Equations and Boundary Value Problems, W. E. Boyce, R. C. DiPrima, D. B. Meade, 11th global edition, Wiley"],
         "outcomes": [
@@ -612,7 +612,7 @@
         ],
         "ectsWorkloadTotal": 148,
         "prerequisiteText": "MATH 102",
-        "fetchedAt": "2026-11-30T16:05:31.999Z"
+        "fetchedAt": "2026-12-28T13:42:52.738Z"
       }
     },
     "fetched": ["1","2"]
@@ -983,10 +983,10 @@
     "fetched": ["1"]
   },
   "MATH 310": {
-    "sections": {"1":"9f130d0e14"},
+    "sections": {"1":"220e91db75"},
     "variants": {
-      "9f130d0e14": {
-        "coordinator": "Özgün Ünlü",
+      "220e91db75": {
+        "coordinator": "Bülent Ünal",
         "assessments": [
           {"type":"Midterm:Essay/written","label":"Midterm","count":1,"weight":40},
           {"type":"Homework","label":"HW assignments","count":1,"weight":8},
@@ -1024,7 +1024,7 @@
         ],
         "ectsWorkloadTotal": 148.25,
         "prerequisiteText": "MATH 213",
-        "fetchedAt": "2026-12-07T16:07:28.072Z"
+        "fetchedAt": "2026-12-28T13:42:57.140Z"
       }
     },
     "fetched": ["1"]
@@ -1199,10 +1199,10 @@
     "fetched": ["1"]
   },
   "MATH 473": {
-    "sections": {"1":"b55cd616d7"},
+    "sections": {"1":"594fa4863b"},
     "variants": {
-      "b55cd616d7": {
-        "coordinator": "Mehmet Fatihcan Atay",
+      "594fa4863b": {
+        "coordinator": "Gökhan Yıldırım",
         "assessments": [],
         "fzText": "Mastering the martingale convergence and optimal stopping theorems during the presentation of the research paper, which open to the public.",
         "weekly": [
@@ -1228,7 +1228,7 @@
         ],
         "ectsWorkloadTotal": 154,
         "prerequisiteText": "MATH 213 and (MATH 230 or MATH 250 or MATH 255)",
-        "fetchedAt": "2026-12-21T12:21:22.509Z"
+        "fetchedAt": "2026-12-28T13:42:59.138Z"
       }
     },
     "fetched": ["1"]
