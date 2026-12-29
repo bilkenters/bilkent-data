@@ -1325,9 +1325,9 @@
           "instructors": [
             {"id":"10441","name":"Bilge Baytekin"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
-          "spare": [17],
-          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -4229,7 +4229,7 @@
           "instructors": [
             {"id":"360","name":"Nail Akar"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"EE-412","10":"EE-412","35":"EE-412","42":"EE-412"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":55,"total":55,"available":55},
@@ -4871,9 +4871,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"15":"CE-106","22":"CE-106","52":"CE-106","59":"CE-106"},
+          "schedule": {"0":"C-CTISL1","7":"C-CTISL1","15":"CE-106","22":"CE-106","37":"C-CTISL1","44":"C-CTISL1","52":"CE-106","59":"CE-106"},
           "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "kinds": {"0":"LL","7":"LL","15":"DY","22":"DY","37":"LL","44":"LL","52":"DY","59":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.75,
@@ -4885,9 +4885,9 @@
           "instructors": [
             {"id":"5402","name":"Neşe Şahin Özçelik"}
           ],
-          "schedule": {"4":"CE-104","11":"CE-104","36":"CE-104","43":"CE-104"},
+          "schedule": {"4":"CE-104","11":"CE-104","14":"C-CTISL4","21":"C-CTISL4","36":"CE-104","43":"CE-104","51":"C-CTISL4","58":"C-CTISL4"},
           "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "kinds": {"4":"DY","11":"DY","14":"LL","21":"LL","36":"DY","43":"DY","51":"LL","58":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.68,
@@ -4899,9 +4899,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"15":"CE-106","22":"CE-106","52":"CE-106","59":"CE-106"},
+          "schedule": {"14":"C-CTISL1","15":"CE-106","21":"C-CTISL1","22":"CE-106","51":"C-CTISL1","52":"CE-106","58":"C-CTISL1","59":"CE-106"},
           "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "kinds": {"14":"LL","15":"DY","21":"LL","22":"DY","51":"LL","52":"DY","58":"DY","59":"DY"},
           "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.75,
@@ -4913,9 +4913,9 @@
           "instructors": [
             {"id":"5402","name":"Neşe Şahin Özçelik"}
           ],
-          "schedule": {"4":"CE-104","11":"CE-104","36":"CE-104","43":"CE-104"},
+          "schedule": {"4":"CE-104","11":"CE-104","14":"C-CTISL1","21":"C-CTISL1","36":"CE-104","43":"CE-104","51":"C-CTISL1","58":"C-CTISL1"},
           "spare": [4],
-          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "kinds": {"4":"DY","11":"DY","14":"LL","21":"LL","36":"DY","43":"DY","51":"LL","58":"LL"},
           "quota": {"assigned":10,"total":10,"available":10},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.68,
@@ -4940,9 +4940,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"14":"CE-106","21":"CE-106","51":"CE-106","58":"CE-106"},
+          "schedule": {"4":"C-CTISL1","11":"C-CTISL1","14":"CE-106","21":"CE-106","36":"C-CTISL1","43":"C-CTISL1","51":"CE-106","58":"CE-106"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"4":"LL","11":"LL","14":"DY","21":"DY","36":"LL","43":"LL","51":"DY","58":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -4954,9 +4954,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"3":"CE-106","10":"CE-106","35":"CE-106","42":"CE-106"},
+          "schedule": {"3":"CE-106","10":"CE-106","18":"C-CTISL1","25":"C-CTISL1","35":"CE-106","42":"CE-106","50":"C-CTISL1","57":"C-CTISL1"},
           "spare": [3],
-          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "kinds": {"3":"DY","10":"DY","18":"LL","25":"LL","35":"DY","42":"DY","50":"LL","57":"LL"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -4968,9 +4968,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"17":"CE-106","24":"CE-106","49":"CE-106","56":"CE-106"},
+          "schedule": {"4":"C-CTISL2","11":"C-CTISL2","17":"CE-106","24":"CE-106","36":"C-CTISL2","43":"C-CTISL2","49":"CE-106","56":"CE-106"},
           "spare": [17],
-          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "kinds": {"4":"LL","11":"LL","17":"DY","24":"DY","36":"LL","43":"LL","49":"DY","56":"DY"},
           "quota": {"assigned":20,"total":20,"available":20},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -4982,9 +4982,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"14":"CE-106","21":"CE-106","51":"CE-106","58":"CE-106"},
+          "schedule": {"14":"CE-106","18":"C-CTISL2","21":"CE-106","25":"C-CTISL2","50":"C-CTISL2","51":"CE-106","57":"C-CTISL2","58":"CE-106"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"14":"DY","18":"LL","21":"DY","25":"LL","50":"LL","51":"DY","57":"LL","58":"DY"},
           "quota": {"assigned":7,"total":7,"available":7},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -4996,9 +4996,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"3":"CE-106","10":"CE-106","35":"CE-106","42":"CE-106"},
+          "schedule": {"3":"CE-106","10":"CE-106","18":"C-CTISL2","25":"C-CTISL2","35":"CE-106","42":"CE-106","50":"C-CTISL2","57":"C-CTISL2"},
           "spare": [3],
-          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
+          "kinds": {"3":"DY","10":"DY","18":"LL","25":"LL","35":"DY","42":"DY","50":"LL","57":"LL"},
           "quota": {"assigned":6,"total":6,"available":6},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -5010,9 +5010,9 @@
           "instructors": [
             {"id":"4356","name":"Serpil Tın"}
           ],
-          "schedule": {"17":"CE-106","24":"CE-106","49":"CE-106","56":"CE-106"},
+          "schedule": {"17":"CE-106","18":"C-CTISL2","24":"CE-106","25":"C-CTISL2","49":"CE-106","50":"C-CTISL2","56":"CE-106","57":"C-CTISL2"},
           "spare": [17],
-          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "kinds": {"17":"DY","18":"LL","24":"DY","25":"DY","49":"DY","50":"LL","56":"DY","57":"LL"},
           "quota": {"assigned":6,"total":6,"available":6},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.66,
@@ -5215,9 +5215,9 @@
           "instructors": [
             {"id":"6811","name":"Leyla Sezer"}
           ],
-          "schedule": {"14":"CE-104","21":"CE-104","51":"CE-104","58":"CE-104"},
+          "schedule": {"4":"C-CTISL7","11":"C-CTISL7","14":"CE-104","21":"CE-104","36":"C-CTISL7","43":"C-CTISL7","51":"CE-104","58":"CE-104"},
           "spare": [14],
-          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
+          "kinds": {"4":"LL","11":"LL","14":"DY","21":"DY","36":"LL","43":"LL","51":"DY","58":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.62,
@@ -5229,9 +5229,9 @@
           "instructors": [
             {"id":"6811","name":"Leyla Sezer"}
           ],
-          "schedule": {"0":"CE-104","7":"CE-104","37":"CE-104","44":"CE-104"},
+          "schedule": {"0":"CE-104","7":"CE-104","18":"C-CTISL7","25":"C-CTISL7","37":"CE-104","44":"CE-104","50":"C-CTISL7","57":"C-CTISL7"},
           "spare": [0],
-          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
+          "kinds": {"0":"DY","7":"DY","18":"LL","25":"LL","37":"DY","44":"DY","50":"LL","57":"LL"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.62,
@@ -5407,9 +5407,9 @@
           "instructors": [
             {"id":"6812","name":"Nimet Ceren Serim"}
           ],
-          "schedule": {"15":"CE-104","22":"CE-104","52":"CE-104","59":"CE-104"},
+          "schedule": {"10":"C-CTISL1","15":"CE-104","22":"CE-104","35":"C-CTISL1","42":"C-CTISL1","52":"CE-104","59":"CE-104"},
           "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "kinds": {"10":"LL","15":"DY","22":"DY","35":"LL","42":"LL","52":"DY","59":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.96,
@@ -5421,9 +5421,9 @@
           "instructors": [
             {"id":"6812","name":"Nimet Ceren Serim"}
           ],
-          "schedule": {"15":"CE-104","22":"CE-104","52":"CE-104","59":"CE-104"},
+          "schedule": {"15":"CE-104","17":"C-CTISL1","22":"CE-104","49":"C-CTISL1","52":"CE-104","56":"C-CTISL1","59":"CE-104"},
           "spare": [15],
-          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "kinds": {"15":"DY","17":"LL","22":"DY","49":"LL","52":"DY","56":"LL","59":"DY"},
           "quota": {"assigned":18,"total":18,"available":18},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 2.96,
@@ -5614,80 +5614,48 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Serkan Genç",
+          "instructors": [
+            {"id":"5934","name":"Serkan Genç"}
+          ],
           "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "quota": {"assigned":17,"total":17,"available":17},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.98,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 52
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Neşe Şahin Özçelik",
+          "instructors": [
+            {"id":"5402","name":"Neşe Şahin Özçelik"}
+          ],
           "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "quota": {"assigned":17,"total":17,"available":17},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.86,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 32
         },
         "3": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Nimet Ceren Serim",
+          "instructors": [
+            {"id":"6812","name":"Nimet Ceren Serim"}
+          ],
           "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "quota": {"assigned":35,"total":35,"available":35},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.86,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 66
         },
         "4": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Leyla Sezer",
+          "instructors": [
+            {"id":"6811","name":"Leyla Sezer"}
+          ],
           "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "5": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "6": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "7": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "8": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "9": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":8,"total":8,"available":8},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "10": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":7,"total":7,"available":7},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
-        },
-        "11": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
-          "quota": {"assigned":7,"total":7,"available":7},
+          "quota": {"assigned":17,"total":17,"available":17},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
@@ -6081,7 +6049,8 @@
           "instructors": [
             {"id":"13583","name":"Burak Akdemir"}
           ],
-          "schedule": {},
+          "schedule": {"50":"CE-Z04","57":"CE-Z04","64":"CE-Z04"},
+          "kinds": {"50":"DY","57":"DY","64":"DY"},
           "quota": {"assigned":0,"total":22,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.28,
@@ -8316,7 +8285,7 @@
           "instructors": [
             {"id":"2326","name":"Billur Barshan"}
           ],
-          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "schedule": {"17":"EE-317","24":"EE-317","49":"EE-317","56":"EE-317"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":60,"total":60,"available":60},
@@ -8540,7 +8509,7 @@
           "instructors": [
             {"id":"2326","name":"Billur Barshan"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"EE-317","10":"EE-317","35":"EE-317","42":"EE-317"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
@@ -8777,8 +8746,7 @@
           "instructors": [
             {"id":"14481","name":"Burak Soner"}
           ],
-          "schedule": {"0":"N/A","7":"N/A","16":"N/A","23":"N/A"},
-          "kinds": {"0":"LL","7":"LL","16":"LL","23":"LL"},
+          "schedule": {},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -8973,7 +8941,7 @@
           "instructors": [
             {"id":"2326","name":"Billur Barshan"}
           ],
-          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "schedule": {"3":"EE-317","10":"EE-317","35":"EE-317","42":"EE-317"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":15,"total":15,"available":15},
@@ -10348,6 +10316,34 @@
           "schedule": {"2":"N/A","9":"N/A","16":"N/A","23":"N/A"},
           "spare": [2],
           "kinds": {"2":"LL","9":"LL","16":"LL","23":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.26,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 81
+        },
+        "2": {
+          "instructor": "Ardan Özmenoğlu",
+          "instructors": [
+            {"id":"13540","name":"Ardan Özmenoğlu"}
+          ],
+          "schedule": {"37":"N/A","44":"N/A","51":"N/A","58":"N/A"},
+          "spare": [58],
+          "kinds": {"37":"LL","44":"LL","51":"LL","58":"LL"},
+          "quota": {"assigned":15,"total":15,"available":15},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.26,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 81
+        },
+        "3": {
+          "instructor": "Ardan Özmenoğlu",
+          "instructors": [
+            {"id":"13540","name":"Ardan Özmenoğlu"}
+          ],
+          "schedule": {"38":"N/A","45":"N/A","52":"N/A","59":"N/A"},
+          "spare": [59],
+          "kinds": {"38":"LL","45":"LL","52":"LL","59":"LL"},
           "quota": {"assigned":15,"total":15,"available":15},
           "enrollment": {"mandatory":0,"elective":0,"total":0},
           "instructorGpa": 3.26,
@@ -12252,28 +12248,45 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "4": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12293,84 +12306,171 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "4": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "6": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "7": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "8": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "9": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "10": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "11": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "12": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "13": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "14": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "15": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":16,"total":16,"available":16},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "16": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":17,"total":17,"available":17},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "17": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
+          "quota": {"assigned":18,"total":18,"available":18},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "18": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "19": {
+          "instructor": "Staff",
+          "instructors": [],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12392,133 +12492,176 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"0":"N/A","7":"N/A","37":"N/A","44":"N/A"},
+          "spare": [0],
+          "kinds": {"0":"DY","7":"DY","37":"DY","44":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
+          "spare": [1],
+          "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "4": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "5": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "6": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "7": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
+          "spare": [3],
+          "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "8": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "9": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "10": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "11": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
+          "spare": [14],
+          "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "12": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "13": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"15":"N/A","22":"N/A","52":"N/A","59":"N/A"},
+          "spare": [15],
+          "kinds": {"15":"DY","22":"DY","52":"DY","59":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "14": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "15": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "16": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "17": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Kudret Emiroğlu",
+          "instructors": [
+            {"id":"6017","name":"Kudret Emiroğlu"}
+          ],
+          "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
+          "spare": [17],
+          "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.95,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 645
         },
         "18": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "19": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
+          "spare": [18],
+          "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12538,14 +12681,18 @@
         "1": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "2": {
           "instructor": "Staff",
           "instructors": [],
-          "schedule": {},
+          "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
+          "spare": [16],
+          "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
@@ -12563,18 +12710,32 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Beril Ünver Gazne",
+          "instructors": [
+            {"id":"13406","name":"Beril Ünver Gazne"}
+          ],
+          "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
+          "spare": [2],
+          "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.49,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 166
         },
         "2": {
-          "instructor": "Staff",
-          "instructors": [],
-          "schedule": {},
+          "instructor": "Beril Ünver Gazne",
+          "instructors": [
+            {"id":"13406","name":"Beril Ünver Gazne"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.49,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 166
         }
       }
     },
@@ -12590,12 +12751,17 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Öykü Özer",
+          "instructors": [
+            {"id":"10909","name":"Öykü Özer"}
+          ],
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.49,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 41
         }
       }
     },
@@ -12715,8 +12881,10 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Berke Torunoğlu",
+          "instructors": [
+            {"id":"12603","name":"Berke Torunoğlu"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -12735,12 +12903,17 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Özer Ergenç",
+          "instructors": [
+            {"id":"4296","name":"Özer Ergenç"}
+          ],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 4,
+          "instructorLetterGrade": "A",
+          "instructorGpaSampleSize": 22
         }
       }
     },
@@ -12828,8 +13001,10 @@
       "gpaSemesters": 2,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Özer Ergenç",
+          "instructors": [
+            {"id":"4296","name":"Özer Ergenç"}
+          ],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
@@ -12890,8 +13065,10 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Berke Torunoğlu",
+          "instructors": [
+            {"id":"12603","name":"Berke Torunoğlu"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -12946,8 +13123,10 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Berke Torunoğlu",
+          "instructors": [
+            {"id":"12603","name":"Berke Torunoğlu"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25527,11 +25706,28 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Alireza Fatollahi",
+          "instructors": [
+            {"id":"12959","name":"Alireza Fatollahi"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.42,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 449
+        },
+        "2": {
+          "instructor": "Nazım Keven",
+          "instructors": [
+            {"id":"11234","name":"Nazım Keven"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 1.75,
+          "instructorLetterGrade": "C",
+          "instructorGpaSampleSize": 133
         }
       }
     },
@@ -25547,11 +25743,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mary Katrina Krizan",
+          "instructors": [
+            {"id":"12720","name":"Mary Katrina Krizan"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.87,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 155
         }
       }
     },
@@ -25567,11 +25768,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Tufan Kıymaz",
+          "instructors": [
+            {"id":"11543","name":"Tufan Kıymaz"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.01,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 223
         }
       }
     },
@@ -25587,11 +25793,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yehezkel Berkovski",
+          "instructors": [
+            {"id":"7077","name":"Yehezkel Berkovski"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.11,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 137
         }
       }
     },
@@ -25607,8 +25818,10 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Alireza Fatollahi",
+          "instructors": [
+            {"id":"12959","name":"Alireza Fatollahi"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25627,8 +25840,50 @@
       "gpaSemesters": 15,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Elif Hande Özer, Yehezkel Symonds",
+          "instructors": [
+            {"id":"10099","name":"Elif Hande Özer"},
+            {"id":"13684","name":"Yehezkel Symonds"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Elif Hande Özer, Yehezkel Symonds",
+          "instructors": [
+            {"id":"10099","name":"Elif Hande Özer"},
+            {"id":"13684","name":"Yehezkel Symonds"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Mary Katrina Krizan",
+          "instructors": [
+            {"id":"12720","name":"Mary Katrina Krizan"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Jeremy Richard Spring, Daniel Everett Ferguson",
+          "instructors": [
+            {"id":"3102","name":"Jeremy Richard Spring"},
+            {"id":"14052","name":"Daniel Everett Ferguson"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Jeremy Richard Spring, Daniel Everett Ferguson",
+          "instructors": [
+            {"id":"3102","name":"Jeremy Richard Spring"},
+            {"id":"14052","name":"Daniel Everett Ferguson"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25647,8 +25902,138 @@
       "gpaSemesters": 15,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yan Trefor Overfield Shaw, Wen Yeong Frederick Choo",
+          "instructors": [
+            {"id":"10078","name":"Yan Trefor Overfield Shaw"},
+            {"id":"14447","name":"Wen Yeong Frederick Choo"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "2": {
+          "instructor": "Yan Trefor Overfield Shaw, Wen Yeong Frederick Choo",
+          "instructors": [
+            {"id":"10078","name":"Yan Trefor Overfield Shaw"},
+            {"id":"14447","name":"Wen Yeong Frederick Choo"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "3": {
+          "instructor": "Yan Trefor Overfield Shaw, Wen Yeong Frederick Choo",
+          "instructors": [
+            {"id":"10078","name":"Yan Trefor Overfield Shaw"},
+            {"id":"14447","name":"Wen Yeong Frederick Choo"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "4": {
+          "instructor": "Yan Trefor Overfield Shaw, Wen Yeong Frederick Choo",
+          "instructors": [
+            {"id":"10078","name":"Yan Trefor Overfield Shaw"},
+            {"id":"14447","name":"Wen Yeong Frederick Choo"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "5": {
+          "instructor": "Laura Elizabeth Salgın, Esther Hui Fen Goh",
+          "instructors": [
+            {"id":"11218","name":"Laura Elizabeth Salgın"},
+            {"id":"14407","name":"Esther Hui Fen Goh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "6": {
+          "instructor": "Laura Elizabeth Salgın, Esther Hui Fen Goh",
+          "instructors": [
+            {"id":"11218","name":"Laura Elizabeth Salgın"},
+            {"id":"14407","name":"Esther Hui Fen Goh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "7": {
+          "instructor": "Laura Elizabeth Salgın, Esther Hui Fen Goh",
+          "instructors": [
+            {"id":"11218","name":"Laura Elizabeth Salgın"},
+            {"id":"14407","name":"Esther Hui Fen Goh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "8": {
+          "instructor": "Arash Abazari",
+          "instructors": [
+            {"id":"14059","name":"Arash Abazari"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "9": {
+          "instructor": "Laura Elizabeth Salgın, Esther Hui Fen Goh",
+          "instructors": [
+            {"id":"11218","name":"Laura Elizabeth Salgın"},
+            {"id":"14407","name":"Esther Hui Fen Goh"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "10": {
+          "instructor": "John Woods",
+          "instructors": [
+            {"id":"10148","name":"John Woods"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "11": {
+          "instructor": "Tufan Kıymaz, Mark Daniel Biram",
+          "instructors": [
+            {"id":"11543","name":"Tufan Kıymaz"},
+            {"id":"13685","name":"Mark Daniel Biram"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "12": {
+          "instructor": "Tufan Kıymaz",
+          "instructors": [
+            {"id":"11543","name":"Tufan Kıymaz"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "13": {
+          "instructor": "Mark Daniel Biram, Mert Ateşsal",
+          "instructors": [
+            {"id":"13685","name":"Mark Daniel Biram"},
+            {"id":"14278","name":"Mert Ateşsal"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        },
+        "14": {
+          "instructor": "Mark Daniel Biram, Mert Ateşsal",
+          "instructors": [
+            {"id":"13685","name":"Mark Daniel Biram"},
+            {"id":"14278","name":"Mert Ateşsal"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25685,11 +26070,16 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Simon Drummond Wigley",
+          "instructors": [
+            {"id":"4946","name":"Simon Drummond Wigley"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.14,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 20
         }
       }
     },
@@ -25705,8 +26095,10 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Arash Abazari",
+          "instructors": [
+            {"id":"14059","name":"Arash Abazari"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25725,11 +26117,28 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cansu Yüksel Yıldız",
+          "instructors": [
+            {"id":"14308","name":"Cansu Yüksel Yıldız"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.05,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 74
+        },
+        "2": {
+          "instructor": "Cansu Yüksel Yıldız",
+          "instructors": [
+            {"id":"14308","name":"Cansu Yüksel Yıldız"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.05,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 74
         }
       }
     },
@@ -25745,8 +26154,10 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Yehezkel Berkovski",
+          "instructors": [
+            {"id":"7077","name":"Yehezkel Berkovski"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -25765,11 +26176,28 @@
       "gpaSemesters": 9,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Nazım Keven",
+          "instructors": [
+            {"id":"11234","name":"Nazım Keven"}
+          ],
           "schedule": {},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.39,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 226
+        },
+        "2": {
+          "instructor": "Istvan Albert Aranyosi",
+          "instructors": [
+            {"id":"7772","name":"Istvan Albert Aranyosi"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":25,"total":25,"available":25},
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.35,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 256
         }
       }
     },
@@ -25947,9 +26375,9 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Simon Drummond Wigley",
+          "instructor": "Arash Abazari",
           "instructors": [
-            {"id":"4946","name":"Simon Drummond Wigley"}
+            {"id":"14059","name":"Arash Abazari"}
           ],
           "schedule": {},
           "quota": {"assigned":15,"total":15,"available":15},
@@ -27015,6 +27443,26 @@
         }
       }
     },
+    "POLS 410": {
+      "name": "Policy Analysis",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Bölükbaşı",
+          "instructors": [
+            {"id":"8580","name":"Tolga Bölükbaşı"}
+          ],
+          "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
+          "spare": [4],
+          "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
+          "quota": {"assigned":0,"total":35,"available":0},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
     "POLS 420": {
       "name": "Theory and Modern Society",
       "credits": 3,
@@ -27354,6 +27802,24 @@
           ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0,"unlimited":true},
+          "enrollment": {"mandatory":0,"elective":0,"total":0}
+        }
+      }
+    },
+    "POLS 4135": {
+      "name": "Politics of Policy Design and Practice",
+      "credits": 3,
+      "ects": 5,
+      "lectureHours": 3,
+      "labHours": 0,
+      "sections": {
+        "1": {
+          "instructor": "Tolga Bölükbaşı",
+          "instructors": [
+            {"id":"8580","name":"Tolga Bölükbaşı"}
+          ],
+          "schedule": {},
+          "quota": {"assigned":0,"total":55,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         }
       }
