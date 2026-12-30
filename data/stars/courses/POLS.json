@@ -1762,6 +1762,25 @@
     ],
     "fetchedAt": "2026-09-25T20:52:10.278Z"
   },
+  "POLS 410": {
+    "name": "Policy Analysis",
+    "description": "This course introduces students to key concepts, analytical frameworks, methods, techniques, and contemporary issues in policy analysis in comparative perspective. It starts by reviewing roles, activities and skillsets of policy analysts. After discussing the dependent variable problem in policy analysis, it introduces key institutions that set the context of policy analysis. It reviews the classic rationalist stage-model of policy analysis and its contemporary critique. The course then reviews key approaches to understanding the politics of the policy process including the Multiple Streams Framework, the Punctuated Equilibrium Model, the Advocacy Coalition Framework and Models of Institutional Change. The course concludes by a discussion on the promises and pitfalls of evidence-based policy.",
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [
+      ["20202","1",["8580"],22,2.96,2.96],
+      ["20161","1",["10858"],30,3.14,3.14],
+      ["20151","1",["10858"],12,3.3,3.3],
+      ["19932","31",["2028"],16,2.96,2.96],
+      ["19922","1",[],18,3.07,3.07],
+      ["19912","1",[],6,3.18,3.18]
+    ],
+    "fetchedAt": "2026-12-30T10:48:24.230Z"
+  },
   "POLS 411": {
     "name": "Gender and Politics",
     "description": "The aim of the course is to gain a deeper understanding of the ways in which gender and gender inequality shape institutions, policies, and political processes, as well as the way states affect gender relations, the political construction of gender, and political mobilization based on gender. Classical and contemporary views on gender and politics will be examined with a focus on three topics within the broad area of the relationship of gender and politics in some depths: women in politics; state social policy, and gender and ideology.",
@@ -3250,6 +3269,18 @@
       ["20211","1",["12747"],10,2.96,2.96]
     ],
     "fetchedAt": "2026-09-25T20:52:11.076Z"
+  },
+  "POLS 4135": {
+    "name": "Politics of Policy Design and Practice",
+    "description": null,
+    "prerequisite": null,
+    "prerequisiteTree": null,
+    "credits": 3,
+    "ects": 5,
+    "hours": null,
+    "inCatalog": false,
+    "history": [],
+    "fetchedAt": "2026-12-30T10:48:24.427Z"
   },
   "POLS 4204": {
     "name": "Politics of The Balkans",
