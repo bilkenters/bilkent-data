@@ -25929,8 +25929,9 @@
           "enrollment": {"mandatory":0,"elective":0,"total":0}
         },
         "3": {
-          "instructor": "Mary Katrina Krizan",
+          "instructor": "Jeremy Richard Spring, Mary Katrina Krizan",
           "instructors": [
+            {"id":"3102","name":"Jeremy Richard Spring"},
             {"id":"12720","name":"Mary Katrina Krizan"}
           ],
           "schedule": {},
