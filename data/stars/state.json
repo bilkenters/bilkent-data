@@ -6377,23 +6377,23 @@
   "lastRun": {
     "live": {
       "tier": "live",
-      "at": "2026-12-30T23:59:00.629Z",
-      "requests": 62,
-      "statuses": {"200":62},
-      "durationMs": 25292,
+      "at": "2026-12-31T13:39:29.879Z",
+      "requests": 66,
+      "statuses": {"200":66},
+      "durationMs": 26976,
       "halted": null,
       "coverage": {
         "departments": 57,
         "departmentsOk": 57,
         "departmentsWithOfferings": 45,
-        "scheduleFetched": 0,
+        "scheduleFetched": 4,
         "schedulePending": 0,
         "scheduleMismatch": 0,
         "semester": "20262",
-        "sections": 1678,
-        "withSchedule": 1344,
-        "withKinds": 1344,
-        "withSpare": 1012,
+        "sections": 1677,
+        "withSchedule": 1343,
+        "withKinds": 1343,
+        "withSpare": 1011,
         "courses": 975,
         "coursesWithGpa": 774
       }
