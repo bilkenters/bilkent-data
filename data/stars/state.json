@@ -6377,16 +6377,16 @@
   "lastRun": {
     "live": {
       "tier": "live",
-      "at": "2026-12-31T13:39:29.879Z",
-      "requests": 66,
-      "statuses": {"200":66},
-      "durationMs": 26976,
+      "at": "2027-01-02T12:46:50.343Z",
+      "requests": 62,
+      "statuses": {"200":62},
+      "durationMs": 25314,
       "halted": null,
       "coverage": {
         "departments": 57,
         "departmentsOk": 57,
         "departmentsWithOfferings": 45,
-        "scheduleFetched": 4,
+        "scheduleFetched": 0,
         "schedulePending": 0,
         "scheduleMismatch": 0,
         "semester": "20262",

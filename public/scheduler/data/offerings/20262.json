@@ -26805,13 +26805,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Onur Tokel",
+          "instructors": [
+            {"id":"10190","name":"Onur Tokel"}
+          ],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.51,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 188
         }
       }
     },
@@ -26827,13 +26832,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Haldun Sevinçli",
+          "instructors": [
+            {"id":"13576","name":"Haldun Sevinçli"}
+          ],
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.28,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 147
         }
       }
     },
@@ -26849,13 +26859,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Aydın Cem Keser",
+          "instructors": [
+            {"id":"13946","name":"Aydın Cem Keser"}
+          ],
           "schedule": {"16":"N/A","23":"N/A","53":"N/A","60":"N/A"},
           "spare": [16],
           "kinds": {"16":"DY","23":"DY","53":"DY","60":"DY"},
           "quota": {"assigned":50,"total":50,"available":50},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.11,
+          "instructorLetterGrade": "C+",
+          "instructorGpaSampleSize": 48
         }
       }
     },
@@ -26871,13 +26886,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cemal Yalabık",
+          "instructors": [
+            {"id":"345","name":"Cemal Yalabık"}
+          ],
           "schedule": {"1":"N/A","8":"N/A","38":"N/A","45":"N/A"},
           "spare": [1],
           "kinds": {"1":"DY","8":"DY","38":"DY","45":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.94,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 60
         }
       }
     },
@@ -26893,13 +26913,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Cemal Yalabık",
+          "instructors": [
+            {"id":"345","name":"Cemal Yalabık"}
+          ],
           "schedule": {"18":"N/A","25":"N/A","50":"N/A","57":"N/A"},
           "spare": [18],
           "kinds": {"18":"DY","25":"DY","50":"DY","57":"DY"},
           "quota": {"assigned":40,"total":40,"available":40},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.76,
+          "instructorLetterGrade": "B",
+          "instructorGpaSampleSize": 116
         }
       }
     },
@@ -26915,13 +26940,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Bilal Tanatar",
+          "instructors": [
+            {"id":"1871","name":"Bilal Tanatar"}
+          ],
           "schedule": {"3":"N/A","10":"N/A","35":"N/A","42":"N/A"},
           "spare": [3],
           "kinds": {"3":"DY","10":"DY","35":"DY","42":"DY"},
           "quota": {"assigned":0,"total":0,"available":0},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 2.57,
+          "instructorLetterGrade": "B-",
+          "instructorGpaSampleSize": 78
         }
       }
     },
@@ -26937,13 +26967,18 @@
       "gpaSemesters": 5,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Onur Tokel",
+          "instructors": [
+            {"id":"10190","name":"Onur Tokel"}
+          ],
           "schedule": {"0":"N/A","4":"N/A","7":"N/A","11":"N/A","14":"N/A","21":"N/A","36":"N/A","43":"N/A"},
           "spare": [0,4],
           "kinds": {"0":"LL","4":"DY","7":"LL","11":"DY","14":"LL","21":"LL","36":"DY","43":"DY"},
           "quota": {"assigned":14,"total":14,"available":14},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.19,
+          "instructorLetterGrade": "B+",
+          "instructorGpaSampleSize": 166
         }
       }
     },
@@ -26959,13 +26994,18 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Ali Ulvi Yılmazer",
+          "instructors": [
+            {"id":"10319","name":"Ali Ulvi Yılmazer"}
+          ],
           "schedule": {"17":"N/A","24":"N/A","49":"N/A","56":"N/A"},
           "spare": [17],
           "kinds": {"17":"DY","24":"DY","49":"DY","56":"DY"},
           "quota": {"assigned":30,"total":30,"available":30},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.38,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 66
         }
       }
     },
@@ -26981,8 +27021,10 @@
       "gpaSemesters": 8,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Haldun Sevinçli",
+          "instructors": [
+            {"id":"13576","name":"Haldun Sevinçli"}
+          ],
           "schedule": {},
           "quota": {"assigned":0,"total":0,"available":0},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -27001,8 +27043,10 @@
       "gpaSemesters": 10,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Haldun Sevinçli",
+          "instructors": [
+            {"id":"13576","name":"Haldun Sevinçli"}
+          ],
           "schedule": {},
           "quota": {"assigned":30,"total":30,"available":30},
           "enrollment": {"mandatory":0,"elective":0,"total":0}
@@ -27021,13 +27065,18 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Bilal Tanatar",
+          "instructors": [
+            {"id":"1871","name":"Bilal Tanatar"}
+          ],
           "schedule": {"4":"N/A","11":"N/A","36":"N/A","43":"N/A"},
           "spare": [4],
           "kinds": {"4":"DY","11":"DY","36":"DY","43":"DY"},
           "quota": {"assigned":25,"total":25,"available":25},
-          "enrollment": {"mandatory":0,"elective":0,"total":0}
+          "enrollment": {"mandatory":0,"elective":0,"total":0},
+          "instructorGpa": 3.47,
+          "instructorLetterGrade": "A-",
+          "instructorGpaSampleSize": 20
         }
       }
     },
@@ -27043,8 +27092,10 @@
       "gpaSemesters": 4,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Mehmet Özgür Oktel",
+          "instructors": [
+            {"id":"6262","name":"Mehmet Özgür Oktel"}
+          ],
           "schedule": {"2":"N/A","9":"N/A","39":"N/A","46":"N/A"},
           "spare": [2],
           "kinds": {"2":"DY","9":"DY","39":"DY","46":"DY"},
@@ -27061,8 +27112,10 @@
       "labHours": 0,
       "sections": {
         "1": {
-          "instructor": "Staff",
-          "instructors": [],
+          "instructor": "Bayram Tekin",
+          "instructors": [
+            {"id":"14102","name":"Bayram Tekin"}
+          ],
           "schedule": {"14":"N/A","21":"N/A","51":"N/A","58":"N/A"},
           "spare": [14],
           "kinds": {"14":"DY","21":"DY","51":"DY","58":"DY"},
